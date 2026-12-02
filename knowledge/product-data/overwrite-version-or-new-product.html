@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Data Changes: Overwrite, Version or New SKU?</title>
+<meta name="description" content="A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Product Data Changes: Overwrite, Version or New SKU?">
+<meta property="og:description" content="A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-product-data-overwrite-version-or-new-product.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Data Changes: Overwrite, Version or New SKU?">
+<meta name="twitter:description" content="A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-product-data-overwrite-version-or-new-product.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product", "url": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product", "headline": "When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?", "name": "When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?", "description": "A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "publisher": {"@id": "https://activatedigital.ai/#org"}, "dateModified": "2026-09-07", "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-product-data-overwrite-version-or-new-product.jpg", "datePublished": "2026-09-02", "mentions": [{"@id": "https://activatedigital.ai/knowledge/glossary#sku"}, {"@id": "https://activatedigital.ai/knowledge/glossary#traceability"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gtin"}, {"@id": "https://activatedigital.ai/knowledge/glossary#digital-product-passport"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1-digital-link"}, {"@id": "https://activatedigital.ai/knowledge/glossary#carbon-footprint"}, {"@id": "https://activatedigital.ai/knowledge/glossary#granularity"}, {"@id": "https://activatedigital.ai/knowledge/glossary#epcis"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "Overwrite version or new product", "item": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product"}]}
+</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product#faq", "isPartOf": {"@id": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product"}, "mainEntity": [{"@type": "Question", "name": "When should I create a new SKU?", "acceptedAnswer": {"@type": "Answer", "text": "When a change creates a configuration your business needs to sell, stock, price, fulfil or report separately. There is no universal SKU rule."}}, {"@type": "Question", "name": "Does a supplier change create a new product?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. It may be a provenance or batch change. Check whether composition, origin, compliance, performance, sellable configuration or identifier rules also change."}}, {"@type": "Question", "name": "Does a composition change require a new GTIN?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. Under GS1's declared formulation/functionality rule, a new GTIN is required when the change affects legally required declared information and the brand owner expects the consumer or supply-chain partner to distinguish the difference. Other GTIN rules may also apply."}}, {"@type": "Question", "name": "Should product weight changes be versioned?", "acceptedAnswer": {"@type": "Answer", "text": "Often, if the previously stated value was valid and a new value becomes true later. A simple correction to an erroneous weight can instead be corrected with history preserved where material."}}, {"@type": "Question", "name": "What happens when a certificate expires?", "acceptedAnswer": {"@type": "Answer", "text": "Update the certification status and evidence. Reassess any affected claims or market-access state. The product does not automatically become a new identity."}}, {"@type": "Question", "name": "Should old product data be overwritten?", "acceptedAnswer": {"@type": "Answer", "text": "Not when it represents genuine historical truth that may matter later. Corrections can update the current value, but material history should be preserved."}}, {"@type": "Question", "name": "How long should product-data history be kept?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal period. Set retention against applicable legal, safety, contractual, warranty and records requirements."}}, {"@type": "Question", "name": "What changes should create a new DPP?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal rule. Check the product-specific DPP law, granularity, identifier requirements and whether the changed fact belongs in the passport."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-dpp" aria-label="Expand Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" hidden role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/digital-product-passport">Digital Product Passport Requirements by Product Category</a></li><li><a href="/knowledge/digital-product-passport/aluminium">Aluminium Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity">Alloy, Temper and Batch: What Actually Identifies Aluminium?</a></li><li><a href="/knowledge/digital-product-passport/batteries">Battery Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/batteries/2027-readiness">How Do You Prepare a Battery Passport for February 2027 While Rules Move?</a></li><li><a href="/knowledge/digital-product-passport/batteries/71-data-points">What Are the 71 Battery Passport Data Points, and Which Are Actually Required?</a></li><li><a href="/knowledge/digital-product-passport/batteries/access-rights">Which Battery Passport Data Is Public, Restricted or Limited to…</a></li><li><a href="/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027">EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0…</a></li><li><a href="/knowledge/digital-product-passport/batteries/carbon-footprint">Can You Estimate a Battery&#x27;s Carbon Footprint for the EU Battery Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" aria-current="true" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-data" aria-label="Collapse Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/product-data/overwrite-version-or-new-product" aria-current="page">When a Product Changes, Do You Overwrite the Fact, Version the Record or Create…</a></li><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data">Can You Track Products with BLE or UWB Without Tracking People?</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master</a></li><li><a href="/knowledge/product-data/model-variant-sku-facts">Which Product Facts Belong at Model, Variant and SKU Level?</a></li><li><a href="/knowledge/product-data/product-carbon-footprint-exchange">How Do Companies Exchange Product Carbon Footprint Data? PACT and Versioning</a></li><li><a href="/knowledge/product-data/small-business-without-pim">How to Organise Product Data Without a PIM: A Small-Business Operating Model</a></li><li><a href="/knowledge/product-data/which-system-owns-each-fact">Which System Should Own Each Product Fact?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-impl" aria-label="Expand Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" hidden role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/2d-barcode-expired-product-checkout">Can a 2D Barcode Stop an Expired Product at Checkout?</a></li><li><a href="/knowledge/guides/accessible-packaging-product-code">How Can an On-Product Code Make Packaging Information More Accessible?</a></li><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">What Has to Be True Before an AI Agent Can Act on a Specific Product?</a></li><li><a href="/knowledge/guides/ai-agent-permission-to-buy">How Can an AI Agent Prove It Has Permission to Buy for You?</a></li><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a></li><li><a href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</a></li><li><a href="/knowledge/guides/can-dpp-replace-retailer-product-feed">Can a Digital Product Passport Replace a Retailer Product Feed?</a></li><li><a href="/knowledge/guides/choose-digital-product-passport-software">How to Choose Digital Product Passport Software</a></li><li><a href="/knowledge/guides/connected-product-business-models-who-pays">Who Pays for a Connected Product? The Economics of Identity and Data</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">More to explore</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/topics/product-data-architecture" data-k-pn="next" data-k-pn-pos="rail">All of Product Data &amp; Architecture</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div><nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">Overwrite version or new product</span></li>
+  </ol>
+</nav>
+
+<div class="k-ph">
+  <h1>When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?</h1>
+
+  <p class="k-def" data-ad-object="deck" data-ad-width="prose">A decision guide for product-data changes: when to correct, version, create a batch, new variant or <span class="kx-t-w">SKU<a class="kx-t" data-kx-t="sku" href="/knowledge/glossary#sku" aria-label="What is SKU?"></a></span>, assign new identity or update evidence only.</p>
+<div class="k-ph-meta"><dl class="k-dates"><div><dt>Reading time</dt><dd>13 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Last verified</dt><dd><time datetime="2026-09-07">7 September 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-09-02">2 September 2026</time></dd></div></dl>
+    <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share</summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fproduct-data%2Foverwrite-version-or-new-product" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="14" height="14" rx="2.2"/><path d="M6.6 8.7v5M6.6 6.4v.01"/><path d="M9.6 13.7v-5M9.6 10.4a1.9 1.9 0 0 1 3.8 0v3.3"/></svg>LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fproduct-data%2Foverwrite-version-or-new-product&text=Product%20Data%20Changes%3A%20Overwrite%2C%20Version%20or%20New%20SKU%3F%20%7C%20ActivateDigital" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l12 12M16 4 4 16"/></svg>X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product" data-k-title="Product Data Changes: Overwrite, Version or New SKU? | ActivateDigital" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share…</button>
+  </div>
+</details>
+  </div><!--kx-s2hero--><figure class="k-hero k-fy50"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/abstract-information/workshop-drinkware-bottle-passport-fanout-02.webp" alt="A steel bottle on a workbench with fanned receipts and papers and a tablet and phone showing dashboards." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/abstract-information/workshop-drinkware-bottle-passport-fanout-02.w320.webp 320w, /assets/editorial/abstract-information/workshop-drinkware-bottle-passport-fanout-02.w640.webp 640w, /assets/editorial/abstract-information/workshop-drinkware-bottle-passport-fanout-02.w960.webp 960w, /assets/editorial/abstract-information/workshop-drinkware-bottle-passport-fanout-02.webp 1376w"></div></figure><!--/kx-s2hero-->
+
+</div>
+
+<!--kx-answer-first-->
+
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="direct-answer" data-toc="In 60 seconds" data-kx-depth="answer" data-kx-answer="primary" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="direct-answer-h" class="kx-sec-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 10h7.1"/><circle cx="14" cy="10" r="2.7"/><path d="M12.8 10.1l.9.9 1.6-2"/></svg>In 60 seconds</h2>
+  <p>Do not treat every product change the same way. Classify it first, because the correct action depends on whether the change affects identity, truth, scope, a sellable configuration, identifier rules or historical <span class="kx-t-w">traceability<a class="kx-t" data-kx-t="traceability" href="/knowledge/glossary#traceability" aria-label="What is Traceability?"></a></span>.</p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>Five kinds of change: correction, effective-date change, production-run change, new sellable configuration and identity-level change.</li><li><span class="kx-t-w">GS1<a class="kx-t" data-kx-t="gs1" href="/knowledge/glossary#gs1" aria-label="What is GS1?"></a></span> requires a new <span class="kx-t-w">GTIN<a class="kx-t" data-kx-t="gtin" href="/knowledge/glossary#gtin" aria-label="What is GTIN?"></a></span> for a formulation or functionality change only when it affects legally required declared information and the brand owner expects partners or consumers to distinguish it.</li><li>Local regulation can require more frequent identifier changes and takes precedence over the GS1 management standard.</li><li>Under PACT v3 a changed PCF receives a new footprint ID, and the new record can link back to earlier ones through precedingPfIds.</li><li>Not settled by any universal rule: which changes create a new <span class="kx-t-w">DPP<a class="kx-t" data-kx-t="digital-product-passport" href="/knowledge/glossary#digital-product-passport" aria-label="Definition of Digital Product Passport"></a></span>, and how long product-data history must be kept.</li></ul><!--/kx-sum--><!--kx-go--><nav class="k-ans-go" aria-label="Go deeper"><p class="k-ans-gl">Go deeper</p><ul><li><a href="/knowledge/product-data/model-variant-sku-facts">Is this really a product change, or a change at variant, batch or item level?</a></li><li><a href="/knowledge/regulation/gpsr-online-listing-product-information">Does the change affect a regulated output such as an online listing?</a></li><li><a href="/knowledge/fields/identifiers">Could the change require a different DPP or identifier?</a></li></ul></nav><!--/kx-go--><!--kx-more--><div class="k-ans-more" id="answer-more">
+<p>A change can mean:</p>
+<ul><li>the old value was wrong</li><li>the fact became different from a particular date</li><li>one production run differs</li><li>a new sellable configuration exists</li><li>the trade item identity has materially changed</li><li>only the supporting evidence changed</li><li>one physical item&#x27;s lifecycle state changed.</li></ul>
+<p>The correct action depends on whether the change affects:</p>
+<ul><li><strong>identity</strong></li><li><strong>truth scope</strong></li><li><strong>commercial sellable configuration</strong></li><li><strong>regulatory or identifier rules</strong></li><li><strong>historical traceability</strong>.</li></ul>
+<p>So the choice is not simply &quot;edit the product&quot;.</p>
+<p>It may be:</p>
+<p><strong>correct</strong> → <strong>version</strong> → <strong>create a batch state</strong> → <strong>create a variant/SKU</strong> → <strong>assign new product identity</strong> → <strong>update evidence</strong> → <strong>update an individual item record</strong>.</p>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools--><!--kx-gs1--><aside class="k-gs1" aria-label="Get a GTIN from GS1 UK"><p><b>Need a GTIN for your own products?</b> GS1 UK issues them in the UK, with the barcodes that carry them. Your own GTINs are recognised by retailers and marketplaces worldwide, and they are what a GS1 Digital <span class="kx-t-w">Link<a class="kx-t" data-kx-t="gs1-digital-link" href="/knowledge/glossary#gs1-digital-link" aria-label="Definition of GS1 Digital Link"></a></span> on your passport is built from.</p><p class="k-gs1-go"><a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener">Get one from GS1 UK&nbsp;&#8599;</a><a href="/gtin-checker">Already have one? Check it&nbsp;&rarr;</a></p></aside><!--/kx-gs1-->
+<!--kx-journey--><nav class="kx-journey" aria-label="Getting product data straight" data-ad-object="journey" data-ad-role="guided-route" data-ad-width="wide"><p class="kx-journey-k">Journey · 4 of 4</p><ol><li><a class="kx-journey-a" href="/knowledge/guides/the-data-you-already-have"><span class="kx-journey-n">01</span><span class="kx-journey-stage">HAVE</span><span class="kx-journey-title">The product data you already have, and which of it a passport can use</span></a></li><li><a class="kx-journey-a" href="/knowledge/product-data/model-variant-sku-facts"><span class="kx-journey-n">02</span><span class="kx-journey-stage">LEVEL</span><span class="kx-journey-title">Which Product Facts Belong at Model, Variant and SKU Level?</span></a></li><li><a class="kx-journey-a" href="/knowledge/product-data/which-system-owns-each-fact"><span class="kx-journey-n">03</span><span class="kx-journey-stage">OWNER</span><span class="kx-journey-title">Which System Should Own Each Product Fact?</span></a></li><li><a class="kx-journey-a is-current" href="/knowledge/product-data/overwrite-version-or-new-product" aria-current="page"><span class="kx-journey-n">04</span><span class="kx-journey-stage">CHANGE</span><span class="kx-journey-title">When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?</span></a></li></ol></nav><!--/kx-journey-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#direct-answer">In 60 seconds</a></li>
+<li><a href="#five-different-kinds-of-product-change">Five different kinds of product change</a></li>
+<li><a href="#when-overwrite-is-appropriate">When overwrite is appropriate</a></li>
+<li><a href="#when-versioning-is-appropriate">When versioning is appropriate</a></li>
+<li><a href="#when-to-create-a-new-variant-or-sku">When to create a new variant or SKU</a></li>
+<li><a href="#when-a-new-product-identity-may-be-needed">When a new product identity may be needed</a></li>
+<li><a href="#batch-or-lot-instead-of-new-product-identity">Batch or lot instead of new product identity</a></li>
+<li><a href="#evidence-only-change">Evidence-only change</a></li>
+<li><a href="#individual-item-state">Individual item state</a></li>
+<li><a href="#decision-tree">Decision tree</a></li>
+<li><a href="#worked-examples">Worked examples</a></li>
+<li><a href="#downstream-consequences">Downstream consequences</a></li>
+<li><a href="#change-history">Change history</a></li>
+<li><a href="#common-mistakes">Common mistakes</a></li>
+<li><a href="#how-long-should-history-be-retained">How long should history be retained?</a></li>
+<li><a href="#digital-product-passport-impact">Digital Product Passport impact</a></li>
+<li><a href="#direct-questions">Direct questions</a></li>
+<li><a href="#related-questions">Related questions</a></li>
+<li><a href="#sources">Sources and evidence basis</a></li>
+</ul>
+</details>
+
+<section class="k-sec" id="five-different-kinds-of-product-change" data-toc="Five different kinds of product change" data-kx-depth="why">
+  <h2 id="five-different-kinds-of-product-change-h">Five different kinds of product change</h2>
+  <p>Before deciding what to do, classify the change.</p>
+  <h3 id="1-correction">1. Correction</h3>
+  <p>The product did not change. The data was wrong.</p>
+<p>Examples:</p>
+<ul><li>typo</li><li>wrong unit</li><li>transposed number</li><li>incorrect supplier name copied into a record.</li></ul>
+  <h3 id="2-effective-date-change">2. Effective-date change</h3>
+  <p>The product or governed fact changes from a known point in time.</p>
+<p>Examples:</p>
+<ul><li>approved specification revision</li><li>changed environmental calculation</li><li>certification renewal</li><li>new declared product weight.</li></ul>
+  <h3 id="3-production-run-change">3. Production-run change</h3>
+  <p>One batch or lot differs while the commercial product remains the same.</p>
+<p>Examples:</p>
+<ul><li>different manufacturing plant for one run</li><li>supplier lot substitution</li><li>batch-specific test result</li><li>production date.</li></ul>
+  <h3 id="4-new-sellable-configuration">4. New sellable configuration</h3>
+  <p>The business introduces a configuration customers, warehouses or channels need to distinguish.</p>
+<p>Examples:</p>
+<ul><li>new size</li><li>new colour</li><li>new pack count</li><li>market-specific version</li><li>formulation option.</li></ul>
+  <h3 id="5-identity-level-change">5. Identity-level change</h3>
+  <p>The change is material enough that the relevant identifier standard, regulation or business model treats it as a different product or trade item.</p>
+<p>Examples depend on the applicable rules. There is no universal &quot;materiality percentage&quot; for product identity.</p>
+</section>
+
+<section class="k-sec" id="when-overwrite-is-appropriate" data-toc="When overwrite is appropriate" data-kx-depth="why">
+  <h2 id="when-overwrite-is-appropriate-h">When overwrite is appropriate</h2>
+  <p>Overwrite can be appropriate when the previous value was wrong and no genuine historical product state is being replaced.</p>
+<p>Examples:</p>
+<ul><li><code class="k-mono">wieght</code> corrected to <code class="k-mono">weight</code></li><li>500 kg entered instead of 500 g due to unit error</li><li>spelling correction in a non-historic descriptive field</li><li>missing information added to a current record.</li></ul>
+<p>But overwrite does not have to mean &quot;erase all evidence of the old value&quot;.</p>
+<p>For important regulated, safety, traceability or claim-related facts, retain an audit trail showing:</p>
+<ul><li>old value</li><li>corrected value</li><li>who corrected it</li><li>date</li><li>reason</li><li>evidence.</li></ul>
+<p>The public or operational record can show only the corrected current value while the audit history remains available.</p>
+</section>
+
+<section class="k-sec" id="when-versioning-is-appropriate" data-toc="When versioning is appropriate" data-kx-depth="why">
+  <h2 id="when-versioning-is-appropriate-h">When versioning is appropriate</h2>
+  <p>Versioning is useful when the previous value was true for a period and a new value becomes true later.</p>
+<p>Examples:</p>
+<ul><li>a specification changes on 1 October</li><li>a carbon calculation is recalculated under a new method</li><li>a certificate is renewed</li><li>an approved product weight changes</li><li>a compliance classification changes.</li></ul>
+<p>A useful version record preserves:</p>
+<ul><li>previous value</li><li>new value</li><li>effective date</li><li>evidence</li><li>reason for change</li><li>approving owner.</li></ul>
+<p>W3C PROV is useful conceptual support because provenance models explicitly account for derivation and versioning of information entities.</p>
+<p>Versioning protects historical truth.</p>
+<p>If a customer bought the product in March, the business may need to know what information was valid in March rather than showing today&#x27;s value as if it had always been true.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-w1-enr-021-100" data-toc="Example: when the product carbon footp" data-kx-depth="why">
+  <h2 id="pub-w1-enr-021-100-h">Example: when the product carbon footprint changes</h2>
+  <p>Under PACT v3 a Product Carbon <span class="kx-t-w">Footprint<a class="kx-t" data-kx-t="carbon-footprint" href="/knowledge/glossary#carbon-footprint" aria-label="Definition of carbon footprint"></a></span> record has its own footprint identifier: when the PCF changes, the revised footprint receives a <strong>new footprint ID</strong>, earlier records can be deprecated and the new record can link back through <code class="k-mono">precedingPfIds</code> (<code class="k-mono">product unchanged → footprint PF-1 → recalculation → footprint PF-2 → PF-2 points back to PF-1</code>). The product doesn&#x27;t automatically become a new product simply because its footprint changed. What changed is a derived data object, which may need its own version identity. This is an example, not a universal DPP rule. Other facts and regulations can use different lifecycle models. If the old value was true under an earlier calculation, don&#x27;t silently rewrite it as though the new result had always applied. The PCF exchange model: <a href="/knowledge/product-data/product-carbon-footprint-exchange">how companies exchange Product Carbon Footprint data</a>.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="when-to-create-a-new-variant-or-sku" data-toc="When to create a new variant or SKU" data-kx-depth="why">
+  <h2 id="when-to-create-a-new-variant-or-sku-h">When to create a new variant or SKU</h2>
+  <p>A new variant or SKU may be appropriate when the change creates a distinct commercial configuration.</p>
+<p>Common examples:</p>
+<ul><li>size</li><li>colour</li><li>pack count</li><li>finish</li><li>market version</li><li>formulation option.</li></ul>
+<p>But:</p>
+<blockquote class="kc-key" data-kc-l="Key point" data-kc-k="key" data-ad-object="callout" data-ad-role="important-distinction" data-ad-width="prose"><p><strong>not every changed attribute requires a new SKU.</strong></p></blockquote>
+<p>SKU creation is a business and system decision.</p>
+<p>Different organisations define sellable configurations differently.</p>
+<p>Shopify, for example, treats combinations of option values as variants and uses SKUs for product and variant inventory tracking. That is Shopify behaviour, not a universal rule. See <a href="/shopify-digital-product-passport">how variants are read from a Shopify store</a>.</p>
+<p>A useful test is:</p>
+<blockquote data-ad-object="quote" data-ad-width="prose"><p>Does this configuration need to be ordered, stocked, priced, fulfilled or reported separately?</p></blockquote>
+<p>If yes, a distinct variant/SKU may be justified.</p>
+</section>
+
+<section class="k-sec" id="when-a-new-product-identity-may-be-needed" data-toc="When a new product identity may be nee" data-kx-depth="why">
+  <h2 id="when-a-new-product-identity-may-be-needed-h">When a new product identity may be needed</h2>
+  <p>This decision needs extra care because formal identifier standards can apply.</p>
+<p>A product-data governance team should consider a new identity when a change affects factors such as:</p>
+<ul><li>consumer or trading-partner distinction</li><li>declared formulation or functionality</li><li>legally required information</li><li>intended use</li><li>regulatory classification</li><li>pack quantity</li><li>major dimensions or logistics treatment</li><li>product generation or model</li><li>safety-relevant characteristics.</li></ul>
+<p>But these are decision factors, not one universal rule.</p>
+  <h3 id="what-gs1-actually-says-about-gtin-changes">What GS1 actually says about GTIN changes</h3>
+  <p>The GS1 GTIN Management Standard is a specific trade-item identification standard.</p>
+<p>For <strong>declared formulation or functionality</strong>, GS1 says a new GTIN is required when both of these are true:</p>
+<ol><li>the formulation or functionality change affects legally required declared information on packaging</li><li>the brand owner expects the consumer or supply-chain partner to distinguish the difference.</li></ol>
+<p>That is much narrower than:</p>
+<blockquote data-ad-object="quote" data-ad-width="prose"><p>Any composition change always requires a new GTIN.</p></blockquote>
+<p>GS1 also has other specific GTIN change rules. Those should be checked directly for the actual change.</p>
+<p>Local regulation can require more frequent identifier changes and takes precedence over the GS1 management standard.</p>
+</section>
+
+<section class="k-sec" id="batch-or-lot-instead-of-new-product-identity" data-toc="Batch or lot instead of new product id" data-kx-depth="why">
+  <h2 id="batch-or-lot-instead-of-new-product-identity-h">Batch or lot instead of new product identity</h2>
+  <p>Some manufacturing changes belong to the production-run layer.</p>
+<p>Examples:</p>
+<ul><li>production date</li><li>plant</li><li>supplier lot</li><li>raw-material lot</li><li>shift</li><li>test result</li><li>temporary process variation.</li></ul>
+<p>GS1&#x27;s General Specifications describe batch/lot as information used for traceability and explicitly state that it is <strong>not part of the unique identification of the trade item</strong>.</p>
+<p>A new batch can represent new traceability context without automatically creating a new trade item identity.</p>
+<p>However, if the run-specific change also triggers a formal GTIN change rule, safety requirement or separate sellable product, additional identity action may still be required.</p>
+</section>
+
+<section class="k-sec" id="evidence-only-change" data-toc="Evidence-only change" data-kx-depth="why">
+  <h2 id="evidence-only-change-h">Evidence-only change</h2>
+  <p>Sometimes the product does not change at all.</p>
+<p>What changes is:</p>
+<ul><li>certificate</li><li>declaration</li><li>test report</li><li>approval</li><li>method</li><li>claim substantiation.</li></ul>
+<p>Examples:</p>
+  <h3 id="certificate-renewal">Certificate renewal</h3>
+  <p>The same product remains in market but the certificate is renewed.</p>
+<p>The compliance evidence record changes. The underlying product identity may not.</p>
+  <h3 id="certificate-expiry">Certificate expiry</h3>
+  <p>The product has not physically changed, but the claim or compliance status may no longer be publishable.</p>
+<p>The correct action may be to update the governed compliance state, not create a new product.</p>
+  <h3 id="new-test-result">New test result</h3>
+  <p>A new test may strengthen, weaken or contradict the existing product claim.</p>
+<p>That is an evidence and conflict question first.</p>
+<p>Use <strong>When a Test Contradicts a <a class="k-lnk" href="/knowledge/evidence/supplier-evidence">Supplier Declaration</a></strong> for the deeper evidence-resolution logic.</p>
+</section>
+
+<section class="k-sec" id="individual-item-state" data-toc="Individual item state" data-kx-depth="why">
+  <h2 id="individual-item-state-h">Individual item state</h2>
+  <p>A product can remain the same commercial model while one physical item changes.</p>
+<p>Examples:</p>
+<ul><li>repaired</li><li>refurbished</li><li>recalled</li><li>ownership changed</li><li>software state changed</li><li>battery replaced</li><li>condition graded.</li></ul>
+<p>Those changes may belong to the serialised item record.</p>
+<p>They should not automatically change every other unit of the same model or SKU.</p>
+</section>
+
+<section class="k-sec" id="decision-tree" data-toc="Decision tree" data-kx-depth="detail">
+  <h2 id="decision-tree-h">Decision tree</h2>
+  <p>Use this as a governance guide, not a universal legal rule.</p>
+<div class="k-tw" tabindex="0" role="region" aria-label="Decision tree, scrollable" data-ad-object="decision" data-ad-role="decision-tree" data-ad-width="wide"><pre class="k-mono k-pre">START
+  |
+  |-- Was the previous value simply wrong?
+  |      |
+  |      `-- YES -&gt; Correct current value
+  |                + preserve audit history where material
+  |
+  `-- NO
+         |
+         |-- Did the truth change from a known effective date?
+         |      |
+         |      `-- YES -&gt; Version the fact/record
+         |
+         `-- NO / or more specific scope needed
+                |
+                |-- Does the change apply only to one production run?
+                |      |
+                |      `-- YES -&gt; Batch/lot state
+                |
+                `-- NO
+                       |
+                       |-- Does it create a separately sellable or stock-managed configuration?
+                       |      |
+                       |      `-- YES -&gt; New variant and/or SKU
+                       |
+                       `-- NO
+                              |
+                              |-- Does an identifier standard or regulation require a new identity?
+                              |      |
+                              |      `-- YES -&gt; New product/trade-item identity
+                              |
+                              `-- NO
+                                     |
+                                     |-- Did only the evidence/status change?
+                                     |      |
+                                     |      `-- YES -&gt; Version evidence/compliance state
+                                     |
+                                     `-- Otherwise -&gt; retain same identity
+                                                     and document scoped change</pre></div>
+<p>In practice, more than one branch can apply.</p>
+<p>A formulation change may create a new sellable SKU <strong>and</strong> require a new GTIN.</p>
+<p>A plant change may remain batch-level but also require updated compliance evidence.</p>
+</section>
+
+<section class="k-sec" id="worked-examples" data-toc="Worked examples" data-kx-depth="why">
+  <h2 id="worked-examples-h">Worked examples</h2>
+  <h3 id="example-1-typo-in-country-name">Example 1: typo in country name</h3>
+  <p>Record says:</p>
+<p><code class="k-mono">Portgual</code></p>
+<p>Correct value:</p>
+<p><code class="k-mono">Portugal</code></p>
+<p>The product did not change.</p>
+<p><strong>Action:</strong> correct the field. Keep an audit trail if the field is material.</p>
+  <h3 id="example-2-supplier-changes-but-product-specification-does-no">Example 2: supplier changes but product specification does not</h3>
+  <p>The business changes fabric supplier from Supplier A to Supplier B.</p>
+<p>The material specification and sellable product remain unchanged.</p>
+<p><strong>Possible action:</strong> update supplier provenance from the effective batch/date. Do not automatically create a new SKU or GTIN.</p>
+<p>Check whether certification, origin, safety or other evidence changes as a consequence.</p>
+  <h3 id="example-3-one-colour-gets-a-different-composition">Example 3: one colour gets a different composition</h3>
+  <p>Navy shirt:</p>
+<p><code class="k-mono">100% cotton</code></p>
+<p>Stretch black shirt:</p>
+<p><code class="k-mono">98% cotton / 2% elastane</code></p>
+<p>If stretch black is a separately sellable configuration:</p>
+<p><strong>Action:</strong> lower composition scope to that variant and create/maintain the appropriate variant or SKU.</p>
+<p>Then separately check identifier rules.</p>
+  <h3 id="example-4-declared-formulation-changes-materially">Example 4: declared formulation changes materially</h3>
+  <p>A consumer product changes formulation in a way that affects legally required declared packaging information and the brand expects customers or trading partners to distinguish the new formulation.</p>
+<p><strong>Action:</strong> under the GS1 GTIN Management Standard&#x27;s declared formulation/functionality rule, assign a new GTIN.</p>
+<p>This is a GS1 rule for that defined case, not a universal rule for every composition edit.</p>
+  <h3 id="example-5-temporary-factory-switch-for-one-production-run">Example 5: temporary factory switch for one production run</h3>
+  <p>The same model is normally made in Portugal.</p>
+<p>One production lot is made in Turkey.</p>
+<p><strong>Possible action:</strong> capture manufacturing-country or plant truth at batch scope if that accurately represents the business and regulatory reality.</p>
+<p>Do not overwrite the model to Turkey if historic and future Portuguese production still exists.</p>
+  <h3 id="example-6-certificate-expires">Example 6: certificate expires</h3>
+  <p>The product specification is unchanged.</p>
+<p>The certification document expires.</p>
+<p><strong>Action:</strong> update/version the certification status and evidence. Stop or qualify affected claims if required. Do not create a new product merely because the document date changed.</p>
+  <h3 id="example-7-environmental-calculation-is-recalculated">Example 7: environmental calculation is recalculated</h3>
+  <p>The physical product is unchanged.</p>
+<p>A new calculation method changes carbon footprint from 8.4 kg CO2e to 7.9 kg CO2e.</p>
+<p><strong>Action:</strong> version the calculated fact with method, inputs and effective/publication date. Do not present 7.9 as if it had always been the historical result.</p>
+  <h3 id="example-8-one-returned-item-is-refurbished">Example 8: one returned item is refurbished</h3>
+  <p>The commercial SKU remains unchanged.</p>
+<p>One physical unit receives a component replacement.</p>
+<p><strong>Action:</strong> update that item&#x27;s lifecycle state. Do not alter the model specification unless the underlying product definition changed.</p>
+</section>
+
+<section class="k-sec" id="downstream-consequences" data-toc="Downstream consequences" data-kx-depth="why">
+  <h2 id="downstream-consequences-h">Downstream consequences</h2>
+  <p>A product change can affect more systems than the source record.</p>
+<p>Potential downstream consumers include:</p>
+<ul><li>ecommerce</li><li>retailer feeds</li><li>marketplaces</li><li>packaging artwork</li><li>labels</li><li>certificates</li><li>declarations</li><li>customs records</li><li>Digital Product Passport</li><li>safety documentation</li><li>recall systems</li><li>customer service</li><li>historic orders.</li></ul>
+<p>So the change process needs impact analysis.</p>
+<p>For each material change ask:</p>
+<ul><li>Which outputs currently contain the old value?</li><li>Which outputs need the new value?</li><li>From what effective date?</li><li>Do historic orders keep the old representation?</li><li>Does a label or identifier need to change?</li><li>Does evidence need to be re-approved?</li></ul>
+  <!--pub-patch-->
+  <p>The same question applies inside the record before anything reaches an output. A changed input can feed other facts. In Example 2, a new fabric supplier can affect origin, a certificate&#x27;s coverage or a calculated footprint, while the product name and size range stay as they were. Review the facts that depend on the changed basis and leave the unrelated ones standing.</p>
+<p>Keep the earlier answer and its evidence beside the new one, then classify the result using the change types above. When a basis changes, you can see which results rest on it and review them. That&#x27;s controlled review, not a monitor. ActivateDigital doesn&#x27;t watch your sources or keep a passport correct without attention.</p>
+  <!--/pub-patch-->
+</section>
+
+<section class="k-sec" id="change-history" data-toc="Change history" data-kx-depth="why">
+  <h2 id="change-history-h">Change history</h2>
+  <p>A useful product-data history records more than &quot;last updated&quot;.</p>
+<p>For material facts consider retaining:</p>
+<ul><li>previous value</li><li>new value</li><li>scope</li><li>effective from</li><li>effective to, where relevant</li><li>change type</li><li>reason</li><li>source evidence</li><li>owner/approver</li><li>affected identifiers</li><li>affected downstream destinations.</li></ul>
+<p>This does not mean exposing the whole audit log publicly.</p>
+<p>It means preserving enough internal history to know what was true and why.</p>
+
+  <!--k2h-->
+  <p>A change history is only useful if the record is <a class="k-lnk" href="/#after">versioned, attributed and dated under an identity that never moves</a>, so the code on the pack keeps resolving to the current answer.</p>
+  <!--/k2h-->
+</section>
+
+<section class="k-sec" id="common-mistakes" data-toc="Common mistakes" data-kx-depth="why">
+  <h2 id="common-mistakes-h">Common mistakes</h2>
+  <h3 id="overwriting-historical-truth">Overwriting historical truth</h3>
+  <p>Today&#x27;s value is written over yesterday&#x27;s valid value with no effective date.</p>
+  <h3 id="creating-a-new-sku-for-every-edit">Creating a new SKU for every edit</h3>
+  <p>This creates commercial fragmentation and confuses data correction with product identity.</p>
+  <h3 id="never-creating-a-new-identity">Never creating a new identity</h3>
+  <p>The opposite mistake is keeping one identifier through changes that formal identifier standards treat as a different trade item.</p>
+  <h3 id="treating-supplier-change-as-automatically-identity-change">Treating supplier change as automatically identity change</h3>
+  <p>Supplier provenance and product identity are related but not the same thing.</p>
+  <h3 id="treating-certificate-expiry-as-physical-product-change">Treating certificate expiry as physical product change</h3>
+  <p>Evidence state can change without product identity changing.</p>
+  <h3 id="storing-batch-specific-truth-at-model-level">Storing batch-specific truth at model level</h3>
+  <p>A one-run factory or test result can pollute the whole product record.</p>
+  <h3 id="applying-gtin-rules-from-memory">Applying GTIN rules from memory</h3>
+  <p>GS1 uses defined change criteria. Check the current standard and the actual change.</p>
+</section>
+
+<section class="k-sec" id="how-long-should-history-be-retained" data-toc="How long should history be retained?" data-kx-depth="why">
+  <h2 id="how-long-should-history-be-retained-h">How long should history be retained?</h2>
+  <p>There is no single universal product-data retention period.</p>
+<p>Retention depends on:</p>
+<ul><li>applicable regulation</li><li>product category</li><li>safety and recall needs</li><li>tax/customs requirements</li><li>contractual obligations</li><li>warranty/service needs</li><li>evidence and claim governance.</li></ul>
+<p>The governance principle is simpler:</p>
+<blockquote class="kc-key" data-kc-l="Watch out" data-kc-k="caution" data-ad-object="callout" data-ad-role="warning" data-ad-width="prose"><p><strong>Do not destroy historical product truth before you know which legal and operational obligations depend on it.</strong></p></blockquote>
+<p>A specific retention schedule should be set by the relevant legal, quality and records-management owners.</p>
+</section>
+
+<section class="k-sec" id="digital-product-passport-impact" data-toc="Digital Product Passport impact" data-kx-depth="why">
+  <h2 id="digital-product-passport-impact-h">Digital Product Passport impact</h2>
+  <p>A product change does not have one universal DPP consequence.</p>
+<p>The DPP impact depends on:</p>
+<ul><li>the product-specific law</li><li>required passport <span class="kx-t-w">granularity<a class="kx-t" data-kx-t="granularity" href="/knowledge/glossary#granularity" aria-label="What is Granularity?"></a></span></li><li>identifier rules</li><li>whether the changed fact is a mandatory passport field</li><li>whether old passport information must remain available</li><li>applicable change or replacement rules.</li></ul>
+<p>Do not assume:</p>
+<blockquote data-ad-object="quote" data-ad-width="prose"><p>Every product change creates a new DPP.</p></blockquote>
+<p>Use the existing <strong>Digital Product Passport <a class="k-lnk" href="/knowledge/guides/granularity">Granularity</a></strong> and <strong>Digital Product Passport Identifiers</strong> resources for the regulatory layer.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-zz-4c-who-may-apply-the-change" data-toc="Who may apply the change" data-kx-depth="why">
+  <h2 id="pub-zz-4c-who-may-apply-the-change-h">Who may apply the change</h2>
+  <p>This page decides what kind of change has happened. A separate question is who is legally permitted to apply that change to the DPP. <a href="/knowledge/guides/who-can-update-a-dpp">See who can update a Digital Product Passport.</a></p>
+</section>
+<!--/pub-patch-->
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-zz-5c-a-safety-recall-adds-another-system" data-toc="A safety recall adds another system" data-kx-depth="why">
+  <h2 id="pub-zz-5c-a-safety-recall-adds-another-system-h">A safety recall adds another system</h2>
+  <p>A safety recall adds another system around this change decision. <a href="/knowledge/guides/dpp-after-product-recall">See how recall duties, DPP corrections and Registry updates stay separate.</a></p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="direct-questions" data-toc="Direct questions" data-kx-depth="why">
+  <h2 id="direct-questions-h">Direct questions</h2>
+  <h3 id="when-should-i-create-a-new-sku">When should I create a new SKU?</h3>
+  <p>When a change creates a configuration your business needs to sell, stock, price, fulfil or report separately. There is no universal SKU rule.</p>
+  <h3 id="does-a-supplier-change-create-a-new-product">Does a supplier change create a new product?</h3>
+  <p>Not automatically. It may be a provenance or batch change. Check whether composition, origin, compliance, performance, sellable configuration or identifier rules also change.</p>
+  <h3 id="does-a-composition-change-require-a-new-gtin">Does a composition change require a new GTIN?</h3>
+  <p>Not automatically. Under GS1&#x27;s declared formulation/functionality rule, a new GTIN is required when the change affects legally required declared information and the brand owner expects the consumer or supply-chain partner to distinguish the difference. Other GTIN rules may also apply.</p>
+  <h3 id="should-product-weight-changes-be-versioned">Should product weight changes be versioned?</h3>
+  <p>Often, if the previously stated value was valid and a new value becomes true later. A simple correction to an erroneous weight can instead be corrected with history preserved where material.</p>
+  <h3 id="what-happens-when-a-certificate-expires">What happens when a certificate expires?</h3>
+  <p>Update the certification status and evidence. Reassess any affected claims or market-access state. The product does not automatically become a new identity.</p>
+  <h3 id="should-old-product-data-be-overwritten">Should old product data be overwritten?</h3>
+  <p>Not when it represents genuine historical truth that may matter later. Corrections can update the current value, but material history should be preserved.</p>
+  <h3 id="how-long-should-product-data-history-be-kept">How long should product-data history be kept?</h3>
+  <p>There is no universal period. Set retention against applicable legal, safety, contractual, warranty and records requirements.</p>
+  <h3 id="what-changes-should-create-a-new-dpp">What changes should create a new DPP?</h3>
+  <p>There is no universal rule. Check the product-specific DPP law, granularity, identifier requirements and whether the changed fact belongs in the passport.</p>
+</section>
+
+<section class="k-sec" id="related-questions" data-toc="Related questions" data-kx-depth="why">
+  <h2 id="related-questions-h">Related questions</h2>
+  <ul><li><strong><a href="/knowledge/product-data/model-variant-sku-facts">Which Product Facts Belong at Model, Variant and SKU Level?</a></strong></li><li><strong><a href="/knowledge/product-data/which-system-owns-each-fact">Which System Should Own Each Product Fact?</a></strong></li></ul>
+</section>
+<section class="k-next k-kg" id="keep-going" aria-labelledby="keep-going-h" data-toc="Keep exploring" data-ad-m="read-next" data-ad-object="keep-exploring" data-ad-width="prose">
+  <h2 class="k-next-h kx-sec-ic" id="keep-going-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The questions this page usually raises next.</p>
+  <ul class="k-kg-l"><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/product-data/model-variant-sku-facts"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Product data &amp; architecture</span><span class="k-kg-t">Is this really a product change, or a change at variant, batch or item level?</span><span class="k-kg-d">Next question</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/regulation/gpsr-online-listing-product-information"><span class="kc-rel" data-rel="another">Another angle</span><span class="k-kg-k">Regulation &amp; market access</span><span class="k-kg-t">Does the change affect a regulated output such as an online listing?</span><span class="k-kg-d">Regulatory example</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/fields/identifiers"><span class="kc-rel" data-rel="another">Another angle</span><span class="k-kg-k">Related Knowledge</span><span class="k-kg-t">Could the change require a different DPP or identifier?</span><span class="k-kg-d">Passport connection</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li></ul>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="sequence" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">Getting product data straight &middot; 4 of 4</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/product-data/which-system-owns-each-fact" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous</span><span class="kx-pn-t">Which System Should Own Each Product Fact?</span></a><a class="kx-pn-a kx-pn-n kx-pn-end" href="/knowledge/topics/product-data-architecture" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>End of Getting product data straight</span><span class="kx-pn-t">All of Product Data &amp; Architecture</span></a></div></nav><!--/kx-continuity-->
+<section class="k-next k-kg" id="e3-related" aria-labelledby="e3-related-h" data-toc="Also worth reading" data-ad-object="keep-exploring" data-ad-width="prose">
+  <h2 class="k-next-h" id="e3-related-h">Also worth reading</h2>
+  <ul class="k-kg-l"><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/digital-product-passport/batteries/second-life"><span class="kc-rel" data-rel="another">Another angle</span><span class="k-kg-k">Specialist question</span><span class="k-kg-t">Battery rules can require a new linked passport rather than an overwrite</span><span class="k-kg-d">What Happens to a Battery Passport After Reuse, Repurposing or Remanufacturing?</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li></ul>
+</section>
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-depth="source" data-kx-role="source-section">
+  <h2 class="kx-sec-ic" id="sources-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources and evidence basis</h2>
+  <p><strong>Industry standards</strong></p>
+<ul><li>GS1 GTIN Management Standard, Release 1.1, especially declared formulation/functionality and related trade-item change rules</li><li>GS1 General Specifications, batch/lot identifier definition</li><li>GS1 <span class="kx-t-w">EPCIS<a class="kx-t" data-kx-t="epcis" href="/knowledge/glossary#epcis" aria-label="What is EPCIS?"></a></span>, event data and supply-chain visibility concepts</li></ul>
+<p><strong>Provenance standard</strong></p>
+<ul><li>W3C PROV Overview and Primer</li></ul>
+<p><strong>Documented platform behaviour</strong></p>
+<ul><li>Shopify product variant and SKU documentation</li></ul>
+<p><strong>Existing ActivateDigital Knowledge</strong></p>
+<ul><li>Digital Product Passport Granularity: Model, Batch or Item?</li><li>Digital Product Passport Identifiers</li><li>Passport Evidence: How We Know, and What a Blank Means</li><li>When a Test Contradicts a Supplier Declaration</li><li>Is Your Product Data Ready for a DPP?</li></ul>
+<p>Except where a cited standard or regulation applies, the decision guide is <strong>our own recommendation</strong>.</p>
+  <ul class="k-src">
+
+  </ul>
+
+</section>
+<section class="k-try" aria-labelledby="k-try-h" data-ad-m="cta" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Does this reach your products?</p>
+    <p class="k-try-d">Give ActivateDigital one product and it works out which obligations apply from the product's own character, and says which it cannot decide.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#proof">How a value is decided</a>
+  </div>
+</section>
+
+<!--e3-links-->
+
+<!--/e3-links-->
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#direct-answer">In 60 seconds</a></li>
+<li><a href="#five-different-kinds-of-product-change">Five different kinds of product change</a></li>
+<li><a href="#when-overwrite-is-appropriate">When overwrite is appropriate</a></li>
+<li><a href="#when-versioning-is-appropriate">When versioning is appropriate</a></li>
+<li><a href="#when-to-create-a-new-variant-or-sku">When to create a new variant or SKU</a></li>
+<li><a href="#when-a-new-product-identity-may-be-needed">When a new product identity may be needed</a></li>
+<li><a href="#batch-or-lot-instead-of-new-product-identity">Batch or lot instead of new product identity</a></li>
+<li><a href="#evidence-only-change">Evidence-only change</a></li>
+<li><a href="#individual-item-state">Individual item state</a></li>
+<li><a href="#decision-tree">Decision tree</a></li>
+<li><a href="#worked-examples">Worked examples</a></li>
+<li><a href="#downstream-consequences">Downstream consequences</a></li>
+<li><a href="#change-history">Change history</a></li>
+<li><a href="#common-mistakes">Common mistakes</a></li>
+<li><a href="#how-long-should-history-be-retained">How long should history be retained?</a></li>
+<li><a href="#digital-product-passport-impact">Digital Product Passport impact</a></li>
+<li><a href="#direct-questions">Direct questions</a></li>
+<li><a href="#related-questions">Related questions</a></li>
+<li><a href="#sources">Sources and evidence basis</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"carbon-footprint":{"d":"A calculated figure for the greenhouse gas emissions attributed to a product, which depends entirely on the method and boundary used.","l":"Carbon footprint","r":"/knowledge/evidence/environmental-figures","rl":"What an environmental figure on a passport is actually counting"},"digital-product-passport":{"d":"A set of product-specific data made electronically accessible through a data carrier under the applicable DPP rules.","l":"Digital Product Passport","r":"/knowledge/digital-product-passport","rl":"Digital Product Passport Requirements by Product Category"},"epcis":{"d":"A GS1 standard for recording and sharing supply-chain events, covering what happened to which object, when, where and why.","f":"Electronic Product Code Information Services","l":"EPCIS","r":"/knowledge/product-data/epcis-events-vs-product-master-data","rl":"What EPCIS events add to product master data"},"granularity":{"d":"The level at which a passport/identifier applies, such as model, batch or individual item.","l":"Granularity","r":"/knowledge/guides/granularity","rl":"How many passports a range needs"},"gs1":{"d":"The standards organisation behind the identification keys, barcodes and data standards used across retail and supply chains.","l":"GS1"},"gs1-digital-link":{"d":"A GS1 standard family for expressing GS1 identifiers in web-addressable form and linking them to online information/services.","l":"GS1 Digital Link","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"gtin":{"d":"A GS1 identification key for trade items.","f":"Global Trade Item Number","l":"GTIN","r":"/knowledge/fields/gs1-application-identifiers-dpp","rl":"GS1 Application Identifiers for Digital Product Passports"},"sku":{"d":"A seller's own code for a distinct sellable item, set by the business rather than by any standard.","f":"Stock Keeping Unit","l":"SKU","r":"/knowledge/product-data/model-variant-sku-facts","rl":"Which product facts belong at model, variant and SKU level"},"traceability":{"d":"The ability to follow an identified product, material or other defined object through relevant stages or events using linked records. The required depth and granularity depend on the question being answered or the applicable rule.","l":"Traceability","r":"/knowledge/product-data/epcis-events-vs-product-master-data","rl":"What EPCIS events add to product master data"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a Product Tell Software Which Parts It Needs?</title>
+<meta name="description" content="Product identity can already resolve compatible parts and services in bounded systems, from eBay&#x27;s compatibility APIs to the GS1 resolver standard.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Can a Product Tell Software Which Parts It Needs?">
+<meta property="og:description" content="Product identity can already resolve compatible parts and services in bounded systems, from eBay&#x27;s compatibility APIs to the GS1 resolver standard.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-guides-product-parts-services-resolver.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can a Product Tell Software Which Parts It Needs?">
+<meta name="twitter:description" content="Product identity can already resolve compatible parts and services in bounded systems, from eBay's compatibility APIs to the GS1 resolver standard.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-guides-product-parts-services-resolver.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver", "url": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver", "headline": "Can a Product Tell Software Which Parts and Services It Needs?", "name": "Can a Product Tell Software Which Parts and Services It Needs?", "description": "Product identity can already resolve compatible parts and services in bounded systems, from eBay's compatibility APIs to the GS1 resolver standard.", "inLanguage": "en-GB", "dateModified": "2026-09-04", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "publisher": {"@id": "https://activatedigital.ai/#org"}, "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-guides-product-parts-services-resolver.jpg", "datePublished": "2026-09-04", "citation": [{"@type": "CreativeWork", "url": "https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/compatible-parts-api-support.html", "name": "eBay Developers: Compatible parts API support, accessed 4 September 2026. Used for structured vehicle and part compatibility in supported categories and markets."}, {"@type": "CreativeWork", "url": "https://www.edp.ebay.com/api-docs/buy/static/api-browse.html", "name": "eBay Developers: Browse API compatibility, accessed 4 September 2026. Used for machine-operable compatibility status against vehicle attributes."}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/standards/resolver/", "name": "GS1: GS1-Conformant Resolver Standard 1.2.1, August 2026. Used for product identity resolving to multiple typed machine-discoverable resources."}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/", "name": "GS1: Digital Link URI Syntax 1.7.0, August 2026. Supporting source for persistent GS1 identifiers represented in resolvable web form."}, {"@type": "CreativeWork", "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/server/tools.mdx", "name": "Model Context Protocol: Tools, 2026-07-28. Used for discoverable structured machine tools and invocation capability."}, {"@type": "CreativeWork", "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/", "name": "Model Context Protocol: July 2026 release, 28 July 2026. Used for current protocol maturity and authorisation-hardening context."}], "mentions": [{"@id": "https://activatedigital.ai/knowledge/glossary#resolver"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1"}, {"@id": "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://activatedigital.ai/knowledge/guides"}, {"@type": "ListItem", "position": 4, "name": "Parts and services resolution", "item": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-dpp" aria-label="Expand Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" hidden role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/digital-product-passport">Digital Product Passport Requirements by Product Category</a></li><li><a href="/knowledge/digital-product-passport/aluminium">Aluminium Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity">Alloy, Temper and Batch: What Actually Identifies Aluminium?</a></li><li><a href="/knowledge/digital-product-passport/batteries">Battery Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/batteries/2027-readiness">How Do You Prepare a Battery Passport for February 2027 While Rules Move?</a></li><li><a href="/knowledge/digital-product-passport/batteries/71-data-points">What Are the 71 Battery Passport Data Points, and Which Are Actually Required?</a></li><li><a href="/knowledge/digital-product-passport/batteries/access-rights">Which Battery Passport Data Is Public, Restricted or Limited to…</a></li><li><a href="/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027">EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0…</a></li><li><a href="/knowledge/digital-product-passport/batteries/carbon-footprint">Can You Estimate a Battery&#x27;s Carbon Footprint for the EU Battery Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-data" aria-label="Expand Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" hidden role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data">Can You Track Products with BLE or UWB Without Tracking People?</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master</a></li><li><a href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</a></li><li><a href="/knowledge/guides/what-does-not-map">Where Product Data Stops Meaning the Same Thing</a></li><li><a href="/knowledge/labs/product-events-without-manual-scan">How Can Product Presence Become a Business Event Without a Manual Scan?</a></li><li><a href="/knowledge/product-data/data-spaces-catena-x">What Is a Data Space, and How Does Catena-X Fit DPP Architecture?</a></li><li><a href="/knowledge/product-data/dpp-vs-digital-twin-aas">Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)</a></li><li><a href="/knowledge/product-data/epcis-events-vs-product-master-data">What Do EPCIS Events Add to Product Master Data?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" aria-current="true" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-impl" aria-label="Collapse Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/product-parts-services-resolver" aria-current="page">Can a Product Tell Software Which Parts and Services It Needs?</a></li><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">What Has to Be True Before an AI Agent Can Act on a Specific Product?</a></li><li><a href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</a></li><li><a href="/knowledge/guides/product-code-after-sale-services">What Can a Product Code Do After the Sale?</a></li><li><a href="/knowledge/guides/product-condition-sensor-history">What Changes When a Product Can Report Its Condition?</a></li><li><a href="/knowledge/guides/product-history-value">Can a Product’s History Change What It Is Worth?</a></li><li><a href="/knowledge/guides/product-identity-api-endpoint">Product as an API Endpoint: Why Discovery Is Not Permission</a></li><li><a href="/knowledge/guides/product-identity-warranty-repair-returns-orchestration">Can One Product Identity Orchestrate Warranty, Repair and Returns?</a></li><li><a href="/knowledge/guides/programmable-product-stack">The Programmable Product: What Becomes Possible When Software Can Read One</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">This might be useful</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/guides/product-history-value" data-k-pn="next" data-k-pn-pos="rail">Can a Product’s History Change What It Is Worth?</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div>
+<nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge/guides">Guides</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">Parts and services resolution</span></li>
+  </ol>
+</nav>
+
+<div class="k-ph">
+  <h1>Can a Product Tell Software Which Parts and Services It Needs?</h1>
+  <p class="k-def" data-ad-object="deck" data-ad-width="prose">Product identity can already resolve compatible parts and services in bounded systems. The missing cross-brand layer is a permissioned product-to-action contract.</p>
+<div class="k-ph-meta">
+    <dl class="k-dates"><div><dt>Reading time</dt><dd>7 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Last verified</dt><dd><time datetime="2026-09-04">4 September 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-09-04">4 September 2026</time></dd></div><div><dt>Sources</dt><dd><a href="#sources">6</a></dd></div></dl>
+    <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg><span class="k-sh-l">Share article</span></summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fproduct-parts-services-resolver" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="14" height="14" rx="2.2"/><path d="M6.6 8.7v5M6.6 6.4v.01"/><path d="M9.6 13.7v-5M9.6 10.4a1.9 1.9 0 0 1 3.8 0v3.3"/></svg>LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fproduct-parts-services-resolver&text=Can%20a%20Product%20Tell%20Software%20Which%20Parts%20It%20Needs%3F" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l12 12M16 4 4 16"/></svg>X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver" aria-label="Copy article link" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/product-parts-services-resolver" data-k-title="Can a Product Tell Software Which Parts It Needs?" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share…</button>
+  </div>
+</details>
+  </div><!--kx-s2hero--><figure class="k-hero k-fy50"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/repair-service/workshop-electronics-device-repair-manual-01.webp" alt="A small black device on a workbench with printed schematics, a booklet headed compliance and repair manual, a QR card and a tablet." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/repair-service/workshop-electronics-device-repair-manual-01.w320.webp 320w, /assets/editorial/repair-service/workshop-electronics-device-repair-manual-01.w640.webp 640w, /assets/editorial/repair-service/workshop-electronics-device-repair-manual-01.w960.webp 960w, /assets/editorial/repair-service/workshop-electronics-device-repair-manual-01.webp 1376w"></div></figure><!--/kx-s2hero-->
+
+</div>
+
+<!--kx-answer-first-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#the-system-equation">The questions that get mixed together</a></li>
+<li><a href="#ebay-proves-machine-operable-compatibility-today">eBay proves machine-operable compatibility today</a></li>
+<li><a href="#product-identity-can-become-a-service-resolver">Product identity can become a service resolver</a></li>
+<li><a href="#compatibility-resolution-and-service-entitlement-are-differe">Compatibility resolution and service entitlement are different decisions</a></li>
+<li><a href="#the-missing-object-is-a-product-action-contract">What is missing between discovery and action</a></li>
+<li><a href="#what-a-complete-service-flow-could-look-like">What a complete service flow could look like</a></li>
+<li><a href="#repair-history-can-improve-service-resolution-without-becomi">Repair history can improve service resolution without becoming entitlement</a></li>
+<li><a href="#the-five-maturity-questions-should-stay-separate">The five maturity questions should stay separate</a></li>
+<li><a href="#what-breaks-the-system-most-often">What breaks the system most often?</a></li>
+<li><a href="#what-this-does-not-mean">What this does not mean</a></li>
+<li><a href="#what-would-change-this-answer">What would change this answer</a></li>
+<li><a href="#keep-going">Keep exploring</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</details>
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="the-short-answer" data-toc="In 60 seconds" data-kx-answer="primary" data-kx-depth="answer" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="the-short-answer-h" class="kx-sec-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 10h7.1"/><circle cx="14" cy="10" r="2.7"/><path d="M12.8 10.1l.9.9 1.6-2"/></svg>In 60 seconds</h2>
+  <p>Yes. In bounded product ecosystems, software can already use a product identity or configuration to resolve <strong>which parts fit</strong>. It can also resolve <strong>which services apply and what the next machine-readable step is</strong>. eBay&#x27;s vehicle-parts compatibility APIs are a clear current example: software can compare a candidate part with structured vehicle attributes and return compatibility information.</p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>eBay's Browse API can return a compatibility status for a candidate part against supplied vehicle attributes.</li><li>The GS1-Conformant <span class="kx-t-w">Resolver<a class="kx-t" data-kx-t="resolver" href="/knowledge/glossary#resolver" aria-label="What is Resolver?"></a></span> Standard 1.2.1 lets one product identity lead to multiple typed resources, from repair instructions to service APIs.</li><li>Correct fit is a data decision and entitlement is an authority decision. A compatible part does not prove a warranty right.</li><li>Overall position as at <strong>4 September 2026</strong>: NOW bounded, with cross-brand agent action EMERGING. No standard contract for product actions exists across brands.</li></ul><!--/kx-sum--><!--kx-go--><nav class="k-ans-go" aria-label="Go deeper"><p class="k-ans-gl">Go deeper</p><ul><li><a href="/knowledge/guides/programmable-product-stack">the programmable product guide</a></li><li><a href="/knowledge/guides/product-condition-sensor-history">what changes when a product can report its condition</a></li></ul></nav><!--/kx-go--><!--kx-more--><div class="k-ans-more" id="answer-more">
+<p>The harder cross-brand problem is not basic discovery. It is the full chain from <strong>this exact product</strong> to <strong>the correct service</strong>, then to <strong>the required evidence or entitlement</strong>, then to <strong>an authorised action</strong>.</p>
+<p>A compatible part does not prove a warranty right. A service URL does not mean the caller may book or invoke it. An API or agent tool does not know product entitlement simply because it is callable.</p>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools-->
+
+<section class="k-sec" id="the-system-equation" data-toc="The questions that get mixed together" data-kx-depth="why">
+  <h2 id="the-system-equation-h">The questions that get mixed together</h2>
+  <p>The parts question is really several: which product or configuration this is, which parts and services fit it, what is actually available, whether this person has the right to use it and how software may safely act. A <a href="/knowledge/passport/from-question-to-published-passport">resolver</a> can lead from the product to the right resources, but it doesn&#x27;t settle the rest. The value comes from joining those answers without pretending they are the same thing.</p>
+</section>
+
+<section class="k-sec" id="ebay-proves-machine-operable-compatibility-today" data-toc="eBay proves machine-operable compatibi" data-kx-depth="why">
+  <h2 id="ebay-proves-machine-operable-compatibility-today-h">eBay proves machine-operable compatibility today</h2>
+  <p>The strongest current evidence is vehicle fitment.</p>
+<p><a href="https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/compatible-parts-api-support.html" rel="noopener" target="_blank">eBay&#x27;s parts compatibility documentation</a> describes structured compatibility information for supported vehicle-parts categories. Its <a href="https://www.edp.ebay.com/api-docs/buy/static/api-browse.html" rel="noopener" target="_blank">Browse API documentation</a> includes compatibility behaviour that can return a compatibility status for a candidate item against supplied vehicle attributes.</p>
+<p>The compatibility decision isn&#x27;t trapped inside a human-readable description such as “may fit some 2019 models”. It can be exposed to software in structured form.</p>
+<p>So a machine can ask a bounded question:</p>
+<blockquote class="kc-key" data-kc-l="Key point" data-kc-k="key" data-ad-object="callout" data-ad-role="important-distinction" data-ad-width="prose"><p><strong>Does this candidate part fit the vehicle configuration I have supplied?</strong></p></blockquote>
+<p>That is already a real product-to-decision pattern.</p>
+<p>It is also a useful warning. Compatibility is only as good as the underlying configuration and fitment data. The wrong vehicle variant, incomplete attribute set, bad catalogue mapping or outdated fitment relationship can still produce the wrong answer.</p>
+<p>For safety-critical parts, “probably compatible” is not an acceptable substitute for a sufficiently governed fitment rule and exception process.</p>
+</section>
+
+<section class="k-sec" id="product-identity-can-become-a-service-resolver" data-toc="Product identity can become a service " data-kx-depth="why">
+  <h2 id="product-identity-can-become-a-service-resolver-h">Product identity can become a service resolver</h2>
+  <p>The next step is broader than parts fitment.</p>
+<p>A persistent identifier can resolve to service resources associated with a product. The <a href="https://ref.gs1.org/standards/resolver/" rel="noopener" target="_blank">GS1-Conformant Resolver Standard 1.2.1</a> supports multiple typed links around an identified entity. So one identity can lead to different resources rather than one permanently fixed destination.</p>
+<p>A product identity could resolve to resources such as:</p>
+<ul><li>care or maintenance information;</li><li>repair instructions;</li><li>compatible parts or accessories;</li><li>authorised service locations;</li><li>recall or safety information;</li><li>registration or support journeys;</li><li>machine-readable APIs where a provider exposes them.</li></ul>
+<p>The existing article on <a href="/knowledge/guides/product-code-after-sale-services">what a product code can do after the sale</a> owns the human-facing service-routing question. This page goes one step further: can software resolve <strong>which service or part applies to this product</strong> in a form that another system can act on?</p>
+<p>The answer is <strong>yes in bounded systems</strong> and <strong>not yet universally across brands</strong>.</p>
+</section>
+
+<section class="k-sec" id="compatibility-resolution-and-service-entitlement-are-differe" data-toc="Compatibility resolution and service e" data-kx-depth="why">
+  <h2 id="compatibility-resolution-and-service-entitlement-are-differe-h">Compatibility resolution and service entitlement are different decisions</h2>
+  <p>Suppose software correctly determines that Part X fits Product Y.</p>
+<p>That does not establish:</p>
+<ul><li>that Part X is currently available;</li><li>that the user may order it under warranty;</li><li>that an independent repairer is authorised to perform the service;</li><li>that the product is still covered by a service contract;</li><li>that the caller is the owner;</li><li>that the action is safe in the current product state;</li><li>that an automated agent may complete the transaction without confirmation.</li></ul>
+<p>Correct fit is a <strong>data decision</strong>. Entitlement is an <strong>authority decision</strong>.</p>
+<p>The existing Knowledge guide on <a href="/knowledge/passport/identity-authentication-and-ownership">identity, authentication and ownership</a> owns the wider identity boundary. The <a href="/knowledge/regulation/right-to-repair">right-to-repair page</a> owns the regulatory repair context. Neither should be collapsed into compatibility logic.</p>
+</section>
+
+<section class="k-sec" id="the-missing-object-is-a-product-action-contract" data-toc="What is missing between discovery and " data-kx-depth="why">
+  <h2 id="the-missing-object-is-a-product-action-contract-h">What is missing between discovery and action</h2>
+  <p><span class="kx-t-w">GS1<a class="kx-t" data-kx-t="gs1" href="/knowledge/glossary#gs1" aria-label="What is GS1?"></a></span> resolvers can expose machine-discoverable resources around a product <span class="kx-t-w">identifier<a class="kx-t" data-kx-t="unique-product-identifier" href="/knowledge/glossary#unique-product-identifier" aria-label="Definition of Unique Product Identifier"></a></span> and the <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/server/tools.mdx" rel="noopener" target="_blank">Model Context Protocol tool specification</a> lets software discover and invoke structured tools, but no standard product-specific contract joins those two halves across brands. <a href="/knowledge/guides/product-identity-api-endpoint">What has to be settled before software may act</a> is covered on the API endpoint guide.</p>
+</section>
+
+<section class="k-sec" id="what-a-complete-service-flow-could-look-like" data-toc="What a complete service flow could loo" data-kx-depth="why">
+  <h2 id="what-a-complete-service-flow-could-look-like-h">What a complete service flow could look like</h2>
+  <p>Imagine a repair assistant dealing with a specific washing machine.</p>
+<p>The product identity resolves the exact model and configuration. A compatibility graph says which drain pump variants are valid. A service catalogue says which compatible parts are available in the user&#x27;s region. The current product state says whether a known recall or service campaign changes the normal repair path. An entitlement service says whether warranty, paid service or self-repair applies. The booking or ordering interface has to be exposed in a form software can call. Only then can an authorised user or agent complete the next step.</p>
+<p>If a compatibility result is uncertain, the system can stop before action and request another identifier, attribute, inspection or human check.</p>
+<p>The wider question of <a href="/knowledge/guides/ai-agent-act-on-specific-product">what an AI agent needs before it can act on a specific product</a> remains canonical for generic authority, evidence and execution. This article owns the narrower bridge from product identity to <strong>the correct part or service</strong>.</p>
+</section>
+
+<section class="k-sec" id="repair-history-can-improve-service-resolution-without-becomi" data-toc="Repair history can improve service res" data-kx-depth="why">
+  <h2 id="repair-history-can-improve-service-resolution-without-becomi-h">Repair history can improve service resolution without becoming entitlement</h2>
+  <p>An item-level history can sometimes change which service applies.</p>
+<p>A product may already have a replaced component, previous repair, software version or service event that affects the next valid part or procedure. Where that history is reliable, it can become another input to the compatibility or service decision.</p>
+<p>That does not make history the same as ownership or warranty. <a href="/knowledge/guides/repair-history-across-ownership">Repair history can persist with a product across ownership change</a> in some bounded ecosystems, but persistence alone does not transfer legal rights or guarantee that the history is complete.</p>
+<p>This is another reason the resolver should expose dependencies rather than return one unexplained “recommended service” result.</p>
+</section>
+
+<section class="k-sec" id="the-five-maturity-questions-should-stay-separate" data-toc="The five maturity questions should sta" data-kx-depth="detail">
+  <h2 id="the-five-maturity-questions-should-stay-separate-h">The five maturity questions should stay separate</h2>
+  <div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="The five maturity questions should stay separate, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="inferred" class="k-tbl kc-def is-prose"><thead><tr><th scope="col">Maturity test</th><th scope="col">Current evidence position</th></tr></thead><tbody><tr><th scope="row"><strong>Technology exists</strong></th><td><strong>Yes.</strong> Persistent product identity, resolver standards, structured compatibility graphs, service APIs and machine tool contracts all exist.</td></tr><tr><th scope="row"><strong>Technically composable</strong></th><td><strong>Yes.</strong> A controlled ecosystem can join identity, compatibility, catalogue state, entitlement and an API action.</td></tr><tr><th scope="row"><strong>System demonstrated</strong></th><td><strong>Yes, bounded.</strong> eBay demonstrates machine-operable vehicle/part compatibility. Product-service platforms demonstrate similar vertical service resolution inside their own ecosystems.</td></tr><tr><th scope="row"><strong>System deployed</strong></th><td><strong>Yes for bounded compatibility and service systems.</strong> The generic cross-brand identity-to-service-to-entitlement-to-agent bridge is not established.</td></tr><tr><th scope="row"><strong>Commercial value measured</strong></th><td><strong>Yes around individual compatibility and service businesses, not for the general cross-brand bridge.</strong> Existing marketplace value should not be re-labelled as proof that universal product-agent interoperability has a measured return.</td></tr></tbody></table></div>
+<p>The overall position is <strong>NOW bounded / EMERGING cross-brand agent action</strong>.</p>
+</section>
+
+<section class="k-sec" id="what-breaks-the-system-most-often" data-toc="What breaks the system most often?" data-kx-depth="why">
+  <h2 id="what-breaks-the-system-most-often-h">What breaks the system most often?</h2>
+  <h3 id="the-product-identity-is-too-coarse">The product identity is too coarse</h3>
+  <p>A model family may not be enough if compatibility varies by variant, production date, serial range or installed component.</p>
+<p>The solution is not automatically “serialise everything”. The right scope depends on where compatibility changes. <a href="/knowledge/product-data/lot-serial-item-operational-identity">Lot, serial and item identity should follow the operational requirement</a>.</p>
+  <h3 id="the-compatibility-graph-is-incomplete-or-stale">The compatibility graph is incomplete or stale</h3>
+  <p>A beautifully resolved product identity cannot rescue bad fitment data.</p>
+<p>The system needs governed relationships between product configurations, parts and service rules, including effective dates, supersessions and exceptions.</p>
+  <h3 id="availability-is-confused-with-compatibility">Availability is confused with compatibility</h3>
+  <p>A part can fit but be unavailable. A nearby service can exist but not support the model. A repair method can be technically valid but unavailable under current policy.</p>
+<p>So external catalogue, inventory and service-network context belongs after the compatibility decision rather than inside the identifier itself.</p>
+  <h3 id="entitlement-is-assumed-from-product-recognition">Entitlement is assumed from product recognition</h3>
+  <p>Recognising a product does not prove that the person or agent may order a warranty part, view restricted service information or authorise a consequential repair.</p>
+  <h3 id="the-action-surface-is-callable-but-not-safely-governed">The action surface is callable but not safely governed</h3>
+  <p>An API can be technically invokable while lacking sufficient constraints, confirmation, audit or revocation. Machine-callable does not mean machine-safe.</p>
+</section>
+
+<section class="k-sec" id="what-this-does-not-mean" data-toc="What this does not mean" data-kx-depth="why">
+  <h2 id="what-this-does-not-mean-h">What this does not mean</h2>
+  <p><strong>A product identifier does not contain the whole compatibility graph.</strong> It can be the join key to one.</p>
+<p><strong>Correct compatibility does not grant entitlement.</strong> Fit and permission are separate decisions.</p>
+<p><strong>A resolver link is not an executable service contract.</strong> It can expose a resource without defining the full action semantics.</p>
+<p><strong>An API or MCP tool is not product authority.</strong> The caller still needs appropriate authentication and authorisation.</p>
+<p><strong>Machine-readable does not mean cross-brand interoperable.</strong> Bounded vertical systems can work well while using proprietary data models and service rules.</p>
+<p><strong>Agent action is not required for the architecture to be useful.</strong> Human-facing repair, service and commerce flows can already benefit from exact compatibility resolution.</p>
+</section>
+
+<section class="k-sec" id="what-would-change-this-answer" data-toc="What would change this answer" data-kx-depth="why">
+  <h2 id="what-would-change-this-answer-h">What would change this answer</h2>
+  <p>The classification would move materially if the market develops a portable cross-brand object that binds product identity to service semantics and entitlement.</p>
+<p>Strong evidence would include:</p>
+<ul><li>normative product-to-service bindings implemented across multiple brands;</li><li>portable compatibility semantics outside a single marketplace or OEM ecosystem;</li><li>a standard way to express product-specific ownership, warranty or service entitlement without conflating it with identity;</li><li>machine-readable action contracts with constraints, revocation, human confirmation and audit;</li><li>production agents that can start from a product identifier, discover the right service, prove authority and complete the action without bespoke pairwise integration;</li><li>measured wrong-part, first-time-fix, booking or service-completion outcomes from those cross-brand systems.</li></ul>
+<p>Until then, the practical architecture is clear: <strong>use product identity to resolve the right compatibility and service context now, keep entitlement separate and treat cross-brand autonomous action as an emerging bridge rather than an established standard.</strong></p>
+</section>
+<section class="k-next k-kg" id="keep-going" aria-labelledby="k-next-h" data-toc="Keep exploring" data-ad-object="keep-exploring" data-ad-width="prose" data-ad-m="read-next">
+  <h2 class="k-next-h kx-sec-ic" id="k-next-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The questions this page usually raises next.</p>
+  <ul class="k-kg-l"><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/guides/programmable-product-stack"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Next question</span><span class="k-kg-t">the programmable product guide</span><span class="k-kg-d">The wider capability picture is in the programmable product guide. If product state itself should change which part or service is recommended, read what changes when a product can report its condition.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/guides/product-condition-sensor-history"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Next question</span><span class="k-kg-t">what changes when a product can report its condition</span><span class="k-kg-d">The wider capability picture is in the programmable product guide. If product state itself should change which part or service is recommended, read what changes when a product can report its condition.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li></ul>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="territory" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">Implementation &amp; Decisions &middot; 11 of 48</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous in Implementation &amp; Decisions</span><span class="kx-pn-t">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</span></a><a class="kx-pn-a kx-pn-n" href="/knowledge/guides/product-history-value" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>Next in Implementation &amp; Decisions</span><span class="kx-pn-t">Can a Product’s History Change What It Is Worth?</span></a></div></nav><!--/kx-continuity-->
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-role="source-section" data-kx-depth="source">
+  <h2 class="kx-sec-ic" id="sources-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources</h2>
+  <p><strong>Sources as at 4 September 2026.</strong></p>
+  <ul class="k-src">
+    <li id="src-1">
+      <div class="k-src-t"><a href="https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/compatible-parts-api-support.html" rel="noopener">eBay Developers: Compatible parts API support, accessed 4 September 2026. Used for structured vehicle and part compatibility in supported categories and markets.</a></div>
+      </li>
+    <li id="src-2">
+      <div class="k-src-t"><a href="https://www.edp.ebay.com/api-docs/buy/static/api-browse.html" rel="noopener">eBay Developers: Browse API compatibility, accessed 4 September 2026. Used for machine-operable compatibility status against vehicle attributes.</a></div>
+      </li>
+    <li id="src-3">
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/resolver/" rel="noopener">GS1: GS1-Conformant Resolver Standard 1.2.1, August 2026. Used for product identity resolving to multiple typed machine-discoverable resources.</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-4">
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/" rel="noopener">GS1: Digital Link URI Syntax 1.7.0, August 2026. Supporting source for persistent GS1 identifiers represented in resolvable web form.</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-5">
+      <div class="k-src-t"><a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/server/tools.mdx" rel="noopener">Model Context Protocol: Tools, 2026-07-28. Used for discoverable structured machine tools and invocation capability.</a></div>
+      </li>
+    <li id="src-6">
+      <div class="k-src-t"><a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/" rel="noopener">Model Context Protocol: July 2026 release, 28 July 2026. Used for current protocol maturity and authorisation-hardening context.</a></div>
+      </li>
+  </ul>
+</section>
+<section class="k-try" aria-labelledby="k-try-h" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object" data-ad-m="cta">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Does this reach your products?</p>
+    <p class="k-try-d">Give ActivateDigital one product and it works out which obligations apply from the product's own character, and says which it cannot decide.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace?upload=1">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#proof">How a value is decided</a>
+  </div>
+</section>
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#the-system-equation">The questions that get mixed together</a></li>
+<li><a href="#ebay-proves-machine-operable-compatibility-today">eBay proves machine-operable compatibility today</a></li>
+<li><a href="#product-identity-can-become-a-service-resolver">Product identity can become a service resolver</a></li>
+<li><a href="#compatibility-resolution-and-service-entitlement-are-differe">Compatibility resolution and service entitlement are different decisions</a></li>
+<li><a href="#the-missing-object-is-a-product-action-contract">What is missing between discovery and action</a></li>
+<li><a href="#what-a-complete-service-flow-could-look-like">What a complete service flow could look like</a></li>
+<li><a href="#repair-history-can-improve-service-resolution-without-becomi">Repair history can improve service resolution without becoming entitlement</a></li>
+<li><a href="#the-five-maturity-questions-should-stay-separate">The five maturity questions should stay separate</a></li>
+<li><a href="#what-breaks-the-system-most-often">What breaks the system most often?</a></li>
+<li><a href="#what-this-does-not-mean">What this does not mean</a></li>
+<li><a href="#what-would-change-this-answer">What would change this answer</a></li>
+<li><a href="#keep-going">Keep exploring</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"gs1":{"d":"The standards organisation behind the identification keys, barcodes and data standards used across retail and supply chains.","l":"GS1"},"resolver":{"d":"A service that maps an identifier or web-addressable identifier to one or more relevant information resources/services.","l":"Resolver","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"unique-product-identifier":{"d":"A unique identifier used to identify the product at the granularity required by the applicable DPP rules.","l":"Unique Product Identifier","r":"/knowledge/fields/identifiers","rl":"Product identifiers"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GS1 Digital Link: What It Is and How It Carries a DPP</title>
+<meta name="description" content="A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/fields/gs1-digital-link">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="GS1 Digital Link: What It Is and How It Carries a DPP">
+<meta property="og:description" content="A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/fields/gs1-digital-link">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-fields-gs1-digital-link.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GS1 Digital Link: What It Is and How It Carries a DPP">
+<meta name="twitter:description" content="A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-fields-gs1-digital-link.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/fields/gs1-digital-link", "url": "https://activatedigital.ai/knowledge/fields/gs1-digital-link", "headline": "GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport", "name": "GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport", "description": "A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.", "inLanguage": "en-GB", "dateModified": "2026-09-03", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "publisher": {"@id": "https://activatedigital.ai/#org"}, "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-fields-gs1-digital-link.jpg", "datePublished": "2026-09-03", "citation": [{"@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781"}, {"@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736"}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/", "name": "GS1 Digital Link Standard: URI Syntax 1.7.0"}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/standards/resolver/", "name": "GS1-Conformant Resolver Standard 1.2.1"}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/standards/genspecs/", "name": "GS1 General Specifications 26.0"}, {"@type": "CreativeWork", "url": "https://ref.gs1.org/guidelines/2d-in-retail/", "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline, Release 1.1.0, ratified December 2025"}, {"@type": "CreativeWork", "url": "https://knowledge.bsigroup.com/products/digital-product-passport-unique-identifiers", "name": "BS EN 18219:2026 public scope"}], "mentions": [{"@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781"}, {"@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1-digital-link"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gtin"}, {"@id": "https://activatedigital.ai/knowledge/glossary#resolver"}, {"@id": "https://activatedigital.ai/knowledge/glossary#digital-product-passport"}, {"@id": "https://activatedigital.ai/knowledge/glossary#data-carrier"}, {"@id": "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"}, {"@id": "https://activatedigital.ai/knowledge/glossary#economic-operator"}, {"@id": "https://activatedigital.ai/knowledge/glossary#access-rights"}, {"@id": "https://activatedigital.ai/knowledge/glossary#dpp-registry"}, {"@id": "https://activatedigital.ai/knowledge/glossary#delegated-act"}, {"@id": "https://activatedigital.ai/knowledge/glossary#implementing-act"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "The 22 fields", "item": "https://activatedigital.ai/knowledge/fields"}, {"@type": "ListItem", "position": 4, "name": "GS1 Digital Link", "item": "https://activatedigital.ai/knowledge/fields/gs1-digital-link"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/fields/gs1-digital-link.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/fields/gs1-digital-link.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" aria-current="true" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-dpp" aria-label="Collapse Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/fields/gs1-digital-link" aria-current="page">GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport</a></li><li><a href="/knowledge/fields">Textile DPP Data: 22-Field Guide</a></li><li><a href="/knowledge/digital-product-passport">Digital Product Passport Requirements by Product Category</a></li><li><a href="/knowledge/fields/gs1-application-identifiers-dpp">GS1 Application Identifiers in a DPP: GTIN, Batch, Serial, Expiry, Variant</a></li><li><a href="/knowledge/fields/identifiers">Barcodes and Product Identifiers: What You Need</a></li><li><a href="/knowledge/passport">Textile Digital Product Passport Example</a></li><li><a href="/knowledge/passport/2d-product-identity-map">2D Product Identity Map: QR Code vs GS1 DataMatrix vs GS1 Digital Link</a></li><li><a href="/knowledge/passport/ambition-2027-2d-barcodes">Ambition 2027: What Retail&#x27;s 2D Barcode Transition Means for Passports</a></li><li><a href="/knowledge/passport/choosing-a-carrier-that-still-works">QR, Data Matrix or NFC: Choosing a Lasting Carrier</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-data" aria-label="Expand Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" hidden role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data">Can You Track Products with BLE or UWB Without Tracking People?</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master</a></li><li><a href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</a></li><li><a href="/knowledge/guides/what-does-not-map">Where Product Data Stops Meaning the Same Thing</a></li><li><a href="/knowledge/labs/product-events-without-manual-scan">How Can Product Presence Become a Business Event Without a Manual Scan?</a></li><li><a href="/knowledge/product-data/data-spaces-catena-x">What Is a Data Space, and How Does Catena-X Fit DPP Architecture?</a></li><li><a href="/knowledge/product-data/dpp-vs-digital-twin-aas">Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)</a></li><li><a href="/knowledge/product-data/epcis-events-vs-product-master-data">What Do EPCIS Events Add to Product Master Data?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-impl" aria-label="Expand Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" hidden role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/2d-barcode-expired-product-checkout">Can a 2D Barcode Stop an Expired Product at Checkout?</a></li><li><a href="/knowledge/guides/accessible-packaging-product-code">How Can an On-Product Code Make Packaging Information More Accessible?</a></li><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">What Has to Be True Before an AI Agent Can Act on a Specific Product?</a></li><li><a href="/knowledge/guides/ai-agent-permission-to-buy">How Can an AI Agent Prove It Has Permission to Buy for You?</a></li><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a></li><li><a href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</a></li><li><a href="/knowledge/guides/can-dpp-replace-retailer-product-feed">Can a Digital Product Passport Replace a Retailer Product Feed?</a></li><li><a href="/knowledge/guides/choose-digital-product-passport-software">How to Choose Digital Product Passport Software</a></li><li><a href="/knowledge/guides/connected-product-business-models-who-pays">Who Pays for a Connected Product? The Economics of Identity and Data</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">This might be useful</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/guides/product-identity-external-data-context" data-k-pn="next" data-k-pn-pos="rail">What Changes When Product Identity Becomes a Join Key for External Data?</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div>
+<nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge/fields">The 22 fields</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">GS1 Digital Link</span></li>
+  </ol>
+</nav>
+
+<div class="k-ph">
+  <h1>GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport</h1>
+  <p class="k-def" data-ad-object="deck" data-ad-width="prose">A GS1 Digital <span class="kx-t-w">Link<a class="kx-t" data-kx-t="gs1-digital-link" href="/knowledge/glossary#gs1-digital-link" aria-label="Definition of GS1 Digital Link"></a></span> is a <span class="kx-t-w">GS1<a class="kx-t" data-kx-t="gs1" href="/knowledge/glossary#gs1" aria-label="What is GS1?"></a></span> identifier expressed as a web URI, so a <span class="kx-t-w">GTIN<a class="kx-t" data-kx-t="gtin" href="/knowledge/glossary#gtin" aria-label="What is GTIN?"></a></span> becomes an address a browser can open. It is not a barcode, it is not a <span class="kx-t-w">resolver<a class="kx-t" data-kx-t="resolver" href="/knowledge/glossary#resolver" aria-label="What is Resolver?"></a></span> and it is not a Digital Product <span class="kx-t-w">Passport<a class="kx-t" data-kx-t="digital-product-passport" href="/knowledge/glossary#digital-product-passport" aria-label="Definition of Digital Product Passport"></a></span>.</p>
+<div class="k-ph-meta">
+    <dl class="k-dates"><div><dt>Reading time</dt><dd>15 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Last verified</dt><dd><time datetime="2026-09-03">3 September 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-09-03">3 September 2026</time></dd></div><div><dt>Sources</dt><dd><a href="#sources">7</a></dd></div></dl>
+    <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg><span class="k-sh-l">Share article</span></summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Ffields%2Fgs1-digital-link" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="14" height="14" rx="2.2"/><path d="M6.6 8.7v5M6.6 6.4v.01"/><path d="M9.6 13.7v-5M9.6 10.4a1.9 1.9 0 0 1 3.8 0v3.3"/></svg>LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Ffields%2Fgs1-digital-link&text=GS1%20Digital%20Link%3A%20What%20It%20Is%20and%20How%20It%20Carries%20a%20DPP" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l12 12M16 4 4 16"/></svg>X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/fields/gs1-digital-link" aria-label="Copy article link" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/fields/gs1-digital-link" data-k-title="GS1 Digital Link: What It Is and How It Carries a DPP" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share…</button>
+  </div>
+</details>
+  </div><!--kx-s2hero--><figure class="k-hero k-fy50"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/abstract-information/abstract-labels-pile-qr-card-01.webp" alt="A phone lying flat showing a pile of labels on its screen beside a printed QR card." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/abstract-information/abstract-labels-pile-qr-card-01.w320.webp 320w, /assets/editorial/abstract-information/abstract-labels-pile-qr-card-01.w640.webp 640w, /assets/editorial/abstract-information/abstract-labels-pile-qr-card-01.w960.webp 960w, /assets/editorial/abstract-information/abstract-labels-pile-qr-card-01.webp 1376w"></div></figure><!--/kx-s2hero-->
+
+</div>
+
+<!--kx-answer-first-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#status-at-7-september-2026">Status at 3 September 2026</a></li>
+<li><a href="#what-gs1-digital-link-actually-is">What GS1 Digital Link actually is</a></li>
+<li><a href="#digital-link-is-not-a-qr-code">Digital Link is not a QR Code</a></li>
+<li><a href="#digital-link-is-not-a-gtin-either">Digital Link is not a GTIN either</a></li>
+<li><a href="#digital-link-is-not-a-resolver-either">Digital Link is not a resolver either</a></li>
+<li><a href="#when-a-resolver-earns-its-place">When a resolver earns its place</a></li>
+<li><a href="#how-a-digital-link-carries-a-passport">How a Digital Link carries a passport</a></li>
+<li><a href="#what-you-have-to-do-to-use-one">What you have to do to use one</a></li>
+<li><a href="#does-eu-dpp-law-require-gs1-digital-link">Does EU DPP law require GS1 Digital Link?</a></li>
+<li><a href="#what-digital-link-can-solve-well">What Digital Link can solve well</a></li>
+<li><a href="#what-digital-link-does-not-solve">What Digital Link does not solve</a></li>
+<li><a href="#how-gs1-application-identifiers-fit-into-the-uri">How GS1 Application Identifiers fit into the URI</a></li>
+<li><a href="#who-should-control-the-domain">Who should control the domain?</a></li>
+<li><a href="#does-digital-link-make-one-code-work-at-retail-pos">Does Digital Link make one code work at retail POS?</a></li>
+<li><a href="#when-digital-link-is-a-strong-choice">When Digital Link is a strong choice</a></li>
+<li><a href="#when-not-to-force-it">When not to force it</a></li>
+<li><a href="#a-procurement-test-in-six-sentences">A procurement test in six sentences</a></li>
+<li><a href="#what-is-established-and-what-is-not">What is established, and what is not</a></li>
+<li><a href="#what-would-change-this-answer">What would change this answer</a></li>
+<li><a href="#keep-going">Keep exploring</a></li>
+<li><a href="#sources">Sources and legal basis</a></li>
+</ul>
+</details>
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="the-short-answer" data-toc="In 60 seconds" data-kx-answer="primary" data-kx-depth="answer" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="the-short-answer-h" class="kx-sec-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 10h7.1"/><circle cx="14" cy="10" r="2.7"/><path d="M12.8 10.1l.9.9 1.6-2"/></svg>In 60 seconds</h2>
+  <p><strong>A GS1 Digital Link is a GS1 identifier expressed as a web URI. It turns a key such as a GTIN into an address a browser can open, and it can carry qualifiers such as batch or serial identity in the same address.</strong></p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>Regulation (EU) 2024/1781 requires a data <span class="kx-t-w">carrier<a class="kx-t" data-kx-t="data-carrier" href="/knowledge/glossary#data-carrier" aria-label="Definition of data carrier"></a></span> connected to a persistent unique product <span class="kx-t-w">identifier<a class="kx-t" data-kx-t="unique-product-identifier" href="/knowledge/glossary#unique-product-identifier" aria-label="Definition of Unique Product Identifier"></a></span>. It does not name GS1 Digital Link as the universal URI scheme.</li><li>Current standard is URI Syntax 1.7.0, ratified in <strong>August 2026</strong>. The GS1-Conformant Resolver Standard 1.2.1 is a separate standard.</li><li>The 2027 date belongs to GS1's retail 2D transition goal. It is not a Digital Link legal deadline.</li><li>Software must not assume a Digital Link URI identifies a GS1-Conformant Resolver. A resolver is an optional service layer.</li><li>A retailer or marketplace can require it commercially. A commercial requirement does not become law.</li></ul><!--/kx-sum--><!--kx-go--><nav class="k-ans-go" aria-label="Go deeper"><p class="k-ans-gl">Go deeper</p><ul><li><a href="/knowledge/passport/what-happens-when-you-scan">What Actually Happens When Somebody Scans the Code</a></li><li><a href="/knowledge/fields/gs1-application-identifiers-dpp">GS1 Application Identifiers for Digital Product Passports</a></li><li><a href="/knowledge/passport/2d-product-identity-map">2D Product Identity Map</a></li></ul></nav><!--/kx-go--><!--kx-more--><div class="k-ans-more" id="answer-more">
+<p>It isn&#x27;t a barcode symbology, a resolver or a Digital Product Passport. Current EU DPP framework law doesn&#x27;t establish GS1 Digital Link as a universal requirement for every Digital Product Passport.</p>
+<p>It&#x27;s an architecture choice that can be a good one, not a default legal answer. Use it when you&#x27;ve chosen the GS1 identity system and want that identity to work naturally on the web, particularly where one persistent product identity may need to lead to different resources over time.</p>
+<p>Do not adopt it because somebody has told you &quot;DPP requires Digital Link&quot;. Regulation (EU) 2024/1781 requires a DPP to be connected through a <a href="/knowledge/passport/from-question-to-published-passport">data carrier</a> to a persistent unique product identifier. It does not name GS1 Digital Link as the universal URI scheme for all products.</p>
+<p>Four decisions stay separate, and most confusion about Digital Link is two of them being treated as one:</p>
+<ul><li><strong>the identifier</strong>, such as a GTIN, and the scheme that allocates it;</li><li><strong>the URI syntax</strong> that expresses that identifier on the web, which is what Digital Link is;</li><li><strong>the physical carrier</strong>, such as QR Code or Data Matrix, that holds the URI;</li><li><strong>whether the URI points straight at a resource or is handled by a resolver</strong>.</li></ul>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools--><!--kx-gs1--><aside class="k-gs1" aria-label="Get a GTIN from GS1 UK"><p><b>Need a GTIN for your own products?</b> GS1 UK issues them in the UK, with the barcodes that carry them. Your own GTINs are recognised by retailers and marketplaces worldwide, and they are what a GS1 Digital Link on your passport is built from.</p><p class="k-gs1-go"><a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener">Get one from GS1 UK&nbsp;&#8599;</a><a href="/gtin-checker">Already have one? Check it&nbsp;&rarr;</a></p></aside><!--/kx-gs1-->
+<!--kx-journey--><nav class="kx-journey" aria-label="From product identity to lifecycle use" data-ad-object="journey" data-ad-role="guided-route" data-ad-width="wide"><p class="kx-journey-k">Journey · 6 of 9</p><ol><li><a class="kx-journey-a" href="/knowledge/product-identity"><span class="kx-journey-n">01</span><span class="kx-journey-stage">START</span><span class="kx-journey-title">Product Identity: Where Do I Start, and What Does It Unlock?</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-identity-business-value"><span class="kx-journey-n">02</span><span class="kx-journey-stage">VALUE</span><span class="kx-journey-title">Before the Passport: What Is Product Identity Actually Worth?</span></a></li><li><a class="kx-journey-a" href="/knowledge/fields/identifiers"><span class="kx-journey-n">03</span><span class="kx-journey-stage">IDENTITY</span><span class="kx-journey-title">Product identifiers: how many you need, what they cost and which rules are law</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-data-worth-fixing-once"><span class="kx-journey-n">04</span><span class="kx-journey-stage">DATA</span><span class="kx-journey-title">Which Product Facts Actually Change a Business Decision?</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp"><span class="kx-journey-n">05</span><span class="kx-journey-stage">CONNECT</span><span class="kx-journey-title">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</span></a></li><li><a class="kx-journey-a is-current" href="/knowledge/fields/gs1-digital-link" aria-current="page"><span class="kx-journey-n">06</span><span class="kx-journey-stage">DIGITAL LINK</span><span class="kx-journey-title">GS1 Digital Link : What It Is, What Resolves It and How It Carries a Passport</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-identity-external-data-context"><span class="kx-journey-n">07</span><span class="kx-journey-stage">USE</span><span class="kx-journey-title">What Changes When Product Identity Becomes a Join Key for External Data?</span></a></li><li><a class="kx-journey-a" href="/knowledge/passport/from-question-to-published-passport"><span class="kx-journey-n">08</span><span class="kx-journey-stage">PASSPORT</span><span class="kx-journey-title">From Question to Published Passport: The Five Steps, and Who Does Each One</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-code-after-sale-services"><span class="kx-journey-n">09</span><span class="kx-journey-stage">LIFECYCLE</span><span class="kx-journey-title">What Can a Product Code Do After the Sale?</span></a></li></ol></nav><!--/kx-journey-->
+
+<section class="k-sec" id="status-at-7-september-2026" data-toc="Status at 3 September 2026" data-kx-depth="detail">
+  <h2 id="status-at-7-september-2026-h">Status at 3 September 2026</h2>
+  <div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="Status at 3 September 2026, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="unreviewed" class="k-tbl kc-mx is-prose"><thead><tr><th scope="col" data-kc-c="k">Question</th><th scope="col" data-kc-h="Current status">Current status</th><th scope="col" data-kc-note="1" data-kc-h="What that means">What that means</th></tr></thead><tbody><tr><th scope="row" data-kc-c="k">Is GS1 Digital Link required by EU DPP law for every product?</th><td data-kc-h="Current status">No universal requirement established</td><td data-kc-note="1" data-kc-h="What that means">The horizontal EU DPP framework does not name GS1 Digital Link as the universal implementation for every product. Product-specific rules can add detail.</td></tr><tr><th scope="row" data-kc-c="k">What is the standards status?</th><td data-kc-h="Current status">GS1 standard: URI Syntax 1.7.0</td><td data-kc-note="1" data-kc-h="What that means">GS1 lists version 1.7.0 as the current URI Syntax release, ratified in August 2026.</td></tr><tr><th scope="row" data-kc-c="k">Is 2027 a Digital Link legal deadline?</th><td data-kc-h="Current status">No</td><td data-kc-note="1" data-kc-h="What that means">The 2027 date belongs to GS1&#x27;s retail 2D transition goal, not to a universal Digital Link law.</td></tr><tr><th scope="row" data-kc-c="k">Can a retailer, marketplace or other trading partner require it?</th><td data-kc-h="Current status">Possible commercial requirement</td><td data-kc-note="1" data-kc-h="What that means">Check the current requirement from that issuer, for the relevant account and market. A commercial requirement does not become law simply because it uses mandatory language.</td></tr><tr><th scope="row" data-kc-c="k">Can a business choose Digital Link voluntarily?</th><td data-kc-h="Current status">Yes, where it fits the architecture</td><td data-kc-note="1" data-kc-h="What that means">It can be a useful web identity approach where GS1 is the chosen identity system and the applicable product rule does not require a conflicting implementation.</td></tr><tr><th scope="row" data-kc-c="k">Freshness</th><td data-kc-h="Current status">Checked 3 September 2026</td><td data-kc-note="1" data-kc-h="What that means">Recheck the GS1 standard version and any product-specific legal rule before freezing an implementation.</td></tr></tbody></table></div>
+  <h3 id="starting-with-product-identity">Starting with product identity?</h3>
+  <p>If you have not yet decided what identifier a new product needs, start with <a href="/knowledge/guides/first-product-identifier-small-business">Your first product identifier: GTIN, SKU, barcode, EAN and UPC</a>. This page stays the Digital Link owner.</p>
+</section>
+
+<section class="k-sec" id="what-gs1-digital-link-actually-is" data-toc="What GS1 Digital Link actually is" data-kx-depth="why">
+  <h2 id="what-gs1-digital-link-actually-is-h">What GS1 Digital Link actually is</h2>
+  <p>The current normative specification is <strong>GS1 Digital Link Standard: URI Syntax 1.7.0</strong>, published in August 2026.</p>
+<p>Its job is to make GS1 identification keys usable in web URIs. A simplified illustrative shape looks like this:</p>
+<p><code class="k-mono"><a href="https://id.example.com/01/09506000134352" rel="noopener" target="_blank">https://id.example.com/01/09506000134352</a></code></p>
+<p>In that shape:</p>
+<ul><li><code class="k-mono"><a href="https://id.example.com" rel="noopener" target="_blank">https://id.example.com</a></code> is the domain and path authority under somebody&#x27;s control;</li><li><code class="k-mono">01</code> identifies the GS1 Application Identifier used for GTIN;</li><li><code class="k-mono">09506000134352</code> is the GTIN value.</li></ul>
+<p>Qualifiers such as batch or serial identity can be added under GS1 Digital Link rules. Data attributes can also be represented where the standard permits them.</p>
+<p>The point isn&#x27;t that every DPP should use that example. It&#x27;s that <strong>the identity becomes part of a standards-defined web address rather than being trapped as an opaque number inside a printed symbol</strong>.</p>
+</section>
+
+<section class="k-sec" id="digital-link-is-not-a-qr-code" data-toc="Digital Link is not a QR Code" data-kx-depth="why">
+  <h2 id="digital-link-is-not-a-qr-code-h">Digital Link is not a QR Code</h2>
+  <p>A QR Code is a physical 2D symbology. GS1 Digital Link is URI syntax.</p>
+<p>That means:</p>
+<ul><li>a QR Code can contain a GS1 Digital Link URI;</li><li>a Data Matrix can contain a GS1 Digital Link URI;</li><li>a QR Code can contain a normal URL that is not GS1 Digital Link;</li><li>GS1 DataMatrix can carry GS1 element-string data rather than a web URI.</li></ul>
+<p>If you need to compare those combinations, use the <a href="/knowledge/passport/2d-product-identity-map">2D Product Identity Map</a>.</p>
+</section>
+
+<section class="k-sec" id="digital-link-is-not-a-gtin-either" data-toc="Digital Link is not a GTIN either" data-kx-depth="why">
+  <h2 id="digital-link-is-not-a-gtin-either-h">Digital Link is not a GTIN either</h2>
+  <p>A GTIN is the number. A Digital Link is the address that carries it.</p>
+<p>The same GTIN can exist in three places at once and mean the same thing in all three:</p>
+<ul><li>as a plain key in your product record, <code class="k-mono">09506000134352</code>;</li><li>inside a linear barcode or a GS1 DataMatrix as a GS1 element string;</li><li>inside a Digital Link URI as the value following Application Identifier <code class="k-mono">01</code>.</li></ul>
+<p>Nothing about writing a GTIN as a Digital Link changes what the GTIN identifies, who allocated it or what it costs. It changes what a scan can do with it. A scanner reading an element string gets data it has to know how to interpret; a browser reading a Digital Link URI gets somewhere to go.</p>
+<p>So &quot;we need Digital Link&quot; and &quot;we need a GTIN&quot; are not the same procurement question, and why the second is answered on <a href="/knowledge/fields/identifiers">Barcodes and Product Identifiers: What You Need</a> rather than here.</p>
+</section>
+
+<section class="k-sec" id="digital-link-is-not-a-resolver-either" data-toc="Digital Link is not a resolver either" data-kx-depth="why">
+  <h2 id="digital-link-is-not-a-resolver-either-h">Digital Link is not a resolver either</h2>
+  <p>This is one of the most persistent implementation errors.</p>
+<p>The GS1 Digital Link URI Syntax standard and the GS1-Conformant Resolver Standard are separate standards. The current resolver standard is <strong>version 1.2.1</strong>, ratified in August 2026.</p>
+<p>GS1 explicitly states that applications must not assume a GS1 Digital Link URI identifies a GS1-Conformant Resolver. A Digital Link URI can lead directly to a resource. A resolver is an optional service layer that can map one GS1 identity to one or more resources according to defined link types and request behaviour.</p>
+<p>So this architecture is possible:</p>
+<p><code class="k-mono">2D carrier -&gt; GS1 Digital Link URI -&gt; product page</code></p>
+<p>And this architecture is also possible:</p>
+<p><code class="k-mono">2D carrier -&gt; GS1 Digital Link URI -&gt; resolver -&gt; selected resource</code></p>
+<p>The second is more flexible. It is also another service that must remain available and governed.</p>
+<p>Who runs it is not a standards question. Whoever controls the domain in the URI is whoever answers the request, so the resolver is operated by the economic <span class="kx-t-w">operator<a class="kx-t" data-kx-t="economic-operator" href="/knowledge/glossary#economic-operator" aria-label="Definition of economic operator"></a></span>, by a service provider acting for them, or by whoever the domain has been delegated to. That is a commercial and a durability decision rather than a technical one, and it is the subject of <a href="#who-should-control-the-domain">who should control the domain</a> below.</p>
+<p>For the end-to-end flow, see <a href="/knowledge/passport/what-happens-when-you-scan">What Actually Happens When Somebody Scans the Code</a>.</p>
+</section>
+
+<section class="k-sec" id="when-a-resolver-earns-its-place" data-toc="When a resolver earns its place" data-kx-depth="why">
+  <h2 id="when-a-resolver-earns-its-place-h">When a resolver earns its place</h2>
+  <p>A resolver is useful when the same product identity needs to lead to different resources without changing the printed identity.</p>
+<p>Examples include:</p>
+<ul><li>a consumer information page;</li><li>a Digital Product Passport resource;</li><li>repair information;</li><li>recycling information;</li><li>a language-specific destination;</li><li>a business-to-business data resource;</li><li>a future resource that does not exist when the product is printed.</li></ul>
+<p>The resolver does not make those resources true. It does not decide access <span class="kx-t-w">rights<a class="kx-t" data-kx-t="access-rights" href="/knowledge/glossary#access-rights" aria-label="Definition of access rights"></a></span> by itself. It does not make a product legally compliant. Its value is routing and discovery.</p>
+<p>So the domain and operating model matter more than the word “resolver” in a vendor proposal.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-pi2-04-digital-link-service-layer" data-toc="One identity can lead to several servi" data-kx-depth="why">
+  <h2 id="pub-pi2-04-digital-link-service-layer-h">One identity can lead to several services</h2>
+  <p>The value is not that a QR Code can open a page. The change is that one persistent product identity can be associated with several human-readable and machine-readable resources or services, while resolution helps a client discover the appropriate destination. The product data can remain in the systems that own it.</p>
+<p><code class="k-mono">PRODUCT → STABLE GS1 IDENTITY → DIGITAL LINK / RESOLUTION → PRODUCT PAGE + DPP + REPAIR + RECALL + MACHINE DATA</code></p>
+<p>Before this layer is useful, <a href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp">map the GS1 identity to the product records in ERP, PIM and ecommerce</a>. For the exact identifiers and qualifiers carried in a request, use <a href="/knowledge/fields/gs1-application-identifiers-dpp">GS1 Application Identifiers</a>.</p>
+<p>Once one identity can resolve to the right services, it stops being only an identifier. Continue to <a href="/knowledge/guides/product-identity-external-data-context">what connected product identity can do with external data and services</a>.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="how-a-digital-link-carries-a-passport" data-toc="How a Digital Link carries a passport" data-kx-depth="detail">
+  <h2 id="how-a-digital-link-carries-a-passport-h">How a Digital Link carries a passport</h2>
+  <p>It does not carry the passport. It carries the way to the passport, and the distinction is the whole of the architecture.</p>
+<p>Regulation (EU) 2024/1781 requires a Digital Product Passport to be connected through a data carrier to a persistent unique product identifier. A Digital Link implementation fills three of those slots and leaves the rest alone:</p>
+<div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="How a Digital Link carries a passport, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="inferred" class="k-tbl kc-def is-prose"><thead><tr><th scope="col">What the law asks for</th><th scope="col">What Digital Link supplies</th></tr></thead><tbody><tr><th scope="row">A persistent unique product identifier</th><td>Nothing. The identifier is a GTIN or another key, allocated by its own scheme.</td></tr><tr><th scope="row">A data carrier on the product</th><td>Nothing. The carrier is a QR Code or a Data Matrix, and Digital Link is what it holds.</td></tr><tr><th scope="row">A connection from the carrier to the identifier</th><td>The URI syntax, which puts the identifier inside a web address.</td></tr><tr><th scope="row">The passport itself</th><td>Nothing. The passport is a resource the URI, or a resolver behind it, leads to.</td></tr></tbody></table></div>
+<p>So the shortest honest description of the chain is: a carrier holds a Digital Link URI, the URI names the product, and either that URI or a resolver behind it returns the passport resource. Everything about what the passport must contain, who may read which part and how long it has to stay available sits outside the URI and is unaffected by choosing this syntax over another.</p>
+<p>The end-to-end version of that chain, including where the carrier stops being responsible, is on <a href="/knowledge/passport/what-happens-when-you-scan">What Actually Happens When Somebody Scans the Code</a>.</p>
+</section>
+
+<section class="k-sec" id="what-you-have-to-do-to-use-one" data-toc="What you have to do to use one" data-kx-depth="why">
+  <h2 id="what-you-have-to-do-to-use-one-h">What you have to do to use one</h2>
+  <p>Five decisions, in this order, and none of them is &quot;buy a Digital Link&quot;:</p>
+<ol><li><strong>Settle the identifier.</strong> Digital Link expresses an identifier you already have. If you do not have one yet, <a href="/knowledge/guides/first-product-identifier-small-business">Your first product identifier: GTIN, SKU, barcode, EAN and UPC</a> is the page for that decision, not this one.</li><li><strong>Check the product rule first.</strong> If the applicable product regime establishes another implementation, that settles it and the rest of this list is moot.</li><li><strong>Choose direct or resolver.</strong> A URI that points straight at one stable resource needs no resolver. A single identity that has to reach several resources over the product&#x27;s life does.</li><li><strong>Secure the domain for the life of the product.</strong> The URI gets printed. The domain in it has to outlive the print run, the supplier contract and any change of provider.</li><li><strong>Choose the carrier, then check it can be read.</strong> QR Code and Data Matrix can both hold the URI. Whether the systems that need to read it can process it is a separate question, and at retail point of sale it is the question below.</li></ol>
+<p>The order matters because four and five are reversible and one to three are not. A printed URI on a domain you do not control is the expensive mistake this list exists to avoid.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-w1-enr-008-100" data-toc="A Digital Link URI, a resolver and a D" data-kx-depth="detail">
+  <h2 id="pub-w1-enr-008-100-h">A Digital Link URI, a resolver and a Digital Twin Registry are not the same thing</h2>
+  <p>There is one more discovery layer worth separating from the resolver.</p>
+<p>A <strong>GS1 Digital Link URI</strong> expresses a GS1 identifier in web-address form. The current URI Syntax 1.7.0 is explicit that software must not assume the URI points to a GS1-Conformant Resolver.</p>
+<p>A <strong>GS1-Conformant Resolver</strong> is an optional web-routing layer. It can take the identified product and return or redirect towards resources such as a DPP, repair information or another typed destination. Its job is resource resolution.</p>
+<p>A <strong>Digital Twin Registry</strong>, such as the DTR used in Catena-X, solves a different industrial discovery problem. It registers and helps participants discover digital twins and their aspects inside that ecosystem. It does not replace the EU DPP <span class="kx-t-w">Registry<a class="kx-t" data-kx-t="dpp-registry" href="/knowledge/glossary#dpp-registry" aria-label="Definition of DPP Registry"></a></span> and it is not another name for a web resolver.</p>
+<p>The distinction is easiest to remember by asking what is being discovered:</p>
+<div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="Sources, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="inferred" class="k-tbl kc-def is-prose"><thead><tr><th scope="col">Layer</th><th scope="col">What it helps discover</th></tr></thead><tbody><tr><th scope="row">Digital Link URI</th><td>The web identity being expressed</td></tr><tr><th scope="row">Resolver</th><td>A resource or service associated with that identity</td></tr><tr><th scope="row">Catena-X Digital Twin Registry</th><td>A registered digital twin and its aspects inside the Catena-X ecosystem</td></tr></tbody></table></div>
+<p>None of those layers, on its own, proves the passport content is correct or grants access to restricted data. For the wider cross-company architecture, see <a href="/knowledge/product-data/data-spaces-catena-x">what a data space is and how Catena-X fits Digital Product Passport architecture</a>.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="does-eu-dpp-law-require-gs1-digital-link" data-toc="Does EU DPP law require GS1 Digital Li" data-kx-depth="why">
+  <h2 id="does-eu-dpp-law-require-gs1-digital-link-h">Does EU DPP law require GS1 Digital Link?</h2>
+  <p>No universal requirement is established by the current primary EU evidence.</p>
+<p>Regulation (EU) 2024/1781 creates the horizontal DPP architecture around persistent unique product identifiers, data carriers, open standards, interoperability and product-specific delegated acts. Annex III includes GTIN under ISO/IEC 15459-6 or equivalent among information that a delegated <span class="kx-t-w">act<a class="kx-t" data-kx-t="delegated-act" href="/knowledge/glossary#delegated-act" aria-label="Definition of delegated act"></a></span> can select, but that is not the same as saying every DPP must use GTIN or Digital Link.</p>
+<p>The standards layer has also moved. EN 18219:2026 on unique identifiers and EN 18220:2026 on data carriers are among the six harmonised DPP standards cited in the Official Journal by Commission Implementing <span class="kx-t-w">Decision<a class="kx-t" data-kx-t="implementing-act" href="/knowledge/glossary#implementing-act" aria-label="Definition of implementing act"></a></span> (EU) 2026/1736.</p>
+<p>That strengthens the European standards route. It still does not convert GS1 Digital Link into a universal statutory requirement.</p>
+<p>The generic legal question <strong>“does my DPP need GTIN or GS1?”</strong> remains owned by <a href="/knowledge/fields/identifiers">Barcodes and Product Identifiers: What You Need</a>.</p>
+</section>
+
+<section class="k-sec" id="what-digital-link-can-solve-well" data-toc="What Digital Link can solve well" data-kx-depth="why">
+  <h2 id="what-digital-link-can-solve-well-h">What Digital Link can solve well</h2>
+  <h3 id="a-stable-identity-can-survive-a-changing-destination">A stable identity can survive a changing destination</h3>
+  <p>The product&#x27;s printed identity can remain stable while the web resource behind it changes. That is valuable for products with a life measured in years rather than weeks.</p>
+<p>The condition is that the domain and routing layer remain under durable control. A standards-compliant URI printed on a product is still fragile if the domain is allowed to expire or the service contract disappears.</p>
+<p>That operational risk is covered in <a href="/knowledge/passport/when-the-link-dies">When the Link Dies</a>.</p>
+  <h3 id="the-same-identity-can-support-several-resource-types">The same identity can support several resource types</h3>
+  <p>A resolver can expose several links for the same identity rather than forcing one permanent landing page to contain every use case.</p>
+<p>This is useful when different actors need different resources. It is not a substitute for the access-control rules a product regime may require.</p>
+  <h3 id="gs1-identifiers-remain-recognisable-inside-the-web-address">GS1 identifiers remain recognisable inside the web address</h3>
+  <p>For businesses already using GTIN and GS1 Application Identifiers, Digital Link provides a bridge from the existing identification model to web architecture.</p>
+<p>That can reduce the temptation to create a second, unrelated “DPP ID” simply because the passport is digital.</p>
+</section>
+
+<section class="k-sec" id="what-digital-link-does-not-solve" data-toc="What Digital Link does not solve" data-kx-depth="why">
+  <h2 id="what-digital-link-does-not-solve-h">What Digital Link does not solve</h2>
+  <p>It does not answer any of these on its own:</p>
+<ul><li>whether your product legally needs a DPP;</li><li>whether the passport is model, batch or item level;</li><li>which data fields the product law requires;</li><li>who can see restricted data;</li><li>whether the carrier will survive the product&#x27;s physical life;</li><li>whether a retailer POS estate can process the chosen 2D implementation;</li><li>whether the passport content is accurate;</li><li>whether your resolver or destination will still exist in ten years.</li></ul>
+<p>Those are different layers and different governance problems.</p>
+</section>
+
+<section class="k-sec" id="how-gs1-application-identifiers-fit-into-the-uri" data-toc="How GS1 Application Identifiers fit in" data-kx-depth="why">
+  <h2 id="how-gs1-application-identifiers-fit-into-the-uri-h">How GS1 Application Identifiers fit into the URI</h2>
+  <p>GS1 Application Identifiers, usually shortened to <strong>AIs</strong>, identify the meaning of data elements in the GS1 system.</p>
+<p>Common examples include:</p>
+<ul><li>AI <code class="k-mono">01</code> for GTIN;</li><li>AI <code class="k-mono">10</code> for batch or lot;</li><li>AI <code class="k-mono">17</code> for expiration date;</li><li>AI <code class="k-mono">21</code> for serial number.</li></ul>
+<p>They are not “DPP fields” merely because they can be encoded in a carrier or URI. They are GS1 semantics for data elements. Whether a DPP legally requires the underlying fact is a separate question.</p>
+<p>The full mapping belongs on <a href="/knowledge/fields/gs1-application-identifiers-dpp">GS1 Application Identifiers for Digital Product Passports</a>.</p>
+</section>
+
+<section class="k-sec" id="who-should-control-the-domain" data-toc="Who should control the domain?" data-kx-depth="why">
+  <h2 id="who-should-control-the-domain-h">Who should control the domain?</h2>
+  <p>If a URI is going to be printed onto products, domain control is an architecture decision, not a marketing detail.</p>
+<p>The safest operating principle: <strong>the economic operator should know who controls the domain, what happens if a service provider changes and how the URI continues to resolve if a commercial relationship ends</strong>.</p>
+<p>A provider-controlled domain can work. But the exit route must be explicit before printing begins. Otherwise the most durable part of the system, the physical product, is bound to one of the least durable parts, a vendor contract.</p>
+<p>Questions to ask before printing:</p>
+<ol><li>Who owns or controls the domain in the URI?</li><li>Can we move resolver or hosting provider without changing the printed URI?</li><li>What is the redirect or link-management model?</li><li>What happens if the provider ceases trading?</li><li>Can the identity resolve without a proprietary app?</li><li>Which part of the response is open and which part is access-controlled?</li><li>Can we export the routing data and link relationships?</li></ol>
+</section>
+
+<section class="k-sec" id="does-digital-link-make-one-code-work-at-retail-pos" data-toc="Does Digital Link make one code work a" data-kx-depth="why">
+  <h2 id="does-digital-link-make-one-code-work-at-retail-pos-h">Does Digital Link make one code work at retail POS?</h2>
+  <p>Not by itself.</p>
+<p>GS1&#x27;s current retail guideline recognises QR Code and Data Matrix carrying GS1 Digital Link URI syntax as future-state POS 2D options, alongside GS1 DataMatrix. But retail implementation depends on scanner capability, decoding software, host-system behaviour, placement and transition rules.</p>
+<p>During the migration period, GS1 says a retail 2D barcode needs an accompanying linear barcode until its stated 90% POS scanning-solution capability threshold is reached.</p>
+<p>So “it contains a GTIN in Digital Link” is not the same as “every till can process it today”.</p>
+<p>See <a href="/knowledge/passport/ambition-2027-2d-barcodes">Ambition 2027: What Retail&#x27;s 2D Barcode Transition Means for Digital Product Passports</a>.</p>
+</section>
+
+<section class="k-sec" id="when-digital-link-is-a-strong-choice" data-toc="When Digital Link is a strong choice" data-kx-depth="why">
+  <h2 id="when-digital-link-is-a-strong-choice-h">When Digital Link is a strong choice</h2>
+  <p>Digital Link deserves serious consideration when most of these are true:</p>
+<ul><li>your commercial identity already uses GS1;</li><li>you want a standards-defined web expression of that identity;</li><li>the same physical mark may need to support several digital resources;</li><li>destination flexibility matters over the product&#x27;s life;</li><li>retail or supply-chain systems already consume GS1 identifiers;</li><li>you can control or govern the printed domain for the required life;</li><li>your product-specific DPP rule does not require a conflicting carrier or syntax.</li></ul>
+  <!--pub-patch-->
+  <p>Serialising at unit level is where that choice earns most, and ActivateDigital can <a href="/activate-track">protect a serialised product identity</a> built on the same structure. GS1 does not certify, approve or endorse that.</p>
+  <!--/pub-patch-->
+</section>
+
+<section class="k-sec" id="when-not-to-force-it" data-toc="When not to force it" data-kx-depth="why">
+  <h2 id="when-not-to-force-it-h">When not to force it</h2>
+  <p>Do not add Digital Link simply to make a project sound standards-led.</p>
+<p>It may be unnecessary where:</p>
+<ul><li>the applicable product regime establishes another implementation;</li><li>a non-GS1 identity scheme is the chosen compliant route;</li><li>the carrier has a single stable direct destination and the added routing layer has no user value;</li><li>the business cannot govern the domain or resolver lifecycle properly;</li><li>the implementation creates a second identity system alongside a perfectly adequate existing one.</li></ul>
+<p>Useful technology is not automatically useful architecture.</p>
+</section>
+
+<section class="k-sec" id="a-procurement-test-in-six-sentences" data-toc="A procurement test in six sentences" data-kx-depth="why">
+  <h2 id="a-procurement-test-in-six-sentences-h">A procurement test in six sentences</h2>
+  <p>Ask a supplier to explain its proposal without using the word “QR” as shorthand.</p>
+<p>A good answer should be able to say:</p>
+<ol><li>which identifier is being encoded;</li><li>which scheme allocates it;</li><li>which URI or element-string syntax is used;</li><li>which physical carrier holds it;</li><li>whether the URI points directly to a resource or to a resolver;</li><li>who controls the domain and how destinations move after printing.</li></ol>
+<p>If those six answers cannot be separated, the implementation is not yet designed.</p>
+  <!--pub-patch-->
+  <p>You can <a href="/gs1-digital-link-generator">build a Digital Link from an identifier and see the URI it produces</a> before you ask a vendor for one, which makes the six sentences above easier to score.</p>
+  <!--/pub-patch-->
+</section>
+
+<section class="k-sec" id="what-is-established-and-what-is-not" data-toc="What is established, and what is not" data-kx-depth="detail" data-ad-end="object">
+  <h2 id="what-is-established-and-what-is-not-h">What is established, and what is not</h2>
+  <div class="k-tw kc-defw is-wide" tabindex="0" role="region" aria-label="What is established, and what is not, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="inferred" class="k-tbl kc-def is-wide"><thead><tr><th scope="col">Statement</th><th scope="col">Status at 3 September 2026</th></tr></thead><tbody><tr><th scope="row">GS1 Digital Link is a GS1 URI syntax standard</th><td><strong>Established</strong></td></tr><tr><th scope="row">Current URI Syntax version is 1.7.0</th><td><strong>Established</strong></td></tr><tr><th scope="row">A Digital Link URI must point to a GS1-Conformant Resolver</th><td><strong>False</strong></td></tr><tr><th scope="row">Current Resolver Standard version is 1.2.1</th><td><strong>Established</strong></td></tr><tr><th scope="row">Every EU DPP must use GS1 Digital Link</th><td><strong class="kc-st" data-st="none">Not established</strong></td></tr><tr><th scope="row">QR Code and Data Matrix can carry GS1 Digital Link URI syntax</th><td><strong>Supported by GS1 standards/guidance</strong></td></tr><tr><th scope="row">Digital Link makes the underlying DPP content legally correct</th><td><strong>False</strong></td></tr></tbody></table></div>
+</section>
+
+<section class="k-sec" id="what-would-change-this-answer" data-toc="What would change this answer" data-kx-depth="why">
+  <h2 id="what-would-change-this-answer-h">What would change this answer</h2>
+  <p>Recheck if:</p>
+<ul><li>a product-specific EU act explicitly mandates or excludes a Digital Link implementation;</li><li>GS1 Digital Link URI Syntax changes materially beyond 1.7.0;</li><li>the GS1-Conformant Resolver Standard changes materially beyond 1.2.1;</li><li>EN 18219 or EN 18220 changes in a way that affects the relationship between identifier, syntax and carrier.</li></ul>
+<p><strong>Last verified 3 September 2026.</strong></p>
+</section>
+<section class="k-next k-kg" id="keep-going" aria-labelledby="k-next-h" data-toc="Keep exploring" data-ad-object="keep-exploring" data-ad-width="prose" data-ad-m="read-next">
+  <h2 class="k-next-h kx-sec-ic" id="k-next-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The questions this page usually raises next.</p>
+  <ul class="k-kg-l"><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/passport/what-happens-when-you-scan"><span class="kc-rel" data-rel="related">Related question</span><span class="k-kg-k">Next question</span><span class="k-kg-t">What Actually Happens When Somebody Scans the Code</span><span class="k-kg-d">See where the carrier stops, where resolution begins and what a resolver does not prove.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/fields/gs1-application-identifiers-dpp"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Next question</span><span class="k-kg-t">GS1 Application Identifiers for Digital Product Passports</span><span class="k-kg-d">Separate GTIN, batch, serial and expiry semantics before deciding what belongs in the URI.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li><li class="k-kg-1"><a class="k-kg-a" href="/knowledge/passport/2d-product-identity-map"><span class="kc-rel" data-rel="related">Related question</span><span class="k-kg-k">Next question</span><span class="k-kg-t">2D Product Identity Map</span><span class="k-kg-d">Compare Digital Link with GS1 DataMatrix and the physical carrier choices around it.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li></ul>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="sequence" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">From product identity to lifecycle use &middot; 6 of 9</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous</span><span class="kx-pn-t">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</span></a><a class="kx-pn-a kx-pn-n" href="/knowledge/guides/product-identity-external-data-context" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>Next</span><span class="kx-pn-t">What Changes When Product Identity Becomes a Join Key for External Data?</span></a></div></nav><!--/kx-continuity-->
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-role="source-section" data-kx-depth="source">
+  <h2 class="kx-sec-ic" id="sources-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources and legal basis</h2>
+  <ul class="k-src">
+    <li id="src-1">
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781" rel="noopener">Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation</a></div>
+      <div class="k-src-m"><span class="k-src-y">EU law</span></div>
+      </li>
+    <li id="src-2">
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736" rel="noopener">Commission Implementing Decision (EU) 2026/1736</a></div>
+      <div class="k-src-m"><span class="k-src-y">Delegated or implementing act</span></div>
+      </li>
+    <li id="src-3">
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/" rel="noopener">GS1 Digital Link Standard: URI Syntax 1.7.0</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-4">
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/resolver/" rel="noopener">GS1-Conformant Resolver Standard 1.2.1</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-5">
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/genspecs/" rel="noopener">GS1 General Specifications 26.0</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-6">
+      <div class="k-src-t"><a href="https://ref.gs1.org/guidelines/2d-in-retail/" rel="noopener">GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline, Release 1.1.0, ratified December 2025</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+    <li id="src-7">
+      <div class="k-src-t"><a href="https://knowledge.bsigroup.com/products/digital-product-passport-unique-identifiers" rel="noopener">BS EN 18219:2026 public scope</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span></div>
+      </li>
+  </ul>
+</section>
+<section class="k-try" aria-labelledby="k-try-h" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object" data-ad-m="cta">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Does this reach your products?</p>
+    <p class="k-try-d">Give ActivateDigital one product and it works out which obligations apply from the product's own character, and says which it cannot decide.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace?upload=1">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#proof">How a value is decided</a>
+  </div>
+</section>
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#status-at-7-september-2026">Status at 3 September 2026</a></li>
+<li><a href="#what-gs1-digital-link-actually-is">What GS1 Digital Link actually is</a></li>
+<li><a href="#digital-link-is-not-a-qr-code">Digital Link is not a QR Code</a></li>
+<li><a href="#digital-link-is-not-a-gtin-either">Digital Link is not a GTIN either</a></li>
+<li><a href="#digital-link-is-not-a-resolver-either">Digital Link is not a resolver either</a></li>
+<li><a href="#when-a-resolver-earns-its-place">When a resolver earns its place</a></li>
+<li><a href="#how-a-digital-link-carries-a-passport">How a Digital Link carries a passport</a></li>
+<li><a href="#what-you-have-to-do-to-use-one">What you have to do to use one</a></li>
+<li><a href="#does-eu-dpp-law-require-gs1-digital-link">Does EU DPP law require GS1 Digital Link?</a></li>
+<li><a href="#what-digital-link-can-solve-well">What Digital Link can solve well</a></li>
+<li><a href="#what-digital-link-does-not-solve">What Digital Link does not solve</a></li>
+<li><a href="#how-gs1-application-identifiers-fit-into-the-uri">How GS1 Application Identifiers fit into the URI</a></li>
+<li><a href="#who-should-control-the-domain">Who should control the domain?</a></li>
+<li><a href="#does-digital-link-make-one-code-work-at-retail-pos">Does Digital Link make one code work at retail POS?</a></li>
+<li><a href="#when-digital-link-is-a-strong-choice">When Digital Link is a strong choice</a></li>
+<li><a href="#when-not-to-force-it">When not to force it</a></li>
+<li><a href="#a-procurement-test-in-six-sentences">A procurement test in six sentences</a></li>
+<li><a href="#what-is-established-and-what-is-not">What is established, and what is not</a></li>
+<li><a href="#what-would-change-this-answer">What would change this answer</a></li>
+<li><a href="#keep-going">Keep exploring</a></li>
+<li><a href="#sources">Sources and legal basis</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"access-rights":{"d":"Rules determining which actors may access which DPP data.","l":"Access rights","r":"/knowledge/digital-product-passport/batteries/access-rights","rl":"Which passport data is public, restricted or legitimate-interest only"},"data-carrier":{"d":"The machine-readable carrier through which the DPP can be accessed.","l":"Data carrier","r":"/knowledge/passport/2d-product-identity-map","rl":"QR code, GS1 DataMatrix and the carrier choice"},"delegated-act":{"d":"A Commission act that supplements or amends non-essential elements of a legislative act where the legislature has delegated that power.","l":"Delegated act","r":"/knowledge/regulation/how-dpp-requirements-take-effect","rl":"How a DPP requirement moves from EU planning to an applicable rule"},"digital-product-passport":{"d":"A set of product-specific data made electronically accessible through a data carrier under the applicable DPP rules.","l":"Digital Product Passport","r":"/knowledge/digital-product-passport","rl":"Digital Product Passport Requirements by Product Category"},"dpp-registry":{"d":"The EU registry that stores required DPP registration information, including at least unique identifiers, under the applicable rules.","l":"DPP Registry","r":"/knowledge/regulation/where-passport-data-lives","rl":"The EU DPP Registry: what it stores and where passport data lives"},"economic-operator":{"d":"A legally defined market actor with obligations under the applicable EU product legislation.","l":"Economic operator","r":"/knowledge/regulation/who-carries-the-obligation","rl":"Who carries the Digital Product Passport obligation?"},"gs1":{"d":"The standards organisation behind the identification keys, barcodes and data standards used across retail and supply chains.","l":"GS1"},"gs1-digital-link":{"d":"A GS1 standard family for expressing GS1 identifiers in web-addressable form and linking them to online information/services.","l":"GS1 Digital Link","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"gtin":{"d":"A GS1 identification key for trade items.","f":"Global Trade Item Number","l":"GTIN","r":"/knowledge/fields/gs1-application-identifiers-dpp","rl":"GS1 Application Identifiers for Digital Product Passports"},"implementing-act":{"d":"A Commission act setting uniform conditions for implementing legally binding EU acts.","l":"Implementing act","r":"/knowledge/regulation/how-dpp-requirements-take-effect","rl":"How a DPP requirement moves from EU planning to an applicable rule"},"resolver":{"d":"A service that maps an identifier or web-addressable identifier to one or more relevant information resources/services.","l":"Resolver","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"unique-product-identifier":{"d":"A unique identifier used to identify the product at the granularity required by the applicable DPP rules.","l":"Unique Product Identifier","r":"/knowledge/fields/identifiers","rl":"Product identifiers"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>
