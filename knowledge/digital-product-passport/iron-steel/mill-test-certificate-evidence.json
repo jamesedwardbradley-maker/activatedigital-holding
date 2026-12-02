@@ -1,0 +1,60 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence",
+ "title": "What Can a Mill Test Certificate Prove for a Steel Digital Product Passport?",
+ "description": "What a steel mill test certificate proves, what its multi-heat and date fields don't, and why that matters for a steel Digital Product Passport (DPP).",
+ "territory": "dpp",
+ "category": "iron-steel",
+ "direct_answer": "A mill test certificate is useful only at the scope its identifiers and rows actually support. Where the certificate and the relevant row are correctly bound to a heat, batch, product or item, it can establish substantial governed data. Where that binding is missing, the right answer is to keep the value at the scope the document supports or leave the downstream field unresolved.",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour#legislation-32026r1384",
+   "celex": "32026R1384",
+   "name": "Regulation (EU) 2026/1384, Article 4 basis for melt-and-pour evidence for covered imports.",
+   "legislationDate": "2026-06-17"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence#legislation-32026r1963",
+   "celex": "32026R1963",
+   "name": "Commission Implementing Regulation (EU) 2026/1963, especially Articles 1 to 3.",
+   "legislationDate": "2026-08-28"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/iron-steel_en",
+   "name": "European Commission: The Digital Product Passport for Iron and Steel, current future-delegated-act position, checked 10 September 2026."
+  },
+  {
+   "url": "https://developers.s1seven.com/docs/information/",
+   "name": "S1SEVEN developer information, evidence that digital certificate and authentication workflows exist; not evidence of universal public transaction retrieval."
+  },
+  {
+   "url": "https://f.machineryhost.com/87ae6fb631f7c8a627e8e28785d9992d/8680ae24faf90d3879b8899e808bcbbd/Heat%20%2338191K.pdf",
+   "name": "Historical inspection certificate used in the accepted real-case test, third-party public copy used only for scope analysis; issuer authenticity and current physical binding were not independently established."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "reuse existing record",
+   "point": "Country of melt and pour, and the heat number",
+   "because": "A mill test certificate carrying both is the primary evidence route under Commission Implementing Regulation (EU) 2026/1963."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence.json"
+ }
+}

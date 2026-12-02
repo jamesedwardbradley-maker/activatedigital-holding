@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/inspect-product-image",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Inspect an image",
+  "target": "https://activatedigital.ai/inspect-product-image#main"
+ },
+ "applicationCategory": "MultimediaApplication",
+ "dateModified": "2026-09-24",
+ "description": "What can a machine read from your product image? Drop one in and see its metadata, its product identity and what was stripped. Runs in your browser.",
+ "headline": "Drop in an image. See what a machine can actually read.",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Product Image Inspector",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_UTILITY",
+ "url": "https://activatedigital.ai/inspect-product-image"
+}

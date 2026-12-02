@@ -1,0 +1,53 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership",
+ "title": "Can Repair History Follow a Product to Its Next Owner?",
+ "description": "Repair history can already follow a product to its next owner inside governed ecosystems such as Apple and Ford.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "Yes, repair or service history can already follow a product to its next owner inside some governed ecosystems. Apple provides a consumer-electronics example and Ford provides a mature vehicle example.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity#legislation-32018r0858",
+   "celex": "32018R0858",
+   "name": "Regulation (EU) 2018/858, Article 61: EU automotive precedent for independent-repairer access/write to central manufacturer records where those records are kept.",
+   "legislationDate": "2018-05-30"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://support.apple.com/en-gb/102658",
+   "name": "Apple Support UK, iPhone Parts and Service History: production consumer-electronics evidence that repair/parts history can remain visible to a new owner on supported devices."
+  },
+  {
+   "url": "https://www.ford.co.uk/support/how-tos/ford-services/parts-and-service/how-do-i-find-the-service-history-for-my-vehicle",
+   "name": "Ford UK, How do I find my vehicle service history?: VIN-linked history across used-vehicle ownership, with owner-access and completeness limits."
+  },
+  {
+   "url": "https://www.ford.co.uk/support/how-tos/ford-services/parts-and-service/what-is-a-digital-service-record",
+   "name": "Ford UK, What is a Digital Service Record?: subsequent-owner access and controlled independent-repairer contributions."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en",
+   "name": "European Commission, DPP information for repairers and recyclers: future-direction context for role-relevant product lifecycle information, not proof of a universal service-history mandate."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#right-to-repair",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership",
+  "markdown": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership.md",
+  "json": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership.json"
+ }
+}

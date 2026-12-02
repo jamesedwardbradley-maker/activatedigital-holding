@@ -1,0 +1,10 @@
+
+:root{--cobalt:var(--ad-blue);--cobalt-dark:var(--ad-blue-hover);--cobalt-050:var(--ad-blue-wash);--ink:var(--ad-ink);--ink-faint:var(--ad-muted);--ink-subtle:var(--ad-subtle);--surface:var(--ad-page);--rule:var(--ad-line);--rule-mid:var(--ad-line-strong);--sans:var(--ad-font);--mono:var(--ad-mono)}
+body{font-family:var(--ad-font);background:var(--ad-page);line-height:1.6}
+.slhead{font-size:var(--ad-text-page);font-weight:600;letter-spacing:-.035em;line-height:1.15}
+.lp-opt{min-height:48px;font-size:14px;font-weight:500;border-radius:var(--ad-radius-control)}
+.pghead h2,#swrap .shead h2{font-size:28px;font-weight:600}
+.pghead p,#swrap .shead p{font-size:14px;line-height:1.6}
+.lp-opt:hover{box-shadow:var(--ad-shadow)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ad-blue);outline-offset:3px}
+@media(max-width:700px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px}.slhead{font-size:28px}}

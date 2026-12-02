@@ -1,0 +1,47 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life",
+ "title": "What Happens to a Battery Passport After Reuse, Repurposing or Remanufacturing?",
+ "description": "Learn when EU battery second-life operations require a new linked Battery Passport, who becomes responsible and what happens to lifecycle data.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": "A Battery Passport is **not simply overwritten when a battery enters a second life**. Article 77(7) of Regulation (EU) 2023/1542 requires a **new passport, linked to the original**, once a battery has been prepared for re-use, prepared for repurposing, repurposed or remanufactured.",
+ "last_verified": "2026-09-02",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-09-02",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "European Commission, Digital Product Passport for Batteries. Current implementation overview and Battery Passport timing."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport implementation timeline. Current status of the Battery access-rights implementing act."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
+   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport, 21 August 2026. Used as non-binding implementation context only."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#placing-on-the-market"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life.json"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025",
+ "title": "What Does EN 18060:2025 Change for the EU Battery Passport?",
+ "description": "What EN 18060:2025 changed on 16 September 2026 for EV battery conformity evidence, and what it did not change for the EU Battery Passport.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": "Commission Implementing Decision (EU) 2026/2048 was adopted on 14 September 2026 and published in the Official Journal on 16 September. It entered into force on the day of publication. Its practical effect was to publish the reference to EN 18060:2025 as a harmonised standard supporting Regulation (EU) 2023/1542.",
+ "last_verified": "2026-09-25",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-25",
+ "dateModified": "2026-09-25",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2048/oj",
+   "name": "Commission Implementing Decision (EU) 2026/2048, publishing the reference to EN 18060:2025."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "European Commission: Digital Product Passport for Batteries."
+  },
+  {
+   "url": "https://knowledge.bsigroup.com/products/road-vehicles-rechargeable-batteries-with-internal-energy-storage-performance-and-durability-of-alkali-ion-li-ion-na-ion-pb-nimh-and-combined-chemistries-ev-modules-and-batteries",
+   "name": "BSI: BS EN 18060:2025, authorised public standards metadata and scope."
+  },
+  {
+   "url": "https://www.evs.ee/en/evs-en-18060-2025",
+   "name": "EVS: EVS-EN 18060:2025 and AENOR: EN 18060:2025, authorised public standards metadata used to bound scope and avoid unsupported clause-level claims."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#harmonised-standard",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#official-journal-citation",
+  "https://activatedigital.ai/knowledge/glossary#presumption-of-conformity"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025.json"
+ }
+}

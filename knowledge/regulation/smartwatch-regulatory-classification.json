@@ -1,0 +1,123 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification",
+ "title": "Is a Smartwatch Jewellery, Electronics or Another DPP Category?",
+ "description": "A smartwatch can be a “watch” for one legal or commercial purpose and still be electronic, radio and battery-containing equipment for other EU rules.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**A smartwatch can be a “watch” for one legal or commercial purpose and still be electronic, radio and battery-containing equipment for other EU rules.**",
+ "last_verified": "2026-11-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-11-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification#legislation-32017r0745",
+   "celex": "32017R0745",
+   "name": "Regulation (EU) 2017/745 - Medical Device Regulation.",
+   "legislationDate": "2017-04-05"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32024r2847",
+   "celex": "32024R2847",
+   "name": "Regulation (EU) 2024/2847 - Cyber Resilience Act - staged application dates and horizontal cyber framework.",
+   "legislationDate": "2024-10-23"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32025r2392",
+   "celex": "32025R2392",
+   "name": "Commission Implementing Regulation (EU) 2025/2392 - classifications including qualifying health-monitoring smart clothing/sports apparel and child wearables.",
+   "legislationDate": "2025-11-28"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32012l0019",
+   "celex": "32012L0019",
+   "name": "Directive 2012/19/EU on WEEE.",
+   "legislationDate": "2012-07-04"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32014l0053",
+   "celex": "32014L0053",
+   "name": "Directive 2014/53/EU - Radio Equipment Directive.",
+   "legislationDate": "2014-04-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32024r0964",
+   "celex": "32024R0964",
+   "name": "Commission Implementing Regulation (EU) 2024/964, European Commission; In force. Classifies one described battery-powered Bluetooth smartwatch under a wristwatch CN heading.",
+   "legislationDate": "2024-03-21"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0065-20250101",
+   "name": "Directive 2011/65/EU (RoHS) consolidated, EU; In force. EEE hazardous-substance restrictions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006R1907-20250901",
+   "name": "Regulation (EC) 1907/2006 (REACH), consolidated, EU; In force. Material restrictions relevant to wrist-contact/watch articles under specified conditions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1770/oj",
+   "name": "Commission Delegated Regulation (EU) 2026/1770, European Commission; published in the Official Journal 22 October 2026, in force from 11 November 2026 (C(2026)5031). Additional derogations from portable-battery removability/replaceability; expressly discusses wearables including smartwatches."
+  },
+  {
+   "url": "https://environment.ec.europa.eu/news/commission-adds-exemptions-portable-battery-removal-rules-2026-07-14_en",
+   "name": "Commission adds exemptions to portable battery removal rules — 14 July 2026, European Commission; Current official status page. Confirms adoption and transmission to Parliament/Council scrutiny before entry/publication process completes."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0512",
+   "name": "Judgment C-512/24, BÁV, 1 August 2025, Court of Justice of the European Union; Judgment. Current interpretation relevant to cadmium/jewellery material restriction context."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "COM(2025) 187 — ESPR Working Plan 2025-2030, European Commission; Current working plan. ICT/electronics horizontal repairability and recycled-content/recyclability work in official development."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#cra",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#mdr",
+  "https://activatedigital.ai/knowledge/glossary#reach",
+  "https://activatedigital.ai/knowledge/glossary#weee"
+ ],
+ "watch": [
+  {
+   "fact": "The 14 July 2026 portable-battery delegated act was published as Delegated Regulation (EU) 2026/1770 on 22 October 2026 and is in force from 11 November 2026; its application is being watched.",
+   "event": "Delegated Regulation (EU) 2026/1770 applies",
+   "source": "/knowledge/regulation/smartwatch-regulatory-classification"
+  },
+  {
+   "fact": "Future ESPR delegated measures that define ICT, electronics and wearable scope, and any DPP requirement in them, are being watched.",
+   "event": "Commission adopts an ESPR delegated act covering ICT, electronics or wearables",
+   "source": "/knowledge/regulation/smartwatch-regulatory-classification"
+  }
+ ],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification.json"
+ }
+}

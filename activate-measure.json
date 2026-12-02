@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/activate-measure",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Open Activate&Measure",
+  "target": "https://activatedigital.ai/workspace?open=activity"
+ },
+ "applicationCategory": "BusinessApplication",
+ "dateModified": "2026-11-06",
+ "description": "Bring Shopify sales, ad costs and your own costs into one checkable sum and see contribution after ads. It describes what happened, not what caused it.",
+ "headline": "What did you actually make after ads?",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Activate&Measure | Sales, ad costs and what's left",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_FLAGSHIP",
+ "url": "https://activatedigital.ai/activate-measure"
+}

@@ -1,0 +1,37 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents",
+ "title": "Are Palm Derivatives in Detergents in EUDR Scope, and What Do You Collect?",
+ "description": "A detergent is not automatically an EUDR relevant product because it contains a palm-derived ingredient.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "A detergent is not automatically an EUDR relevant product because it contains a palm-derived ingredient. EUDR scope still turns on the product's **own CN classification** and a current Annex I entry.",
+ "last_verified": "2026-09-20",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-12",
+ "dateModified": "2026-09-20",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
+   "celex": "32023R1115",
+   "name": "Regulation (EU) 2023/1115 - EUDR",
+   "legislationDate": "2023-05-31"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
+   "name": "Commission Delegated Regulation (EU) 2026/2102 amending Annex I"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#eudr"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents.json"
+ }
+}

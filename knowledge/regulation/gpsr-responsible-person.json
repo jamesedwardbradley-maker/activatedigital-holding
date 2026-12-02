@@ -1,0 +1,39 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person",
+ "title": "Who Must Be Your EU Responsible Person Under the GPSR?",
+ "description": "Your EU responsible person must be an EU-based manufacturer, importer, authorised representative or fulfilment service provider. Who counts and their duties.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**Your EU responsible person has to be a business established in the EU: the manufacturer, the importer, an authorised representative with a written mandate, or a fulfilment service provider, in that order. It is a condition the product has to satisfy before it can be placed on the Union market, so if your supply chain has none of them, the product cannot be sold there.**",
+ "last_verified": "2026-09-12",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-12",
+ "dateModified": "2026-09-12",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information#legislation-32019r1020",
+   "celex": "32019R1020",
+   "name": "Regulation (EU) 2019/1020, Article 4, tasks of economic operators regarding products subject to certain EU harmonisation legislation: The Commission Notice is official guidance. The Regulation is the primary legal source. Product-specific EU legislation and destination-market rules must be checked for the product concerned.",
+   "legislationDate": "2019-06-20"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0988-20260529",
+   "name": "Regulation (EU) 2023/988, General Product Safety Regulation, consolidated text"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person.json"
+ }
+}

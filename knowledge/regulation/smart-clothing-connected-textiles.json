@@ -1,0 +1,99 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles",
+ "title": "Smart Clothing and Connected Textiles: Textile Product, Electronics or Both?",
+ "description": "Smart clothing can be both a textile product and an electronic or connected product for different EU rules.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**Smart clothing can be both a textile product and an electronic or connected product for different EU rules.** The retail description does not force the product into one legal box.",
+ "last_verified": "2026-09-20",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-20",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification#legislation-32017r0745",
+   "celex": "32017R0745",
+   "name": "Regulation (EU) 2017/745 - Medical Device Regulation.",
+   "legislationDate": "2017-04-05"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32011l0065",
+   "celex": "32011L0065",
+   "name": "Directive 2011/65/EU - RoHS, current consolidated text.",
+   "legislationDate": "2011-06-08"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32022r0030",
+   "celex": "32022R0030",
+   "name": "Commission Delegated Regulation (EU) 2022/30, consolidated and Regulation (EU) 2023/2444 - cybersecurity-related RED requirements and 1 August 2025 application date.",
+   "legislationDate": "2021-10-29"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32024r2847",
+   "celex": "32024R2847",
+   "name": "Regulation (EU) 2024/2847 - Cyber Resilience Act - staged application dates and horizontal cyber framework.",
+   "legislationDate": "2024-10-23"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32025r2392",
+   "celex": "32025R2392",
+   "name": "Commission Implementing Regulation (EU) 2025/2392 - classifications including qualifying health-monitoring smart clothing/sports apparel and child wearables.",
+   "legislationDate": "2025-11-28"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles#legislation-32011r1007",
+   "celex": "32011R1007",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and labelling - current textile-product information framework where its scope is met.",
+   "legislationDate": "2011-09-27"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32012l0019",
+   "celex": "32012L0019",
+   "name": "Directive 2012/19/EU on WEEE.",
+   "legislationDate": "2012-07-04"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32014l0053",
+   "celex": "32014L0053",
+   "name": "Directive 2014/53/EU - Radio Equipment Directive.",
+   "legislationDate": "2014-04-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission - Textile and apparel Digital Product Passport - current indicative Q4 2027 delegated-act timing. European Commission"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#cra",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#eprel",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#mdr",
+  "https://activatedigital.ai/knowledge/glossary#weee"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles.json"
+ }
+}

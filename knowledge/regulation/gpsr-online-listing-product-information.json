@@ -1,0 +1,56 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information",
+ "title": "What Product Information Must an EU Online Listing Show Under the GPSR?",
+ "description": "The manufacturer, responsible person, product identifiers and safety information an online offer to EU consumers must indicate. Regulation (EU) 2023/988.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "Article 19 of the General Product Safety Regulation applies where a covered product is offered online or by distance sale to EU consumers. Regulation (EU) 2023/988 says the offer must clearly and visibly indicate at least four groups of information, and the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation) making the offer is who has to do it: Manufacturer: The manufacturer's name, registered trade name or registered trade mark, plus its postal and electronic address. EU responsible person, where applicable: If the manufacturer is not established in the EU, the name and postal and electronic address of the responsible person established in the EU. [Who must be your EU responsible person](https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person) covers who can be one and what they carry. Product identification: Information allowing the product to be identified, including a picture of the product, its type and any other product identifier. Warnings and safety information: Any warning or safety information that must be affixed to the product, packaging or an accompanying document under the GPSR or applicable EU harmonisation law, in a language consumers can easily understand as determined by the Member State where the product is made available.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information#legislation-32019r1020",
+   "celex": "32019R1020",
+   "name": "Regulation (EU) 2019/1020, Article 4, tasks of economic operators regarding products subject to certain EU harmonisation legislation: The Commission Notice is official guidance. The Regulation is the primary legal source. Product-specific EU legislation and destination-market rules must be checked for the product concerned.",
+   "legislationDate": "2019-06-20"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529",
+   "name": "Consolidated Regulation (EU) 2023/988, current version dated 29 May 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/C/2025/6233/oj/eng",
+   "name": "Commission Notice C/2025/6233, Guidelines on the application of the EU general product safety legislative framework by businesses"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information.json"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content",
+ "title": "What Is Renewable Content in a Battery Passport and What Do You Show?",
+ "description": "Renewable content is due on the battery passport from 18 February 2027 with no definition behind it. What the law says, why 0 % is wrong, what to show.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": null,
+ "last_verified": "2026-11-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-11-07",
+ "dateModified": "2026-11-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
+   "name": "Commission guidance, data points by category"
+  },
+  {
+   "url": "https://www.dinmedia.de/en/technical-rule/din-dke-spec-99100/385692321",
+   "name": "DIN DKE SPEC 99100:2025-02"
+  },
+  {
+   "url": "https://thebatterypass.eu/assets/images/content-guidance/pdf/2023_Battery_Passport_Content_Guidance.pdf",
+   "name": "Battery Pass Content Guidance"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#harmonised-standard"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content.json"
+ }
+}

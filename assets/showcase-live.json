@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "kind": "showcase",
+ "category": "textile",
+ "notice": "Published demo passports built by ActivateDigital from public information.",
+ "claim_rules": [],
+ "products": [
+  {
+   "id": "09506000200064",
+   "gtin": "09506000200064",
+   "demo": true,
+   "publishable": false,
+   "category": "textile",
+   "name": "Brook Western Shirt",
+   "brand": "AllSaints",
+   "live_url": "https://dppcode.org/01/09506000200064",
+   "banner": "Demo passport built by ActivateDigital from public information. Not issued by AllSaints.",
+   "fields": [],
+   "retail_pack": {
+    "destinations": []
+   },
+   "regulatory": {
+    "reflects": []
+   },
+   "consumer_pack": {}
+  },
+  {
+   "id": "09506000200071",
+   "gtin": "09506000200071",
+   "demo": true,
+   "publishable": false,
+   "category": "textile",
+   "name": "Cleo Funnel-Neck Jumper",
+   "brand": "AllSaints",
+   "live_url": "https://dppcode.org/01/09506000200071",
+   "banner": "Demo passport built by ActivateDigital from public information. Not issued by AllSaints.",
+   "fields": [],
+   "retail_pack": {
+    "destinations": []
+   },
+   "regulatory": {
+    "reflects": []
+   },
+   "consumer_pack": {}
+  },
+  {
+   "id": "09506000200057",
+   "gtin": "09506000200057",
+   "demo": true,
+   "publishable": false,
+   "category": "textile",
+   "name": "Classic T-shirt",
+   "brand": "Sunspel",
+   "live_url": "https://dppcode.org/01/09506000200057",
+   "banner": "Demo passport built by ActivateDigital from public information. Not issued by Sunspel.",
+   "fields": [],
+   "retail_pack": {
+    "destinations": []
+   },
+   "regulatory": {
+    "reflects": []
+   },
+   "consumer_pack": {}
+  },
+  {
+   "id": "09506000200040",
+   "gtin": "09506000200040",
+   "demo": true,
+   "publishable": false,
+   "category": "textile",
+   "name": "Gwilym Jeans",
+   "brand": "Hiut Denim",
+   "live_url": "https://dppcode.org/01/09506000200040",
+   "banner": "Demo passport built by ActivateDigital from public information. Not issued by Hiut Denim.",
+   "fields": [],
+   "retail_pack": {
+    "destinations": []
+   },
+   "regulatory": {
+    "reflects": []
+   },
+   "consumer_pack": {}
+  }
+ ]
+}

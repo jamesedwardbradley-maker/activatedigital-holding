@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/battery-passport-software",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Build a Battery Passport",
+  "target": "https://activatedigital.ai/workspace?create=batteries"
+ },
+ "applicationCategory": "BusinessApplication",
+ "dateModified": "2026-10-01",
+ "description": "Build your EU battery passport before 18 February 2027, from the BOM, datasheets and test reports you already hold, mapped to Regulation (EU) 2023/1542.",
+ "headline": "EU Battery Passport software",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "EU Battery Passport Software for the February 2027 Deadline",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_CATEGORY",
+ "url": "https://activatedigital.ai/battery-passport-software"
+}

@@ -1,0 +1,68 @@
+#signalAuth{display:inline-flex;align-items:center;gap:10px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+#signalAuth .sa-btn{font:600 12px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;padding:4px 9px;border-radius:7px;border:1px solid #e7ebf0;background:#fff;color:#14181f;cursor:pointer;transition:border-color .15s,color .15s,box-shadow .15s}
+#signalAuth .sa-btn:hover{border-color:#c3cfdd;color:#0B67D0;box-shadow:0 2px 12px -8px rgba(16,22,35,.5)}
+#signalAuth .sa-sub{position:relative;display:inline-flex}
+#signalAuth .sa-tip{position:absolute;top:calc(100% + 9px);right:0;z-index:2200;width:max-content;max-width:min(260px,calc(100vw - 32px));padding:7px 10px;border-radius:8px;background:#0A1A30;color:#fff;font:500 11.5px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.005em;text-align:left;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(-2px);transition:opacity .14s ease,transform .14s ease,visibility .14s;box-shadow:0 2px 6px rgba(10,26,48,.16),0 14px 30px -18px rgba(10,26,48,.6)}
+#signalAuth .sa-tip::before{content:'';position:absolute;right:14px;top:-4px;width:8px;height:8px;background:inherit;transform:rotate(45deg);border-radius:1px}
+#signalAuth .sa-sub:hover .sa-tip,#signalAuth .sa-btn:focus-visible ~ .sa-tip{opacity:1;visibility:visible;transform:none}
+@media (prefers-reduced-motion:reduce){#signalAuth .sa-tip{transition:none;transform:none}}
+@media (hover:none){#signalAuth .sa-sub:hover .sa-tip{opacity:0;visibility:hidden}}
+@media (pointer:coarse){#signalAuth .sa-btn{position:relative;min-width:44px;min-height:44px}}
+#signalAuth .sa-wrap{position:relative;display:inline-flex}
+#signalAuth .sa-out-now{margin-left:8px}
+#signalAuth .sa-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 7px 3px 3px;border-radius:100px;border:1px solid #e7ebf0;background:#fff;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+#signalAuth .sa-chip:hover{border-color:#c3cfdd;box-shadow:0 3px 14px -8px rgba(16,22,35,.55)}
+#signalAuth .sa-av{width:18px;height:18px;border-radius:50%;object-fit:cover;display:block;flex:none;padding:0;margin:0;box-shadow:none}
+#signalAuth .sa-ini{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0B67D0,#3B8EE8);color:#fff;font:700 8px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+#signalAuth .sa-name{font:600 10px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;color:#14181f;max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#signalAuth .sa-caret{color:#9aa1ab;flex:none;transition:transform .18s ease}
+#signalAuth .sa-chip[aria-expanded='true'] .sa-caret{transform:rotate(180deg)}
+#signalAuth .sa-menu{position:absolute;top:calc(100% + 9px);right:0;min-width:220px;background:#fff;border:1px solid #e7ebf0;border-radius:14px;box-shadow:0 22px 50px -20px rgba(16,22,35,.5),0 3px 10px -5px rgba(16,22,35,.22);padding:6px;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .16s ease,transform .16s ease;z-index:9999}
+#signalAuth .sa-menu.on{opacity:1;transform:none;pointer-events:auto}
+#signalAuth .sa-head{padding:9px 11px 11px;border-bottom:1px solid #f0f3f7;margin-bottom:5px}
+#signalAuth .sa-hn{font:600 13.5px/1.25 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;color:#14181f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#signalAuth .sa-he{font:400 12px/1.3 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;color:#8b929b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+#signalAuth .sa-item{display:flex;align-items:center;gap:9px;width:100%;text-align:left;box-sizing:border-box;font:500 13.5px/1.1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;color:#14181f;background:none;border:0;border-radius:9px;padding:10px 11px;cursor:pointer;text-decoration:none;transition:background .12s,color .12s}
+#signalAuth .sa-item:hover{background:#f5f7fb;color:#0B67D0}
+#signalAuth .sa-item svg{width:16px;height:16px;flex:none;color:#8b929b}
+#signalAuth .sa-item:hover svg{color:#0B67D0}
+#signalAuth .sa-credit{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:3px 4px 5px;padding:9px 8px 10px;color:#5A6779;font:500 12.5px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;border-bottom:1px solid #f0f3f7}
+#signalAuth .sa-credit strong{color:#0B67D0;font-size:14px;font-weight:750}
+#signalAuth button.sa-credit{width:calc(100% - 8px);background:none;border:0;border-bottom:1px solid #f0f3f7;border-radius:9px 9px 0 0;cursor:pointer;text-align:left}
+#signalAuth button.sa-credit:hover{background:#f5f7fb}
+#signalAuth button.sa-credit:hover span{color:#0B67D0}
+#signalAuth button.sa-credit:focus-visible{outline:2px solid #0B67D0;outline-offset:-2px}
+.sa-acct-bd{position:fixed;inset:0;z-index:100001;background:rgba(10,26,48,.42);display:flex;align-items:center;justify-content:center;padding:16px}
+.sa-acct{position:relative;width:min(400px,100%);box-sizing:border-box;background:#fff;border-radius:18px;padding:26px 24px 20px;box-shadow:0 28px 70px -30px rgba(13,39,76,.55);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-acct h2{margin:0;padding-right:28px;color:#0B67D0;font:700 19px/1.3 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.01em}
+.sa-acct .sa-acct-s{margin:6px 0 0;color:#5A6779;font:500 14px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-acct .sa-acct-b{display:flex;align-items:baseline;gap:8px;margin:18px 0 4px}
+.sa-acct .sa-acct-b strong{color:#14243B;font:750 34px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.03em}
+.sa-acct .sa-acct-b span{color:#52647C;font:600 12px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.sa-acct .sa-acct-p{margin:0 0 18px;color:#8b929b;font:500 12.5px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-acct .sa-offer{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:10px}
+.sa-acct .sa-free{display:inline-block;padding:3px 8px;border-radius:999px;background:#E9F6EF;color:#0F6A3F;font:700 10.5px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.sa-acct .sa-go{width:100%;border:0;border-radius:999px;padding:12px 18px;background:#0B67D0;color:#fff;font:650 14.5px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
+.sa-acct .sa-go:hover{background:#0757B8}
+.sa-acct .sa-go[disabled]{background:#C9D6E6;cursor:default}
+.sa-acct .sa-go:focus-visible{outline:2px solid #0B67D0;outline-offset:2px}
+.sa-acct .sa-note{margin:4px 0 0;color:#8b929b;font:500 12px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-acct .sa-done{margin:12px 0 0;color:#0F6A3F;font:600 13.5px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-acct .sa-x{position:absolute;top:14px;right:14px;width:32px;height:32px;border:0;background:none;border-radius:8px;color:#8b929b;font-size:20px;line-height:1;cursor:pointer}
+.sa-acct .sa-x:hover{background:#f5f7fb;color:#14181f}
+#signalAuth .sa-sep{height:1px;background:#f0f3f7;margin:5px 4px}
+#signalAuth .sa-out{color:#c0392b}
+#signalAuth .sa-out:hover{background:#fdeceb;color:#c0392b}
+#signalAuth .sa-out svg{color:#d06a63}
+#signalAuth .sa-out:hover svg{color:#c0392b}
+#sa-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(12px);max-width:min(460px,92vw);background:#0d1b2a;color:#fff;font:600 13.5px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;padding:12px 18px;border-radius:12px;box-shadow:0 18px 44px -14px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99999;text-align:center}
+#sa-toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.sa-credit-welcome{position:fixed;z-index:100000;left:50%;top:88px;transform:translate(-50%,-10px);width:min(390px,calc(100vw - 32px));box-sizing:border-box;padding:22px 24px 20px;border:1px solid #DDE6F2;border-radius:18px;background:#fff;text-align:center;box-shadow:0 28px 70px -30px rgba(13,39,76,.55);opacity:0;transition:opacity .22s ease,transform .28s cubic-bezier(.2,.8,.2,1)}
+.sa-credit-welcome.is-on{opacity:1;transform:translate(-50%,0)}
+.sa-credit-welcome h2{margin:0;color:#14243B;font:650 20px/1.25 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.02em}
+.sa-credit-welcome p{margin:7px 0 0;color:#5A6779;font:500 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.sa-credit-count{display:block;margin:12px 0 2px;color:#0B67D0;font:750 36px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.04em}
+.sa-credit-unit{color:#52647C;font:600 12px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){.sa-credit-welcome{transition:none;transform:translate(-50%,0)}}
+@media(max-width:520px){#signalAuth .sa-name{max-width:64px}}
+#signalAuth .sa-chip .sa-name{display:none}

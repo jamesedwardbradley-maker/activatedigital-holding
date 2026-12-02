@@ -1,0 +1,66 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel",
+ "title": "DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?",
+ "description": "EPREL can reduce duplicate DPP data, but it is not simply the DPP. See current law, the June 2026 proposal and safe data-reuse boundaries.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**EPREL does not simply become the Digital Product Passport. But the EU is now explicitly designing the two systems so equivalent model data does not have to be reported twice.**",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "European Commission, ESPR Working Plan 2025-2030, section 3.2 - EPREL as an example of an alternative digital system providing equivalent information"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0565",
+   "name": "COM(2026) 565 - proposed once-only principle and EPREL-DPP Registry interlink"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/procedure/EN/2026_169",
+   "name": "EUR-Lex procedure 2026/0169/COD - current legislative status"
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/suppliers_en",
+   "name": "European Commission, EPREL information for product suppliers - model registration, public/compliance systems and optional commercial name, GTIN and model picture from 20 July 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0565",
+   "name": "Commission Staff Working Document SWD(2026) 565 - impact-assessment treatment of EPREL data not needing re-entry into DPP when linked"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#eprel",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel.json"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/gs1-digital-link-generator",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Build a Digital Link",
+  "target": "https://activatedigital.ai/gs1-digital-link-generator#main"
+ },
+ "applicationCategory": "UtilitiesApplication",
+ "dateModified": "2026-09-24",
+ "description": "Turn a GTIN into a GS1 Digital Link URI and QR code in your browser. Download the QR as PNG or SVG, the identity as JSON, or everything as a ZIP.",
+ "headline": "GTIN in. GS1 Digital Link and QR out.",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "GS1 Digital Link Generator: GTIN to QR Code",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_UTILITY",
+ "url": "https://activatedigital.ai/gs1-digital-link-generator"
+}

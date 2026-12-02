@@ -1,0 +1,83 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp",
+ "title": "How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP",
+ "description": "GTIN, SKU, ERP material IDs, PIM IDs, lots and serials are not synonyms. Build a typed crosswalk that preserves scope, granularity and cardinality.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "Do not map product IDs as bare `key = value` pairs. Build a crosswalk that records what each identifier identifies, who owns it and at what product level, so every match can be explained and reviewed later.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/epcis/",
+   "name": "GS1 EPCIS Standard 2.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1-Conformant Resolver Standard 1.2.1"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link URI Syntax 1.7.0"
+  },
+  {
+   "url": "https://help.sap.com/docs/sap_s4hana_cloud/3c916ef10fc240c9afc594b346ffaf77/ccf66cce781c4a9a988d2553da64ffa5.html",
+   "name": "APIs for Product Master, S/4HANA Cloud 2608 docs, SAP"
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/power-platform/developer/get-started",
+   "name": "Power Platform developer introduction: virtual tables, Microsoft"
+  },
+  {
+   "url": "https://www.servicenow.com/docs/r/servicenow-platform/integration-hub-etl/integrationhub-etl.html",
+   "name": "IntegrationHub ETL, ServiceNow"
+  },
+  {
+   "url": "https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html",
+   "name": "Debezium Outbox Event Router"
+  },
+  {
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/38571308/Idempotent%2BProducer",
+   "name": "Apache Kafka idempotent producer rationale, Apache Software Foundation"
+  },
+  {
+   "url": "https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:4dd121cf-a785-4cad-83f9-e1534a89bc00/Case-Study-Culinary-Collaborations-LLC.pdf",
+   "name": "Culinary Collaborations LLC traceability case study, GS1 US"
+  },
+  {
+   "url": "https://eclipse-tractusx.github.io/docs-kits/26.03/kits/eco-pass-kit/software-operation-view/",
+   "name": "Tractus-X EcoPass Operation View, Eclipse Tractus-X"
+  },
+  {
+   "url": "https://www.akeneo.com/customer-story/gsm55/",
+   "name": "Akeneo GSM55 customer story"
+  },
+  {
+   "url": "https://www.akeneo.com/wp-content/uploads/2023/06/Delfingen-Customer-Story-1.pdf",
+   "name": "Akeneo DELFINGEN customer case"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#pim",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp",
+  "markdown": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp.md",
+  "json": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp.json"
+ }
+}

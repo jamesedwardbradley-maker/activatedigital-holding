@@ -1,0 +1,35 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have",
+ "title": "How to Build a Textile Digital Product Passport From Just a Handful of Inputs",
+ "description": "Build a textile Digital Product Passport from the data you already have. ActivateDigital builds the passport. You confirm the facts only you can know.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "Yes. Start with the catalogue, spreadsheets and evidence you already hold. ActivateDigital connects product identity, reconciles sources and calculates what the available inputs support across **22 textile-readiness checks**. We build the passport; you confirm the private facts only you or your supplier can know.",
+ "last_verified": "2026-10-05",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-10-05",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epr",
+  "https://activatedigital.ai/knowledge/glossary#eprel",
+  "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#ppwr",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#scip",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have",
+  "markdown": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have.md",
+  "json": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have.json"
+ }
+}

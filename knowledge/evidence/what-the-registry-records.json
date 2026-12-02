@@ -1,0 +1,28 @@
+{
+ "url": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records",
+ "title": "What the EU DPP Registry records about you",
+ "description": "Registering a passport creates a second record, about the registrant. What the registry keeps, for how long, and which authorities can reach it.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "Article 14 of [Commission Implementing Regulation (EU) 2026/1778](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601778) requires the Commission to establish, maintain and run a log system, and to ensure a complete, accurate and reliable audit trail. Four categories of event are logged, on three retention periods.",
+ "last_verified": "2026-10-18",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-10-18",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gdpr",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance",
+  "https://activatedigital.ai/knowledge/glossary#proof-of-registration"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records",
+  "markdown": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records.md",
+  "json": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records.json"
+ }
+}

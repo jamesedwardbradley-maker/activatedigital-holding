@@ -1,0 +1,71 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points",
+ "title": "What Are the 71 Battery Passport Data Points, and Which Are Actually Required?",
+ "description": "The Commission's August 2026 guidance breaks the Batteries Regulation into 71 rows. Which bind, which are conditional, which apply to your battery type.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": "The Commission's 71 data points are a guidance map across battery categories. They are not 71 universal mandatory fields. For a particular battery, start with its legal category, check when each underlying requirement applies, then establish the evidence owner, access rights and whether the value describes the model or the individual battery.13",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points#legislation-32025r1561",
+   "celex": "32025R1561",
+   "name": "Regulation (EU) 2025/1561, postponing battery due-diligence obligations to 18 August 2027.",
+   "legislationDate": "2025-07-18"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf",
+   "name": "European Commission, Guidance Document: Digital Batteries Passport – data points by category, version 2.0, 15 August 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
+   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport, 21 August 2026."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
+   "name": "European Commission, Omnibus IV digitalisation and common-specifications proposal, COM(2025) 504."
+  },
+  {
+   "url": "https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en",
+   "name": "European Commission, Simplification tracker, Omnibus IV status."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport portal and implementation timeline. Related: Battery Digital Product Passport Requirements"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#qr-code"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "reuse existing record",
+   "point": "Most of the 71 data points",
+   "because": "They are the Commission's implementation map of requirements that already come from the Regulation and what it incorporates by reference, not 71 separate duties."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points.json"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds",
+ "title": "Does a Detergent Digital Product Passport Replace a Safety Data Sheet?",
+ "description": "No. How the EU detergent Digital Product Passport (DPP) differs from a REACH Safety Data Sheet, when an SDS is required and how the Annex VI exception works.",
+ "territory": "dpp",
+ "category": "detergents",
+ "direct_answer": "**No. A Detergent Digital Product Passport does not replace a Safety Data Sheet.**",
+ "last_verified": "2026-09-02",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-09-02",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
+   "celex": "32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants",
+   "legislationDate": "2026-02-11"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://echa.europa.eu/safety-data-sheets",
+   "name": "European Chemicals Agency, Safety Data Sheets. Current regulator guidance on when SDSs are supplied and their role."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#clp",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#echa",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#reach",
+  "https://activatedigital.ai/knowledge/glossary#sds",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier",
+  "https://activatedigital.ai/knowledge/glossary#uoi"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds.json"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/methodology",
+ "title": "How We Know: Sources, Status and Evidence for Digital Product Passport Requirements",
+ "description": "How ActivateDigital distinguishes EU law, adopted future rules, official development, adjacent law and uncertainty in Digital Product Passport research.",
+ "territory": "dpp",
+ "category": "methodology",
+ "direct_answer": "ActivateDigital separates **what the law requires**, **what has been adopted but applies later**, **what regulators are developing**, **what is required under other law** and **what current evidence does not yet establish**. That separation is necessary because DPP information changes at different speeds and because a Commission study, a Working Plan, an adopted Regulation and a vendor checklist do not have the same legal weight.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles#legislation-32011r1007",
+   "celex": "32011R1007",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and labelling - current textile-product information framework where its scope is met.",
+   "legislationDate": "2011-09-27"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
+   "name": "JRC/Product Bureau, Study in support of the Digital Product Passport for textiles"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission, Textile apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "ESPR and Energy Labelling Working Plan 2025–2030, COM(2025) 187 final"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport implementation timeline:"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#harmonised-standard",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#jrc",
+  "https://activatedigital.ai/knowledge/glossary#reach",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/methodology",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/methodology.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/methodology.json"
+ }
+}

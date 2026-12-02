@@ -1,0 +1,63 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/detergents",
+ "title": "Detergent and Surfactant Digital Product Passport Requirements",
+ "description": "What Regulation (EU) 2026/405 requires for detergent Digital Product Passports (DPPs): model-level data, ingredients, carriers and 2029 application.",
+ "territory": "dpp",
+ "category": "detergents",
+ "direct_answer": "Regulation (EU) 2026/405 creates an adopted Digital Product Passport regime for **detergents and end-user surfactants**. The Regulation entered into force on **[22 March 2026](https://activatedigital.ai/knowledge/digital-product-passport/timeline)** and generally applies from **23 September 2029**.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
+   "celex": "32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants",
+   "legislationDate": "2026-02-11"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
+   "name": "European Commission, DPP Registry now live, 20 July 2026"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport implementation overview:"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "operator declares",
+   "point": "The detergent passport",
+   "because": "Regulation (EU) 2026/405 is adopted and generally applies from 23 September 2029."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/detergents",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/detergents.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/detergents.json"
+ }
+}

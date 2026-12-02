@@ -1,0 +1,76 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness",
+ "title": "What Textile Product Data Can a Tech Pack Establish for DPP Readiness?",
+ "description": "A tech pack can seed Digital Product Passport readiness, but not every value is proof. Which textile facts can be governed and which need evidence first.",
+ "territory": "dpp",
+ "category": "textiles",
+ "direct_answer": "A tech pack can seed a strong textile DPP-readiness record, but it is not itself a Digital Product Passport and it is not proof of every downstream fact.",
+ "last_verified": "2026-09-25",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-25",
+ "dateModified": "2026-09-25",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles#legislation-32011r1007",
+   "celex": "32011R1007",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and labelling - current textile-product information framework where its scope is met.",
+   "legislationDate": "2011-09-27"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025–2030"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission: Textile Apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
+   "name": "JRC: Study on DPP content for textile apparel products under ESPR, 13 May 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2013/952/eng",
+   "name": "Regulation (EU) No 952/2013, Union Customs Code"
+  },
+  {
+   "url": "https://echa.europa.eu/scip-suppliers-of-articles",
+   "name": "ECHA: Suppliers of articles, SCIP obligations"
+  },
+  {
+   "url": "https://echa.europa.eu/scip-database",
+   "name": "ECHA: SCIP database"
+  },
+  {
+   "url": "https://techpacker.com/blog/design/what-is-a-tech-pack/",
+   "name": "Techpacker: The Ultimate Guide to Tech Packs in Fashion"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#echa",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#jrc",
+  "https://activatedigital.ai/knowledge/glossary#plm",
+  "https://activatedigital.ai/knowledge/glossary#scip",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness.json"
+ }
+}

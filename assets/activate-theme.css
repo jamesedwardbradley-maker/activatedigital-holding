@@ -1,0 +1,10 @@
+
+:root{
+  --sig-bg-top:#FFFFFF;   
+  --sig-bg-mid:#FFFFFF;   
+  --sig-bg-bot:#FFFFFF;   
+  --sig-bg-base:#FFFFFF;  
+  --sig-glow-a:rgba(125,170,235,0);  
+  --sig-glow-b:rgba(150,180,225,0);  
+  --sig-glow-c:rgba(125,170,235,0);  
+}

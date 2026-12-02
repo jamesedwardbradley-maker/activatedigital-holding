@@ -1,0 +1,31 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement",
+ "title": "What Goes in an EUDR Due Diligence Statement, and What Stays Behind It?",
+ "description": "The statement is what you submit before placing or exporting. The Article 9 information is what you collect and keep. Two five-year clocks, two events.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**The statement is the short thing you submit and the evidence is the large thing you keep. They are governed by different articles and they contain different material. Submitting the statement is the moment you assume responsibility for the product's compliance, which makes it the assertion that the proof exists rather than the proof.**",
+ "last_verified": "2026-09-12",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-12",
+ "dateModified": "2026-09-12",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1115-20251226",
+   "name": "Regulation (EU) 2023/1115, consolidated text"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#placing-on-the-market"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement.json"
+ }
+}

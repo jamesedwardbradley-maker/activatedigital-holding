@@ -1,0 +1,46 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity",
+ "title": "Alloy, Temper and Batch: What Actually Identifies Aluminium?",
+ "description": "Alloy, temper, form and batch are different facts. Which an aluminium Digital Product Passport (DPP) can treat as batch facts and which are only nominal.",
+ "territory": "dpp",
+ "category": "aluminium",
+ "direct_answer": "**Specification truth and delivered-material truth are separate assertions.** An aluminium alloy designation, temper, product form or specification and delivered batch identity are different layers of truth. Keeping them separate prevents a nominal specification value from being published as if it were measured for the material that actually arrived.",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.aluminum.org/bookstore",
+   "name": "The Aluminum Association, Bookstore and Registration Records"
+  },
+  {
+   "url": "https://www.speira.com/sustainability/transparency/digital-product-passport/?speiraID=9013514010",
+   "name": "Speira speira.ID example coil 9013514010"
+  },
+  {
+   "url": "https://www.alcoa.com/global/en/what-we-do/aluminum/cast-products/pdfs/Alcoa-EverCast-SellSheet.pdf",
+   "name": "Alcoa EverCast C862F Technical Data"
+  },
+  {
+   "url": "https://www.riotinto.com/can/-/media/content/documents/products/aluminium/rt-aluminium-foundry.pdf",
+   "name": "Rio Tinto, Primary aluminium foundry alloys, A356.2"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity.json"
+ }
+}

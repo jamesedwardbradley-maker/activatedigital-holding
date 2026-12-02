@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "slug": "batteries",
+   "name": "Batteries",
+   "tier": "live",
+   "tier_label": "Live beta",
+   "tier_note": "Open now. Add a product and its passport builds against this category's own rules.",
+   "hub": "/knowledge/category/batteries"
+  },
+  {
+   "slug": "textiles",
+   "name": "Textiles",
+   "tier": "live",
+   "tier_label": "Live beta",
+   "tier_note": "Open now. Add a product and its passport builds against this category's own rules.",
+   "hub": "/knowledge/category/textiles"
+  },
+  {
+   "slug": "detergents",
+   "name": "Detergents",
+   "tier": "closed",
+   "tier_label": "Closed beta",
+   "tier_note": "In build. The Knowledge for this category is already published; the workspace door opens next.",
+   "hub": "/knowledge/category/detergents"
+  },
+  {
+   "slug": "iron-steel",
+   "name": "Iron and steel",
+   "tier": "closed",
+   "tier_label": "Closed beta",
+   "tier_note": "In build. The Knowledge for this category is already published; the workspace door opens next.",
+   "hub": "/knowledge/category/iron-steel"
+  },
+  {
+   "slug": "aluminium",
+   "name": "Aluminium",
+   "tier": "closed",
+   "tier_label": "Closed beta",
+   "tier_note": "In build. The Knowledge for this category is already published; the workspace door opens next.",
+   "hub": "/knowledge/category/aluminium"
+  },
+  {
+   "slug": "toys",
+   "name": "Toys",
+   "tier": "closed",
+   "tier_label": "Closed beta",
+   "tier_note": "In build. The Knowledge for this category is already published; the workspace door opens next.",
+   "hub": "/knowledge/category/toys"
+  },
+  {
+   "slug": "construction-products",
+   "name": "Construction products",
+   "tier": "research",
+   "tier_label": "Research",
+   "tier_note": "Research stage. The Knowledge for this category is published while the workspace route is still being established.",
+   "hub": "/knowledge/category/construction-products"
+  },
+  {
+   "slug": "tyres",
+   "name": "Tyres",
+   "tier": "research",
+   "tier_label": "Research",
+   "tier_note": "Research stage. The Knowledge for this category is published while the workspace route is still being established.",
+   "hub": "/knowledge/category/tyres"
+  },
+  {
+   "slug": "food-supplements",
+   "name": "Food supplements",
+   "tier": "research",
+   "tier_label": "Research",
+   "tier_note": "Research stage. The Knowledge for this category is published while the workspace route is still being established.",
+   "hub": "/knowledge/category/food-supplements"
+  },
+  {
+   "slug": "footwear",
+   "name": "Footwear",
+   "tier": "research",
+   "tier_label": "Research",
+   "tier_note": "Research stage. The Knowledge for this category is published while the workspace route is still being established.",
+   "hub": "/knowledge/category/footwear"
+  },
+  {
+   "slug": "ict-electronics",
+   "name": "ICT and electronics",
+   "tier": "research",
+   "tier_label": "Research",
+   "tier_note": "Research stage. The Knowledge for this category is published while the workspace route is still being established.",
+   "hub": "/knowledge/category/ict-electronics"
+  }
+ ],
+ "counts": {
+  "live": 2,
+  "closed": 4,
+  "research": 5
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content",
+ "title": "Is Recycled Content Required on a Battery Passport in 2027?",
+ "description": "Recycled cobalt, lithium, nickel and lead shares are not due before August 2028 and cannot be estimated. What Article 8 asks and what to show now.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": null,
+ "last_verified": "2026-11-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-11-07",
+ "dateModified": "2026-11-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14858-Methodology-for-calculation-and-verification-of-recycled-content-in-batteries_en",
+   "name": "Have your say 14858"
+  },
+  {
+   "url": "https://ec.europa.eu/info/law/better-regulation/api/download/090166e531e722e9",
+   "name": "draft delegated act and annex, August 2026"
+  },
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-eu-study-sets-out-battery-recycling-tracking-rules",
+   "name": "S&P Global on the JRC recycled content study"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
+   "name": "Commission guidance, data points by category"
+  },
+  {
+   "url": "https://www.cobaltinstitute.org/wp-content/uploads/2025/01/Responsible_Secondary_Cobalt.pdf",
+   "name": "Cobalt Institute, January 2025"
+  },
+  {
+   "url": "https://www.mdpi.com/2313-4321/10/4/122",
+   "name": "Kresse et al. 2025, Recycling"
+  },
+  {
+   "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+   "name": "IEA, Recycling of Critical Minerals"
+  },
+  {
+   "url": "https://www.eurobat.org/wp-content/uploads/2022/03/Circular_Economy_v3.pdf",
+   "name": "EUROBAT"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#jrc",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content.json"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins",
+ "title": "Where Do Battery Passport Data Points Actually Come From?",
+ "description": "Battery Passport data comes from multiple evidence families, not one database. Map each fact to its origin, evidence, governed record and update path.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": "Start with the evidence you already hold. A datasheet may state rated capacity, a production record establishes where and when a battery was made, and a BMS supplies specified observations about an individual battery. They answer different questions.",
+ "last_verified": "2026-09-25",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-25",
+ "dateModified": "2026-09-25",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "European Commission, Digital Product Passport for Batteries"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf",
+   "name": "European Commission, Digital Batteries Passport - data point by category, version 2.0"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
+   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#pim",
+  "https://activatedigital.ai/knowledge/glossary#plm",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins.json"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "url": "https://activatedigital.ai/knowledge/glossary",
+ "title": "Knowledge Terminology Glossary",
+ "description": "Every term used across ActivateDigital Knowledge, defined once and linked to the canonical page that owns it.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": null,
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium#legislation-32023r0956",
+   "celex": "32023R0956",
+   "name": "Regulation (EU) 2023/956 establishing CBAM, consolidated version.",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products#legislation-32024r3110",
+   "celex": "32024R3110",
+   "name": "Regulation (EU) 2024/3110 on construction products, especially Articles 75-80. EUR-Lex",
+   "legislationDate": "2024-11-27"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/glossary#legislation-32008r1272",
+   "celex": "32008R1272",
+   "name": "Regulation (EC) No 1272/2008 (CLP)",
+   "legislationDate": "2008-12-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification#legislation-32017r0745",
+   "celex": "32017R0745",
+   "name": "Regulation (EU) 2017/745 - Medical Device Regulation.",
+   "legislationDate": "2017-04-05"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification#legislation-32024r2847",
+   "celex": "32024R2847",
+   "name": "Regulation (EU) 2024/2847 - Cyber Resilience Act - staged application dates and horizontal cyber framework.",
+   "legislationDate": "2024-10-23"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#legislation-32024l0825",
+   "celex": "32024L0825",
+   "name": "Directive (EU) 2024/825",
+   "legislationDate": "2024-02-28"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
+   "celex": "32023R1115",
+   "name": "Regulation (EU) 2023/1115 - EUDR",
+   "legislationDate": "2023-05-31"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information#legislation-32019r1020",
+   "celex": "32019R1020",
+   "name": "Regulation (EU) 2019/1020, Article 4, tasks of economic operators regarding products subject to certain EU harmonisation legislation: The Commission Notice is official guidance. The Regulation is the primary legal source. Product-specific EU legislation and destination-market rules must be checked for the product concerned.",
+   "legislationDate": "2019-06-20"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr#legislation-32025r0040",
+   "celex": "32025R0040",
+   "name": "Regulation (EU) 2025/40 - PPWR",
+   "legislationDate": "2024-12-19"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/permanent-magnets#legislation-32024r1252",
+   "celex": "32024R1252",
+   "name": "Current consolidated Regulation (EU) 2024/1252",
+   "legislationDate": "2024-04-11"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/right-to-repair#legislation-32024l1799",
+   "celex": "32024L1799",
+   "name": "Directive (EU) 2024/1799",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32012l0019",
+   "celex": "32012L0019",
+   "name": "Directive 2012/19/EU on WEEE.",
+   "legislationDate": "2012-07-04"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification#legislation-32014l0053",
+   "celex": "32014L0053",
+   "name": "Directive 2014/53/EU - Radio Equipment Directive.",
+   "legislationDate": "2014-04-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/textile-epr#legislation-32025l1892",
+   "celex": "32025L1892",
+   "name": "Directive (EU) 2025/1892",
+   "legislationDate": "2025-09-10"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/",
+   "name": "EUR-Lex, the official EU law database"
+  },
+  {
+   "url": "https://www.iso.org/standard/84426.html",
+   "name": null
+  },
+  {
+   "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/",
+   "name": "CEN-CENELEC, DPP standards/JTC 24 overview - 15 July 2026"
+  },
+  {
+   "url": "https://www.iso.org/standard/72532.html",
+   "name": null
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "European Commission, DPP FAQs"
+  },
+  {
+   "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts_en",
+   "name": "European Commission, Implementing and delegated acts"
+  },
+  {
+   "url": "https://echa.europa.eu/scip-database",
+   "name": "ECHA, SCIP Database"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/epcis/2.0.1/",
+   "name": null
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
+   "name": "European Commission, EPREL"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+   "name": null
+  },
+  {
+   "url": "https://eur-lex.europa.eu/procedure/EN/2023_85",
+   "name": null
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": null
+  },
+  {
+   "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
+   "name": null
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/",
+   "name": "GS1, GS1 Digital Link standards repository"
+  },
+  {
+   "url": "https://www.gs1.org/standards/id-keys/gtin",
+   "name": "GS1, Global Trade Item Number (GTIN)"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/digital-product-passport-dpp_en",
+   "name": "European Commission, Harmonised standards - DPP"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport hub"
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/642/register",
+   "name": null
+  },
+  {
+   "url": "https://www.iso.org/standard/84427.html",
+   "name": null
+  },
+  {
+   "url": "https://echa.europa.eu/safety-data-sheets",
+   "name": null
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html",
+   "name": null
+  },
+  {
+   "url": "https://ref.gs1.org/standards/global-traceability/2.0.0/",
+   "name": null
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1, GS1 Digital Link URI Syntax 1.7.0"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/content/help/my-eurlex/my-rss-feeds.html?locale=en",
+   "name": "EUR-Lex, My RSS alerts help"
+  }
+ ],
+ "glossary_terms": [],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/glossary",
+  "markdown": "https://activatedigital.ai/knowledge/glossary.md",
+  "json": "https://activatedigital.ai/knowledge/glossary.json"
+ }
+}

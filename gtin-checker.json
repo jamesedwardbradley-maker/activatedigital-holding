@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/gtin-checker",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Check a GTIN",
+  "target": "https://activatedigital.ai/gtin-checker#main"
+ },
+ "applicationCategory": "UtilitiesApplication",
+ "dateModified": "2026-09-24",
+ "description": "Paste a GTIN and see in one click whether its check digit is valid. How a GTIN relates to EAN-13, UPC-A, SKU and GLN, with a worked example.",
+ "headline": "Paste a GTIN. Know in one click whether the check digit works.",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "GTIN Checker: Check Digit, and GTIN vs EAN vs UPC",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_UTILITY",
+ "url": "https://activatedigital.ai/gtin-checker"
+}

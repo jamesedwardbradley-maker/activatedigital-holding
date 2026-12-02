@@ -1,0 +1,60 @@
+{
+ "url": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity",
+ "title": "Lot, Serial or Item: Which Identity Level Does an Operational Use Case Need?",
+ "description": "Choose lot, serial or item-level identity from the operational action and evidence needed, not from an assumption that every product needs serialisation.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "Choose the **lowest identity granularity that still lets the operation take the required action and support the evidence it needs**. A lot or batch is enough when every affected unit can be treated together. Item-level identity becomes useful when the action depends on the history, condition, custody or status of one exact unit.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/title-ii-drug-quality-and-security-act",
+   "name": "U.S. FDA, Title II of the Drug Quality and Security Act. Used for package-level verification, investigation, quarantine and disposition under DSCSA."
+  },
+  {
+   "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
+   "name": "U.S. FDA, Frequently Asked Questions: FSMA Food Traceability Rule, updated through 9 June 2026. Used for Traceability Lot Code continuity and the distinction from internal lot codes."
+  },
+  {
+   "url": "https://www.fda.gov/media/192696/download",
+   "name": "U.S. FDA, Discussion Paper: Identifying Additional Flexibilities for Satisfying the Food Traceability Rule’s Lot-Level Tracking Requirement, May 2026. Used for the documented mixed-lot and distribution-centre implementation concerns. The discussion paper is not binding guidance."
+  },
+  {
+   "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+   "name": "U.S. FDA, FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods. Used for the lot-level model and current non-enforcement-before-20-July-2028 position."
+  },
+  {
+   "url": "https://company.sbb.ch/en/railway-development/services-rus/railway-environment/train-monitoring-systems/measuring-systems.html",
+   "name": "Swiss Federal Railways, Train monitoring and measuring systems. Used as a production example of identity-linked asset measurements. It does not establish cross-industry ROI."
+  },
+  {
+   "url": "https://lieferanten.deutschebahn.com/resource/blob/13200236/337db97261ccde31ade89dcc6b3b941b/-EVB-Ergaenzende-Vertragsbedingungen-Serialisierung-Stand-01-01-2025--data.pdf",
+   "name": "Deutsche Bahn, Supplementary contract terms for serialised marking of products to the GS1 application standard (EVB Serialisierung), valid from 1 January 2025. Used for a contractually bounded serialised-component implementation."
+  },
+  {
+   "url": "https://doi.org/10.1111/poms.12010",
+   "name": "Hardgrave, Aloysius and Goyal, RFID-Enabled Visibility and Retail Inventory Record Inaccuracy: Experiments in the Field, 2013. Used for controlled outcome evidence and its heterogeneous category effects."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#item-level-identity",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#serialisation",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity",
+  "markdown": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity.md",
+  "json": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity.json"
+ }
+}

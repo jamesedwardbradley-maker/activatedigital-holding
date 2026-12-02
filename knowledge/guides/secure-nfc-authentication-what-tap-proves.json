@@ -1,0 +1,59 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves",
+ "title": "What Does a Secure NFC Tap Actually Prove?",
+ "description": "Secure NFC can prove protected key participation and freshness signals, but not complete product authenticity. See the proof chain and its limits.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "A cryptographically capable NFC tag can prove that protected key material participated in the implemented protocol. With the right verifier state, it can add useful freshness or replay-resistance signals. It can also carry or expose signed data for a verifier to check. What it still cannot prove by itself is complete physical-product authenticity, true proximity, ownership, entitlement or action authority.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://nfc-forum.org/build/specifications/nfc-authentication-protocol-candidate-technical-specification/",
+   "name": "NFC Forum, NFC Authentication Protocol for authentication and secured-transfer primitives."
+  },
+  {
+   "url": "https://nfc-forum.org/news/2026-02-roadmap-security-advancements/",
+   "name": "NFC Forum, 2026 security roadmap for the explicit relay boundary and emerging link-layer work."
+  },
+  {
+   "url": "https://ref.gs1.org/guidelines/digital-signatures/",
+   "name": "GS1 Digital Signatures Technical Implementation Guideline for signature trust and the separate physical-entity binding problem."
+  },
+  {
+   "url": "https://www.nxp.com/products/rfid-nfc/nfc-hf/ntag-for-tags-and-labels/ntag-424-dna-424-dna-tagtamper-advanced-security-and-privacy-for-trusted-iot-applications%3ANTAG424DNA",
+   "name": "NXP NTAG 424 DNA and its data sheet for secure-tag primitives, counters and verifier-policy limits."
+  },
+  {
+   "url": "https://www.st.com/en/nfc/st25ta-eb.html",
+   "name": "STMicroelectronics ST25TA-EB for an in-volume secure NFC implementation using on-chip ECDSA and counters."
+  },
+  {
+   "url": "https://www.usenix.org/conference/woot20/presentation/klee",
+   "name": "USENIX NFCGate research and distance-bounding research for the relay boundary."
+  },
+  {
+   "url": "https://carconnectivity.org/car-connectivity-consortium-publishes-digital-key-release-3-0-businesswire/",
+   "name": "CCC Digital Key Release 3.0 and Apple car-key security for production architectures that combine authentication with separate proximity mechanisms."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32016R0161",
+   "name": "Commission Delegated Regulation (EU) 2016/161 for the falsified-medicines counterexample."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#nfc"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves",
+  "markdown": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves.md",
+  "json": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves.json"
+ }
+}

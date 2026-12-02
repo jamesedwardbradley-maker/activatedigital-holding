@@ -1,0 +1,40 @@
+{
+ "url": "https://activatedigital.ai/knowledge/status/green-claims-directive",
+ "title": "What Actually Happened to the Green Claims Directive?",
+ "description": "The Green Claims Directive proposal is still ongoing, not binding law. Separate its status from the environmental-claims rules applying 27 September 2026.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "The proposed **Green Claims Directive is not EU law as at 3 September 2026**. The authoritative EUR-Lex procedure for **2023/0085/COD, COM(2023) 166** is still marked **Ongoing**. That is the status to use, whatever political commentary, negotiating pauses or headlines may say. Separately, binding EU consumer-law changes on environmental claims already exist under **Directive (EU) 2024/825**.",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#legislation-32024l0825",
+   "celex": "32024L0825",
+   "name": "Directive (EU) 2024/825",
+   "legislationDate": "2024-02-28"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/procedure/EN/2023_85",
+   "name": "EUR-Lex procedure 2023/0085/COD"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0166",
+   "name": "COM(2023) 166 proposal"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#green-claims-directive"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/status/green-claims-directive",
+  "markdown": "https://activatedigital.ai/knowledge/status/green-claims-directive.md",
+  "json": "https://activatedigital.ai/knowledge/status/green-claims-directive.json"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet",
+ "title": "What Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?",
+ "description": "Carbon footprint, recycled content, renewable content and who declared what are blank on every real battery passport. What the law expects and what to show.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": null,
+ "last_verified": "2026-11-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-11-07",
+ "dateModified": "2026-11-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
+   "name": "Commission guidance, data points by category"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "Commission FAQ on the battery passport"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet.json"
+ }
+}

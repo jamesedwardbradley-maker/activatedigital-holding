@@ -1,0 +1,41 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed",
+ "title": "Can a Digital Product Passport Replace a Retailer Product Feed?",
+ "description": "No. Governed DPP-style data can supply reusable product facts, but retailer feeds still need channel-specific price, availability, content and fulfilment state.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "No. Governed DPP-style product data can become a reusable source for identity and product attributes, but a retailer or commerce feed is still a channel-specific execution contract.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://support.google.com/merchants/answer/7052112?hl=en-GB",
+   "name": "Google Merchant Center, Product data specification: used for current requirements around price, availability and product identifiers. It does not establish DPP-specific integration."
+  },
+  {
+   "url": "https://help.pinterest.com/en/business/article/before-you-get-started-with-catalogs",
+   "name": "Pinterest Business, Get started with retail catalogues: used for required catalogue content and offer fields plus accepted structured attributes. It does not represent every marketplace."
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/custom-data/metafields/category-metafields",
+   "name": "Shopify Help Center, Category metafields: used for current structured category attributes. It does not establish automatic DPP mapping."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed",
+  "markdown": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed.md",
+  "json": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context",
+ "title": "What Changes When Product Identity Becomes a Join Key for External Data?",
+ "description": "See how stable product identity joins weather, recall, retailer and market data to make contextual decisions without turning the passport into a database.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "A stable product identity does not need to contain every fact that could ever matter. It can act as a **join key**: software identifies the product, fetches the outside context needed for the decision, applies an explicit rule or model and then takes a bounded action.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1-Conformant Resolver Standard 1.2.1: current mechanism for resolving GS1 identifiers to multiple linked resources while keeping the identifier stable."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link URI Syntax 1.7.0: current identifier-to-Web-resource infrastructure that can support human- and machine-readable destinations."
+  },
+  {
+   "url": "https://www.w3.org/TR/geolocation/",
+   "name": "W3C Geolocation: establishes the critical boundary that browser geolocation describes the hosting device, not automatically the physical product being scanned."
+  },
+  {
+   "url": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/",
+   "name": "W3C Verifiable Credentials 2.0: machine-verifiable credential primitives, with verification kept separate from factual or legal sufficiency."
+  },
+  {
+   "url": "https://www.carfax.com/value/",
+   "name": "CARFAX History-Based Value: deployed vertical example of item identity joining lifecycle history and market factors into an item-specific valuation."
+  },
+  {
+   "url": "https://www.carfaxforlenders.com/products/history-based-value/",
+   "name": "CARFAX for Lenders, History-Based Value: evidence that the resulting valuation is used in real lending and remarketing decisions."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context",
+  "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context.md",
+  "json": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context.json"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027",
+ "title": "EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0 schema tested on public data",
+ "description": "EU battery passport updates and BatteryPass-Ready v2.0 tested on public maker data. What the evidence covers and what remains before 18 February 2027.",
+ "territory": "dpp",
+ "category": "batteries",
+ "direct_answer": null,
+ "last_verified": "2026-11-02",
+ "verified_label": "Last verified",
+ "datePublished": "2026-11-02",
+ "dateModified": "2026-11-02",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://thebatterypass.eu/news/now-published-data-attribute-longlist-v2-0-and-data-model-v2-0/",
+   "name": "Source: BatteryPass-Ready"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#cen-cenelec-jtc-24",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#legitimate-interest",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027.json"
+ }
+}

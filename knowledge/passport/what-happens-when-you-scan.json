@@ -1,0 +1,29 @@
+{
+ "url": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan",
+ "title": "What actually happens when somebody scans the code",
+ "description": "The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "Four things happen, in that order, every time. A device reads the carrier. The carrier yields an address. A service matches the identifier inside that address against something it holds and answers with a redirect to a target address that somebody chose in advance.",
+ "last_verified": "2026-10-18",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-10-18",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#nfc",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan",
+  "markdown": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.md",
+  "json": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence",
+ "title": "Does Traceability Prove Supply-Chain Due Diligence?",
+ "description": "Understand why supply-chain traceability can support due diligence without replacing risk assessment, mitigation and other regime-specific due-diligence duties.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**No. A supply chain can be highly traceable and still fail a due-diligence test. Traceability can support due diligence, and it does not by itself prove that the due-diligence process required by a particular regime has been completed.**",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
+   "celex": "32023R1115",
+   "name": "Regulation (EU) 2023/1115 - EUDR",
+   "legislationDate": "2023-05-31"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://www.oecd.org/en/publications/mapping-social-and-environmental-due-diligence-legislation_bac11241-en/full-report/component-5.html",
+   "name": "OECD, Comparative analysis of due diligence requirements: Mapping social and environmental due diligence legislation (2026)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202603896",
+   "name": "European Commission, EUDR guidance notice, 20 July 2026"
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html",
+   "name": "OECD, Enhancing Resilience Through Traceability (9 September 2026)"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence.json"
+ }
+}

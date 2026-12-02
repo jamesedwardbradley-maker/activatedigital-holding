@@ -1,0 +1,80 @@
+{
+ "url": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam",
+ "title": "Steel and Aluminium Carbon Data: EPD, PCF, CBAM and Facility Emissions",
+ "description": "EPD, product carbon footprint, CBAM embedded-emissions and facility figures for steel and aluminium: when data can be reused, when scope blocks substitution.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "An Environmental Product Declaration, a Product Carbon Footprint, CBAM embedded emissions and an installation or facility emissions figure are different evidence objects. Each can be valid and still be the wrong evidence for another field.",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam#legislation-32025r2546",
+   "celex": "32025R2546",
+   "name": "Commission Implementing Regulation (EU) 2025/2546 on verification of declared embedded emissions, European Union, 10 December 2025.",
+   "legislationDate": "2025-12-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam#legislation-32025r2547",
+   "celex": "32025R2547",
+   "name": "Commission Implementing Regulation (EU) 2025/2547 on calculation of CBAM embedded emissions, European Union, 10 December 2025.",
+   "legislationDate": "2025-12-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam#legislation-32025r2551",
+   "celex": "32025R2551",
+   "name": "Commission Delegated Regulation (EU) 2025/2551 on CBAM verifier accreditation and oversight, European Union, 20 November 2025.",
+   "legislationDate": "2025-11-20"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam#legislation-32025r2621",
+   "celex": "32025R2621",
+   "name": "Commission Implementing Regulation (EU) 2025/2621 on CBAM default values, read with Commission Implementing Regulation (EU) 2026/1740.",
+   "legislationDate": "2025-12-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+   "name": "European Commission CBAM legislation and guidance, current source index checked 10 September 2026."
+  },
+  {
+   "url": "https://www.environdec.com/library/epd18717",
+   "name": "Hot rolled SSAB Zero steel coils EPD record, International EPD System, revision current 4 June 2026."
+  },
+  {
+   "url": "https://epd-global.com/epder/byggevarer/stal-armering-aluminiumskonstruksjoner/hydro-reduxa-4-0-extrusion-ingot",
+   "name": "Hydro REDUXA 4.0 Extrusion Ingot EPD, EPD Norge."
+  },
+  {
+   "url": "https://www.epd-norge.no/epder/byggevarer/stal-armering-aluminiumskonstruksjoner/hydro-reduxa-4-0-wire-rod",
+   "name": "Hydro Reduxa 4.0 Wire Rod EPD, EPD Norge."
+  },
+  {
+   "url": "https://www.speira.com/sustainability/transparency/digital-product-passport/?speiraID=9013514010",
+   "name": "speira.ID example coil 9013514010, Speira."
+  },
+  {
+   "url": "https://www.ega.ae/media/1qolxiqb/product-carbon-footprint-verification-statement-of-ega-celestial-r-product-in-accordance-with-iso-14067-2018-aug2025.pdf",
+   "name": "CelestiAL-R Product Carbon Footprint Verification / Validation Statement, EGA / DNV, 10 April 2025."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#cbam",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam",
+  "markdown": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam.md",
+  "json": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam.json"
+ }
+}

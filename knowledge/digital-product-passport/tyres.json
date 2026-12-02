@@ -1,0 +1,95 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/tyres",
+ "title": "Tyre Digital Product Passport Requirements: Current Status and Timeline",
+ "description": "What is known about EU tyre Digital Product Passport requirements, how tyre-label and EPREL data differ from future DPP rules, and what to prepare now.",
+ "territory": "dpp",
+ "category": "tyres",
+ "direct_answer": "Tyres do **not currently have an adopted product-specific Digital Product Passport requirement under the [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) (ESPR)**.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/tyres#legislation-32020r0740",
+   "celex": "32020R0740",
+   "name": "Regulation (EU) 2020/740 on tyre labelling. EUR-Lex",
+   "legislationDate": "2020-05-25"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission — Digital Product Passport implementation timeline. Current Q3-Q4 2027 tyre delegated-act roadmap."
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/product-list/tyres_en",
+   "name": "European Commission — Tyres. Current tyre-labelling and EPREL implementation information."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "ESPR and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
+   "name": "European Commission — DPP for Economic Operators. Transition statement following ESPR delegated acts."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "European Commission — Digital Product Passport FAQs. Product-by-product evaluation and final-date distinction."
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2023-01/Preliminary%20ESPR%20WP%20Report_MERGED_CLEAN_.pdf",
+   "name": "European Commission Joint Research Centre — product-priority studies supporting the ESPR Working Plan. Tyre environmental and circularity policy analysis. Final JRC priority assessment confirming tyres as a potential priority"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0565",
+   "name": "European Commission proposal of 24 June 2026 amending energy and tyre labelling rules for simplification and better use of digital options, COM(2026) 565. Proposed adjacent-law change, not final DPP law."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
+   "name": "European Commission — The Digital Product Passport Registry is now live, 20 July 2026."
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/suppliers_en",
+   "name": "European Commission — EPREL information for product suppliers / generated labels and product information sheets."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "European Commission — The DPP Registry."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#eprel",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "not required yet",
+   "point": "A tyre passport",
+   "because": "No adopted product-specific DPP requirement exists for tyres under the ESPR."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/tyres",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/tyres.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/tyres.json"
+ }
+}

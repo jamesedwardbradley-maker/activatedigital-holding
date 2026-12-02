@@ -1,0 +1,34 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers",
+ "title": "Does the GPSR Require a GTIN, and What Counts as Identifying a Product?",
+ "description": "No. Article 9 asks for a type, batch or serial number or another element allowing identification. It names no scheme. A retailer asking is not the law.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**No. The GPSR asks for identification, not for a particular identifier. Article 9 requires a product to bear a type, batch or serial number or another element allowing the product to be identified, and that is a functional requirement a code you already use can satisfy.**",
+ "last_verified": "2026-09-12",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-12",
+ "dateModified": "2026-09-12",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0988-20260529",
+   "name": "Regulation (EU) 2023/988, General Product Safety Regulation, consolidated text"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers.json"
+ }
+}

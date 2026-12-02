@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/woocommerce-digital-product-passport",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Install from WordPress.org",
+  "target": "https://wordpress.org/plugins/activatedigital-digital-product-passports-for-woocommerce/"
+ },
+ "applicationCategory": "BusinessApplication",
+ "dateModified": "2026-10-28",
+ "description": "Read your WooCommerce products and variations into one governed passport record, see which facts a WordPress shop has no field for and go live on dppcode.org.",
+ "headline": "WooCommerce Digital Product Passport",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "WooCommerce Digital Product Passport (DPP) Tool",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_INTEGRATION",
+ "url": "https://activatedigital.ai/woocommerce-digital-product-passport"
+}

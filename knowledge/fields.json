@@ -1,0 +1,31 @@
+{
+ "url": "https://activatedigital.ai/knowledge/fields",
+ "title": "The 22 fields we track for a textile passport",
+ "description": "Not one of the twenty two attributes here is a statutory textile requirement yet. A field-by-field guide with a status for each and the evidence it needs.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "Not one of the twenty two attributes on this page is a statutory textile passport requirement, because the delegated act that would set a textile field list has not been adopted. The twenty two are this business's own tracking set, and the heading says what we carry rather than what anyone is obliged to carry.",
+ "last_verified": "2026-08-28",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-08-28",
+ "dateModified": "2026-08-28",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#reach",
+  "https://activatedigital.ai/knowledge/glossary#scip",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/fields",
+  "markdown": "https://activatedigital.ai/knowledge/fields.md",
+  "json": "https://activatedigital.ai/knowledge/fields.json"
+ }
+}

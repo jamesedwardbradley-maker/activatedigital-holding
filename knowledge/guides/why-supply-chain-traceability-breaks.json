@@ -1,0 +1,49 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks",
+ "title": "Why Supply-Chain Traceability Breaks",
+ "description": "Diagnose supply-chain traceability failures by identity, scope, transformation, semantics, version, evidence, access or conflict before choosing the repair.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "The fastest way to repair a broken traceability chain is to classify the failure before changing the system.",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html",
+   "name": "OECD, Enhancing Resilience Through Traceability: Insights from Lithium and Nickel Supply Chains in Latin America and Southeast Asia (9 September 2026)"
+  },
+  {
+   "url": "https://csrc.nist.gov/pubs/ir/8536/final",
+   "name": "NIST IR 8536, Supply Chain Traceability: Manufacturing Meta-Framework (final, September 2026)"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/epcis/artefacts",
+   "name": "GS1, EPCIS / CBV 2.0.1"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/global-traceability/",
+   "name": "GS1, Global Traceability Standard"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks",
+  "markdown": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks.md",
+  "json": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks.json"
+ }
+}

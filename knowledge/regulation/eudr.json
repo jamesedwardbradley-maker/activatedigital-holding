@@ -1,0 +1,41 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/eudr",
+ "title": "EUDR: Dates, Geolocation Data and What Product Teams Actually Need",
+ "description": "EUDR applies to the first cohort from 30 December 2026. Work out whether your product is in Annex I, what legal role you perform and what evidence you need.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "EUDR is already in force, with the main application point for the first cohort on **30 December 2026**. The first job is to decide whether the product is a **relevant product** under the current Annex I and what legal role the business performs. Only then should the due-diligence and geolocation workflow follow.",
+ "last_verified": "2026-09-20",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-20",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
+   "celex": "32023R1115",
+   "name": "Regulation (EU) 2023/1115 - EUDR",
+   "legislationDate": "2023-05-31"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
+   "name": "Commission Delegated Regulation (EU) 2026/2102 amending Annex I"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#eudr"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/eudr",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/eudr.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/eudr.json"
+ }
+}

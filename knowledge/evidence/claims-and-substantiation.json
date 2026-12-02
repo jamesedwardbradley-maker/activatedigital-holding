@@ -1,0 +1,26 @@
+{
+ "url": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation",
+ "title": "What a passport field can and cannot prove",
+ "description": "The difference between a value in a passport field and a claim you can defend: the five tests, the certification gateway and why evidence fails on scope.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "A passport field proves the record. It proves that a named party stated a named value on a named date, and if the passport is built properly it proves where that statement came from. That is worth a great deal and it is not the same as proving the claim.",
+ "last_verified": "2026-10-18",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-10-18",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation",
+  "markdown": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation.md",
+  "json": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation.json"
+ }
+}

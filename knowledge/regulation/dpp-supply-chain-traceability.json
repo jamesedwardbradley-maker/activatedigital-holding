@@ -1,0 +1,47 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability",
+ "title": "Does a Digital Product Passport Require Supply Chain Traceability?",
+ "description": "Does a DPP require end-to-end supply chain traceability? Not universally. See what ESPR requires and when supplier, batch or event evidence matters.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**No EU rule says that every Digital Product Passport requires a complete, multi-tier, end-to-end supply-chain traceability system.** ESPR says DPP requirements should improve product traceability along the value chain, but the information that must appear in a passport is set by the rules that apply to the relevant product group.",
+ "last_verified": "2026-09-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-07",
+ "dateModified": "2026-09-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability.json"
+ }
+}

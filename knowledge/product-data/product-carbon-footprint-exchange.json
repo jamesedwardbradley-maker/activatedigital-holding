@@ -1,0 +1,58 @@
+{
+ "url": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange",
+ "title": "How Do Companies Exchange Product Carbon Footprint Data? PACT and Versioning",
+ "description": "How to exchange Product Carbon Footprint data without losing method, identity, version or assurance context, with PACT v3 as a current implementation example.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "Companies can exchange Product Carbon Footprint (PCF) data reliably when the carbon result travels as a governed data record. A number copied into a spreadsheet or a feed is not that.",
+ "last_verified": "2026-09-06",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-09-06",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.wbcsd.org/resources/pact-methodology-version-3/",
+   "name": "PACT Methodology Version 3, WBCSD"
+  },
+  {
+   "url": "https://wbcsd.github.io/tr/data-exchange-protocol/latest/",
+   "name": "PACT Technical Specifications for PCF Data Exchange v3.0.3, WBCSD / PACT"
+  },
+  {
+   "url": "https://wbcsd.github.io/tr/data-exchange-protocol/latest/pact-simplified.html",
+   "name": "PACT Simplified Data Model, WBCSD / PACT"
+  },
+  {
+   "url": "https://www.carbon-transparency.org/insights/pact-data-exchange-sandbox",
+   "name": "PACT Data Exchange Sandbox, Partnership for Carbon Transparency"
+  },
+  {
+   "url": "https://www.wbcsd.org/news/a-journey-of-change-how-fujitsu-uses-pact-to-partner-with-suppliers-and-drive-value-chain-decarbonization/",
+   "name": "Fujitsu PACT supplier case study, WBCSD"
+  },
+  {
+   "url": "https://www.fujitsu.com/global/about/resources/news/press-releases/2024/1115-01.html",
+   "name": "Fujitsu begins operation of PACT-compliant PCF data exchange, Fujitsu"
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/news-releases/2024/07/p-24-251",
+   "name": "BASF launches PACIFIC for PCF exchange in Catena-X, BASF"
+  },
+  {
+   "url": "https://catena-x.net/further-guidance-documents-for-pcf/",
+   "name": "Catena-X Product Carbon Footprint guidance"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange",
+  "markdown": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange.md",
+  "json": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange.json"
+ }
+}

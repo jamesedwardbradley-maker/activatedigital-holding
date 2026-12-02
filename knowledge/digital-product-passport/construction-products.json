@@ -1,0 +1,71 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products",
+ "title": "Construction Products Digital Product Passport Requirements",
+ "description": "Regulation (EU) 2024/3110 sets up the construction Digital Product Passport (DPP). What is settled, what waits on implementing acts and what to prepare now.",
+ "territory": "dpp",
+ "category": "construction-products",
+ "direct_answer": "EU construction law already establishes a **Digital Product Passport system framework** for construction products, but the complete construction DPP system is **not operational today**.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products#legislation-32024r3110",
+   "celex": "32024R3110",
+   "name": "Regulation (EU) 2024/3110 on construction products, especially Articles 75-80. EUR-Lex",
+   "legislationDate": "2024-11-27"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission — Digital Product Passport implementation timeline. Current indicative Q2 2027 construction-materials delegated-act milestone."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
+   "name": "European Commission — The Digital Product Passport Registry is now live, 20 July 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "European Commission — The DPP Registry. Registry role, identifiers, registration data and high-level metadata."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/new-eu-rules-safety-and-sustainability-construction-products-mark-new-step-sectors-competitiveness-2025-01-07_en",
+   "name": "European Commission — New EU rules on the safety and sustainability of construction products, 7 January 2025. Official implementation context for Regulation (EU) 2024/3110."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#cpr",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "not required yet",
+   "point": "The construction DPP system",
+   "because": "The CPR establishes the framework and the complete system is not operational today."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products.json"
+ }
+}

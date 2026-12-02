@@ -1,0 +1,28 @@
+
+a.ad-shopify-install.ad-shopify-install,a.ad-wporg-install.ad-wporg-install{box-shadow:0 0 0 1px rgba(255,255,255,.3);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border:1px solid #111;border-radius:10px;background:#111;color:#fff;font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none;-webkit-text-fill-color:#fff;white-space:nowrap;cursor:pointer;transition:background .15s}
+a.ad-shopify-install.ad-shopify-install:hover,a.ad-wporg-install.ad-wporg-install:hover{background:#2b2b2b;color:#fff}
+a.ad-shopify-install.ad-shopify-install:focus-visible,a.ad-wporg-install.ad-wporg-install:focus-visible{outline:3px solid #5f8e3e;outline-offset:2px;color:#fff}
+a.ad-shopify-install.ad-shopify-install .ad-shopify-install-ic,a.ad-wporg-install.ad-wporg-install .ad-wporg-install-ic{flex:none;display:block;width:18px;height:20px}
+@media (max-width:560px){a.ad-shopify-install.ad-shopify-install,a.ad-wporg-install.ad-wporg-install{width:100%}}
+
+
+a.ad-shopify-install.ad-shopify-install,a.ad-wporg-install.ad-wporg-install{position:relative;overflow:visible}
+:is(a.ad-shopify-install,a.ad-wporg-install) .ad-shopify-flag{
+  position:absolute;left:50%;top:-1px;transform:translate(-50%,-50%);display:inline-flex;align-items:center;
+  gap:4px;padding:0 5px;border-radius:999px;font-weight:600;
+  font-family:inherit;font-size:10px;
+  line-height:12px;letter-spacing:.02em;white-space:nowrap;
+  background:var(--st-force-bg,#E7F4EC);color:var(--st-force-fg,#166B3C);
+  -webkit-text-fill-color:var(--st-force-fg,#166B3C);pointer-events:none}
+:is(a.ad-shopify-install,a.ad-wporg-install) .ad-shopify-flag::before{
+  content:"";width:4px;height:4px;border-radius:50%;background:currentColor;flex:none}
+a.ad-shopify-install .ad-shopify-tooltip{
+  position:fixed;z-index:1000;left:0;top:0;box-sizing:border-box;
+  width:260px;max-width:calc(100vw - 28px);padding:12px 14px 13px;
+  border:1px solid var(--rule-mid,#dce2e8);border-radius:8px;
+  background:var(--paper,#fff);color:var(--ink,#1d1d1f);-webkit-text-fill-color:var(--ink,#1d1d1f);
+  box-shadow:0 4px 20px rgba(16,22,35,.10),0 1px 3px rgba(16,22,35,.06);
+  font-size:13px;font-weight:400;line-height:1.55;letter-spacing:normal;text-align:left;
+  white-space:normal;visibility:hidden;opacity:0;pointer-events:none}
+@media(hover:hover) and (pointer:fine){
+  a.ad-shopify-install[data-tip-open] .ad-shopify-tooltip{visibility:visible;opacity:1;pointer-events:auto}}

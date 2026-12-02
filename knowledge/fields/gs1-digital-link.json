@@ -1,0 +1,69 @@
+{
+ "url": "https://activatedigital.ai/knowledge/fields/gs1-digital-link",
+ "title": "GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport",
+ "description": "A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "**A GS1 Digital Link is a GS1 identifier expressed as a web URI. It turns a key such as a GTIN into an address a browser can open, and it can carry qualifiers such as batch or serial identity in the same address.**",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link Standard: URI Syntax 1.7.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1-Conformant Resolver Standard 1.2.1"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": "GS1 General Specifications 26.0"
+  },
+  {
+   "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
+   "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline, Release 1.1.0, ratified December 2025"
+  },
+  {
+   "url": "https://knowledge.bsigroup.com/products/digital-product-passport-unique-identifiers",
+   "name": "BS EN 18219:2026 public scope"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/fields/gs1-digital-link",
+  "markdown": "https://activatedigital.ai/knowledge/fields/gs1-digital-link.md",
+  "json": "https://activatedigital.ai/knowledge/fields/gs1-digital-link.json"
+ }
+}

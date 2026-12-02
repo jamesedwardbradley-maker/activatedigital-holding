@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Product Data Stops Meaning the Same Thing</title>
+<meta name="description" content="Why the same attribute name describes different objects in a commerce system and in a regulatory format, and where a mapping between them fails quietly.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/guides/what-does-not-map">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Where Product Data Stops Meaning the Same Thing">
+<meta property="og:description" content="Why the same attribute name describes different objects in a commerce system and in a regulatory format, and where a mapping between them fails quietly.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/guides/what-does-not-map">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-guides-what-does-not-map.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where Product Data Stops Meaning the Same Thing">
+<meta name="twitter:description" content="Why the same attribute name describes different objects in a commerce system and in a regulatory format, and where a mapping between them fails quietly.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-guides-what-does-not-map.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/guides/what-does-not-map", "url": "https://activatedigital.ai/knowledge/guides/what-does-not-map", "name": "Where product data stops meaning the same thing", "description": "Why the same attribute name describes different objects in a commerce system and in a regulatory format, and where a mapping between them fails quietly.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "headline": "Where product data stops meaning the same thing", "publisher": {"@id": "https://activatedigital.ai/#org"}, "dateModified": "2026-10-18", "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-guides-what-does-not-map.jpg", "datePublished": "2026-09-01", "mentions": [{"@id": "https://activatedigital.ai/knowledge/glossary#economic-operator"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://activatedigital.ai/knowledge/guides"}, {"@type": "ListItem", "position": 4, "name": "What does not map", "item": "https://activatedigital.ai/knowledge/guides/what-does-not-map"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/guides/what-does-not-map.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/guides/what-does-not-map.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-dpp" aria-label="Expand Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" hidden role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/digital-product-passport">Digital Product Passport Requirements by Product Category</a></li><li><a href="/knowledge/digital-product-passport/aluminium">Aluminium Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity">Alloy, Temper and Batch: What Actually Identifies Aluminium?</a></li><li><a href="/knowledge/digital-product-passport/batteries">Battery Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/batteries/2027-readiness">How Do You Prepare a Battery Passport for February 2027 While Rules Move?</a></li><li><a href="/knowledge/digital-product-passport/batteries/71-data-points">What Are the 71 Battery Passport Data Points, and Which Are Actually Required?</a></li><li><a href="/knowledge/digital-product-passport/batteries/access-rights">Which Battery Passport Data Is Public, Restricted or Limited to…</a></li><li><a href="/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027">EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0…</a></li><li><a href="/knowledge/digital-product-passport/batteries/carbon-footprint">Can You Estimate a Battery&#x27;s Carbon Footprint for the EU Battery Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" aria-current="true" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-data" aria-label="Collapse Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/guides/what-does-not-map" aria-current="page">Where Product Data Stops Meaning the Same Thing</a></li><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/product-data/epcis-events-vs-product-master-data">What Do EPCIS Events Add to Product Master Data?</a></li><li><a href="/knowledge/product-data/eu-product-data-systems">Product Data Across EU Systems: What Can Be Reused and What Must Stay Separate</a></li><li><a href="/knowledge/product-data/product-data-syndication">What Is Product Data Syndication? How Product Data Becomes Retailer Feeds</a></li><li><a href="/knowledge/product-data/technical-file-to-governed-product-data">Your Technical File Holds Compliance Evidence. Which Parts Should Become…</a></li><li><a href="/knowledge/product-data/untp">What Is the UN Transparency Protocol (UNTP), and How Does It Work?</a></li><li><a href="/knowledge/product-data/which-system-owns-each-fact">Which System Should Own Each Product Fact?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-impl" aria-label="Expand Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" hidden role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/2d-barcode-expired-product-checkout">Can a 2D Barcode Stop an Expired Product at Checkout?</a></li><li><a href="/knowledge/guides/accessible-packaging-product-code">How Can an On-Product Code Make Packaging Information More Accessible?</a></li><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">What Has to Be True Before an AI Agent Can Act on a Specific Product?</a></li><li><a href="/knowledge/guides/ai-agent-permission-to-buy">How Can an AI Agent Prove It Has Permission to Buy for You?</a></li><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a></li><li><a href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</a></li><li><a href="/knowledge/guides/can-dpp-replace-retailer-product-feed">Can a Digital Product Passport Replace a Retailer Product Feed?</a></li><li><a href="/knowledge/guides/choose-digital-product-passport-software">How to Choose Digital Product Passport Software</a></li><li><a href="/knowledge/guides/connected-product-business-models-who-pays">Who Pays for a Connected Product? The Economics of Identity and Data</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">This might be useful</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/product-data/technical-file-to-governed-product-data" data-k-pn="next" data-k-pn-pos="rail">Your Technical File Holds Compliance Evidence. Which Parts Should Become Governed Product Data?</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div><nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge/guides">Guides</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">What does not map</span></li>
+  </ol>
+</nav>
+
+<div class="k-ph">
+      <h1>Where product data stops meaning the same thing</h1>
+
+      <p class="k-def" data-ad-object="deck" data-ad-width="prose">You mapped a catalogue into a compliance format and about half of it arrived intact. The half that did not is usually a set of attributes that exist in both systems under the same name, carry different meanings and therefore fail silently in both directions. Material, weight and brand are the ones people meet first. Underneath them sit three more pairs, four clocks that do not reconcile, and platforms with no room for the value in any form.</p>
+<div class="k-ph-meta">
+        <dl class="k-dates"><div><dt>Reading time</dt><dd>21 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Sources as at</dt><dd><time datetime="2026-10-18">18 October 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-09-01">1 September 2026</time></dd></div><div><dt>Sources</dt><dd><a href="#sources">11</a></dd></div></dl>
+        <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share</summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fwhat-does-not-map" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="14" height="14" rx="2.2"/><path d="M6.6 8.7v5M6.6 6.4v.01"/><path d="M9.6 13.7v-5M9.6 10.4a1.9 1.9 0 0 1 3.8 0v3.3"/></svg>LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fwhat-does-not-map&text=Where%20Product%20Data%20Stops%20Meaning%20the%20Same%20Thing" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l12 12M16 4 4 16"/></svg>X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/what-does-not-map" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/what-does-not-map" data-k-title="Where Product Data Stops Meaning the Same Thing" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share…</button>
+  </div>
+</details>
+      </div><!--kx-s2hero--><figure class="k-hero k-fy65"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/product-identity/studio-textiles-grey-tee-tag-phone-qr-01.webp" alt="A grey T-shirt with a branded garment tag beside a phone displaying a QR code." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/product-identity/studio-textiles-grey-tee-tag-phone-qr-01.w320.webp 320w, /assets/editorial/product-identity/studio-textiles-grey-tee-tag-phone-qr-01.w640.webp 640w, /assets/editorial/product-identity/studio-textiles-grey-tee-tag-phone-qr-01.w960.webp 960w, /assets/editorial/product-identity/studio-textiles-grey-tee-tag-phone-qr-01.webp 1600w"></div></figure><!--/kx-s2hero-->
+
+    </div>
+
+<!--kx-answer-first-->
+
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="answer" data-toc="In 60 seconds" data-kx-depth="answer" data-kx-answer="primary" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="the-short-answer-h" class="kx-sec-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 10h7.1"/><circle cx="14" cy="10" r="2.7"/><path d="M12.8 10.1l.9.9 1.6-2"/></svg>In 60 seconds</h2>
+  <p>A field name is not a field meaning. Three attributes turn up in both a commerce system and a regulatory format under the same word, and in each pair the two fields describe different objects. A mapping built by matching names therefore produces values that validate, look right and are wrong.</p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>The three false friends are material, weight and brand. In each pair the commerce field and the regulatory field describe different objects.</li><li>Under Regulation (EU) No 1007/2011 composition is named fibres from a closed legal list, each with a percentage by weight, in descending order. A free-text feed value cannot express that.</li><li>One platform documents no custom field capability at all. Another caps a custom field value at 250 characters, as read on 28 August 2026.</li><li>Both agentic catalogue specifications read carry no materials attribute of any kind, as at 28 August 2026.</li><li>No instrument read sets a precedence order between a business's own systems. No study measuring duplicated collection was found, so no percentage is given.</li></ul><!--/kx-sum--><!--kx-more--><div class="k-ans-more" id="answer-more">
+  <p>The three are material, weight and brand. They fail in both directions, which is the part that catches people: a value good enough for a shopping feed is not a compliance value, and the compliance value pushed back the other way arrives as a string the feed cannot use. A fourth thing, the category a product belongs to, does not map at all.</p>
+  <p>Two harder failures sit underneath that. Where dates are concerned there are four clocks rather than one, so the simplest question anybody asks of a claim cannot be answered from what the systems hold. On some platforms the destination field has no room for the value in any form: on one of the four platforms read for this page, the verdict is not that the work is hard but that it cannot be done there at all.</p>
+  <p>The idea that a product record can be structured once and used in many places holds at the identity layer and at the party layer, where the same object really is being described twice. It fails at the attribute layer, and the sections below are the places it fails.</p>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#answer">In 60 seconds</a></li>
+<li><a href="#why">Why it happens</a></li>
+<li><a href="#three">The three false friends</a></li>
+<li><a href="#friends">Three more</a></li>
+<li><a href="#clocks">Four clocks</a></li>
+<li><a href="#ceilings">Where systems run out</a></li>
+<li><a href="#works">Where mapping holds</a></li>
+<li><a href="#do">What to do instead</a></li>
+<li><a href="#limits">What this rests on</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</details>
+
+<section class="k-sec" id="why" data-toc="Why it happens" data-kx-depth="why" data-ad-end="object">
+  <h2 id="why-one-word-ends-up-meaning-two-things-h">Why one word ends up meaning two things</h2>
+  <p>Neither side is careless. A commerce system defines an attribute by what it does with it, and what it mostly does is filter, rank and display. A material value exists so that a shopper can narrow a results page to cotton, so a short string is not a shortcoming there. It is the right design for the job it has.</p>
+  <p>A legal instrument defines an attribute by who is accountable for it and for what. The same word then has to carry a closed vocabulary, an arithmetic and an addressable person behind it, because somebody may be asked to stand behind the answer. Those two designs are not versions of each other at different levels of detail. They are different objects that share a label.</p>
+  <p>So name matching is not a weak method here, it is an unsafe one. Two fields called material agreeing on their name tells you nothing about whether either can hold what the other holds.</p>
+  <div class="k-note" data-ad-object="callout" data-ad-role="evidence" data-ad-width="prose">
+    <p class="k-note-h">A number we do not publish</p>
+    <p>How often one business collects the same attribute twice is the obvious thing to measure, and we found no study measuring it. So no percentage appears on this page. An estimate with nothing behind it would travel further than the gap it papers over, and where we draw that line is set out in <a class="k-lnk" href="/knowledge/evidence">how we know</a>.</p>
+  </div>
+</section>
+
+<section class="k-sec" id="three" data-toc="The three false friends" data-kx-depth="detail">
+  <h2 id="the-three-that-catch-people-h">The three that catch people</h2>
+  <div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="Attributes that appear in both a commerce system and a regulatory format under o" data-ad-object="table" data-ad-width="wide">
+    <table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-def is-multi is-prose">
+      <caption>Attributes that appear in both a commerce system and a regulatory format under one name, and what each side means by it.</caption>
+      <thead>
+        <tr><th scope="col" data-kc-c="k">Attribute</th><th scope="col" data-kc-c="v" data-kc-h="What a commerce system holds">What a commerce system holds</th><th scope="col" data-kc-c="v" data-kc-h="What the regulatory reading needs">What the regulatory reading needs</th><th scope="col" data-kc-c="v" data-kc-h="How the mapping fails">How the mapping fails</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-kc-c="k">Material</th>
+          <td data-kc-c="v" data-kc-h="What a commerce system holds">A short free-text discriminator, one main value with at most a couple of secondary ones, written so a shopper can filter.</td>
+          <td data-kc-c="v" data-kc-h="What the regulatory reading needs">Named fibres from a closed legal list, each with a percentage by weight, ordered largest first.</td>
+          <td data-kc-c="v" data-kc-h="How the mapping fails">The feed value is unusable as a composition. The composition, pushed into the feed, arrives as a string too long and too structured to filter on.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">Weight</th>
+          <td data-kc-c="v" data-kc-h="What a commerce system holds">A shipping figure, used to price carriage. It includes whatever the parcel includes.</td>
+          <td data-kc-c="v" data-kc-h="What the regulatory reading needs">The mass of the product itself, without packaging, because everything calculated downstream divides by it.</td>
+          <td data-kc-c="v" data-kc-h="How the mapping fails">The two agree often enough to look interchangeable and differ by the packaging, which is a quiet error rather than a loud one.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">Brand</th>
+          <td data-kc-c="v" data-kc-h="What a commerce system holds">A marketing string. A required attribute in a feed, and a label rather than a party.</td>
+          <td data-kc-c="v" data-kc-h="What the regulatory reading needs">The manufacturer, a natural or legal person identified by name or trade mark, reachable at a postal address and at an electronic one.</td>
+          <td data-kc-c="v" data-kc-h="How the mapping fails">The string maps into the entity field and produces a record that names nobody who can be written to.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 id="material">Material</h3>
+  <p>A shopping feed's material attribute is documented as the main fabric or material of the item, and it holds one primary value with room for a small number of secondary ones. There is no place in it for a percentage. One catalogue system's published taxonomy is arranged the same way: its apparel categories carry a single fabric attribute, which is a category rather than a breakdown, and it is not held per component, so a shell, a lining and a trim collapse into one word.</p>
+  <p>What labelling law asks for is a different kind of object: a value with a right answer, checkable against a vocabulary and an arithmetic.</p>
+  <aside class="k-plain" id="P-01" aria-labelledby="P-01-h" data-ad-object="callout" data-ad-role="plain-english" data-ad-width="prose">
+  <p class="k-plain-h" id="P-01-h"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 4.2h11.2a.9.9 0 0 1 .9.9v7.4a.9.9 0 0 1-.9.9H8.3l-3.4 2.8v-2.8h-.5a.9.9 0 0 1-.9-.9V5.1a.9.9 0 0 1 .9-.9Z"/><path d="M6.8 7.6h6.4M6.8 10.2h4"/></svg>In plain English</p>
+  <p class="k-plain-t">Composition in labelling law is not a description of the fabric. It is a list of fibre names taken from a closed legal list, each with a percentage by weight, in descending order, with defined rules for the small ones. A feed field that holds a few words of free text cannot express that, however carefully it is filled in.</p>
+  <p class="k-plain-k"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.3 17.4 16H2.6L10 3.3Z"/><path d="M10 8.4v3.1M10 13.7h.01"/></svg>What this keeps: That the legal form has a closed vocabulary and an arithmetic; That a free-text material value is not a partial version of it</p>
+  <p class="k-prov kc-ev" data-ad-object="source-note" data-ad-width="prose"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span class="k-prov-l">Based on</span><span class="k-prov-s"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215" rel="noopener">Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text<svg class="k-ic-x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.6 4.4h4v4"/><path d="m15.6 4.4-6 6"/><path d="M14.2 11.6v3.5a1 1 0 0 1-1 1H4.9a1 1 0 0 1-1-1V6.8a1 1 0 0 1 1-1h3.5"/></svg></a></span><span class="k-prov-d">Checked 28 August 2026</span></p>
+</aside>
+  <p>So the direction of travel matters more than the mapping table. Composition can be reduced to a filter value, losing everything that made it a compliance value. A filter value cannot be promoted into a composition, because the percentages were never there to lose.</p>
+  <h3 id="weight">Weight</h3>
+  <p>Several systems in an ordinary stack carry a field called weight and they do not describe the same object. A catalogue's weight field exists to price a shipment. A passport wants the product's own mass, without packaging, because impact figures and fee calculations divide by it.</p>
+  <p>The failure here is the mildest of the three to describe and the hardest to detect. A shipping weight for a shirt in a mailing bag is close enough to the shirt's mass to pass any plausibility check, and every figure calculated from it is then wrong by the weight of the bag. Where a producer responsibility scheme charges on mass, that same gap becomes money, though this page does not tell you what any scheme charges on: we have not read the textile producer responsibility instrument.</p>
+  <h3 id="brand">Brand</h3>
+  <p>Brand is the false friend with the largest gap between the two objects, because on the commerce side it is not an entity at all. A feed requires a brand on new products and treats it as a name shown to a buyer. Whether anything stands behind that name is not a question the field asks.</p>
+  <p>The regulatory side asks for a party. An online offer has to identify the <span class="kx-t-w">manufacturer<a class="kx-t" data-kx-t="economic-operator" href="/knowledge/glossary#economic-operator" aria-label="Definition of economic operator"></a></span> and give a postal and an electronic contact, and where the manufacturer is outside the Union it also has to give the name, postal and electronic address of the responsible person in the Union. The framework behind passports uses the same shape, defining an identifier for an operator as a string identifying an actor in the value chain rather than a name for a range.</p>
+  <p>Mapping a brand string into a party field produces a record that passes validation and names nobody. The reverse mapping is worse, because a party record flattened back into a brand string throws away the addresses that were the point of collecting it.</p>
+</section>
+
+<section class="k-sec" id="friends" data-toc="Three more" data-kx-depth="why">
+  <h2 id="three-more-pairs-that-are-not-what-they-look-lik-h">Three more pairs that are not what they look like</h2>
+  <p>The three above are the ones people meet first, because they are the ones a mapping tool offers to connect. Three more behave the same way and are harder to see, because in each case both objects arrive in the same field and nothing in the value says which one it is.</p>
+  <h3 id="declared-against-analysed">Declared against analysed</h3>
+  <p>A composition value reaches a record two ways. Somebody declares it, usually a supplier writing down what was used, or a laboratory analyses a finished garment and reports what it found. Both land in a field called composition, and neither carries a marker saying which it was.</p>
+  <p>The difference decides what a disagreement means. Two declared values that differ are a records problem, and somebody has to work out which document is newer or better. A declared value and an analysed value that differ are a different question, with its own arithmetic and its own margin, and that question belongs to the composition attribute rather than to the mapping.</p>
+  <p>If the record does not say which kind of value it holds, nobody downstream can ask the right question about it, and the distinction between something a supplier asserted and something a laboratory measured is the kind of thing a field named composition drops on the way through.</p>
+  <h3 id="which-chain-of-custody">Which chain of custody</h3>
+  <p>A claim that a material is recycled or certified rests on a model for how certified material was kept apart from uncertified material on its way down the chain. Which model was used changes what the claim means. No attribute in any specification read for this page carries it, on either side of the mapping.</p>
+  <p>This page names no models. The standard that governs them is behind a purchase, it has not been bought and it has not been read here, so the vocabulary it defines is not ours to publish. The gap itself can be stated without it, and the gap is the part that matters for a mapping: two products whose composition and certification fields agree exactly can rest on different models, and nothing in either record would tell you so.</p>
+  <h3 id="verified-against-resolved">Verified against resolved</h3>
+  <p>The last pair is a pair of states rather than of values. A field marked verified is recording that something happened: somebody checked this against something else, on a date. A field marked resolved is recording something different, that two values disagreed and one was chosen, or that an absence was given a reason.</p>
+  <p>They collapse into each other easily, because both look like a quality flag and a mapping tool will connect them without complaint. A verified value can still be one side of a disagreement nobody has settled. A resolved value can be one nobody has checked. Treating either state as the other produces a record that overstates one of them and loses the other.</p>
+</section>
+
+<section class="k-sec" id="clocks" data-toc="Four clocks" data-kx-depth="why">
+  <h2 id="four-clocks-and-the-question-none-of-them-answer-h">Four clocks, and the question none of them answers</h2>
+  <p>Ask the simplest question anybody can ask of a published claim. Was this true of this unit at the moment it was sold. Four different clocks bear on the answer, all four are written as dates, and no system holds all four against a single unit.</p>
+  <ul>
+    <li><b>The production date.</b> One instant, fixed by the goods rather than by anybody's records.</li>
+    <li><b>The claim date.</b> The day the value was published, which is later and sometimes much later.</li>
+    <li><b>The applicable period.</b> The window the evidence itself says it covers, which is a property of the document rather than of the product.</li>
+    <li><b>The validity of the evidence.</b> The clock running on the document, where the document carries one at all.</li>
+  </ul>
+  <p>This belongs on a page about mapping rather than on a page about governance, because it is the same failure as material and brand in a harder form. Four fields that all look like dates, and that any tool would map onto one another without complaint, describe four different objects. The object a reader wants, whether the claim held for this unit on the day it left, is none of the four, and it cannot be derived from them either.</p>
+  <p>The scheme documents sharpen the mismatch rather than softening it. A scope certificate runs a one year clock and prints on its own face that it provides no proof that any goods delivered by its holder are certified. The transaction certificate, which is the document that does say something about goods, carries no expiry field at all. So the paper that expires is not about the unit, and the paper about the unit does not expire.</p>
+  <p>The governance half of this, who owns a published field and what happens when it turns out to be wrong, is <a class="k-lnk" href="/knowledge/evidence/owning-a-published-field">a separate question with a page of its own</a>, and the four clocks are drawn there at full size against the life of one unit.</p>
+</section>
+
+<section class="k-sec" id="ceilings" data-toc="Where systems run out" data-kx-depth="detail">
+  <h2 id="where-the-system-runs-out-of-room-h">Where the system runs out of room</h2>
+  <p>Everything above assumes the destination field exists. Often it does not, and that is a property of the platform rather than of the mapping. Four platforms were read for this page and the four answers differ enough that a plan written for one of them is wrong for the other three.</p>
+  <h3 id="what-a-platform-can-hold">What a platform can hold</h3>
+  <p>One of the four has a full definition layer for custom data. A definition is created before any value is stored, the definition carries a type, values are validated against that type, there is a documented limit on how many fields one structured object definition can carry, and there is a documented storage envelope. That is the most capable of the four, and it still shapes what a passport can look like there, because a flat passport does not fit inside a single definition and has to become linked objects instead. <a class="k-lnk" href="/knowledge/guides/shopify">The guide to that catalogue system</a> works through what it holds and what it does not.</p>
+  <p>The other three go downwards from there, and they are described below by what their own documentation says rather than by name, because we have no public address to cite for those reads.</p>
+  <div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="Custom product data on three further platforms, as their own developer documenta" data-ad-object="table" data-ad-width="wide">
+    <table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-mx is-prose">
+      <caption>Custom product data on three further platforms, as their own developer documentation described it when it was read on 28 August 2026. Platform documentation moves frequently and carries no date at source.</caption>
+      <thead>
+        <tr><th scope="col" data-kc-c="k">The platform</th><th scope="col" data-kc-h="What its documentation describes">What its documentation describes</th><th scope="col" data-kc-note="1" data-kc-h="What that does to a composition value">What that does to a composition value</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-kc-c="k">No custom fields at all</th>
+          <td data-kc-h="What its documentation describes">No custom field capability is documented anywhere in the product record. What can be written about a product is its description and its tags.</td>
+          <td data-kc-note="1" data-kc-h="What that does to a composition value">Storing a composition as structured data is not difficult here. It cannot be done. The value can only live in prose that no downstream system can read as an attribute.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">Capped and hidden</th>
+          <td data-kc-h="What its documentation describes">Custom fields exist, a value is capped at 250 characters per field, and the structured custom data the platform does hold is not rendered by its own storefront.</td>
+          <td data-kc-note="1" data-kc-h="What that does to a composition value">A composition can be stored and then not shown. The cap is a hard ceiling on how much of a fibre list survives, and anything that reads it has to come in through the interface rather than through the shop.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">First class and untyped</th>
+          <td data-kc-h="What its documentation describes">Custom data is first class and reaches the interface on every product, with no definition layer, no typed schema, no validation and no documented ceiling on size.</td>
+          <td data-kc-note="1" data-kc-h="What that does to a composition value">Anything can be written and nothing can be relied on. A composition stored here is a string the next system has to parse hopefully, and two products in one catalogue can hold it in two different shapes.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Across everything read for this site, verdicts on data work are ordinarily degrees of difficulty: expensive, slow, dependent on a supplier who has not answered yet. This is the single place where the answer to whether a value can be held as structured data at all is that it cannot. A reader on that platform does not have a mapping problem to solve. They have a platform decision to take, or a second system to run beside it, and no amount of care with the mapping changes either.</p>
+  <figure class="k-fig" data-ad-object="diagram" data-ad-width="wide">
+    <div class="k-fig-w" tabindex="0" role="group" aria-label="One value, four places to put it. A composition crossing from its strong form in">
+      <svg class="k-dgm" viewBox="0 0 900 256" role="img" aria-labelledby="fig-cross-t">
+        <title id="fig-cross-t">One composition value crossing from its strong form into a catalogue, a shopping feed and an agentic catalogue, with the last step drawn as an absence.</title>
+        <text class="d-k" x="18" y="22">ONE VALUE, FOUR PLACES TO PUT IT</text>
+        <text class="d-k d-end" x="884" y="22">READ 28 AUGUST 2026</text>
+        <rect class="d-box-a" x="18" y="44" width="196" height="94" rx="8"/>
+        <text class="d-t" x="32" y="76">The strong form</text>
+        <text class="d-s" x="32" y="100">Named fibres, each with a</text>
+        <text class="d-s" x="32" y="118">percentage by weight</text>
+        <rect class="d-box" x="248" y="44" width="196" height="94" rx="8"/>
+        <text class="d-t" x="262" y="76">The catalogue</text>
+        <text class="d-s" x="262" y="100">Custom data, where the</text>
+        <text class="d-s" x="262" y="118">platform documents any</text>
+        <rect class="d-box" x="478" y="44" width="196" height="94" rx="8"/>
+        <text class="d-t" x="492" y="76">The feed</text>
+        <text class="d-s" x="492" y="100">One short material value,</text>
+        <text class="d-s" x="492" y="118">with no percentages in it</text>
+        <rect class="d-box-o" x="708" y="44" width="176" height="94" rx="8"/>
+        <text class="d-t d-neg" x="722" y="76">The agentic catalogue</text>
+        <text class="d-s" x="722" y="100">No materials field for</text>
+        <text class="d-s" x="722" y="118">it to arrive in</text>
+        <path class="d-line" d="M214 91 H248"/>
+        <path class="d-line" d="M444 91 H478"/>
+        <path class="d-gap" d="M674 91 H708"/>
+        <text class="d-k" x="18" y="182">WHAT ARRIVES</text>
+        <text class="d-s" x="18" y="208">The vocabulary and</text>
+        <text class="d-s" x="18" y="226">the arithmetic</text>
+        <text class="d-s" x="248" y="208">Whatever the platform</text>
+        <text class="d-s" x="248" y="226">can be made to store</text>
+        <text class="d-s" x="478" y="208">One word a shopper</text>
+        <text class="d-s" x="478" y="226">can filter on</text>
+        <text class="d-s d-neg" x="708" y="208">Nothing, because there</text>
+        <text class="d-s d-neg" x="708" y="226">is no field to receive it</text>
+      </svg>
+    </div>
+    <figcaption class="k-fig-c" data-ad-object="caption" data-ad-width="prose"><b>One value, four places to put it.</b> A composition crossing from its strong form into a catalogue, a shopping feed and an agentic catalogue. The last step is drawn as an absence rather than as a loss, because both of the two agentic catalogue specifications read for this page carry no materials attribute of any kind, as at 28 August 2026.</figcaption>
+  </figure>
+  <h3 id="what-survives-into-a-feed-and">What survives into a feed, and into an agentic catalogue</h3>
+  <p>The same shape appears at the other end of the chain. A value that survived the catalogue then has to survive the feed, and the feed's attributes have ceilings of their own. The material attribute of one shopping feed specification takes a main value with room for a small number of secondary ones, is capped in length and has no place for a percentage. Its certification attribute is stricter in a different way: it accepts a closed list of four certification families, and no textile scheme is among the four. A textile certification does not fail validation there. It has no value it could be expressed as.</p>
+  <p>Beyond the feed sit the agentic commerce catalogue specifications, which is where this subject usually arrives in the form of a question: will structuring product data make a product findable on an AI shopping surface. Nothing read for this page supports that, and we do not publish it. What can be published is what the specifications carry, dated, because this is the fastest moving material on this site.</p>
+  <div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="Four downstream specifications, what each carries for a passport attribute, how" data-ad-object="table" data-ad-width="wide">
+    <table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-mx is-prose">
+      <caption>Four downstream specifications, what each carries for a passport attribute, how far each was read and the date it was read. Read statuses differ by row and are not interchangeable.</caption>
+      <thead>
+        <tr><th scope="col" data-kc-c="k">What was read</th><th scope="col" data-kc-h="What it carries for a passport attribute">What it carries for a passport attribute</th><th scope="col" data-kc-h="How far it was read">How far it was read</th><th scope="col" data-kc-h="Read as at">Read as at</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-kc-c="k">First agentic catalogue specification</th>
+          <td data-kc-h="What it carries for a passport attribute">No materials, certification, provenance, sustainability, origin or compliance attribute. A product identifier is present.</td>
+          <td data-kc-h="How far it was read">Attribute list read directly</td>
+          <td data-kc-h="Read as at">28 August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">Second agentic catalogue specification</th>
+          <td data-kc-h="What it carries for a passport attribute">The same six absences, and no product identifier attribute either.</td>
+          <td data-kc-h="How far it was read">Attribute list read directly</td>
+          <td data-kc-h="Read as at">28 August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">A search publisher's guidance for its AI features</th>
+          <td data-kc-h="What it carries for a passport attribute">It states that no special optimisations are needed for those features beyond what the publisher already asks of a page.</td>
+          <td data-kc-h="How far it was read">Guidance page read directly</td>
+          <td data-kc-h="Read as at">28 August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">The shopping feed product data specification</th>
+          <td data-kc-h="What it carries for a passport attribute">A material attribute capped in length and carrying no percentages, and a certification attribute limited to four families with no textile scheme among them.</td>
+          <td data-kc-h="How far it was read">Specification and certification help page read directly</td>
+          <td data-kc-h="Read as at">28 August 2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Two things follow from that table and neither is comfortable. A passport attribute has nowhere to arrive on those surfaces as they are described today, so structuring it upstream does not place it there. The same fact read the other way is more reassuring: a specification with no field for a certification is not penalising a product for lacking one either.</p>
+  <p>A vocabulary that offers a property is not evidence that anything consumes it. Where a general vocabulary does carry a product property, what has been read is the vocabulary rather than any surface's use of it, and availability and consumption are different facts with different evidence behind them. Only the first of the two is documented anywhere we looked.</p>
+  <p>So the publishable position here is a negative, written down because the positive version circulates: structure the data and the AI surfaces will reward it. Nothing read for this page says so. The rows above carry their dates for that reason. If a materials, certification or provenance attribute enters one of those schemas, this section changes rather than being defended.</p>
+</section>
+
+<section class="k-sec" id="works" data-toc="Where mapping holds" data-kx-depth="why">
+  <h2 id="what-survives-the-crossing-and-what-has-no-count-h">What survives the crossing, and what has no counterpart at all</h2>
+  <p>Two layers survive contact with all of this.</p>
+  <p><b>Identity.</b> The trade identifier is the one attribute that means the same thing in a catalogue, in a feed, at a marketplace and in a passport. It is a join key rather than a description, which is why it travels. It is also the attribute a business is most likely to be unable to supply cleanly, and what committing to one involves is a question about that attribute rather than about mapping.</p>
+  <p><b>The party.</b> Who is responsible, at which address, reachable how, is the single most re-entered dataset in the chain. It is also not a product attribute: it belongs to a business or to a catalogue, and it changes when the business changes rather than when the product does. Product systems have no natural home for a thing that is not a property of a product, so it ends up stored once per product and once per channel, then diverges quietly between the copies.</p>
+  <p>That is the real shape of the reuse argument. Establish identity once and responsibility once, then translate into each destination's own vocabulary with the meaning and the provenance intact. It is a narrower promise than the one usually made, and it is the one the evidence supports.</p>
+  <h3 id="the-category-which-does-not-map">The category, which does not map at all</h3>
+  <p>Product category classification is the starkest non-overlap in the whole picture. A customs nomenclature exists to assess duty and is republished every year. A retail taxonomy exists to organise a storefront and to route a product into the right filters and the right tax treatment. A producer responsibility scheme's category schedule exists to set a fee. A passport's own classification, when a product act eventually specifies one, will exist for something else again.</p>
+  <p>These are not the same hierarchy at different resolutions. They cut the world along different joints, for different purposes, maintained by different bodies on different cycles, and none of them converts into another by lookup. That means a crosswalk per destination, and a crosswalk is permanent maintenance rather than a one off mapping: the customs nomenclature alone is reissued annually, so a stored code ages on a known cycle whether anybody notices or not.</p>
+  <p>It is also the reason a product classified once in a storefront still has to be classified again for customs, again for a producer responsibility return, and again for whatever a passport asks for. That is not duplication caused by bad tooling. It is four different questions that happen to be asked in the same grammar.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-enr-what-does-not-map-agent-handoff" data-toc="What survives into an agentic catalogu" data-kx-depth="why">
+  <h2 id="pub-enr-what-does-not-map-agent-handoff-h">What survives into an agentic catalogue</h2>
+  <p>The same crossing happens again one layer out, when product data reaches a machine buyer rather than a human one, and it loses different things.</p>
+<p>A current machine-commerce catalogue specification carries identifiers, barcodes and structured warranty and return policy. What an audit of it does not find is a standard attribute vocabulary for passport or sustainability data. You can put such data into custom metadata, a description or an extension, and it will travel; what will not travel is any agreed meaning for it, which is the same failure as a field name that means two things, one level higher.</p>
+<p>So the honest position for anyone planning agent-readable product data is that the identifiers cross and the semantics do not, yet. What has to be true before an agent can act on a specific product, rather than merely read about one, is <a href="/knowledge/guides/ai-agent-act-on-specific-product">a separate question</a>.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="do" data-toc="What to do instead" data-kx-depth="why" data-ad-end="object">
+  <h2 id="what-to-do-instead-h">What to do instead</h2>
+  <ol>
+    <li><b>Check there is somewhere to put it.</b> Before designing a mapping, read the destination platform's own documentation on custom data and establish whether it has a definition layer, a type, a size ceiling or none of those. On one of the four platforms described above, the answer makes the rest of the work moot.</li>
+    <li><b>Map meanings, never names.</b> For every pair of fields you are about to connect, write down what each system does with its value. If the two answers differ, you have a translation problem rather than a copy problem.</li>
+    <li><b>Keep the strongest form of the value.</b> Store composition as fibres and percentages, weight as the product's own mass, the party as a party. Everything weaker can be derived from the strong form, and nothing can be derived from a weak one.</li>
+    <li><b>Record who said it, and how it was obtained.</b> A value and its origin travel together or the value arrives at its third destination with nobody standing behind it. Whether it was declared or analysed is part of the origin, not a refinement of it.</li>
+    <li><b>Expect a crosswalk per destination, and budget for maintaining it.</b> Classification schemes move on their own schedules, and a crosswalk that is right today is a crosswalk that was right today.</li>
+    <li><b>Treat a validated feed as evidence of nothing about compliance.</b> The feed validated the shape it wanted. It has no view on the question the law is asking.</li>
+  </ol>
+  <h3 id="which-copy-is-the-true-one">Which copy is the true one</h3>
+  <p>One question is left over, and this page will not answer it, because the honest answer is not a general one. The same attribute is routinely held in three systems at once: the catalogue, the channel feed and whatever holds the compliance record. They disagree. Nothing read for this page supplies a rule for which of the three wins, and no instrument read for this page sets a precedence order between a business's own systems.</p>
+  <p>A universal rule would be an invention, and a plausible invention would be worse than none, because somebody would follow it. What can be said is the shape of a real answer. It is specific to the systems and to who maintains each of them, it is a decision somebody takes and writes down rather than a fact anybody discovers, and what makes it work afterwards is that the decision travels with the value rather than that it was the cleverest one available. Whoever owns the systems owns that decision, and nobody outside them can take it for them. The prior question is which attributes are worth the effort at all, because <a class="k-lnk" href="/knowledge/guides/product-data-worth-fixing-once">only two of them pay off in more than one place</a>.</p>
+  <nav class="k-xref" id="X-01" aria-label="The two attributes this page keeps pointing at" data-ad-object="xref" data-ad-width="prose">
+  <p class="k-xref-h kx-sec-ic" id="X-01-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.4" y="4.4" width="13.2" height="11.2" rx="1.6"/><path d="M3.4 8.3h13.2M8.5 8.3v7.3M12.7 8.3v7.3"/></svg>The two attributes this page keeps pointing at</p>
+  <p class="k-xref-n">One of them travels between systems intact. The other is the one people assume travels and it does not.</p>
+  <ul class="k-xref-l">
+    <li><a href="/knowledge/fields/identifiers"><span class="k-xref-t">Identifiers<svg class="k-ic-a" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 10h10.6M10.4 5.6 14.8 10l-4.4 4.4"/></svg></span><span class="k-xref-d">the only attribute in the map with a genuine join across systems</span></a></li>
+    <li><a href="/knowledge/fields/fibre-composition"><span class="k-xref-t">Fibre composition<svg class="k-ic-a" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 10h10.6M10.4 5.6 14.8 10l-4.4 4.4"/></svg></span><span class="k-xref-d">what the legal form of composition actually requires</span></a></li>
+  </ul>
+</nav>
+</section>
+
+<section class="k-sec" id="limits" data-toc="What this rests on" data-kx-depth="why">
+  <h2 id="what-this-page-rests-on-and-what-it-does-not-h">What this page rests on, and what it does not</h2>
+  <p>This is a reading of published documentation. Each specification named here is described by what it defines its attributes to hold, and nothing here is a criticism of a platform: a filter attribute doing filtering is a design working as intended, and the failure only appears when somebody carries the value across a boundary it was never built to cross.</p>
+  <p>Four limits bound different parts of the page.</p>
+  <ul>
+    <li><b>The feed and taxonomy specifications were read at their publishers on 18 October 2026.</b> That covers the feed's product data specification and certification help page, and the taxonomy's published data files. Their effect is described rather than quoted at length.</li>
+    <li><b>The platform reads are dated and the platforms are not named.</b> Platform documentation moves frequently and carries no date at source, so every platform fact carries the date it was read, and the three ceilings are described by what their documentation says because we have no public address to cite for those reads.</li>
+    <li><b>No chain of custody model is named.</b> The standard that governs them is behind a purchase, has not been bought and has not been read here, so the page states the gap and stops there.</li>
+    <li><b>No figure appears for duplicated collection.</b> We found no study that measured how often one business collects the same attribute twice, and a number would have to be invented.</li>
+  </ul>
+  <p>The section on what survives downstream will age faster than anything else here, which is why its rows carry a read status and a date each. If those specifications gain an attribute this page says they lack, the right response is to change the section rather than to argue with the reader who noticed.</p>
+
+</section>
+<section class="k-next k-kg" aria-labelledby="k-next-h" data-ad-m="read-next" data-ad-object="keep-exploring" data-ad-width="prose">
+  <h2 class="k-next-h kx-sec-ic" id="k-next-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The question this one usually raises next.</p>
+  <ul class="k-kg-l">
+    <li class="k-kg-1"><a class="k-kg-a" href="/knowledge/fields"><span class="kc-rel" data-rel="another">Another angle</span><span class="k-kg-k">Passport information</span><span class="k-kg-t">What each attribute actually asks for</span><span class="k-kg-d">The field by field guide, including how hard each one is to evidence and who has to answer it.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+  </ul>
+  <p class="k-kg-h2">Also worth reading</p>
+  <ul class="k-kg-l k-kg-lr">
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/evidence/supplier-evidence"><span class="kc-rel" data-rel="evidence">Evidence behind this</span><span class="k-kg-k">Evidence &amp; suppliers</span><span class="k-kg-t">When the value has to come from upstream</span><span class="k-kg-d">Most of what does not map is waiting on somebody else writing something down. This is how to ask for it.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/evidence/owning-a-published-field"><span class="kc-rel" data-rel="evidence">Evidence behind this</span><span class="k-kg-k">Evidence &amp; suppliers</span><span class="k-kg-t">Who owns the field once it is published</span><span class="k-kg-d">The governance half of the four clocks, and what happens when a published value turns out to be wrong.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+  </ul>
+</section>
+
+<section class="k-try" aria-labelledby="k-try-h" data-ad-m="cta" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Start with the data you already have.</p>
+    <p class="k-try-d">No clean dataset required. ActivateDigital structures what you give it and shows what is still missing.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#engine">What happens between evidence and an answer</a>
+  </div>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="territory" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">Product Data &amp; Architecture &middot; 19 of 20</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/product-data/untp" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous in Product Data &amp; Architecture</span><span class="kx-pn-t">What Is the UN Transparency Protocol (UNTP), and How Does It Work?</span></a><a class="kx-pn-a kx-pn-n" href="/knowledge/product-data/technical-file-to-governed-product-data" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>Next in Product Data &amp; Architecture</span><span class="kx-pn-t">Your Technical File Holds Compliance Evidence. Which Parts Should Become Governed Product Data?</span></a></div></nav><!--/kx-continuity-->
+<!--pub-links-->
+<section class="k-sec k-xref" id="pub-related" data-toc="Related" data-kx-depth="why" data-ad-object="xref" data-ad-width="prose" data-ad-end="object">
+  <h2 id="pub-related-h">Related</h2>
+  <ul><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a>: what product data AI shopping agents need</li><li><a href="/knowledge/product-data/product-data-syndication">What Is Product Data Syndication? How Product Data Becomes Retailer Feeds</a>: how governed product data becomes retailer and marketplace feeds</li></ul>
+</section>
+<!--/pub-links-->
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-depth="source" data-kx-role="source-section">
+  <h2 class="kx-sec-ic" id="sources-2-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources</h2>
+  <p>Four of the specifications below are platform or feed documentation rather than registered standards, and are listed here so that the claims resting on them are visible rather than implied. Platform documentation moves frequently and carries no date at source, so every platform fact on this page carries the date it was read, and each row says how far it was actually read.</p>
+  <ul class="k-src">
+    <li>
+      <div class="k-src-t"><a href="https://support.google.com/merchants/answer/7052112" rel="noopener">Google Merchant Center product data specification</a></div>
+      <div class="k-src-m"><span class="k-src-y">Secondary source</span><span>Platform documentation</span><span>Reached through a secondary reproduction, primary text not read</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">Google's product data specification for Merchant Center, with its help page on the certification attribute, read at Google on 18 October 2026. We use them for what three attributes hold: material takes a main value and up to two more with no percentages, brand is required for new products, and certification supports four listed schemes, none of them for textiles.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://shopify.github.io/product-taxonomy/" rel="noopener">Shopify Standard Product Taxonomy, apparel categories and their attributes</a></div>
+      <div class="k-src-m"><span class="k-src-y">Secondary source</span><span>Platform documentation</span><span>Reached through a secondary reproduction, primary text not read</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">Shopify's open product taxonomy, read from its published data files on 18 October 2026. We use it for one point: clothing categories carry a single fabric attribute that names a type of fabric, such as cotton or denim, with no percentages and nothing per component.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://shopify.dev/docs/api/admin-graphql" rel="noopener">Shopify Admin API product and inventory item documentation</a></div>
+      <div class="k-src-m"><span class="k-src-y">Secondary source</span><span>Platform documentation</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">A market participant rather than an authority. It is here for what a catalogue record holds and what each field is used for, which is evidence of platform behaviour and never of law.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://shopify.dev/docs/apps/build/custom-data" rel="noopener">Shopify developer documentation on custom data, metaobjects and storage limits</a></div>
+      <div class="k-src-m"><span class="k-src-y">Secondary source</span><span>Platform documentation</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The custom data documentation for the most capable of the four platforms described here: a definition layer, a type on every definition, validation against it, a limit on how many fields one structured object definition carries, and a documented storage envelope. It is the comparator that makes the other three ceilings legible. What that platform can and cannot hold is the subject of the guide to it rather than of this page.</p>
+      </li>
+    <li>
+      <div class="k-src-t">Second and third platform documentation on custom product data</div>
+      <div class="k-src-m"><span>Platform documentation</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The custom data documentation for three further platforms, and the source for the three ceilings in the table above, including the platform that documents no custom field capability at all. We have no public address to cite for these reads, so no platform is named on this page and each is described by what its own documentation says it can hold.</p>
+    </li>
+    <li>
+      <div class="k-src-t">Feed and agentic catalogue specifications, and their attribute ceilings</div>
+      <div class="k-src-m"><span>Specification documentation</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The agentic catalogue specifications and the search publisher's own guidance for its AI features, read for their attribute lists and for what those lists do not contain. It is the basis for the dated table in the section on what survives downstream, and it is the fastest decaying source on this page, which is why that table carries a date and a read status on every row rather than a single line at the foot.</p>
+    </li>
+    <li>
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215" rel="noopener">Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text</a></div>
+      <div class="k-src-m"><span class="k-src-y">EU law</span><span>Annex I, Art. 5</span><span>CELEX 02011R1007-20180215</span><span>In force</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The closed list of fibre names and the rule that only those names may be used. It is the instrument that makes composition a value with a right answer rather than a description. Annex I and Art. 5(1) were read; nothing on this page rests on any other provision of it.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng" rel="noopener">General Product Safety Regulation (EU) 2023/988</a></div>
+      <div class="k-src-m"><span class="k-src-y">EU law</span><span>Art. 19</span><span>CELEX 32023R0988</span><span>In force</span><span>Relevant provisions read</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The EU General Product Safety Regulation, read at the Official Journal text. We use Article 19, which sets what an online offer must show: the manufacturer's name or trade mark with a postal and an electronic address and, where the manufacturer is outside the EU, the name and both addresses of its responsible person in the EU.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/oj/direct-access.html" rel="noopener">Combined Nomenclature, annual amending regulation to Annex I of (EEC) 2658/87</a></div>
+      <div class="k-src-m"><span>In force</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The customs nomenclature behind a <a class="k-lnk" href="/knowledge/regulation/when-the-commodity-code-changes">commodity code</a>. It is on this page as a classification that exists for a purpose entirely unlike a retail taxonomy's, which is why the two do not convert.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628" rel="noopener">Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text</a></div>
+      <div class="k-src-m"><span class="k-src-y">EU law</span><span>Arts. 2, 10, 12</span><span>CELEX 02024R1781-20240628</span><span>In force</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The framework, for the defined terms. Its identifiers for products, operators and facilities are the reason the identity layer and the party layer behave differently from everything else described here.</p>
+      </li>
+    <li>
+      <div class="k-src-t">Chain of custody scheme rules, scope and transaction certificate specifications</div>
+      <div class="k-src-m"><span>Scheme rules</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The published scheme rules, used here for two things: that a scope certificate runs a one year clock and states on its own face that it proves nothing about goods delivered by its holder, while the transaction certificate that does speak to goods carries no expiry field at all. The standard that governs chain of custody models themselves is behind a purchase and has not been read, so no model is named on this page.</p>
+    </li>
+  </ul>
+</section>
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#answer">In 60 seconds</a></li>
+<li><a href="#why">Why it happens</a></li>
+<li><a href="#three">The three false friends</a></li>
+<li><a href="#friends">Three more</a></li>
+<li><a href="#clocks">Four clocks</a></li>
+<li><a href="#ceilings">Where systems run out</a></li>
+<li><a href="#works">Where mapping holds</a></li>
+<li><a href="#do">What to do instead</a></li>
+<li><a href="#limits">What this rests on</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"economic-operator":{"d":"A legally defined market actor with obligations under the applicable EU product legislation.","l":"Economic operator","r":"/knowledge/regulation/who-carries-the-obligation","rl":"Who carries the Digital Product Passport obligation?"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

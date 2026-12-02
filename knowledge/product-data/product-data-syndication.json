@@ -1,0 +1,65 @@
+{
+ "url": "https://activatedigital.ai/knowledge/product-data/product-data-syndication",
+ "title": "What Is Product Data Syndication? How Product Data Becomes Retailer Feeds",
+ "description": "Product data syndication explained: govern source facts once, then map and transform them into a package for each retailer, marketplace or feed.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "A business should govern the strongest reusable product facts upstream, then create a **destination package** for each retailer, marketplace or feed. The package combines those source facts with the transforms, category attributes, local or partner overlays, formatting and eligibility rules required by that destination.",
+ "last_verified": "2026-09-06",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-09-06",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.gs1.org/standards/gs1-global-data-model",
+   "name": "GS1, Global Data Model"
+  },
+  {
+   "url": "https://www.gs1.org/services/gdsn/how-gdsn-works",
+   "name": "GS1, How GDSN works"
+  },
+  {
+   "url": "https://www.gs1.org/services/gdsn/gdsn-extended-attributes",
+   "name": "GS1, GDSN Extended Attributes"
+  },
+  {
+   "url": "https://developer-docs.amazon.com/sp-api/lang-en_EN/docs/manage-product-listings-guide",
+   "name": "Amazon Selling Partner API, Manage Product Listings / Product Type Definitions"
+  },
+  {
+   "url": "https://developer-docs.amazon.com/sp-api/lang-en_US/changelog/reminder-december-2023-product-type-definition-changes-xsd-to-json-migration-requirements",
+   "name": "Amazon Selling Partner API, Product Type Definition changes"
+  },
+  {
+   "url": "https://developer.walmart.com/us-marketplace/docs/get-item-setup-requirements",
+   "name": "Walmart Marketplace, Get Item Setup Requirements"
+  },
+  {
+   "url": "https://developer.walmart.com/us-marketplace/docs/item-spec-versioning-and-diff-reporting",
+   "name": "Walmart Marketplace, Item Spec Versioning and Diff Reporting"
+  },
+  {
+   "url": "https://support.google.com/merchants/answer/7052112?hl=en",
+   "name": "Google Merchant Center, Product data specification"
+  },
+  {
+   "url": "https://support.google.com/merchants/answer/16989427?hl=en",
+   "name": "Google Merchant Center, 2026 product data specification updates"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#pim",
+  "https://activatedigital.ai/knowledge/glossary#sku"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/product-data/product-data-syndication",
+  "markdown": "https://activatedigital.ai/knowledge/product-data/product-data-syndication.md",
+  "json": "https://activatedigital.ai/knowledge/product-data/product-data-syndication.json"
+ }
+}

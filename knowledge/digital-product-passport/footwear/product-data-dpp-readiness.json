@@ -1,0 +1,73 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness",
+ "title": "What Product Data Should Footwear Brands Prepare for DPP Readiness?",
+ "description": "No final footwear Digital Product Passport (DPP) field list exists yet. The product data, evidence and readiness model footwear brands can govern now.",
+ "territory": "dpp",
+ "category": "footwear",
+ "direct_answer": "Footwear brands do not yet have a final EU Footwear Digital Product Passport field list to work from. They can still make useful progress now by governing the product facts, evidence and methods that are most likely to matter across current obligations, future ecodesign work and downstream product-data use.",
+ "last_verified": "2026-09-25",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-25",
+ "dateModified": "2026-09-25",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/footwear#legislation-31994l0011",
+   "celex": "31994L0011",
+   "name": "Directive 94/11/EC on footwear material labelling - material information for upper, lining/sock and outersole.",
+   "legislationDate": "1994-03-23"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/textile-epr#legislation-32025l1892",
+   "celex": "32025L1892",
+   "name": "Directive (EU) 2025/1892",
+   "legislationDate": "2025-09-10"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "ESPR Working Plan 2025–2030, COM(2025) 187"
+  },
+  {
+   "url": "https://environment.ec.europa.eu/news/new-eu-rules-measuring-environmental-impact-clothes-and-shoes-2025-06-25_en",
+   "name": "European Commission: Apparel & Footwear PEFCR"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec/2016/1349/2026-01-06/eng",
+   "name": "EU Ecolabel criteria for footwear"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epr",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#pim",
+  "https://activatedigital.ai/knowledge/glossary#reach",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness.json"
+ }
+}

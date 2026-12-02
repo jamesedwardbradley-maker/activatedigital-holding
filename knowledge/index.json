@@ -1,0 +1,3363 @@
+{
+ "url": "https://activatedigital.ai/knowledge",
+ "count": 221,
+ "journey": {
+  "page": "https://activatedigital.ai/knowledge/passport/from-question-to-published-passport",
+  "dates": "https://activatedigital.ai/knowledge/digital-product-passport/timeline",
+  "steps": [
+   {
+    "n": 1,
+    "step": "Allocate an identifier",
+    "owned_by": [
+     "https://activatedigital.ai/knowledge/fields/the-three-identifiers"
+    ]
+   },
+   {
+    "n": 2,
+    "step": "Put the identifier on a carrier",
+    "owned_by": [
+     "https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works"
+    ]
+   },
+   {
+    "n": 3,
+    "step": "Make the scan resolve",
+    "owned_by": [
+     "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan"
+    ]
+   },
+   {
+    "n": 4,
+    "step": "Decide who sees what",
+    "owned_by": [
+     "https://activatedigital.ai/knowledge/passport/who-sees-what",
+     "https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp"
+    ]
+   },
+   {
+    "n": 5,
+    "step": "Keep it live, and leave a copy that outlives you",
+    "owned_by": [
+     "https://activatedigital.ai/knowledge/passport/when-the-link-dies"
+    ]
+   }
+  ]
+ },
+ "articles": [
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity",
+   "title": "Alloy, Temper and Batch: What Actually Identifies Aluminium?",
+   "description": "Alloy, temper, form and batch are different facts. Which an aluminium Digital Product Passport (DPP) can treat as batch facts and which are only nominal.",
+   "territory": "dpp",
+   "category": "aluminium",
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium",
+   "title": "Aluminium Digital Product Passport Requirements",
+   "description": "Aluminium Digital Product Passport (DPP) status: 2027 ESPR timing, CBAM overlap, what data is not final and the low-regret product data to prepare now.",
+   "territory": "dpp",
+   "category": "aluminium",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/aluminium.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness",
+   "title": "How Do You Prepare a Battery Passport for February 2027 While Rules Move?",
+   "description": "A dated September 2026 guide to Battery Passport readiness for 18 February 2027: what is fixed, what can be tested now and what should remain configurable.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points",
+   "title": "What Are the 71 Battery Passport Data Points, and Which Are Actually Required?",
+   "description": "The Commission's August 2026 guidance breaks the Batteries Regulation into 71 rows. Which bind, which are conditional, which apply to your battery type.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights",
+   "title": "Which Battery Passport Data Is Public, Restricted or Limited to Legitimate-Interest Users?",
+   "description": "Annex XIII of Regulation (EU) 2023/1542 splits the Battery Passport into four tiers, from public to regulators only. The Article 77(9) access act is pending.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027",
+   "title": "EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0 schema tested on public data",
+   "description": "EU battery passport updates and BatteryPass-Ready v2.0 tested on public maker data. What the evidence covers and what remains before 18 February 2027.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint",
+   "title": "Can You Estimate a Battery's Carbon Footprint for the EU Battery Passport?",
+   "description": "The passport carbon footprint is per kWh of lifetime energy, not capacity. No maker has declared one. When it is due, how an estimate is built and shown.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins",
+   "title": "Where Do Battery Passport Data Points Actually Come From?",
+   "description": "Battery Passport data comes from multiple evidence families, not one database. Map each fact to its origin, evidence, governed record and update path.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-09-25",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-25",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025",
+   "title": "What Does EN 18060:2025 Change for the EU Battery Passport?",
+   "description": "What EN 18060:2025 changed on 16 September 2026 for EV battery conformity evidence, and what it did not change for the EU Battery Passport.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-09-25",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-25",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet",
+   "title": "What Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?",
+   "description": "Carbon footprint, recycled content, renewable content and who declared what are blank on every real battery passport. What the law expects and what to show.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries",
+   "title": "Battery Digital Product Passport Requirements",
+   "description": "LMT, industrial over 2 kWh and electric-vehicle batteries, placed on the EU market or put into service. What the passport holds, and who may read which part.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility",
+   "title": "Who Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?",
+   "description": "Article 77(4) puts passport accuracy on the operator placing the battery on the market. How a passport shows what is declared, estimated or not stated.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content",
+   "title": "Is Recycled Content Required on a Battery Passport in 2027?",
+   "description": "Recycled cobalt, lithium, nickel and lead shares are not due before August 2028 and cannot be estimated. What Article 8 asks and what to show now.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content",
+   "title": "What Is Renewable Content in a Battery Passport and What Do You Show?",
+   "description": "Renewable content is due on the battery passport from 18 February 2027 with no definition behind it. What the law says, why 0 % is wrong, what to show.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life",
+   "title": "What Happens to a Battery Passport After Reuse, Repurposing or Remanufacturing?",
+   "description": "Learn when EU battery second-life operations require a new linked Battery Passport, who becomes responsible and what happens to lifecycle data.",
+   "territory": "dpp",
+   "category": "batteries",
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/second-life.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products",
+   "title": "Construction Products Digital Product Passport Requirements",
+   "description": "Regulation (EU) 2024/3110 sets up the construction Digital Product Passport (DPP). What is settled, what waits on implementing acts and what to prepare now.",
+   "territory": "dpp",
+   "category": "construction-products",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds",
+   "title": "Does a Detergent Digital Product Passport Replace a Safety Data Sheet?",
+   "description": "No. How the EU detergent Digital Product Passport (DPP) differs from a REACH Safety Data Sheet, when an SDS is required and how the Annex VI exception works.",
+   "territory": "dpp",
+   "category": "detergents",
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/detergents",
+   "title": "Detergent and Surfactant Digital Product Passport Requirements",
+   "description": "What Regulation (EU) 2026/405 requires for detergent Digital Product Passports (DPPs): model-level data, ingredients, carriers and 2029 application.",
+   "territory": "dpp",
+   "category": "detergents",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/detergents",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/detergents.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/detergents.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/ingredient-information",
+   "title": "What Ingredient Information Must Be in a Detergent Digital Product Passport?",
+   "description": "Which ingredients a detergent Digital Product Passport (DPP) must list under Regulation (EU) 2026/405: added substances, microorganisms and SDS exceptions.",
+   "territory": "dpp",
+   "category": "detergents",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/ingredient-information",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/ingredient-information.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/ingredient-information.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/factory-origin",
+   "title": "Factory, Manufacturing Location and Country of Origin in Digital Product Passports",
+   "description": "Does a Digital Product Passport (DPP) need factory or origin data? How manufacturer, plant, facility ID, country of manufacture and origin differ.",
+   "territory": "dpp",
+   "category": "factory-origin",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/factory-origin",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/factory-origin.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/factory-origin.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/food-supplements",
+   "title": "Do Food Supplements Need a Digital Product Passport?",
+   "description": "An ordinary food supplement marketed as food is outside ESPR and needs no Digital Product Passport (DPP). Why it counts as food and where medicine law starts.",
+   "territory": "dpp",
+   "category": "food-supplements",
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/food-supplements",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/food-supplements.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/food-supplements.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/footwear",
+   "title": "Does Footwear Need a DPP? Why Shoes Do Not Follow Every Textile Rule",
+   "description": "Footwear is a separate category from textiles under ESPR. Its Digital Product Passport (DPP) status, labelling, unsold-goods rules, EPR and the 2027 study.",
+   "territory": "dpp",
+   "category": "footwear",
+   "last_verified": "2026-09-25",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-25",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/footwear",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/footwear.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/footwear.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness",
+   "title": "What Product Data Should Footwear Brands Prepare for DPP Readiness?",
+   "description": "No final footwear Digital Product Passport (DPP) field list exists yet. The product data, evidence and readiness model footwear brands can govern now.",
+   "territory": "dpp",
+   "category": "footwear",
+   "last_verified": "2026-09-25",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-25",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/footwear/product-data-dpp-readiness.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics",
+   "title": "ICT and Electronics Digital Product Passport Requirements",
+   "description": "How EU Digital Product Passport (DPP) rules are emerging for ICT and electronics, where EPREL fits and why there is no single electronics passport.",
+   "territory": "dpp",
+   "category": "ict-electronics",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport",
+   "title": "Digital Product Passport Requirements by Product Category",
+   "description": "Compare EU Digital Product Passport (DPP) requirements by product category: current status, data, dates, access and what is still being developed.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour",
+   "title": "Country of Origin vs Country of Melt and Pour for Steel",
+   "description": "Steel origin and melt and pour differ. The EU evidence route from 1 October 2026, MTCs and heat numbers, ahead of a steel Digital Product Passport (DPP).",
+   "territory": "dpp",
+   "category": "iron-steel",
+   "last_verified": "2026-09-24",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-24",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel",
+   "title": "Iron and Steel Digital Product Passport Requirements",
+   "description": "Iron and steel Digital Product Passport (DPP) status: Q4 2026 delegated act timing, candidate data, CBAM overlap and what manufacturers can prepare now.",
+   "territory": "dpp",
+   "category": "iron-steel",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence",
+   "title": "What Can a Mill Test Certificate Prove for a Steel Digital Product Passport?",
+   "description": "What a steel mill test certificate proves, what its multi-heat and date fields don't, and why that matters for a steel Digital Product Passport (DPP).",
+   "territory": "dpp",
+   "category": "iron-steel",
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/methodology",
+   "title": "How We Know: Sources, Status and Evidence for Digital Product Passport Requirements",
+   "description": "How ActivateDigital distinguishes EU law, adopted future rules, official development, adjacent law and uncertainty in Digital Product Passport research.",
+   "territory": "dpp",
+   "category": "methodology",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/methodology",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/methodology.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/methodology.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope",
+   "title": "Does My Product Category Need a Digital Product Passport? Food, Cosmetics, Jewellery and Common Misstatements",
+   "description": "Do cosmetics, food or jewellery need an EU Digital Product Passport? See the current category position, adjacent duties and what is not yet established.",
+   "territory": "dpp",
+   "category": "product-category-scope",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/textiles",
+   "title": "Textile Digital Product Passport Requirements",
+   "description": "What is actually known about EU textile Digital Product Passport requirements, what Q4 2027 means, which data are still developing and what to prepare now.",
+   "territory": "dpp",
+   "category": "textiles",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/textiles",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/textiles.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/textiles.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/product-variant-batch-item-data",
+   "title": "How Should Textile Brands Structure Product, Variant, Batch and Item Data Before Final DPP Rules?",
+   "description": "How textile brands can structure product, variant, batch and item data before the final Digital Product Passport rules, without fixing an unconfirmed level.",
+   "territory": "dpp",
+   "category": "textiles",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/product-variant-batch-item-data",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/product-variant-batch-item-data.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/product-variant-batch-item-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness",
+   "title": "What Textile Product Data Can a Tech Pack Establish for DPP Readiness?",
+   "description": "A tech pack can seed Digital Product Passport readiness, but not every value is proof. Which textile facts can be governed and which need evidence first.",
+   "territory": "dpp",
+   "category": "textiles",
+   "last_verified": "2026-09-25",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-25",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/timeline",
+   "title": "Digital Product Passport Timeline: What Applies When?",
+   "description": "Adopted, in force, applying or only planned: every Digital Product Passport date by category, and which of those four kinds of date each one is.",
+   "territory": "dpp",
+   "category": "timeline",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/timeline",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/timeline.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/timeline.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information",
+   "title": "What Allergen Information Must Be in a Toy Digital Product Passport?",
+   "description": "Which fragrance allergens a toy Digital Product Passport (DPP) must list under Regulation (EU) 2025/2509, the 10 mg/kg threshold and the main exclusions.",
+   "territory": "dpp",
+   "category": "toys",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/toys",
+   "title": "Toy Digital Product Passport Requirements",
+   "description": "Regulation (EU) 2025/2509 creates an adopted toy DPP applying from 1 August 2030. What it contains, how model-level identity works, what applies sooner.",
+   "territory": "dpp",
+   "category": "toys",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/toys",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/toys.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/toys.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings",
+   "title": "Are Toy Safety Warnings Mandatory in the Toy Digital Product Passport?",
+   "description": "Annex VI of Regulation (EU) 2025/2509 says what the toy Digital Product Passport must carry and what it may. Which warnings stay on the toy itself.",
+   "territory": "dpp",
+   "category": "toys",
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse",
+   "title": "Which Tyre Label and EPREL Data Can You Reuse for a Future Tyre DPP?",
+   "description": "Which tyre label and EPREL data is regulated today, what can be reused for Digital Product Passport readiness and what tyre DPP rules are not yet final.",
+   "territory": "dpp",
+   "category": "tyres",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/digital-product-passport/tyres",
+   "title": "Tyre Digital Product Passport Requirements: Current Status and Timeline",
+   "description": "What is known about EU tyre Digital Product Passport requirements, how tyre-label and EPREL data differ from future DPP rules, and what to prepare now.",
+   "territory": "dpp",
+   "category": "tyres",
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/digital-product-passport/tyres",
+    "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/tyres.md",
+    "json": "https://activatedigital.ai/knowledge/digital-product-passport/tyres.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/chain-of-custody-models",
+   "title": "Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves",
+   "description": "Compare identity-preserved, segregated, mass-balance and book-and-claim chain-of-custody models, including what each can and cannot prove about a product claim.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/chain-of-custody-models",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/chain-of-custody-models.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/chain-of-custody-models.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/chemical-data",
+   "title": "Your chemical data describes a factory. Your obligation describes a garment.",
+   "description": "Which object each chemical scheme document actually attaches to, and the questions to put to a scheme so its answer can be used on a passport.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/chemical-data",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/chemical-data.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/chemical-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation",
+   "title": "What a passport field can and cannot prove",
+   "description": "The difference between a value in a passport field and a claim you can defend: the five tests, the certification gateway and why evidence fails on scope.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/claims-and-substantiation.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/conflicting-values",
+   "title": "When the lab and the supplier disagree",
+   "description": "What the textile fibre labelling regulation does when an accredited test result differs from a supplier composition statement.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/conflicting-values",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/conflicting-values.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/conflicting-values.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/documents",
+   "title": "Certificates, declarations and test reports, and what each is worth",
+   "description": "What a certificate, a declaration and a test report each establish, what none of them establishes, and what makes each kind stop being current.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/documents",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/documents.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/documents.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/durability-and-repairability",
+   "title": "A durability score would measure the garment. The durability number that exists measures the brand.",
+   "description": "What has been proposed for textile durability and repairability, why none of it is a performance requirement yet.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/durability-and-repairability",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/durability-and-repairability.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/durability-and-repairability.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/environmental-figures",
+   "title": "What an environmental figure on a passport is actually counting",
+   "description": "Does a Digital Product Passport include a carbon footprint? Not universally. See when product rules require carbon data and what the number means.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/environmental-figures",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/environmental-figures.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/environmental-figures.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream",
+   "title": "How Should Product Evidence Travel Downstream?",
+   "description": "Do not hand off only the value. The nine things that should travel with a product fact so a downstream business can reuse, verify or challenge it.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence",
+   "title": "How we know, and what a blank means",
+   "description": "How ActivateDigital treats evidence, missing information, conflicting sources and uncertainty without filling gaps with plausible-looking answers.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence",
+    "markdown": "https://activatedigital.ai/knowledge/evidence.md",
+    "json": "https://activatedigital.ai/knowledge/evidence.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam",
+   "title": "Steel and Aluminium Carbon Data: EPD, PCF, CBAM and Facility Emissions",
+   "description": "EPD, product carbon footprint, CBAM embedded-emissions and facility figures for steel and aluminium: when data can be reused, when scope blocks substitution.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/owning-a-published-field",
+   "title": "Who has to own this, and what happens when a field turns out to be wrong",
+   "description": "Who inside a business signs off a published passport field, what the registry regulation asks of the operator.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/owning-a-published-field",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/owning-a-published-field.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/owning-a-published-field.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/proof-of-registration",
+   "title": "What proof of registration proves, and what a buyer will assume it proves",
+   "description": "What a sealed registry document proves about a registered passport, the narrow thing it establishes, why it lasts 90 days.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/proof-of-registration",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/proof-of-registration.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/proof-of-registration.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/recyclers",
+   "title": "What a recycler can actually use",
+   "description": "What actually reaches a sorting line, what producer responsibility schemes consume, and the three fields the recycling industry has asked for.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/recyclers",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/recyclers.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/recyclers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/repairers",
+   "title": "What Repair Information Can a Digital Product Passport Actually Provide?",
+   "description": "A Digital Product Passport can help a repairer only when the applicable product rules require useful repair information and give that repairer access to it.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/repairers",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/repairers.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/repairers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/small-business-product-fact-observability",
+   "title": "Which Product Facts Can a Small Business Verify Itself?",
+   "description": "Separate public, internal, supplier-held and not-reliably-measurable product facts, and understand what each evidence source actually proves.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/small-business-product-fact-observability",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/small-business-product-fact-observability.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/small-business-product-fact-observability.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know",
+   "title": "What you are allowed to put when you do not know",
+   "description": "What EU instruments let you publish when a product value cannot be established, how bounded those patterns are, and when an unbounded unknown blocks the market.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/supplier-evidence",
+   "title": "Getting evidence out of suppliers, and what silence is worth",
+   "description": "There is no statutory right to demand information from your own supplier. The one written route, what it obtains, and what to record when nobody answers.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/supplier-evidence",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/supplier-evidence.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/supplier-evidence.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/verifiable-credentials",
+   "title": "What Does a Verifiable Credential Actually Prove?",
+   "description": "Can a machine verify a product certificate? What verifiable credentials and Digital Conformity Credentials prove, and what they do not.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/verifiable-credentials",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/verifiable-credentials.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/verifiable-credentials.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/what-a-product-register-produces",
+   "title": "What seven years of a compulsory product register actually produced",
+   "description": "Europe has run a compulsory code-on-product register for years. What the Commission reported about it in 2026, and what nobody has studied about its use.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/what-a-product-register-produces",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/what-a-product-register-produces.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/what-a-product-register-produces.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you",
+   "title": "What a scan actually tells you",
+   "description": "The four field measurements of consumer scanning that carry real denominators, what a resolver log can honestly produce.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records",
+   "title": "What the EU DPP Registry records about you",
+   "description": "Registering a passport creates a second record, about the registrant. What the registry keeps, for how long, and which authorities can reach it.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/what-the-registry-records.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/when-the-scheme-behind-a-certificate-changes",
+   "title": "The standard behind your recycled content certificate is being replaced",
+   "description": "The standards behind most textile recycled and responsible material certificates are being consolidated.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/when-the-scheme-behind-a-certificate-changes",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/when-the-scheme-behind-a-certificate-changes.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/when-the-scheme-behind-a-certificate-changes.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/where-a-textile-certification-can-live",
+   "title": "Where a textile certification can actually live in machine-readable form",
+   "description": "The commerce feed that would be the obvious home accepts four certification authorities and none is textile.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/where-a-textile-certification-can-live",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/where-a-textile-certification-can-live.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/where-a-textile-certification-can-live.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true",
+   "title": "Where Does a Product Fact Become True?",
+   "description": "A practical method for working out where a product fact becomes true, who holds it, what evidence establishes it and whether a downstream business can reuse it.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/evidence/who-checks-dpp-information",
+   "title": "Who Checks DPP Information? Registry, Conformity and Market Surveillance",
+   "description": "Who checks Digital Product Passport information, and how Registry validation, evidence, conformity assessment and market surveillance differ.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/evidence/who-checks-dpp-information",
+    "markdown": "https://activatedigital.ai/knowledge/evidence/who-checks-dpp-information.md",
+    "json": "https://activatedigital.ai/knowledge/evidence/who-checks-dpp-information.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/country-of-origin",
+   "title": "Country of origin, and why the customs answer is not the one you publish",
+   "description": "Why customs origin and an origin claim made to a shopper are two different tests, what a multi-stage garment does to both, and why this field is never inferred.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/country-of-origin",
+    "markdown": "https://activatedigital.ai/knowledge/fields/country-of-origin.md",
+    "json": "https://activatedigital.ai/knowledge/fields/country-of-origin.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/fibre-composition",
+   "title": "Fibre composition: the four rules and two tolerances that decide it",
+   "description": "Fibre composition is percentages over fibre mass, not product mass, and they need not total 100. The four rules that bind the field and the evidence for it.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/fibre-composition",
+    "markdown": "https://activatedigital.ai/knowledge/fields/fibre-composition.md",
+    "json": "https://activatedigital.ai/knowledge/fields/fibre-composition.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/gs1-application-identifiers-dpp",
+   "title": "GS1 Application Identifiers in a DPP: GTIN, Batch, Serial, Expiry, Variant",
+   "description": "Understand GS1 Application Identifiers for GTIN, batch, serial and expiry in a Digital Product Passport architecture.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/gs1-application-identifiers-dpp",
+    "markdown": "https://activatedigital.ai/knowledge/fields/gs1-application-identifiers-dpp.md",
+    "json": "https://activatedigital.ai/knowledge/fields/gs1-application-identifiers-dpp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/gs1-digital-link",
+   "title": "GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport",
+   "description": "A GS1 Digital Link is GS1 product identity written as a web address. How it differs from a QR code and from a GTIN, what a resolver adds, and how to use one.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/gs1-digital-link",
+    "markdown": "https://activatedigital.ai/knowledge/fields/gs1-digital-link.md",
+    "json": "https://activatedigital.ai/knowledge/fields/gs1-digital-link.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/identifiers",
+   "title": "Product identifiers: how many you need, what they cost and which rules are law",
+   "description": "What a barcode has to do before a passport can hang off it, how to start if nothing has been allocated to you, and what an allocation actually costs.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/identifiers",
+    "markdown": "https://activatedigital.ai/knowledge/fields/identifiers.md",
+    "json": "https://activatedigital.ai/knowledge/fields/identifiers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields",
+   "title": "The 22 fields we track for a textile passport",
+   "description": "Not one of the twenty two attributes here is a statutory textile requirement yet. A field-by-field guide with a status for each and the evidence it needs.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields",
+    "markdown": "https://activatedigital.ai/knowledge/fields.md",
+    "json": "https://activatedigital.ai/knowledge/fields.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/recycled-content",
+   "title": "Recycled content: what a certificate lets you say",
+   "description": "Why a mass balance certificate does not evidence recycled material in a specific garment, and what this field is allowed to say instead.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/recycled-content",
+    "markdown": "https://activatedigital.ai/knowledge/fields/recycled-content.md",
+    "json": "https://activatedigital.ai/knowledge/fields/recycled-content.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/scip-reference",
+   "title": "SCIP reference: recorded, never discovered",
+   "description": "What a SCIP reference is, what can and cannot be established publicly, and why every substance answer ages with the list it was checked against.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/scip-reference",
+    "markdown": "https://activatedigital.ai/knowledge/fields/scip-reference.md",
+    "json": "https://activatedigital.ai/knowledge/fields/scip-reference.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/fields/the-three-identifiers",
+   "title": "A passport needs three identifiers, and most catalogues hold one",
+   "description": "The passport identifier standard describes three identifiers, not one: product, economic operator and facility.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/fields/the-three-identifiers",
+    "markdown": "https://activatedigital.ai/knowledge/fields/the-three-identifiers.md",
+    "json": "https://activatedigital.ai/knowledge/fields/the-three-identifiers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/glossary",
+   "title": "Knowledge Terminology Glossary",
+   "description": "Every term used across ActivateDigital Knowledge, defined once and linked to the canonical page that owns it.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/glossary",
+    "markdown": "https://activatedigital.ai/knowledge/glossary.md",
+    "json": "https://activatedigital.ai/knowledge/glossary.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/2d-barcode-expired-product-checkout",
+   "title": "Can a 2D Barcode Stop an Expired Product at Checkout?",
+   "description": "Yes, if expiry data is encoded, decoded and acted on by the POS. See the stop-sale chain and why Ambition 2027 alone does not require expiry processing.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/2d-barcode-expired-product-checkout",
+    "markdown": "https://activatedigital.ai/knowledge/guides/2d-barcode-expired-product-checkout.md",
+    "json": "https://activatedigital.ai/knowledge/guides/2d-barcode-expired-product-checkout.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code",
+   "title": "How Can an On-Product Code Make Packaging Information More Accessible?",
+   "description": "See how an on-product code can route to accessible digital information while keeping routing, presentation, language and packaging-law duties separate.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code",
+    "markdown": "https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code.md",
+    "json": "https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product",
+   "title": "What Has to Be True Before an AI Agent Can Act on a Specific Product?",
+   "description": "See the stack an AI agent needs to act on a specific product: identity, governed data, trust, authorisation, a callable service and an auditable result.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product",
+    "markdown": "https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product.md",
+    "json": "https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/ai-agent-permission-to-buy",
+   "title": "How Can an AI Agent Prove It Has Permission to Buy for You?",
+   "description": "An AI agent proves permission to buy through a chain: agent recognition, captured user intent, checkout scope, payment authority.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/ai-agent-permission-to-buy",
+    "markdown": "https://activatedigital.ai/knowledge/guides/ai-agent-permission-to-buy.md",
+    "json": "https://activatedigital.ai/knowledge/guides/ai-agent-permission-to-buy.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data",
+   "title": "What Product Data Do AI Shopping Agents Need?",
+   "description": "What product data AI shopping agents need, why product truth and offer truth should stay separate, and how product feeds, UCP and MCP fit together.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data",
+    "markdown": "https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data.md",
+    "json": "https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data",
+   "title": "Can You Track Products with BLE or UWB Without Tracking People?",
+   "description": "BLE, UWB and RFID create different location evidence. Learn what each observation proves, what silence means and when asset tracking becomes people tracking.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data",
+    "markdown": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data.md",
+    "json": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking",
+   "title": "Can a Digital Product Passport Replace Labels, Manuals or CE Marking?",
+   "description": "A Digital Product Passport does not automatically replace physical labels, safety instructions or CE marking.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking",
+    "markdown": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking.md",
+    "json": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed",
+   "title": "Can a Digital Product Passport Replace a Retailer Product Feed?",
+   "description": "No. Governed DPP-style data can supply reusable product facts, but retailer feeds still need channel-specific price, availability, content and fulfilment state.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed",
+    "markdown": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed.md",
+    "json": "https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/choose-digital-product-passport-software",
+   "title": "How to Choose Digital Product Passport Software",
+   "description": "Choose DPP software with a real-product pilot. Test variants, missing data, conflicting evidence, updates and export before you commit.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-10-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/choose-digital-product-passport-software",
+    "markdown": "https://activatedigital.ai/knowledge/guides/choose-digital-product-passport-software.md",
+    "json": "https://activatedigital.ai/knowledge/guides/choose-digital-product-passport-software.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/connected-product-business-models-who-pays",
+   "title": "Who Pays for a Connected Product? The Economics of Identity and Data",
+   "description": "Connected products create costs and benefits across different actors. Use payer-beneficiary alignment to choose subscription, usage or shared-cost models.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/connected-product-business-models-who-pays",
+    "markdown": "https://activatedigital.ai/knowledge/guides/connected-product-business-models-who-pays.md",
+    "json": "https://activatedigital.ai/knowledge/guides/connected-product-business-models-who-pays.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/cost",
+   "title": "What a textile passport programme costs, and who can tell you",
+   "description": "What preparing textile passports costs in effort rather than in licence fees, what the published estimates actually say, and why the cost data barely exists.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/cost",
+    "markdown": "https://activatedigital.ai/knowledge/guides/cost.md",
+    "json": "https://activatedigital.ai/knowledge/guides/cost.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/digital-product-identity-resale",
+   "title": "Does Digital Product Identity Make Resale Easier?",
+   "description": "See which resale frictions persistent digital identity can reduce, and why it does not prove ownership, authenticity or higher resale value.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/digital-product-identity-resale",
+    "markdown": "https://activatedigital.ai/knowledge/guides/digital-product-identity-resale.md",
+    "json": "https://activatedigital.ai/knowledge/guides/digital-product-identity-resale.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/does-better-product-information-sell-more",
+   "title": "Does better product information sell more? What the evidence actually shows",
+   "description": "Three return figures circulate in this category and none survives being looked up. What the only controlled evidence found, and how to measure it yourself.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/does-better-product-information-sell-more",
+    "markdown": "https://activatedigital.ai/knowledge/guides/does-better-product-information-sell-more.md",
+    "json": "https://activatedigital.ai/knowledge/guides/does-better-product-information-sell-more.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall",
+   "title": "A Product Has Been Recalled. What Happens to Its Digital Product Passport?",
+   "description": "A recall does not turn the passport into the recall system. How consumer notification, passport corrections and EU Registry updates stay separate duties.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall",
+    "markdown": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall.md",
+    "json": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page",
+   "title": "Where Does a DPP Have to Appear on an Ecommerce Product Page?",
+   "description": "ESPR requires DPP access before a distance-sale contract, but no universal button position exists yet.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page",
+    "markdown": "https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page.md",
+    "json": "https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/dpp-erp-pim-plm-integration",
+   "title": "How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master",
+   "description": "A DPP should publish governed projections from ERP, PIM, PLM and event systems, not become another master. See the runtime integration architecture.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/dpp-erp-pim-plm-integration",
+    "markdown": "https://activatedigital.ai/knowledge/guides/dpp-erp-pim-plm-integration.md",
+    "json": "https://activatedigital.ai/knowledge/guides/dpp-erp-pim-plm-integration.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/dpp-eu-countries-languages",
+   "title": "Do I Need a Different Digital Product Passport for Every EU Country or Language?",
+   "description": "EU DPP rules do not generally require a new passport just because the language or Member State changes.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/dpp-eu-countries-languages",
+    "markdown": "https://activatedigital.ai/knowledge/guides/dpp-eu-countries-languages.md",
+    "json": "https://activatedigital.ai/knowledge/guides/dpp-eu-countries-languages.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence",
+   "title": "DPPs for Importers: What Data and Evidence to Get From the Manufacturer",
+   "description": "If you import into the EU, the DPP job starts before the border. Confirm the product rule, then build a manufacturer-to-importer handoff for the evidence.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence",
+    "markdown": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence.md",
+    "json": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/eu-dpp-registry-what-businesses-still-need",
+   "title": "The EU DPP Registry is live. What does your business still need to do?",
+   "description": "The EU DPP Registry indexes registrations, not full passports. See what businesses still need to structure, host, resolve, evidence and maintain.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/eu-dpp-registry-what-businesses-still-need",
+    "markdown": "https://activatedigital.ai/knowledge/guides/eu-dpp-registry-what-businesses-still-need.md",
+    "json": "https://activatedigital.ai/knowledge/guides/eu-dpp-registry-what-businesses-still-need.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/first-product-identifier-small-business",
+   "title": "Your First Product Identifier: GTIN, SKU, Barcode, EAN and UPC",
+   "description": "Do you need a barcode or GTIN for a new product? Separate SKU, GTIN, EAN, UPC and the barcode carrier, then follow the right first-identifier sequence.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/first-product-identifier-small-business",
+    "markdown": "https://activatedigital.ai/knowledge/guides/first-product-identifier-small-business.md",
+    "json": "https://activatedigital.ai/knowledge/guides/first-product-identifier-small-business.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/granularity",
+   "title": "How many passports a range needs, and why it is not settled",
+   "description": "Whether a textile passport sits at model, batch or item level, what the framework says about that choice, and what the registry already assumes.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/granularity",
+    "markdown": "https://activatedigital.ai/knowledge/guides/granularity.md",
+    "json": "https://activatedigital.ai/knowledge/guides/granularity.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/how-far-back",
+   "title": "How far up the chain you actually need to go",
+   "description": "Where each passport attribute becomes true, how far up the chain its evidence has to reach, and the one attribute where that depth cannot be avoided.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/how-far-back",
+    "markdown": "https://activatedigital.ai/knowledge/guides/how-far-back.md",
+    "json": "https://activatedigital.ai/knowledge/guides/how-far-back.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs",
+   "title": "Barcode, Passport or Digital Twin: How Much Digital State Does a Product Need?",
+   "description": "Choose the minimum digital state a physical-product decision actually needs, from an identifier or resolver to event history, sensing or a digital twin.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs",
+    "markdown": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs.md",
+    "json": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act",
+   "title": "How to get a say before the rules for your products are written",
+   "description": "The rules for your product group have not been written. Four routes exist for having a say before they are, spread across five Commission websites.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act",
+    "markdown": "https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act.md",
+    "json": "https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/mapping-to-the-eu-definitions",
+   "title": "What the EU's published definitions ask of your product data",
+   "description": "The EU publishes the definitions a passport must use. What the Article 12 semantic repository is, and why a product group needs its catalogue first.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/mapping-to-the-eu-definitions",
+    "markdown": "https://activatedigital.ai/knowledge/guides/mapping-to-the-eu-definitions.md",
+    "json": "https://activatedigital.ai/knowledge/guides/mapping-to-the-eu-definitions.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale",
+   "title": "The Denominator Problem: How to Measure Scans, Repairs, Recalls and Resale",
+   "description": "Measure scan, repair, recall and resale rates with the right eligible population, exposure rule and time window instead of dividing actions by the wrong total.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale",
+    "markdown": "https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale.md",
+    "json": "https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi",
+   "title": "Can You Scan a Medicine Package to Open Regulator-Authorised ePI?",
+   "description": "Regulator-authorised electronic product information exists in the EU, but scanning any medicine pack to reach the current authorised ePI is not yet deployed.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi",
+    "markdown": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi.md",
+    "json": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/missing-product-information-small-business",
+   "title": "When Product Information Is Missing: Solve It Internally, Ask a Supplier or Use a Specialist?",
+   "description": "A practical routing guide for missing product data: internal records, supplier evidence, authoritative external sources, specialist help or controlled unknown.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/missing-product-information-small-business",
+    "markdown": "https://activatedigital.ai/knowledge/guides/missing-product-information-small-business.md",
+    "json": "https://activatedigital.ai/knowledge/guides/missing-product-information-small-business.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-code-after-sale-services",
+   "title": "What Can a Product Code Do After the Sale?",
+   "description": "A product code can keep working after checkout, routing people to care, manuals, support, registration and other product-specific services.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-code-after-sale-services",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-code-after-sale-services.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-code-after-sale-services.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-condition-sensor-history",
+   "title": "What Changes When a Product Can Report Its Condition?",
+   "description": "Persistent item identity plus sensor history can turn product condition into a decision input for quality, warranty, routing and service.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-condition-sensor-history",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-condition-sensor-history.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-condition-sensor-history.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once",
+   "title": "Which Product Facts Actually Change a Business Decision?",
+   "description": "Only two attributes in an apparel catalogue pay off in more than one place. Three more look as though they do and fail silently in both directions.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-history-value",
+   "title": "Can a Product’s History Change What It Is Worth?",
+   "description": "See when item identity, lifecycle history and current market data can produce an item-specific value, and why a DPP does not guarantee resale uplift.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-history-value",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-history-value.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-history-value.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp",
+   "title": "How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP",
+   "description": "GTIN, SKU, ERP material IDs, PIM IDs, lots and serials are not synonyms. Build a typed crosswalk that preserves scope, granularity and cardinality.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint",
+   "title": "Product as an API Endpoint: Why Discovery Is Not Permission",
+   "description": "Product identity can make a service discoverable. It cannot make the call authorised. See what has to be in place before software may act on a product.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-identity-business-value",
+   "title": "Before the Passport: What Is Product Identity Actually Worth?",
+   "description": "Why stable, connected product identity pays back before a Digital Product Passport is required, with the evidence and its limits from GS1, eMAG, Google and NHS.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-17",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-17",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-identity-business-value",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-business-value.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-identity-business-value.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context",
+   "title": "What Changes When Product Identity Becomes a Join Key for External Data?",
+   "description": "See how stable product identity joins weather, recall, retailer and market data to make contextual decisions without turning the passport into a database.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-identity-external-data-context.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration",
+   "title": "Can One Product Identity Orchestrate Warranty, Repair and Returns?",
+   "description": "Product identity can join warranty, repair, recall, parts and returns workflows, but identity is not ownership, entitlement or action authority.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver",
+   "title": "Can a Product Tell Software Which Parts and Services It Needs?",
+   "description": "Product identity can already resolve compatible parts and services in bounded systems, from eBay's compatibility APIs to the GS1 resolver standard.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver",
+    "markdown": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver.md",
+    "json": "https://activatedigital.ai/knowledge/guides/product-parts-services-resolver.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/programmable-product-stack",
+   "title": "The Programmable Product: What Becomes Possible When Software Can Read One",
+   "description": "A programmable product combines persistent identity with resolution, sensing, memory, trust, context, decisions and actions. See what each decision needs.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/programmable-product-stack",
+    "markdown": "https://activatedigital.ai/knowledge/guides/programmable-product-stack.md",
+    "json": "https://activatedigital.ai/knowledge/guides/programmable-product-stack.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership",
+   "title": "Can Repair History Follow a Product to Its Next Owner?",
+   "description": "Repair history can already follow a product to its next owner inside governed ecosystems such as Apple and Ford.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership",
+    "markdown": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership.md",
+    "json": "https://activatedigital.ai/knowledge/guides/repair-history-across-ownership.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves",
+   "title": "What Does a Secure NFC Tap Actually Prove?",
+   "description": "Secure NFC can prove protected key participation and freshness signals, but not complete product authenticity. See the proof chain and its limits.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves",
+    "markdown": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves.md",
+    "json": "https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/shopify",
+   "title": "Digital Product Passports from a Shopify catalogue",
+   "description": "Turn your Shopify catalogue into a textile Digital Product Passport. See how existing data becomes a reviewed record, with clear evidence, gaps and next steps.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-10-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/shopify",
+    "markdown": "https://activatedigital.ai/knowledge/guides/shopify.md",
+    "json": "https://activatedigital.ai/knowledge/guides/shopify.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness",
+   "title": "Digital Product Passport Readiness for Small Businesses: What to Check First",
+   "description": "A practical DPP readiness sequence for small product businesses using simple systems, supplier evidence and existing product data.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness",
+    "markdown": "https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness.md",
+    "json": "https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/supply-chain-mapping-traceability-chain-of-custody",
+   "title": "Supply-chain mapping, traceability and chain of custody: what is the difference?",
+   "description": "The practical difference between supply-chain mapping, visibility, provenance, traceability and chain of custody, and which capability fits which job.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/supply-chain-mapping-traceability-chain-of-custody",
+    "markdown": "https://activatedigital.ai/knowledge/guides/supply-chain-mapping-traceability-chain-of-custody.md",
+    "json": "https://activatedigital.ai/knowledge/guides/supply-chain-mapping-traceability-chain-of-custody.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes",
+   "title": "How to Test Whether Product Information Changes a Business Outcome",
+   "description": "Test whether product information changes a business outcome with one treatment, a credible comparison, a pre-set outcome and a fixed measurement period.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes",
+    "markdown": "https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes.md",
+    "json": "https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have",
+   "title": "How to Build a Textile Digital Product Passport From Just a Handful of Inputs",
+   "description": "Build a textile Digital Product Passport from the data you already have. ActivateDigital builds the passport. You confirm the facts only you can know.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-05",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-05",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have",
+    "markdown": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have.md",
+    "json": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/what-a-working-programme-looks-like",
+   "title": "What a passport programme looks like when it works",
+   "description": "Across forty-six documented programmes, the ones still running attach the scan to a transaction rather than to a document.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/what-a-working-programme-looks-like",
+    "markdown": "https://activatedigital.ai/knowledge/guides/what-a-working-programme-looks-like.md",
+    "json": "https://activatedigital.ai/knowledge/guides/what-a-working-programme-looks-like.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/what-does-not-map",
+   "title": "Where product data stops meaning the same thing",
+   "description": "Why the same attribute name describes different objects in a commerce system and in a regulatory format, and where a mapping between them fails quietly.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/what-does-not-map",
+    "markdown": "https://activatedigital.ai/knowledge/guides/what-does-not-map.md",
+    "json": "https://activatedigital.ai/knowledge/guides/what-does-not-map.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/what-to-do-now",
+   "title": "What to do now, and what to refuse to do now",
+   "description": "No textile passport duty exists yet and no draft act has been published. How to sequence preparation by what can be undone, and the four decisions that cannot.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/what-to-do-now",
+    "markdown": "https://activatedigital.ai/knowledge/guides/what-to-do-now.md",
+    "json": "https://activatedigital.ai/knowledge/guides/what-to-do-now.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity",
+   "title": "When Does Lifecycle Data Need to Follow the Individual Product?",
+   "description": "See when lifecycle decisions need item-level continuity and when model, lot, part or measured condition is enough for repair, reuse or recycling.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity",
+    "markdown": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity.md",
+    "json": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp",
+   "title": "Who Can Update a Digital Product Passport After It Has Been Created?",
+   "description": "Manufacturers, providers, repairers and recyclers do not all have the same DPP edit rights. What ESPR leaves to each product's own rules, and why.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp",
+    "markdown": "https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp.md",
+    "json": "https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks",
+   "title": "Why Supply-Chain Traceability Breaks",
+   "description": "Diagnose supply-chain traceability failures by identity, scope, transformation, semantics, version, evidence, access or conflict before choosing the repair.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks",
+    "markdown": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks.md",
+    "json": "https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan",
+   "title": "How Can Product Presence Become a Business Event Without a Manual Scan?",
+   "description": "See how RFID reads and sensor measurements become governed business events through association, context, filtering and business rules, and where EPCIS fits.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan",
+    "markdown": "https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan.md",
+    "json": "https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/labs/product-identity-event-history-anomalies",
+   "title": "What Can Product Identity and Event History Flag as Suspicious?",
+   "description": "If one product identity is seen across a sequence of events, software can compare it with expected routes, timings and states and flag what looks wrong.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/labs/product-identity-event-history-anomalies",
+    "markdown": "https://activatedigital.ai/knowledge/labs/product-identity-event-history-anomalies.md",
+    "json": "https://activatedigital.ai/knowledge/labs/product-identity-event-history-anomalies.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/labs/product-proximity-permission",
+   "title": "When Does Product Proximity Become a Permission?",
+   "description": "Proximity is evidence, not permission. When UWB, Bluetooth or other proximity evidence can safely inform a product action, and what is checked first.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/labs/product-proximity-permission",
+    "markdown": "https://activatedigital.ai/knowledge/labs/product-proximity-permission.md",
+    "json": "https://activatedigital.ai/knowledge/labs/product-proximity-permission.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/2d-product-identity-map",
+   "title": "2D Product Identity Map: QR Code vs GS1 DataMatrix vs GS1 Digital Link",
+   "description": "Compare QR Code, GS1 DataMatrix and Data Matrix with GS1 Digital Link for a Digital Product Passport.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/2d-product-identity-map",
+    "markdown": "https://activatedigital.ai/knowledge/passport/2d-product-identity-map.md",
+    "json": "https://activatedigital.ai/knowledge/passport/2d-product-identity-map.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/ambition-2027-2d-barcodes",
+   "title": "Ambition 2027: What Retail's 2D Barcode Transition Means for Passports",
+   "description": "Ambition 2027 is a retail target, not an EU Digital Product Passport deadline. Dual marking, POS readiness and where QR and Data Matrix fit DPP planning.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/ambition-2027-2d-barcodes",
+    "markdown": "https://activatedigital.ai/knowledge/passport/ambition-2027-2d-barcodes.md",
+    "json": "https://activatedigital.ai/knowledge/passport/ambition-2027-2d-barcodes.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works",
+   "title": "Choosing a carrier that still works in five years",
+   "description": "Six things must still work for a product passport scan in five years, and only one is the printed mark. Which DPP layers you can change later.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works",
+    "markdown": "https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works.md",
+    "json": "https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/from-question-to-published-passport",
+   "title": "From Question to Published Passport: The Five Steps, and Who Does Each One",
+   "description": "The five steps from deciding you need a product passport (DPP) to having one that works: identifier, carrier, resolver, access and staying alive.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Last verified",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/from-question-to-published-passport",
+    "markdown": "https://activatedigital.ai/knowledge/passport/from-question-to-published-passport.md",
+    "json": "https://activatedigital.ai/knowledge/passport/from-question-to-published-passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership",
+   "title": "The code proves the record. It does not prove the product.",
+   "description": "A product passport (DPP) proves a record exists and is reachable. It does not bind that record to a physical object, and it does not record who owns one.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership",
+    "markdown": "https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership.md",
+    "json": "https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport",
+   "title": "An annotated textile Digital Product Passport",
+   "description": "An annotated textile Digital Product Passport, row by row, showing what resolved, what did not and why, on the real record structure with invented values.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport",
+    "markdown": "https://activatedigital.ai/knowledge/passport.md",
+    "json": "https://activatedigital.ai/knowledge/passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data",
+   "title": "DPP Data Requirements: Mandatory, Conditional and Voluntary Information",
+   "description": "How to distinguish mandatory, conditional and voluntary Digital Product Passport data without turning guidance into a universal field checklist.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data",
+    "markdown": "https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data.md",
+    "json": "https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp",
+   "title": "Can One 2D Barcode Handle Checkout, Packaging Information and a Passport?",
+   "description": "One 2D barcode can sometimes support checkout, packaging information and a Digital Product Passport.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp",
+    "markdown": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp.md",
+    "json": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/personal-data-and-gdpr",
+   "title": "Digital Product Passports and Personal Data: Where GDPR May Apply",
+   "description": "Where personal data can arise around a Digital Product Passport (DPP): product data, customer data, Registry accounts and business processing under GDPR.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/personal-data-and-gdpr",
+    "markdown": "https://activatedigital.ai/knowledge/passport/personal-data-and-gdpr.md",
+    "json": "https://activatedigital.ai/knowledge/passport/personal-data-and-gdpr.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/service-providers",
+   "title": "DPP service providers: who is allowed to hold your passport data, and what they may do with it",
+   "description": "The DPP framework makes you keep a product passport backup with a service provider and limits what it may do with your data, unless you agree otherwise.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/service-providers",
+    "markdown": "https://activatedigital.ai/knowledge/passport/service-providers.md",
+    "json": "https://activatedigital.ai/knowledge/passport/service-providers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/signing-the-record",
+   "title": "Signing passport data, and the gap a signature does not close",
+   "description": "A DPP data authentication standard is at formal vote. What signed product passport data establishes, and why the carrier standard excludes cryptography.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/signing-the-record",
+    "markdown": "https://activatedigital.ai/knowledge/passport/signing-the-record.md",
+    "json": "https://activatedigital.ai/knowledge/passport/signing-the-record.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/what-changes-a-decision",
+   "title": "What has to be true before a passport changes a decision",
+   "description": "A Digital Product Passport (DPP) can make better repair, reuse or recycling decisions possible. The six conditions that decide it, and where the chain breaks.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/what-changes-a-decision",
+    "markdown": "https://activatedigital.ai/knowledge/passport/what-changes-a-decision.md",
+    "json": "https://activatedigital.ai/knowledge/passport/what-changes-a-decision.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan",
+   "title": "What actually happens when somebody scans the code",
+   "description": "The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan",
+    "markdown": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.md",
+    "json": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you",
+   "title": "What you can take with you when you leave a product passport provider",
+   "description": "Nobody sells a guide to leaving a Digital Product Passport (DPP) provider. What belongs to you, and where the evidence behind your values gets stranded.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you",
+    "markdown": "https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you.md",
+    "json": "https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/when-the-link-dies",
+   "title": "When the link dies: what happens to a passport if the company holding it stops trading",
+   "description": "What happens to a Digital Product Passport (DPP) after the company holding it stops trading, and the one continuity mechanism the framework names.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/when-the-link-dies",
+    "markdown": "https://activatedigital.ai/knowledge/passport/when-the-link-dies.md",
+    "json": "https://activatedigital.ai/knowledge/passport/when-the-link-dies.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/who-decides-what-your-product-is-made-of",
+   "title": "Who decides what your product is made of when an AI answers for you",
+   "description": "AI shopping catalogue specifications carry no field for materials, certification or provenance. What that means for your product passport (DPP) data today.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/who-decides-what-your-product-is-made-of",
+    "markdown": "https://activatedigital.ai/knowledge/passport/who-decides-what-your-product-is-made-of.md",
+    "json": "https://activatedigital.ai/knowledge/passport/who-decides-what-your-product-is-made-of.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/passport/who-sees-what",
+   "title": "Who Can See What in a Digital Product Passport, and Who Decides Access",
+   "description": "A Digital Product Passport (DPP) is built for differentiated access, but every access decision waits on a product act not yet adopted for textiles.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/passport/who-sees-what",
+    "markdown": "https://activatedigital.ai/knowledge/passport/who-sees-what.md",
+    "json": "https://activatedigital.ai/knowledge/passport/who-sees-what.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x",
+   "title": "What Is a Data Space, and How Does Catena-X Fit DPP Architecture?",
+   "description": "What a data space does, how Catena-X combines connectors, digital twins and contracts, plus why that stack is not required for every EU DPP.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas",
+   "title": "Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)",
+   "description": "Compare a Digital Product Passport, digital twin and Asset Administration Shell, including IDTA’s AAS-to-DPP pathway and when a simpler DPP is enough.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data",
+   "title": "What Do EPCIS Events Add to Product Master Data?",
+   "description": "See what EPCIS event data adds to product master data: what happened, where, when, business step, disposition and transformation.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/eu-product-data-systems",
+   "title": "Product Data Across EU Systems: What Can Be Reused and What Must Stay Separate",
+   "description": "No single EU database replaces the others. A matrix for reusing product data across DPP, SCIP, EPREL, EUDR, EPR, PPWR, customs and technical documentation.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/eu-product-data-systems",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/eu-product-data-systems.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/eu-product-data-systems.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity",
+   "title": "Lot, Serial or Item: Which Identity Level Does an Operational Use Case Need?",
+   "description": "Choose lot, serial or item-level identity from the operational action and evidence needed, not from an assumption that every product needs serialisation.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-04",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-04",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/material-lineage-after-cutting-splitting-transformation",
+   "title": "How Do You Preserve Material Lineage After Cutting, Splitting or Transformation?",
+   "description": "How to preserve parent-child material evidence after cutting, slitting, splitting or transformation, with steel and aluminium examples and inheritance limits.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/material-lineage-after-cutting-splitting-transformation",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/material-lineage-after-cutting-splitting-transformation.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/material-lineage-after-cutting-splitting-transformation.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/model-variant-sku-facts",
+   "title": "Which Product Facts Belong at Model, Variant and SKU Level?",
+   "description": "Learn which product facts should live at model, variant, SKU, batch or item level, how inheritance works and how to avoid duplicated or wrongly scoped data.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/model-variant-sku-facts",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/model-variant-sku-facts.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/model-variant-sku-facts.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product",
+   "title": "When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?",
+   "description": "A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange",
+   "title": "How Do Companies Exchange Product Carbon Footprint Data? PACT and Versioning",
+   "description": "How to exchange Product Carbon Footprint data without losing method, identity, version or assurance context, with PACT v3 as a current implementation example.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/product-data-syndication",
+   "title": "What Is Product Data Syndication? How Product Data Becomes Retailer Feeds",
+   "description": "Product data syndication explained: govern source facts once, then map and transform them into a package for each retailer, marketplace or feed.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/product-data-syndication",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/product-data-syndication.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/product-data-syndication.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/small-business-without-pim",
+   "title": "How to Organise Product Data Without a PIM: A Small-Business Operating Model",
+   "description": "How a small ecommerce business can govern product data across Shopify, spreadsheets, shared files and supplier evidence without assuming enterprise software.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/small-business-without-pim",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/small-business-without-pim.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/small-business-without-pim.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data",
+   "title": "Your Technical File Holds Compliance Evidence. Which Parts Should Become Governed Product Data?",
+   "description": "Decide which technical-file facts should stay as evidence and which should become governed product data, with scope, provenance and reuse controls.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/untp",
+   "title": "What Is the UN Transparency Protocol (UNTP), and How Does It Work?",
+   "description": "What UNTP is, how its product, conformity, traceability and identity credentials work, and why the protocol remains emerging as of September 2026.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/untp",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/untp.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/untp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact",
+   "title": "Which System Should Own Each Product Fact?",
+   "description": "Learn how to choose the authoritative source for each product fact, separate system of record from evidence and resolve conflicts between ERP.",
+   "territory": "data",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact",
+    "markdown": "https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact.md",
+    "json": "https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/product-identity",
+   "title": "Product Identity: Where Do I Start, and What Does It Unlock?",
+   "description": "A practical route from stable product identity and governed data to GS1 Digital Link, connected services, Digital Product Passports and lifecycle use.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-16",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-16",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/product-identity",
+    "markdown": "https://activatedigital.ai/knowledge/product-identity.md",
+    "json": "https://activatedigital.ai/knowledge/product-identity.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification",
+   "title": "Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?",
+   "description": "“Beauty device” is a marketing category, not a single EU regulatory category. An electronic beauty product can be regulated as electrical/electronic…",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification",
+   "title": "Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?",
+   "description": "A connected toy can sit under toy safety, radio and cybersecurity rules at once. See what the 2030 Toy DPP does and what it does not replace.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/customs-and-the-border",
+   "title": "What Happens to a Digital Product Passport at the EU Border",
+   "description": "ESPR Article 15 writes a customs check on the passport into law, then makes the automated half wait for an interconnection that does not exist.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/customs-and-the-border",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/customs-and-the-border.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/customs-and-the-border.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/cyber-resilience-act-reporting",
+   "title": "Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now",
+   "description": "Cyber Resilience Act Article 14 reporting has applied since 11 September 2026: an early warning within 24 hours, then a fuller notification within 72.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/cyber-resilience-act-reporting",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/cyber-resilience-act-reporting.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/cyber-resilience-act-reporting.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock",
+   "title": "EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026",
+   "description": "Large enterprises can no longer destroy covered unsold apparel and footwear under ESPR. See scope, SME timing, disclosure and what to do now.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/dpp-non-compliance",
+   "title": "What Happens If You Do Not Comply with a Digital Product Passport Requirement?",
+   "description": "There is no single EU DPP fine. See how ESPR Article 74 penalties, market surveillance, consumer redress and product-specific rules actually work.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/dpp-non-compliance",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-non-compliance.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/dpp-non-compliance.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability",
+   "title": "Does a Digital Product Passport Require Supply Chain Traceability?",
+   "description": "Does a DPP require end-to-end supply chain traceability? Not universally. See what ESPR requires and when supplier, batch or event evidence matters.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/dpp-vs-epd",
+   "title": "Digital Product Passport vs EPD: What Is the Difference?",
+   "description": "Compare a Digital Product Passport with an EPD: purpose, legal basis, data scope, verification, construction links and when EPD data can be reused.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/dpp-vs-epd",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-vs-epd.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/dpp-vs-epd.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel",
+   "title": "DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?",
+   "description": "EPREL can reduce duplicate DPP data, but it is not simply the DPP. See current law, the June 2026 proposal and safe data-reuse boundaries.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/dpp-vs-scip",
+   "title": "DPP vs SCIP: Does a Digital Product Passport Replace a SCIP Notification?",
+   "description": "A DPP does not automatically replace a SCIP notification. See which identifiers and substance facts may be reused and which records stay separate.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/dpp-vs-scip",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/dpp-vs-scip.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/dpp-vs-scip.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry",
+   "title": "How to Enrol Your Organisation in the EU DPP Registry",
+   "description": "An EU Login gets a person in; it does not verify the business. DPP Registry enrolment: organisation verification, QSeal or QES, Commission declaration.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eu-dpp-vs-untp",
+   "title": "EU DPP vs UNTP DPP: What Is the Difference and Can They Work Together?",
+   "description": "Compare the EU Digital Product Passport with UNTP DPP, including law, registry, identity, data hosting and where UNTP can support EU implementation.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eu-dpp-vs-untp",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eu-dpp-vs-untp.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eu-dpp-vs-untp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026",
+   "title": "What Environmental Claims Can You Still Make in the EU from 27 September 2026?",
+   "description": "EU environmental claims rules have applied since 27 September 2026. What you can still claim, what is now prohibited or constrained and the evidence to hold.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-annex-i-change",
+   "title": "What Changed in EUDR Annex I, and Which Version Applies Now?",
+   "description": "Use EUDR Annex I as amended by Commission Delegated Regulation (EU) 2026/2102 for current classification work.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-annex-i-change",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-annex-i-change.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-annex-i-change.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement",
+   "title": "What Goes in an EUDR Due Diligence Statement, and What Stays Behind It?",
+   "description": "The statement is what you submit before placing or exporting. The Article 9 information is what you collect and keep. Two five-year clocks, two events.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-12",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-12",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-leather-footwear",
+   "title": "Is Leather or Footwear in EUDR Scope After the 2026 Annex I Amendment?",
+   "description": "A finished leather shoe is not in EUDR scope merely for containing cattle leather, and the 2026 Annex I amendment deleted the leather entries outright.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-leather-footwear",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-leather-footwear.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-leather-footwear.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents",
+   "title": "Are Palm Derivatives in Detergents in EUDR Scope, and What Do You Collect?",
+   "description": "A detergent is not automatically an EUDR relevant product because it contains a palm-derived ingredient.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation",
+   "title": "How Precise Does an EUDR Plot Geolocation Have to Be?",
+   "description": "At least six decimal digits of latitude and longitude, a point up to four hectares and a polygon above it. Article 2(28) sets the threshold, not guidance.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-12",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-12",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-scope",
+   "title": "Is My Product in EUDR Scope? Reading Annex I Against Your CN Code",
+   "description": "EUDR scope is decided by matching the product's CN classification to a relevant-product entry in Annex I, then reading the limits attached to that entry.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-scope",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-scope.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-scope.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-tyres-rubber",
+   "title": "Are Tyres and Rubber Parts in EUDR Scope After the 2026 Annex I Amendment?",
+   "description": "Some natural rubber stays in EUDR Annex I, but the 2026 amendment narrowed the scope. Which tyre and rubber products are in, and what to collect for them.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-tyres-rubber",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-tyres-rubber.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-tyres-rubber.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr-wood-products",
+   "title": "Are Furniture, Flooring, Panels and Wooden Packaging in EUDR Scope?",
+   "description": "Many wood products remain within EUDR Annex I, but scope must be decided from the current CN entry and its wording, not from the fact that an article looks.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr-wood-products",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-wood-products.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr-wood-products.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/eudr",
+   "title": "EUDR: Dates, Geolocation Data and What Product Teams Actually Need",
+   "description": "EUDR applies to the first cohort from 30 December 2026. Work out whether your product is in Annex I, what legal role you perform and what evidence you need.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/eudr",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/eudr.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/eudr.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/france-agec-product-sheet-vs-dpp",
+   "title": "Do You Need an AGEC Product Sheet, a Digital Product Passport or Both?",
+   "description": "Compare France's AGEC product sheet with a Digital Product Passport. Check scope, evidence and which product facts can be reused across the two outputs.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/france-agec-product-sheet-vs-dpp",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/france-agec-product-sheet-vs-dpp.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/france-agec-product-sheet-vs-dpp.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gb-ni-eu-market-rules",
+   "title": "Selling into GB, Northern Ireland or the EU: Which Product Rules Apply?",
+   "description": "Selling products in Great Britain, Northern Ireland or the EU? Start with the destination market, then check your role, product category and current rules.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gb-ni-eu-market-rules",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gb-ni-eu-market-rules.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gb-ni-eu-market-rules.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information",
+   "title": "What Product Information Must an EU Online Listing Show Under the GPSR?",
+   "description": "The manufacturer, responsible person, product identifiers and safety information an online offer to EU consumers must indicate. Regulation (EU) 2023/988.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-01",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-01",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties",
+   "title": "What Must a Marketplace Do Under the GPSR, and What Stays With the Seller?",
+   "description": "Article 22 attaches to the platform and Article 19 attaches to your offer. What the marketplace must be able to do, and what its terms cannot transfer.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-12",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-12",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers",
+   "title": "Does the GPSR Require a GTIN, and What Counts as Identifying a Product?",
+   "description": "No. Article 9 asks for a type, batch or serial number or another element allowing identification. It names no scheme. A retailer asking is not the law.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-12",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-12",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person",
+   "title": "Who Must Be Your EU Responsible Person Under the GPSR?",
+   "description": "Your EU responsible person must be an EU-based manufacturer, importer, authorised representative or fulfilment service provider. Who counts and their duties.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-12",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-12",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/gpsr-work-towards-a-passport",
+   "title": "GPSR to Digital Product Passport: How Much of Your Safety Work Carries Across?",
+   "description": "Two separate regulations, and neither discharges the other. What the product safety work you have already done contributes to a passport, and what does not.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/gpsr-work-towards-a-passport",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/gpsr-work-towards-a-passport.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/gpsr-work-towards-a-passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect",
+   "title": "How a DPP Requirement Moves from EU Planning to an Applicable Product Rule",
+   "description": "Understand when an EU Digital Product Passport requirement becomes applicable: Working Plan, delegated act, adoption, entry into force and application date.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry",
+   "title": "How to Register a DPP in the EU Registry, and What Happens After Submission",
+   "description": "Registering a DPP is not uploading the passport to Brussels. What the Registry takes after verification: UPI, form or file, validation, correlation IDs.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/marketplace-gates",
+   "title": "Why a listing gets refused: what the law requires, and what the platform adds",
+   "description": "A refused listing has two possible causes and they are fixed in different places. What a distance offer must show by law, and what the platform adds.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/marketplace-gates",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/marketplace-gates.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/marketplace-gates.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr",
+   "title": "Does Packaging Need a DPP? PPWR QR Codes and the Single-Carrier Rule",
+   "description": "PPWR is not a packaging DPP. Understand Article 12 QR/data-carrier rules, phased dates and when one carrier must serve product and packaging.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/passport-transfer",
+   "title": "What happens to your passports when the business changes hands",
+   "description": "A registered passport can transfer to another verified operator taking on its obligations. How Article 6a works for brand sales, mergers and insolvency.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/passport-transfer",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/passport-transfer.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/passport-transfer.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/permanent-magnets",
+   "title": "Critical Raw Materials Act: Permanent-Magnet Data Carriers and Passport Reuse",
+   "description": "Article 28 CRMA creates permanent-magnet label and data-carrier duties. See the corrected implementing deadline, required data and DPP reuse rule.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/permanent-magnets",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/permanent-magnets.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/permanent-magnets.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing",
+   "title": "The registrations that gate a listing are about your company, not your products",
+   "description": "Almost everything blocking a marketplace listing today is a fact about the business, not the garment: producer registration and an EU responsible person.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/registry-test-environment",
+   "title": "How to Use the EU DPP Registry Test Environment",
+   "description": "What the EU DPP Registry sandbox can test, how it differs from production, current Battery registration limits and what businesses should rehearse now.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/registry-test-environment",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/registry-test-environment.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/registry-test-environment.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/right-to-repair",
+   "title": "EU Right to Repair Directive: What Businesses Need to Do After 31 July 2026",
+   "description": "The Right to Repair transposition deadline has passed. See which products are covered, what businesses must do and why national implementation still matters.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/right-to-repair",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/right-to-repair.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/right-to-repair.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/second-hand",
+   "title": "Second-hand garments and the passport: why stock already on the market will never carry one",
+   "description": "A garment already on the market will not acquire a product passport. Why second-hand goods are not exempt as a class, and where the carve-out is written.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/second-hand",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/second-hand.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/second-hand.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles",
+   "title": "Smart Clothing and Connected Textiles: Textile Product, Electronics or Both?",
+   "description": "Smart clothing can be both a textile product and an electronic or connected product for different EU rules.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification",
+   "title": "Is a Smartwatch Jewellery, Electronics or Another DPP Category?",
+   "description": "A smartwatch can be a “watch” for one legal or commercial purpose and still be electronic, radio and battery-containing equipment for other EU rules.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/smartwatch-regulatory-classification.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/textile-epr",
+   "title": "EU Textile EPR: Dates, Registration and the Product Data Behind Producer Fees",
+   "description": "EU textile EPR now has a binding framework. See the 2027/2028 dates, Member-State registration model, producer fees and product data to prepare.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/textile-epr",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/textile-epr.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/textile-epr.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/textile-product-passport",
+   "title": "What is a textile Digital Product Passport?",
+   "description": "What a textile Digital Product Passport is, what it connects to and what is settled today, without pretending the unanswered parts are already law.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/textile-product-passport",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/textile-product-passport.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/textile-product-passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence",
+   "title": "Does Traceability Prove Supply-Chain Due Diligence?",
+   "description": "Understand why supply-chain traceability can support due diligence without replacing risk assessment, mitigation and other regime-specific due-diligence duties.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-10",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-10",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/uk-scope",
+   "title": "Does the UK have a Digital Product Passport requirement?",
+   "description": "Whether a UK clothing business sits inside the product passport regime, what the UK framework statute creates, and why a UK record and an EU passport differ.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/uk-scope",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/uk-scope.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/uk-scope.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides",
+   "title": "What a delegated act will actually decide about your products",
+   "description": "What is actually inside an ecodesign delegated act: the twelve things every act must specify, nine of them about the passport.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for",
+   "title": "What a retailer or a wholesaler actually asks you for",
+   "description": "Four supplier manuals read directly, and none requires a passport. What retailers collect instead, and where the retailer mandate claim came from.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-30",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-30",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/what-applies-today",
+   "title": "EU Product Regulation Action Radar: What Applies Now and What to Do",
+   "description": "Which EU product rules apply now: the unsold apparel destruction ban, PPWR, CRA reporting, right to repair, green claims and EUDR, and what to do next.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/what-applies-today",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/what-applies-today.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/what-applies-today.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/when-the-commodity-code-changes",
+   "title": "What happens when the commodity code on your registration changes",
+   "description": "The registry stores a commodity code, checks it once and keeps it for ten years, while the nomenclature is rewritten every year. What that leaves unresolved.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/when-the-commodity-code-changes",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/when-the-commodity-code-changes.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/when-the-commodity-code-changes.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/where-passport-data-lives",
+   "title": "The EU DPP Registry: what it stores and where passport data lives",
+   "description": "The Commission opened it on 20 July 2026. It holds identifiers, registration data and a pointer to a backup. Implementing Regulation (EU) 2026/1778.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-07",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/where-passport-data-lives",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/where-passport-data-lives.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/where-passport-data-lives.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation",
+   "title": "Who carries the Digital Product Passport obligation?",
+   "description": "Who may carry Digital Product Passport obligations in the EU, including manufacturers and importers, and what is not yet settled for textiles.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-08-28",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-08-28",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation",
+    "markdown": "https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation.md",
+    "json": "https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/small-business",
+   "title": "Product Data and Digital Product Passports for Small Businesses",
+   "description": "A practical route through DPP rules, product data, evidence and implementation for smaller product businesses.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-02",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-02",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/small-business",
+    "markdown": "https://activatedigital.ai/knowledge/small-business.md",
+    "json": "https://activatedigital.ai/knowledge/small-business.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/start",
+   "title": "Where Do I Start With a Digital Product Passport?",
+   "description": "Scope first, then product identity, then the data, then the evidence. Seven governed routes through ActivateDigital Knowledge.",
+   "territory": "impl",
+   "category": null,
+   "last_verified": "2026-09-19",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-19",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/start",
+    "markdown": "https://activatedigital.ai/knowledge/start.md",
+    "json": "https://activatedigital.ai/knowledge/start.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/dpp-claims-audit",
+   "title": "DPP Claims Audit: What Is Actually Established?",
+   "description": "Recurring Digital Product Passport claims checked against current EU primary sources, with the canonical Knowledge page for each full answer.",
+   "territory": "evid",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/dpp-claims-audit",
+    "markdown": "https://activatedigital.ai/knowledge/status/dpp-claims-audit.md",
+    "json": "https://activatedigital.ai/knowledge/status/dpp-claims-audit.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/dpp-regulatory-change-log",
+   "title": "Digital Product Passport Regulatory Change Log",
+   "description": "There is no single DPP clock. A change log should tell you what moved, not re-explain the whole law.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-20",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-20",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/dpp-regulatory-change-log",
+    "markdown": "https://activatedigital.ai/knowledge/status/dpp-regulatory-change-log.md",
+    "json": "https://activatedigital.ai/knowledge/status/dpp-regulatory-change-log.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation",
+   "title": "Do ISO/IEC JTC 5 and ISO 25534-1 Change the EU DPP Standards?",
+   "description": "ISO/IEC JTC 5 now coordinates global DPP standardisation, but its first project ISO 25534-1 sits at stage 10.99 and is not a published standard yet.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-09-06",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-06",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation",
+    "markdown": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation.md",
+    "json": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/green-claims-directive",
+   "title": "What Actually Happened to the Green Claims Directive?",
+   "description": "The Green Claims Directive proposal is still ongoing, not binding law. Separate its status from the environmental-claims rules applying 27 September 2026.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-09-03",
+   "verified_label": "Last verified",
+   "dateModified": "2026-09-03",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/green-claims-directive",
+    "markdown": "https://activatedigital.ai/knowledge/status/green-claims-directive.md",
+    "json": "https://activatedigital.ai/knowledge/status/green-claims-directive.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/standards",
+   "title": "Which Digital Product Passport standards carry a presumption of conformity?",
+   "description": "Six of the eight European horizontal DPP standards have their references in the Official Journal. Which six, what citation changes and what it does not do.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-11-07",
+   "verified_label": "Last verified",
+   "dateModified": "2026-11-07",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/standards",
+    "markdown": "https://activatedigital.ai/knowledge/status/standards.md",
+    "json": "https://activatedigital.ai/knowledge/status/standards.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/status/textile-passport",
+   "title": "Textile Digital Product Passport status",
+   "description": "A maintained view of what is in force, adopted, expected or not yet set for textile Digital Product Passports, with primary sources and verification dates.",
+   "territory": "dpp",
+   "category": null,
+   "last_verified": "2026-10-18",
+   "verified_label": "Sources as at",
+   "dateModified": "2026-10-18",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/status/textile-passport",
+    "markdown": "https://activatedigital.ai/knowledge/status/textile-passport.md",
+    "json": "https://activatedigital.ai/knowledge/status/textile-passport.json"
+   }
+  },
+  {
+   "url": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport",
+   "title": "EU Vehicle Passport (DCVP): What Changes for Cars and Vans from 2032?",
+   "description": "From 1 September 2032, each vehicle within the adopted Article 13 of Regulation (EU) 2026/1738 must have a Digital Circularity Vehicle Passport, or DCVP.",
+   "territory": "reg",
+   "category": null,
+   "last_verified": "2026-10-21",
+   "verified_label": "Last verified",
+   "dateModified": "2026-10-21",
+   "alternates": {
+    "html": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport",
+    "markdown": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport.md",
+    "json": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport.json"
+   }
+  }
+ ]
+}

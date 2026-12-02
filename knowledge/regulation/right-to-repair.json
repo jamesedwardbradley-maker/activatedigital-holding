@@ -1,0 +1,41 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/right-to-repair",
+ "title": "EU Right to Repair Directive: What Businesses Need to Do After 31 July 2026",
+ "description": "The Right to Repair transposition deadline has passed. See which products are covered, what businesses must do and why national implementation still matters.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "The EU Right to Repair Directive has moved past the “future law” stage. **Directive (EU) 2024/1799 required Member States to transpose it by [31 July 2026](https://activatedigital.ai/knowledge/data) and to apply their measures from the same date.** The EU-level repair obligation is not a blanket duty to repair every consumer product.",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/right-to-repair#legislation-32024l1799",
+   "celex": "32024L1799",
+   "name": "Directive (EU) 2024/1799",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/right-to-repair#legislation-32026l0074",
+   "celex": "32026L0074",
+   "name": "Commission Delegated Directive (EU) 2026/74",
+   "legislationDate": "2026-01-12"
+  }
+ ],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#right-to-repair",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/right-to-repair",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/right-to-repair.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/right-to-repair.json"
+ }
+}

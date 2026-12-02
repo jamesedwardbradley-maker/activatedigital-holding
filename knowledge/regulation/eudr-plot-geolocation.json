@@ -1,0 +1,31 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation",
+ "title": "How Precise Does an EUDR Plot Geolocation Have to Be?",
+ "description": "At least six decimal digits of latitude and longitude, a point up to four hectares and a polygon above it. Article 2(28) sets the threshold, not guidance.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**The Regulation states the precision itself, so nobody has to infer it. At least six decimal digits of latitude and longitude. A single point is enough for a plot of four hectares or less. Above four hectares, for commodities other than cattle, it has to be a polygon with enough points to describe the perimeter.**",
+ "last_verified": "2026-09-12",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-12",
+ "dateModified": "2026-09-12",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1115-20251226",
+   "name": "Regulation (EU) 2023/1115, consolidated text"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
+  "https://activatedigital.ai/knowledge/glossary#eudr"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation.json"
+ }
+}

@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Happens Between a Scan and a Passport</title>
+<meta name="description" content="The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="What Happens Between a Scan and a Passport">
+<meta property="og:description" content="The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-passport-what-happens-when-you-scan.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Happens Between a Scan and a Passport">
+<meta name="twitter:description" content="The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-passport-what-happens-when-you-scan.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan", "url": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan", "name": "What actually happens when somebody scans the code", "description": "The four layers between a code on a garment and a product passport on screen, what a conformant DPP resolver must do and five things no standard specifies.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "headline": "What actually happens when somebody scans the code", "publisher": {"@id": "https://activatedigital.ai/#org"}, "dateModified": "2026-10-18", "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-passport-what-happens-when-you-scan.jpg", "datePublished": "2026-09-01", "mentions": [{"@id": "https://activatedigital.ai/knowledge/glossary#resolver"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gtin"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1-digital-link"}, {"@id": "https://activatedigital.ai/knowledge/glossary#qr-code"}, {"@id": "https://activatedigital.ai/knowledge/glossary#nfc"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "A passport", "item": "https://activatedigital.ai/knowledge/passport"}, {"@type": "ListItem", "position": 4, "name": "What happens when you scan", "item": "https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" aria-current="true" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-dpp" aria-label="Collapse Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/passport/what-happens-when-you-scan" aria-current="page">What Happens Between a Scan and a Passport</a></li><li><a href="/knowledge/passport">Textile Digital Product Passport Example</a></li><li><a href="/knowledge/digital-product-passport/batteries/second-life">What Happens to a Battery Passport After Reuse, Repurposing or Remanufacturing?</a></li><li><a href="/knowledge/fields/gs1-digital-link">GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport</a></li><li><a href="/knowledge/fields/identifiers">Barcodes and Product Identifiers: What You Need</a></li><li><a href="/knowledge/passport/2d-product-identity-map">2D Product Identity Map: QR Code vs GS1 DataMatrix vs GS1 Digital Link</a></li><li><a href="/knowledge/passport/choosing-a-carrier-that-still-works">QR, Data Matrix or NFC: Choosing a Lasting Carrier</a></li><li><a href="/knowledge/passport/from-question-to-published-passport">From Question to Published Passport: The Five Steps, and Who Does Each One</a></li><li><a href="/knowledge/passport/identity-authentication-and-ownership">Does a Product Passport Prove a Product Is Genuine?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-data" aria-label="Expand Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" hidden role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data">Can You Track Products with BLE or UWB Without Tracking People?</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master</a></li><li><a href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</a></li><li><a href="/knowledge/guides/what-does-not-map">Where Product Data Stops Meaning the Same Thing</a></li><li><a href="/knowledge/labs/product-events-without-manual-scan">How Can Product Presence Become a Business Event Without a Manual Scan?</a></li><li><a href="/knowledge/product-data/data-spaces-catena-x">What Is a Data Space, and How Does Catena-X Fit DPP Architecture?</a></li><li><a href="/knowledge/product-data/dpp-vs-digital-twin-aas">Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)</a></li><li><a href="/knowledge/product-data/epcis-events-vs-product-master-data">What Do EPCIS Events Add to Product Master Data?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-impl" aria-label="Expand Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" hidden role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/2d-barcode-expired-product-checkout">Can a 2D Barcode Stop an Expired Product at Checkout?</a></li><li><a href="/knowledge/guides/accessible-packaging-product-code">How Can an On-Product Code Make Packaging Information More Accessible?</a></li><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">What Has to Be True Before an AI Agent Can Act on a Specific Product?</a></li><li><a href="/knowledge/guides/ai-agent-permission-to-buy">How Can an AI Agent Prove It Has Permission to Buy for You?</a></li><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a></li><li><a href="/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking">Can a Digital Product Passport Replace Labels, Manuals or CE Marking?</a></li><li><a href="/knowledge/guides/can-dpp-replace-retailer-product-feed">Can a Digital Product Passport Replace a Retailer Product Feed?</a></li><li><a href="/knowledge/guides/choose-digital-product-passport-software">How to Choose Digital Product Passport Software</a></li><li><a href="/knowledge/guides/connected-product-business-models-who-pays">Who Pays for a Connected Product? The Economics of Identity and Data</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">This might be useful</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/passport/who-sees-what" data-k-pn="next" data-k-pn-pos="rail">Who Can See What in a Digital Product Passport</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div><nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge/passport">A passport</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">What happens when you scan</span></li>
+  </ol>
+</nav>
+
+<div class="k-ph">
+      <h1>What actually happens when somebody scans the code</h1>
+
+      <p class="k-def" data-ad-object="deck" data-ad-width="prose">Four things happen, in a fixed order. A carrier is read, an address comes out of it, a service matches the identifier inside that address and a redirect is issued to a target somebody chose in advance. Only the last step is governed by a standard, and it is a <span class="kx-t-w">resolver<a class="kx-t" data-kx-t="resolver" href="/knowledge/glossary#resolver" aria-label="What is Resolver?"></a></span> standard rather than a passport standard. The five things that standard does not specify are the more useful half of this page.</p>
+<div class="k-ph-meta">
+        <dl class="k-dates"><div><dt>Reading time</dt><dd>16 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Sources as at</dt><dd><time datetime="2026-10-18">18 October 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-09-01">1 September 2026</time></dd></div><div><dt>Sources</dt><dd><a href="#sources">5</a></dd></div></dl>
+        <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share</summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fpassport%2Fwhat-happens-when-you-scan" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="14" height="14" rx="2.2"/><path d="M6.6 8.7v5M6.6 6.4v.01"/><path d="M9.6 13.7v-5M9.6 10.4a1.9 1.9 0 0 1 3.8 0v3.3"/></svg>LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fpassport%2Fwhat-happens-when-you-scan&text=What%20Happens%20Between%20a%20Scan%20and%20a%20Passport" target="_blank" rel="noopener noreferrer"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l12 12M16 4 4 16"/></svg>X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan" data-k-title="What Happens Between a Scan and a Passport" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share…</button>
+  </div>
+</details>
+      </div><!--kx-s2hero--><figure class="k-hero k-fy45"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/product-identity/shop-clothing-phone-passport-qr-shared-scan-01.webp" alt="In a clothing shop one phone shows a Digital Product Passport QR code while a second phone scans it." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/product-identity/shop-clothing-phone-passport-qr-shared-scan-01.w320.webp 320w, /assets/editorial/product-identity/shop-clothing-phone-passport-qr-shared-scan-01.w640.webp 640w, /assets/editorial/product-identity/shop-clothing-phone-passport-qr-shared-scan-01.w960.webp 960w, /assets/editorial/product-identity/shop-clothing-phone-passport-qr-shared-scan-01.webp 1376w"></div></figure><!--/kx-s2hero-->
+
+    </div>
+
+<!--kx-answer-first-->
+
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="answer" data-toc="In 60 seconds" data-kx-depth="answer" data-kx-answer="primary" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="the-short-answer-h" class="kx-sec-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 10h7.1"/><circle cx="14" cy="10" r="2.7"/><path d="M12.8 10.1l.9.9 1.6-2"/></svg>In 60 seconds</h2>
+  <p>Four things happen, in that order, every time. A device reads the carrier. The carrier yields an address. A service matches the identifier inside that address against something it holds and answers with a redirect to a target address that somebody chose in advance.</p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>The framework requires the identifier and the carrier to meet the ISO/IEC 15459 series listed in its Annex III, or equivalent European or international standards. No article names a numbering scheme.</li><li>A conformant resolver must act on the requested link type, should take account of the requested language and may take account of the requested format. Anything else is optional and the standard does not define it.</li><li>A malformed address and a well formed one naming an unheld identifier must get different errors. An error never gets a success response.</li><li>The resolver standard specifies no trust model, no continuity or retirement protocol and no caching guidance.</li><li>Under the scheme's current rules, a <span class="kx-t-w">GTIN<a class="kx-t" data-kx-t="gtin" href="/knowledge/glossary#gtin" aria-label="What is GTIN?"></a></span> once allocated to a trade item must not be reallocated to another, with narrow exceptions.</li></ul><!--/kx-sum--><!--kx-more--><div class="k-ans-more" id="answer-more">
+  <p>Only the last of those is governed by a standard, and it is a resolver standard rather than a passport standard. Most people arguing about what the code does have not read it. It says what the service must do when it is asked, what it must say when it holds nothing and what it must never do. It says very little about what sits at the target address, and nothing whatever about whether the party answering is entitled to.</p>
+  <p>If a supplier has described a resolver as the intelligent part of a passport programme, read the section on the three context axes. A worked example of what a scan lands on, row by row, is on the <a class="k-lnk" href="/knowledge/passport">annotated passport</a>.</p>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools--><!--kx-gs1--><aside class="k-gs1" aria-label="Get a GTIN from GS1 UK"><p><b>Need a GTIN for your own products?</b> <span class="kx-t-w">GS1<a class="kx-t" data-kx-t="gs1" href="/knowledge/glossary#gs1" aria-label="What is GS1?"></a></span> UK issues them in the UK, with the barcodes that carry them. Your own GTINs are recognised by retailers and marketplaces worldwide, and they are what a GS1 Digital <span class="kx-t-w">Link<a class="kx-t" data-kx-t="gs1-digital-link" href="/knowledge/glossary#gs1-digital-link" aria-label="Definition of GS1 Digital Link"></a></span> on your passport is built from.</p><p class="k-gs1-go"><a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener">Get one from GS1 UK&nbsp;&#8599;</a><a href="/gtin-checker">Already have one? Check it&nbsp;&rarr;</a></p></aside><!--/kx-gs1-->
+<!--kx-journey--><nav class="kx-journey" aria-label="A passport from carrier to handover" data-ad-object="journey" data-ad-role="guided-route" data-ad-width="wide"><p class="kx-journey-k">Journey · 3 of 6</p><ol><li><a class="kx-journey-a" href="/knowledge/passport/choosing-a-carrier-that-still-works"><span class="kx-journey-n">01</span><span class="kx-journey-stage">CARRIER</span><span class="kx-journey-title">Choosing a carrier that still works in five years</span></a></li><li><a class="kx-journey-a" href="/knowledge/fields/the-three-identifiers"><span class="kx-journey-n">02</span><span class="kx-journey-stage">IDENTIFIERS</span><span class="kx-journey-title">A passport needs three identifiers, and most catalogues hold one</span></a></li><li><a class="kx-journey-a is-current" href="/knowledge/passport/what-happens-when-you-scan" aria-current="page"><span class="kx-journey-n">03</span><span class="kx-journey-stage">SCAN</span><span class="kx-journey-title">What actually happens when somebody scans the code</span></a></li><li><a class="kx-journey-a" href="/knowledge/passport/who-sees-what"><span class="kx-journey-n">04</span><span class="kx-journey-stage">ACCESS</span><span class="kx-journey-title">Who Can See What in a Digital Product Passport , and Who Decides Access</span></a></li><li><a class="kx-journey-a" href="/knowledge/passport/when-the-link-dies"><span class="kx-journey-n">05</span><span class="kx-journey-stage">FAILURE</span><span class="kx-journey-title">When the link dies: what happens to a passport if the company holding it stops trading</span></a></li><li><a class="kx-journey-a" href="/knowledge/passport/what-you-can-take-with-you"><span class="kx-journey-n">06</span><span class="kx-journey-stage">EXIT</span><span class="kx-journey-title">What you can take with you when you leave a product passport provider</span></a></li></ol></nav><!--/kx-journey-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#answer">In 60 seconds</a></li>
+<li><a href="#layers">The four layers</a></li>
+<li><a href="#framework">What the framework asks</a></li>
+<li><a href="#iso">The route that is not a scheme</a></li>
+<li><a href="#must">What a resolver must do</a></li>
+<li><a href="#absences">The five absences</a></li>
+<li><a href="#axes">Three context axes</a></li>
+<li><a href="#dynamism">Where dynamism belongs</a></li>
+<li><a href="#ask">Five questions for a vendor</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</details>
+
+<section class="k-sec" id="layers" data-toc="The four layers" data-kx-depth="detail">
+  <h2 id="four-layers-routinely-collapsed-into-one-h">Four layers, routinely collapsed into one</h2>
+  <p>Almost every argument about this subject is conducted with a single noun. Somebody says the QR <span class="kx-t-w">code<a class="kx-t" data-kx-t="qr-code" href="/knowledge/glossary#qr-code" aria-label="Definition of qR code"></a></span> and means four separable things at once, and a decision about one of them then gets made on the strength of a point about another. The four are an identifier, an address, a carrier and a resolver. They fail in different ways, cost different amounts and belong to different people.</p>
+
+  <figure class="k-fig" data-ad-object="diagram" data-ad-width="wide">
+    <div class="k-fig-w" tabindex="0" role="group" aria-label="The four layers of identity. The four separable things behind a scan, with what">
+      <svg class="k-dgm" viewBox="0 0 900 300" role="img" aria-labelledby="fig-layers-t">
+        <title id="fig-layers-t">The four separable layers between a garment and a passport: an identifier, an address, a carrier and a resolver, with what each one is and what each one is not.</title>
+
+        <text class="d-k" x="20" y="24">FOUR SEPARABLE THINGS, ROUTINELY COLLAPSED INTO ONE</text>
+
+        <rect class="d-box" x="20" y="42" width="185" height="186" rx="8"/>
+        <text class="d-k" x="34" y="68">ONE</text>
+        <text class="d-t" x="34" y="92">An identifier</text>
+        <text class="d-s" x="34" y="114">A number. It names the</text>
+        <text class="d-s" x="34" y="129">product.</text>
+        <text class="d-k d-neg" x="34" y="158">IS NOT</text>
+        <text class="d-s" x="34" y="180">An address. A claim</text>
+        <text class="d-s" x="34" y="195">about the product.</text>
+
+        <path class="d-line" d="M209 135 H246"/>
+
+        <rect class="d-box" x="250" y="42" width="185" height="186" rx="8"/>
+        <text class="d-k" x="264" y="68">TWO</text>
+        <text class="d-t" x="264" y="92">An address</text>
+        <text class="d-s" x="264" y="114">A URL grammar that</text>
+        <text class="d-s" x="264" y="129">carries the identifier.</text>
+        <text class="d-k d-neg" x="264" y="158">IS NOT</text>
+        <text class="d-s" x="264" y="180">The identifier. The</text>
+        <text class="d-s" x="264" y="195">domain it happens to</text>
+        <text class="d-s" x="264" y="210">sit on.</text>
+
+        <path class="d-line" d="M439 135 H476"/>
+
+        <rect class="d-box" x="480" y="42" width="185" height="186" rx="8"/>
+        <text class="d-k" x="494" y="68">THREE</text>
+        <text class="d-t" x="494" y="92">A carrier</text>
+        <text class="d-s" x="494" y="114">The printed code on</text>
+        <text class="d-s" x="494" y="129">the garment.</text>
+        <text class="d-k d-neg" x="494" y="158">IS NOT</text>
+        <text class="d-s" x="494" y="180">Data. It holds an</text>
+        <text class="d-s" x="494" y="195">address and no more.</text>
+
+        <path class="d-line" d="M669 135 H706"/>
+
+        <rect class="d-box-a" x="710" y="42" width="185" height="186" rx="8"/>
+        <text class="d-k" x="724" y="68">FOUR</text>
+        <text class="d-t" x="724" y="92">A resolver</text>
+        <text class="d-s" x="724" y="114">A service. It answers</text>
+        <text class="d-s" x="724" y="129">with a redirect.</text>
+        <text class="d-k d-neg" x="724" y="158">IS NOT</text>
+        <text class="d-s" x="724" y="180">A check that whoever</text>
+        <text class="d-s" x="724" y="195">runs it holds the</text>
+        <text class="d-s" x="724" y="210">identifier.</text>
+
+        <path class="d-rule" d="M20 252 H880"/>
+        <text class="d-s" x="20" y="274">Only the fourth is a service. The first three are printed or written down and cannot be revised once goods are in circulation.</text>
+      </svg>
+    </div>
+    <figcaption class="k-fig-c" data-ad-object="caption" data-ad-width="prose"><b>The four layers of identity.</b> The four separable things behind a scan, with what each is and what each is not. The resolver box carries the word redirect deliberately: a redirect is what the standard specifies, and it is a weaker thing than the word resolver suggests. No scheme is drawn as the incumbent, because the framework names none. Drawn from the resolver standard as read at the reference site, sources as at 28 August 2026.</figcaption>
+  </figure>
+
+  <p>Keeping the four apart matters because three of them cannot be revised. Ink, geometry and a printed number are fixed at the moment the label is made, and the garment carrying them is in somebody's wardrobe years later. Only the resolver can be changed afterwards, so it ends up absorbing every problem the other three created.</p>
+  <p>What an identifier has to do before any of this works, and how many of them a catalogue needs, is set out on <a class="k-lnk" href="/knowledge/fields/identifiers">identifiers</a>.</p>
+  <p>One question about that first layer has a settled answer, and a good deal of planning rests on it. The numbering scheme's general specifications settle it: since 1 January 2019 an allocated GTIN must not be reallocated to another trade item. The only exceptions are numbers never published or shared only as drafts, and numbers withdrawn before that date, which may be reused one final time under the older rules. How we handle a question in that state is set out in <a class="k-lnk" href="/knowledge/evidence">how we know</a>.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-zz-8-where-the-registry-sits-relative-to-the-scan" data-toc="Where the Registry sits relative to th" data-kx-depth="why">
+  <h2 id="pub-zz-8-where-the-registry-sits-relative-to-the-scan-h">Where the Registry sits relative to the scan</h2>
+  <p>The Registry sits outside that scan path. <a href="/knowledge/guides/eu-dpp-registry-what-businesses-still-need">See how the resolver, hosted passport and EU registration layer fit together from a business point of view.</a></p>
+</section>
+<!--/pub-patch-->
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-scan-cross-layer-map" data-toc="Choosing the code itself" data-kx-depth="why">
+  <h2 id="pub-scan-cross-layer-map-h">Choosing the code itself</h2>
+  <p>If the open question is <strong>which physical 2D code and syntax to choose</strong>, use the <a href="/knowledge/passport/2d-product-identity-map">2D Product Identity Map</a>. This page covers what happens after the scan, not the QR-versus-Data-Matrix selection itself.</p>
+<p>The address is the part worth settling before the symbol, and it is easier to judge when you can see one. You can <a class="k-lnk" href="/gs1-digital-link-generator">build the address the scan resolves to</a> and read what it encodes.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="framework" data-toc="What the framework asks" data-kx-depth="why">
+  <h2 id="what-the-framework-asks-and-what-it-does-not-nam-h">What the framework asks, and what it does not name</h2>
+  <p>The framework requires the identifier and the carrier to meet the ISO/IEC 15459 series named in Annex III, or equivalent European or international standards. It names no scheme in its articles or its definitions, and Annex III lists the GTIN only as one item a product act may select. That is a smaller statement than it sounds and a considerably more useful one.</p>
+  <p>A numbering scheme in wide commercial use is a strong candidate for satisfying a requirement written that way. Being a strong candidate is not the same as being named. Anybody telling you that the law requires a particular family of number is describing a market position as though it were a provision, and the correction is available in the text itself.</p>
+  <aside class="k-plain" id="P-01" aria-labelledby="P-01-h" data-ad-object="callout" data-ad-role="plain-english" data-ad-width="prose">
+  <p class="k-plain-h" id="P-01-h"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 4.2h11.2a.9.9 0 0 1 .9.9v7.4a.9.9 0 0 1-.9.9H8.3l-3.4 2.8v-2.8h-.5a.9.9 0 0 1-.9-.9V5.1a.9.9 0 0 1 .9-.9Z"/><path d="M6.8 7.6h6.4M6.8 10.2h4"/></svg>In plain English</p>
+  <p class="k-plain-t">The framework asks for an identifier that meets the ISO/IEC 15459 series named in Annex III, or equivalent European or international standards. It does not name a numbering scheme as the one to use. A scheme in wide use is a candidate for satisfying that requirement. It is not an incumbent by law.</p>
+  <p class="k-plain-k"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.3 17.4 16H2.6L10 3.3Z"/><path d="M10 8.4v3.1M10 13.7h.01"/></svg>What this keeps: The difference between a requirement to use recognised standards and a requirement to use one particular scheme</p>
+  <p class="k-prov kc-ev" data-ad-object="source-note" data-ad-width="prose"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span class="k-prov-l">Based on</span><span class="k-prov-s"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628" rel="noopener">Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text<svg class="k-ic-x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.6 4.4h4v4"/><path d="m15.6 4.4-6 6"/><path d="M14.2 11.6v3.5a1 1 0 0 1-1 1H4.9a1 1 0 0 1-1-1V6.8a1 1 0 0 1 1-1h3.5"/></svg></a></span><span class="k-prov-d">Checked 28 August 2026</span></p>
+</aside>
+  <p>Nor does the framework specify the resolver at all. The obligation to keep the passport reachable falls on an <a class="k-lnk" href="/knowledge/regulation/who-carries-the-obligation">economic operator</a>, and how that reachability is engineered is left to standards and to whoever operates the service. What a claim of conformance to a published standard is worth, and what it is not, is set out on <a class="k-lnk" href="/knowledge/status/standards">standards and conformity</a>.</p>
+</section>
+
+<section class="k-sec" id="iso" data-toc="The route that is not a scheme" data-kx-depth="why">
+  <h2 id="the-route-that-is-not-a-scheme-h">The route that is not a scheme</h2>
+  <p>Because the framework names no scheme, there is a route to an identifier that does not begin with joining one, though whether it satisfies the European identifier standard is something we cannot tell you. It is written about far less than it deserves.</p>
+  <p>An international standard already covers the encoding and resolution of identifiers over HTTP. Its published scope describes a structure that is simultaneously an address and a composition of identification properties, two ways of making an identifier unique (identifiers that do not depend on the domain name they are served from, or the domain name itself) and a common interface for querying online services about identified items. That is the same architectural pattern, lifted out of one organisation's governance and placed under a standards body.</p>
+  <p>We have confirmed that the standard exists and read its catalogue scope. We have not read the document. Nothing on this page describes a requirement inside it, and nothing here should be used to argue that it is equivalent to anything else until somebody has read both.</p>
+  <h3 id="a-correction-the-estate-owed-its">A correction we owed our readers</h3>
+  <p>That international standard is a resolver and identifier encoding standard, not a product passport standard, and it has been described as one on surfaces including our own. What somebody invoking it is claiming is resolver conformance, which is real, narrower and a perfectly good thing to claim. It's a different claim, and a procurement conversation ought to be able to survive the difference.</p>
+  <p>For a regulator-led example, see <a class="k-lnk" href="/knowledge/guides/medicine-package-regulator-authorised-epi">scanning a medicine pack for authorised ePI</a>.</p>
+</section>
+
+<section class="k-sec" id="must" data-toc="What a resolver must do" data-kx-depth="why">
+  <h2 id="what-a-conformant-resolver-must-do-h">What a conformant resolver must do</h2>
+  <p>The resolver standard sets out a short list of required behaviours. None of them is exotic. All of them are checkable from outside the service by somebody with a browser and ten minutes, which makes the list useful in a procurement conversation.</p>
+  <ul>
+    <li><b>Secure transport.</b> The service must support HTTPS.</li>
+    <li><b>Cross origin support</b>, so that a client running in a browser can call the service rather than only a server being able to.</li>
+    <li><b>A defined set of HTTP methods</b>, rather than whatever the implementation happened to expose.</li>
+    <li><b>Two different errors for two different failures.</b> One response for an address that is malformed, and a different response for an address that is well formed but names an entity the resolver does not hold. A service that gives the same answer to both cannot be told apart from a template.</li>
+    <li><b>Never a success response for an error.</b> A page reading nothing found, served with a success status code, is a failure wearing the costume of an answer, and it defeats every automated check downstream of it.</li>
+    <li><b>A published description of itself at a well known location</b>, so that a client can discover what the service supports without asking anybody at the vendor.</li>
+  </ul>
+  <p>Two smaller findings sit alongside those. The convenience path forms that once shortened an address have been deprecated and then removed, so an address that depends on one is depending on something the standard no longer carries. And the older general compression method is not approved for open supply chains: only the compressed form for EPC binary strings, meant mainly for <span class="kx-t-w">NFC<a class="kx-t" data-kx-t="nfc" href="/knowledge/glossary#nfc" aria-label="What is NFC?"></a></span> and RFID tags, is. A compressed address on a printed code is therefore a poor choice for a code that a stranger has to be able to read.</p>
+  <div class="k-note" data-ad-object="callout" data-ad-role="evidence" data-ad-width="prose">
+    <p class="k-note-h">What this page is not doing</p>
+    <p>Everything above describes what the resolver standard requires of any conformant service. It is not a description of how this business resolves anything. We make no claim on this page or anywhere else on this site that our own resolver conforms to that standard, because we have not established it.</p>
+  </div>
+  <p>Both documents carry their own change logs. The resolver standard's latest release, 1.2.1 of August 2026, fixes errata only, and the address grammar's 1.7.0 of August 2026 adds data attributes for new application identifiers, a pattern for recognising compressed addresses and aligned terms. Anybody describing a recent release as a major architectural change should be asked to point to the entry in that log.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-pi2-gs1-scan-to-application-identifiers" data-toc="The request still has identifier seman" data-kx-depth="why">
+  <h2 id="pub-pi2-gs1-scan-to-application-identifiers-h">The request still has identifier semantics</h2>
+  <p>Resolution starts with a request whose identifiers and qualifiers must still mean something. Use <a href="/knowledge/fields/gs1-application-identifiers-dpp">GS1 Application Identifiers for Digital Product Passports</a> for the GS1 syntax boundary; this page remains the owner of what the scan and resolver do at runtime.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="absences" data-toc="The five absences" data-kx-depth="detail">
+  <h2 id="what-a-conformant-resolver-cannot-do-h">What a conformant resolver cannot do</h2>
+  <p>Five things the resolver standard does not specify, each established by reading the standard rather than inferred from a summary that stayed quiet about them. They are stated here as absences, not as complaints.</p>
+  <div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="Five things the conformant resolver standard does not specify, read at the refer" data-ad-object="table" data-ad-width="wide">
+    <table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-mx is-prose">
+      <caption>Five things the conformant resolver standard does not specify, read at the reference site, with what each absence leaves to somebody else.</caption>
+      <thead>
+        <tr><th scope="col" data-kc-c="k">The absence</th><th scope="col" data-kc-lim="1" data-kc-h="What is not in the standard">What is not in the standard</th><th scope="col" data-kc-note="1" data-kc-h="What follows from it">What follows from it</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-kc-c="k">No trust model</th>
+          <td data-kc-lim="1" data-kc-h="What is not in the standard">Nothing verifies that the party operating a resolver is the legitimate holder of the identifier it answers for.</td>
+          <td data-kc-note="1" data-kc-h="What follows from it">A resolution is a redirect. It is not an assertion that the record at the far end is correct, and not an assertion that whoever serves it was entitled to.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">No continuity or retirement protocol</th>
+          <td data-kc-lim="1" data-kc-h="What is not in the standard">There is no specified procedure for handing a resolver over, winding one down or retiring the addresses it used to answer.</td>
+          <td data-kc-note="1" data-kc-h="What follows from it">When the operator stops, what happens is a contract question, not a standards one: <a class="k-lnk" href="/knowledge/passport/when-the-link-dies">when the link dies</a> takes that apart.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">No caching guidance at all</th>
+          <td data-kc-lim="1" data-kc-h="What is not in the standard">The standard offers none. Not a recommended lifetime, not a rule for intermediaries, not a statement that the question is out of scope.</td>
+          <td data-kc-note="1" data-kc-h="What follows from it">A mechanism widely expected to convey something time sensitive, a recall state being the obvious case, has no specified answer to how long anything in the path may keep serving a previous redirect.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">Query strings largely out of scope</th>
+          <td data-kc-lim="1" data-kc-h="What is not in the standard">The query string sits largely outside the standard's scope, and a conformant resolver must send the whole string on when it redirects.</td>
+          <td data-kc-note="1" data-kc-h="What follows from it">Convenient where the string carries harmless context. Poor where the address carries a batch number or a serial, because that value then travels to the target and to anything sitting in between.</td>
+        </tr>
+        <tr>
+          <th scope="row" data-kc-c="k">A dead end rather than a fallback</th>
+          <td data-kc-lim="1" data-kc-h="What is not in the standard">Where a client asks for a link type the resolver holds nothing for, the specified outcome is a 404 Not Found rather than a fallback to the default, though the resolver may list the links it does hold.</td>
+          <td data-kc-note="1" data-kc-h="What follows from it">A recycler asking for end of life handling receives nothing rather than something irrelevant. That is the honest behaviour, and it means any fallback has to be designed by the operator rather than inherited from the standard.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>None of that is a criticism. A resolver standard that also tried to settle trust, continuity and caching would be a far larger document and probably an unusable one, and the drafters were plainly deciding where the boundary sat rather than overlooking five things.</p>
+  <p>These questions are open at the standard layer. They get answered by a contract, by an operator's published policy or not at all. A buyer who assumes a conformance claim has covered them is buying an assumption, and the five rows above are the cheapest way to find out which of the three applies.</p>
+</section>
+
+<!--pub-patch-->
+<section class="k-sec" id="pub-scan-resolver-optional" data-toc="A GS1 Digital Link URI does not have t" data-kx-depth="why">
+  <h2 id="pub-scan-resolver-optional-h">A GS1 Digital Link URI does not have to use a resolver</h2>
+  <p>A GS1 Digital Link URI can identify a resource directly. GS1 explicitly says applications must not assume that a Digital Link URI identifies a GS1-Conformant Resolver. A resolver becomes useful when one product identity needs to expose or route to several resources, but the resolver is not mandatory simply because Digital Link syntax is used.</p>
+<p>That creates two legitimate scan paths:</p>
+<ul><li>carrier -&gt; GS1 Digital Link URI -&gt; direct resource</li><li>carrier -&gt; GS1 Digital Link URI -&gt; resolver -&gt; selected resource</li></ul>
+<p>The URI, domain-control and resolver decision now has its own canonical explanation at <a href="/knowledge/fields/gs1-digital-link">GS1 Digital Link for Digital Product Passports</a>.</p>
+</section>
+<!--/pub-patch-->
+
+<section class="k-sec" id="axes" data-toc="Three context axes" data-kx-depth="detail">
+  <h2 id="three-context-axes-and-everything-sold-beyond-th-h">Three context axes, and everything sold beyond them</h2>
+  <p>A conformant resolver must act on one thing a client asks for, the link type, meaning which kind of target the client wants. It should take account of the requested language and may take account of the requested format. Those are the three the standard names.</p>
+  <figure class="k-fact" id="F-01" data-ad-object="callout" data-ad-role="evidence" data-ad-width="prose">
+  <p class="k-fact-v">3</p>
+  <p class="k-fact-c">context axes the resolver standard names: one required, one recommended and one optional</p>
+  <p class="k-fact-s"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.3 17.4 16H2.6L10 3.3Z"/><path d="M10 8.4v3.1M10 13.7h.01"/></svg>Link type, requested language and requested format. The parameter that would carry anything else has an explicitly undefined value space, and no resolver is obliged to support it. Read at the reference site, not the marketing site.</p>
+  <figcaption class="k-fact-f" data-ad-object="caption" data-ad-width="prose"><p class="k-prov kc-ev" data-ad-object="source-note" data-ad-width="prose"><svg class="k-ic k-ic-s" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.6 11.4a3 3 0 0 0 4.5.3l2-2a3 3 0 0 0-4.2-4.2l-1.1 1.1"/><path d="M11.4 8.6a3 3 0 0 0-4.5-.3l-2 2a3 3 0 0 0 4.2 4.2l1.1-1.1"/></svg><span class="k-prov-l">Source</span><span class="k-prov-s"><a href="https://ref.gs1.org/standards/resolver/" rel="noopener">GS1 conformant resolver standard, at the reference site<svg class="k-ic-x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.6 4.4h4v4"/><path d="m15.6 4.4-6 6"/><path d="M14.2 11.6v3.5a1 1 0 0 1-1 1H4.9a1 1 0 0 1-1-1V6.8a1 1 0 0 1 1-1h3.5"/></svg></a></span><span class="k-prov-d">Checked 28 August 2026</span></p><button type="button" class="k-fact-sh" data-k-share-finding data-k-enhance data-k-finding="3 context axes a conformant resolver is required to understand" data-k-anchor="F-01" hidden><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share this finding</button></figcaption>
+</figure>
+
+  <figure class="k-fig" data-ad-object="diagram" data-ad-width="wide">
+    <div class="k-fig-w" tabindex="0" role="group" aria-label="The resolution sequence, and the boundary of what is specified. Three context ax">
+      <svg class="k-dgm" viewBox="0 0 900 300" role="img" aria-labelledby="fig-axes-t">
+        <title id="fig-axes-t">The resolution sequence, with the three context axes a conformant resolver must understand set beside the undefined space where everything else marketed as a dynamic product experience actually sits.</title>
+
+        <text class="d-k" x="20" y="22">ONE RESOLUTION, AND WHAT A CLIENT MAY ASK FOR</text>
+
+        <rect class="d-box" x="20" y="38" width="180" height="68" rx="8"/>
+        <text class="d-t" x="34" y="66">The scan</text>
+        <text class="d-s" x="34" y="86">An address is read</text>
+        <text class="d-s" x="34" y="100">from the printed code.</text>
+
+        <path class="d-line" d="M204 72 H242"/>
+
+        <rect class="d-box-a" x="246" y="38" width="200" height="68" rx="8"/>
+        <text class="d-t" x="260" y="66">The resolver</text>
+        <text class="d-s" x="260" y="86">Matches the identifier</text>
+        <text class="d-s" x="260" y="100">and reads the request.</text>
+
+        <path class="d-line-a" d="M450 72 H488"/>
+
+        <rect class="d-box" x="492" y="38" width="180" height="68" rx="8"/>
+        <text class="d-t" x="506" y="66">A redirect</text>
+        <text class="d-s" x="506" y="86">To one target address,</text>
+        <text class="d-s" x="506" y="100">chosen by the operator.</text>
+
+        <text class="d-s" x="692" y="68">The standard governs the</text>
+        <text class="d-s" x="692" y="84">route. It does not govern</text>
+        <text class="d-s" x="692" y="100">what sits at the target.</text>
+
+        <path class="d-rule" d="M20 126 H880"/>
+
+        <text class="d-k" x="20" y="150">STANDARDISED. THREE AXES.</text>
+        <text class="d-k d-neg" x="500" y="150">NOT SPECIFIED</text>
+
+        <rect class="d-box-a" x="20" y="164" width="140" height="70" rx="8"/>
+        <text class="d-t" x="32" y="190">Link type</text>
+        <text class="d-s" x="32" y="210">Which kind of target</text>
+        <text class="d-s" x="32" y="226">the client wants.</text>
+
+        <rect class="d-box-a" x="172" y="164" width="140" height="70" rx="8"/>
+        <text class="d-t" x="184" y="190">Language</text>
+        <text class="d-s" x="184" y="210">Requested. Answered</text>
+        <text class="d-s" x="184" y="226">only if it is held.</text>
+
+        <rect class="d-box-a" x="324" y="164" width="140" height="70" rx="8"/>
+        <text class="d-t" x="336" y="190">Format</text>
+        <text class="d-s" x="336" y="210">Requested. Answered</text>
+        <text class="d-s" x="336" y="226">only if it is held.</text>
+
+        <path class="d-gap" d="M478 140 V246"/>
+
+        <rect class="d-box-o" x="500" y="164" width="380" height="70" rx="8"/>
+        <text class="d-t d-neg" x="514" y="190">Everything else</text>
+        <text class="d-s" x="514" y="210">Age, location, channel, campaign, loyalty, weather.</text>
+        <text class="d-s" x="514" y="226">A private convention between one resolver and one client.</text>
+
+        <text class="d-s" x="20" y="262">A conformant resolver understands these three. A request it</text>
+        <text class="d-s" x="20" y="278">cannot satisfy is answered as not held.</text>
+
+        <text class="d-s" x="500" y="262">The parameter that would carry anything else has an</text>
+        <text class="d-s" x="500" y="278">undefined value space. No resolver is obliged to support it.</text>
+      </svg>
+    </div>
+    <figcaption class="k-fig-c" data-ad-object="caption" data-ad-width="prose"><b>The resolution sequence, and the boundary of what is specified.</b> Three context axes are standardised. The dashed rule marks the edge of the specification, and the outlined box beyond it is drawn as an outline because nothing in the standard defines what goes there. Drawn from the conformant resolver standard as read at the reference site, sources as at 28 August 2026.</figcaption>
+  </figure>
+
+  <p>Anything beyond those three axes is a private convention between one resolver and one client. That is not a prohibition and it is not a defect. It is a description of what conformance covers, and it means two equally conformant resolvers can behave completely differently the moment a request carries anything else.</p>
+  <p>This finding does the most work in a sales meeting. A pitch built on resolution that varies by shopper, by store, by campaign or by time of day is a pitch about something the standard does not reach. It may still be a good product. The standard allows it but defines none of it, so it should not be sold as though the standard had blessed it.</p>
+  <p>We publish no claim that context varying resolution is happening in production anywhere. We have not identified any named and verified deployment doing it. The one live example we looked at is a demonstration rather than a shipped consumer path. That is a statement about what we found and where we looked, not a statement that none exists.</p>
+</section>
+
+<section class="k-sec" id="dynamism" data-toc="Where dynamism belongs" data-kx-depth="why">
+  <h2 id="where-dynamism-actually-belongs-h">Where dynamism actually belongs</h2>
+  <p>The design intent is visible in the vocabulary itself. The thing the standard makes stable is the link type. The thing it leaves free is what sits behind the link type.</p>
+  <p>So the architecture that survives contact with a printed label pushes the changing part to the target rather than into the resolution. A resolver holds a small and stable map from an identifier and a link type to a target address. The target address then serves whatever the moment requires, and it can be rebuilt, relocated or rewritten without anybody touching the map.</p>
+  <p>That arrangement has two properties worth paying for. The redirect stays cacheable and testable, which is what you want from the one part of the chain that has been printed and cannot be changed. And every change of behaviour then happens inside a system you can deploy on a Tuesday, rather than inside a mapping that was fixed onto a garment years earlier.</p>
+  <p>The inverse arrangement, where the resolver itself decides what the shopper sees, moves the volatile logic into the layer with the longest life and the least tooling. It also makes the service harder to hand to anybody else, which is a problem that only becomes visible at exactly the wrong moment.</p>
+  <p>A resolver does produce a record of what was asked for, and that record is a good deal less informative than it looks in a proposal. What a scan does and does not evidence is taken apart on <a class="k-lnk" href="/knowledge/evidence/what-a-scan-tells-you">what a scan tells you</a>.</p>
+</section>
+
+<section class="k-sec" id="ask" data-toc="Five questions for a vendor" data-kx-depth="why">
+  <h2 id="five-questions-to-ask-a-vendor-h">Five questions to ask a vendor</h2>
+  <p>Each of these has a checkable answer. Not a persuasive answer, a checkable one: you can verify four of the five yourself, from outside, before the second meeting.</p>
+  <ol>
+    <li><b>Which release of the resolver standard do you implement, and where is your published description of the service?</b> The description belongs at a well known location. Go and fetch it. If there is nothing there, the answer to the first half of the question stops mattering.</li>
+    <li><b>What do you return for a well formed address naming an identifier you do not hold?</b> Ask them to demonstrate it live. You are looking for a not found, carried by a not found status code. A branded page served with a success code is a specific answer, and it is the wrong one.</li>
+    <li><b>What happens when a client asks for a link type you hold nothing for?</b> Checkable the same way, using a link type they do not carry. A redirect to whatever page exists is the failure mode that quietly hands a recycler a marketing page.</li>
+    <li><b>Which context axes do you act on beyond link type, language and format?</b> Any answer naming a fourth is describing behaviour the standard allows but does not define. That may be a fine product decision. Conformance tells you nothing about it, and the proposal should not present it as though it did.</li>
+    <li><b>Who operates the resolver and who owns the domain, and what happens to both if you stop trading?</b> The standard specifies nothing here, so the answer lives in a contract or nowhere. Get it in writing and keep it beside your exit clause.</li>
+  </ol>
+  <p>A vendor who answers all five without reaching for a slide is worth taking seriously, whatever scheme they have chosen. A vendor whose answers arrive as adjectives is telling you something useful too. Two questions sit either side of this one: what a resolved code actually proves, which is <a class="k-lnk" href="/knowledge/passport/identity-authentication-and-ownership">not the same as proving the object</a>, and <a class="k-lnk" href="/knowledge/passport/choosing-a-carrier-that-still-works">which carrier still answers in five years</a>.</p>
+
+</section>
+<section class="k-next k-kg" aria-labelledby="k-next-h" data-ad-m="read-next" data-ad-object="keep-exploring" data-ad-width="prose">
+  <h2 class="k-next-h kx-sec-ic" id="k-next-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The question this one usually raises next.</p>
+  <ul class="k-kg-l">
+    <li class="k-kg-1"><a class="k-kg-a" href="/knowledge/passport/when-the-link-dies"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Passport technology</span><span class="k-kg-t">And when nothing answers</span><span class="k-kg-d">A code printed today is still in somebody&#x27;s wardrobe long after the contract behind it lapses. What the standard leaves open about continuity, and what a contract has to close.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+  </ul>
+  <p class="k-kg-h2">Also worth reading</p>
+  <ul class="k-kg-l k-kg-lr">
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/passport"><span class="kc-rel" data-rel="broader">Broader question</span><span class="k-kg-k">Passport technology</span><span class="k-kg-t">What the scan lands on</span><span class="k-kg-d">A worked passport, row by row, including the rows that stayed empty and the reasons written on them.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/status/standards"><span class="kc-rel" data-rel="related">Related question</span><span class="k-kg-k">Rules &amp; scope</span><span class="k-kg-t">What a standards claim is worth</span><span class="k-kg-d">Which passport standards carry a presumption and which do not, plus what conformance to one actually buys.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/guides/accessible-packaging-product-code"><span class="kc-rel" data-rel="do">What to do next</span><span class="k-kg-k">Passport technology</span><span class="k-kg-t">Accessible packaging codes</span><span class="k-kg-d">How an on-product code can route to accessible digital information while keeping packaging-law duties separate.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+  </ul>
+</section>
+
+<section class="k-try" aria-labelledby="k-try-h" data-ad-m="cta" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Build one from a product you already sell.</p>
+    <p class="k-try-d">One governed record becomes the passport, the Digital Link behind the code, the retailer pack and the consumer page.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#activate">One record, many outputs</a>
+  </div>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="sequence" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">A passport from carrier to handover &middot; 3 of 6</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/fields/the-three-identifiers" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous</span><span class="kx-pn-t">Product, Operator and Facility Identifiers for a DPP</span></a><a class="kx-pn-a kx-pn-n" href="/knowledge/passport/who-sees-what" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>Next</span><span class="kx-pn-t">Who Can See What in a Digital Product Passport</span></a></div></nav><!--/kx-continuity-->
+<!--pub-links-->
+<section class="k-sec k-xref" id="pub-related" data-toc="Related" data-kx-depth="why" data-ad-object="xref" data-ad-width="prose" data-ad-end="object">
+  <h2 id="pub-related-h">Related</h2>
+  <ul><li><a href="/knowledge/guides/product-code-after-sale-services">What Can a Product Code Do After the Sale?</a>: post-sale product-specific services after a scan</li><li><a href="/knowledge/guides/product-identity-warranty-repair-returns-orchestration">Can One Product Identity Orchestrate Warranty, Repair and Returns?</a>: </li></ul>
+</section>
+<!--/pub-links-->
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-depth="source" data-kx-role="source-section">
+  <h2 class="kx-sec-ic" id="sources-2-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources</h2>
+  <p>Two of the standards below are published by the organisation that runs a numbering scheme. The page states how far each was read rather than leaning on the fact of citation. Both were read at the organisation's reference site and never at its marketing site, because on the day of reading the marketing site was two ratifications behind the reference site on the same standard.</p>
+  <ul class="k-src">
+    <li>
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/resolver/" rel="noopener">GS1 conformant resolver standard, at the reference site</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span><span>Standard</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">GS1's standard for resolvers, release 1.2.1 of August 2026, read at GS1's reference site. This page rests on it for what a conformant resolver must do, which request details it names and the five things it leaves out. Its change log is part of the document and was read.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/digital-link/uri-syntax/" rel="noopener">GS1 Digital Link URI Syntax standard</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span><span>Standard</span><span>Relevant provisions read</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">GS1's standard for writing a GS1 identifier inside a web address, release 1.7.0 of August 2026, read at GS1's reference site. Used here to keep the address apart from the resolver: it says software must not assume such an address points to a resolver, and it records the removal of the old shortened forms. We read the syntax sections, the examples and the change log.</p>
+      </li>
+    <li>
+      <div class="k-src-t"><a href="https://www.iso.org/standard/85540.html" rel="noopener">ISO/IEC 18975, encoding and resolving identifiers over HTTP</a></div>
+      <div class="k-src-m"><span>International Standard</span><span>Read from the public summary</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">ISO sells this standard, ISO/IEC 18975:2024, so we cite it for what its public catalogue entry says: it sets out ways to carry globally unique identifiers in web addresses and defines a basic common interface for asking online services about identified items. GS1's own address and resolver standards state that they conform to it. It is not a product passport standard.</p>
+    </li>
+    <li>
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628" rel="noopener">Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text</a></div>
+      <div class="k-src-m"><span class="k-src-y">EU law</span><span>Arts. 9, 10, 11, 12</span><span>CELEX 02024R1781-20240628</span><span>In force</span><span>Relevant provisions reviewed</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The EU framework law for digital product passports, read at the consolidated text. Used here for one point: Article 10 requires the identifier and the carrier to meet the ISO/IEC 15459 series listed in Annex III, or equivalent European or international standards, and no article names a numbering scheme. Annex III lists the GTIN only as one item a product act may select.</p>
+      </li>
+
+    <li>
+      <div class="k-src-t"><a href="https://ref.gs1.org/standards/genspecs/" rel="noopener">GS1 General Specifications, release 26.0</a></div>
+      <div class="k-src-m"><span class="k-src-y">Standards body</span><span>Relevant provisions read</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">GS1's core rules for its identifiers, release 26.0 of January 2026. Used here only for reuse: section 4.2.5 says an allocated GTIN must not be reallocated to another trade item, and section 4.16.1 keeps the older time-limited rules, 30 months for clothing, for numbers withdrawn before 1 January 2019.</p>
+    </li>
+  </ul>
+</section>
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#answer">In 60 seconds</a></li>
+<li><a href="#layers">The four layers</a></li>
+<li><a href="#framework">What the framework asks</a></li>
+<li><a href="#iso">The route that is not a scheme</a></li>
+<li><a href="#must">What a resolver must do</a></li>
+<li><a href="#absences">The five absences</a></li>
+<li><a href="#axes">Three context axes</a></li>
+<li><a href="#dynamism">Where dynamism belongs</a></li>
+<li><a href="#ask">Five questions for a vendor</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"gs1":{"d":"The standards organisation behind the identification keys, barcodes and data standards used across retail and supply chains.","l":"GS1"},"gs1-digital-link":{"d":"A GS1 standard family for expressing GS1 identifiers in web-addressable form and linking them to online information/services.","l":"GS1 Digital Link","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"gtin":{"d":"A GS1 identification key for trade items.","f":"Global Trade Item Number","l":"GTIN","r":"/knowledge/fields/gs1-application-identifiers-dpp","rl":"GS1 Application Identifiers for Digital Product Passports"},"nfc":{"d":"A short-range wireless technology that can be used as a passport data carrier where the applicable rules allow it.","f":"Near Field Communication","l":"NFC","r":"/knowledge/passport/choosing-a-carrier-that-still-works","rl":"Choosing a carrier that still works in five years"},"qr-code":{"d":"A two-dimensional barcode that can be used as a DPP data carrier where the applicable rules allow or require it.","l":"QR code","r":"/knowledge/passport/2d-product-identity-map","rl":"QR code, GS1 DataMatrix and the carrier choice"},"resolver":{"d":"A service that maps an identifier or web-addressable identifier to one or more relevant information resources/services.","l":"Resolver","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

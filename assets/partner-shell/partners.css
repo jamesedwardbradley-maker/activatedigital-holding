@@ -1,0 +1,28 @@
+
+.ph-shell .ph-frame{display:flex;align-items:flex-start;min-height:70vh}
+.ph-rail{flex:0 0 264px;position:sticky;top:0;align-self:stretch;min-height:70vh;background:#0A1A30;color:rgba(255,255,255,.88);padding:20px 12px;display:flex;flex-direction:column}
+.ph-rail ul{list-style:none;margin:0;padding:0}
+.ph-rail-h{font:600 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6);margin:6px 10px 10px}
+.ph-rail-link{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:8px;color:inherit;text-decoration:none;border-left:3px solid transparent}
+.ph-rail-link:hover{background:rgba(255,255,255,.08)}
+.ph-rail-link:focus-visible{outline:2px solid #5aa6ff;outline-offset:2px}
+.ph-rail-link[aria-current="page"]{background:#EBF4FD;color:#0A1A30;border-left-color:#0B67D0}
+.ph-rail-foot{margin-top:auto;padding:14px 10px 0;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.ph-signout{background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;min-height:44px;font:inherit}
+.ph-main{flex:1;min-width:0}
+@media (max-width:1023px){.ph-rail{flex-basis:72px}.ph-rail-link span,.ph-rail-h,.ph-rail-foot span{display:none}.ph-rail-link{justify-content:center;padding:0}}
+@media (max-width:639px){.ph-rail-link span{display:inline}.ph-shell .ph-frame{flex-direction:column}.ph-rail{position:static;flex:none;width:100%;min-height:0;flex-direction:row;align-items:center;padding:8px 12px}.ph-rail ul{display:flex}.ph-rail-foot{margin:0 0 0 auto;padding:0;border:0}}
+.ph-home-h{font:700 28px/1.2 Inter,system-ui,sans-serif;margin:32px 32px 6px;color:#0A1A30}
+.ph-home-sub{margin:0 32px 18px;color:#5b6472}
+.ph-cards{list-style:none;margin:0;padding:0 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.ph-card-r a{display:block;height:100%;box-sizing:border-box;padding:20px;background:#fff;border:1px solid #ECECF0;border-radius:14px;color:#1d1d1f;text-decoration:none}
+.ph-card-r a:hover{border-color:#0B67D0}
+.ph-card-r a:focus-visible{outline:2px solid #0B67D0;outline-offset:2px}
+.ph-card-r h2{margin:0 0 6px;font:700 18px/1.3 Inter,system-ui,sans-serif;color:#0A1A30}
+.ph-card-d{margin:0 0 8px;font:12px/1.4 'JetBrains Mono',ui-monospace,monospace;color:#5b6472}
+.ph-card-go{display:inline-block;margin-top:10px;color:#0B67D0;font-weight:600}
+@media (max-width:639px){.ph-home-h{margin:20px 16px 6px}.ph-home-sub{margin:0 16px 14px}.ph-cards{padding:0 16px 28px}}
+.ph-home,.ph-home input,.ph-home button,.ph-rail{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.ph-home .skip{position:absolute;left:-9999px;top:0;background:#fff;color:#0B67D0;padding:8px 12px;z-index:50}
+.ph-home .skip:focus{left:8px;top:8px}
+@media (max-width:639px){.ph-rail{flex-wrap:wrap;gap:2px 8px}.ph-rail ul{flex-wrap:wrap}.ph-rail-link{padding:0 8px;min-height:40px}.ph-rail-foot{margin:0 0 0 auto}}

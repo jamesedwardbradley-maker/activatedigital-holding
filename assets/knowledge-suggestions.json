@@ -1,0 +1,258 @@
+{
+ "popularity": {
+  "bot_filter_required": true,
+  "enabled": false,
+  "fallback": "featured",
+  "minimum_human_events": 100,
+  "reason": "Most-viewed prompts remain disabled until reliable human-event measurement exists."
+ },
+ "suggestions": [
+  {
+   "audience": [
+    "all"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "home-product-needs",
+   "label": "What does my product need?",
+   "priority": 10,
+   "query": "product requirements by category",
+   "reason": "Opens the most common product-scope journey from the Knowledge home.",
+   "route": "/knowledge/digital-product-passport/product-category-scope",
+   "scopes": [
+    "knowledge_home"
+   ],
+   "signal": "featured",
+   "tasks": [
+    "scope"
+   ],
+   "topics": [
+    "digital-product-passports",
+    "regulation-market-access"
+   ]
+  },
+  {
+   "audience": [
+    "all"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "home-data-prepare",
+   "label": "What data should I prepare?",
+   "priority": 20,
+   "query": "product data to prepare",
+   "reason": "Gives readers a practical starting point without implying a universal checklist.",
+   "route": "/knowledge/guides/the-data-you-already-have",
+   "scopes": [
+    "knowledge_home"
+   ],
+   "signal": "featured",
+   "tasks": [
+    "prepare-data"
+   ],
+   "topics": [
+    "product-data-architecture"
+   ]
+  },
+  {
+   "audience": [
+    "all"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "home-claims",
+   "label": "What can I claim?",
+   "priority": 30,
+   "query": "environmental claims evidence",
+   "reason": "Surfaces a current, high-consequence claims question and its specialist owner.",
+   "route": "/knowledge/regulation/eu-environmental-claims-27-september-2026",
+   "scopes": [
+    "knowledge_home"
+   ],
+   "signal": "featured",
+   "tasks": [
+    "make-claims"
+   ],
+   "topics": [
+    "regulation-market-access",
+    "evidence-trust"
+   ]
+  },
+  {
+   "audience": [
+    "all"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "home-proof",
+   "label": "How do I prove it?",
+   "priority": 40,
+   "query": "prove product facts with evidence",
+   "reason": "Opens the evidence method rather than presenting an unsupported answer.",
+   "route": "/knowledge/evidence",
+   "scopes": [
+    "knowledge_home"
+   ],
+   "signal": "featured",
+   "tasks": [
+    "prove"
+   ],
+   "topics": [
+    "evidence-trust"
+   ]
+  },
+  {
+   "audience": [
+    "all"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "home-product-change",
+   "label": "What changes when my product changes?",
+   "priority": 50,
+   "query": "product change new version or new product",
+   "reason": "Connects product change control to its canonical decision guide.",
+   "route": "/knowledge/product-data/overwrite-version-or-new-product",
+   "scopes": [
+    "knowledge_home"
+   ],
+   "signal": "featured",
+   "tasks": [
+    "change-control"
+   ],
+   "topics": [
+    "product-data-architecture",
+    "implementation-decisions"
+   ]
+  },
+  {
+   "audience": [
+    "workspace-user"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "workspace-data",
+   "label": "Which system should own each product fact?",
+   "priority": 10,
+   "query": "which system owns product data",
+   "reason": "Provides a useful default for data-heavy Workspace views.",
+   "route": "/knowledge/product-data/which-system-owns-each-fact",
+   "scopes": [
+    "workspace_portfolio",
+    "workspace_analytics",
+    "workspace_integrations",
+    "workspace_default"
+   ],
+   "signal": "contextual",
+   "tasks": [
+    "govern-data"
+   ],
+   "topics": [
+    "product-data-architecture"
+   ]
+  },
+  {
+   "audience": [
+    "workspace-user"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "workspace-consumer",
+   "label": "How should product claims be evidenced?",
+   "priority": 10,
+   "query": "evidence for product claims",
+   "reason": "Connects consumer-facing output with the maintained evidence method.",
+   "route": "/knowledge/evidence",
+   "scopes": [
+    "workspace_consumer"
+   ],
+   "signal": "contextual",
+   "tasks": [
+    "publish-consumer-information"
+   ],
+   "topics": [
+    "evidence-trust"
+   ]
+  },
+  {
+   "audience": [
+    "workspace-user"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "workspace-passports",
+   "label": "What does a Digital Product Passport need?",
+   "priority": 10,
+   "query": "digital product passport requirements",
+   "reason": "Matches the passport-building context without claiming product-specific requirements.",
+   "route": "/knowledge/digital-product-passport",
+   "scopes": [
+    "workspace_passports"
+   ],
+   "signal": "contextual",
+   "tasks": [
+    "build-passport"
+   ],
+   "topics": [
+    "digital-product-passports"
+   ]
+  },
+  {
+   "audience": [
+    "workspace-user"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "workspace-radar",
+   "label": "What applies today?",
+   "priority": 10,
+   "query": "what applies today",
+   "reason": "Routes compliance-radar users to the maintained current-status owner.",
+   "route": "/knowledge/regulation/what-applies-today",
+   "scopes": [
+    "workspace_radar"
+   ],
+   "signal": "contextual",
+   "tasks": [
+    "monitor"
+   ],
+   "topics": [
+    "regulation-market-access"
+   ]
+  },
+  {
+   "audience": [
+    "workspace-user"
+   ],
+   "categories": [
+    "all"
+   ],
+   "id": "workspace-retail",
+   "label": "What must appear in an online product listing?",
+   "priority": 10,
+   "query": "online listing product information",
+   "reason": "Aligns the retail-readiness view with the canonical online-listing answer.",
+   "route": "/knowledge/regulation/gpsr-online-listing-product-information",
+   "scopes": [
+    "workspace_retail"
+   ],
+   "signal": "contextual",
+   "tasks": [
+    "market-access"
+   ],
+   "topics": [
+    "regulation-market-access"
+   ]
+  }
+ ],
+ "version": 1
+}

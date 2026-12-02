@@ -1,0 +1,57 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data",
+ "title": "Can You Track Products with BLE or UWB Without Tracking People?",
+ "description": "BLE, UWB and RFID create different location evidence. Learn what each observation proves, what silence means and when asset tracking becomes people tracking.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "Yes. A business can track products or assets without necessarily creating a person-tracking system, but only if the architecture keeps observation, inference and person linkage separate.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data#legislation-32016r0679",
+   "celex": "32016R0679",
+   "name": "GDPR, the European Commission’s GDPR principles and ICO worker-monitoring guidance for personal-data, minimisation, retention and worker-monitoring boundaries.",
+   "legislationDate": "2016-04-27"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://www.w3.org/TR/geolocation/",
+   "name": "W3C Geolocation for device-associated location, permission context and accuracy semantics."
+  },
+  {
+   "url": "https://www.nist.gov/publications/feasibility-covid-19-proximity-detection-using-bluetooth-low-energy-signals",
+   "name": "NIST BLE proximity research for RSSI uncertainty, false positives/negatives and the distinction between observation and exact distance."
+  },
+  {
+   "url": "https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/direction-finding/",
+   "name": "Bluetooth Direction Finding and Bluetooth Channel Sounding for engineered positioning and newer ranging mechanisms."
+  },
+  {
+   "url": "https://www.firaconsortium.org/resource-hub/technical-faq",
+   "name": "FiRa UWB Technical FAQ, Android UWB and Apple Nearby Interaction for UWB ranging capability and security boundaries."
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/draft-ietf-dult-threat-model-05",
+   "name": "IETF DULT threat model plus Apple and Google unwanted-tracker controls for object-tracking abuse risks."
+  },
+  {
+   "url": "https://www.sewio.net/customer-projects/toyota-motors/",
+   "name": "Named industrial RTLS case material from Toyota, SEG Automotive, Dyer Engineering and Enel as deployment evidence only, not independent ROI proof."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#gdpr",
+  "https://activatedigital.ai/knowledge/glossary#granularity"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data",
+  "markdown": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data.md",
+  "json": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data.json"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/shopify-digital-product-passport",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Install on Shopify",
+  "target": "https://apps.shopify.com/activatedigital-dpp"
+ },
+ "applicationCategory": "BusinessApplication",
+ "dateModified": "2026-10-01",
+ "description": "Build a Digital Product Passport (DPP) from your Shopify store. Install from the Shopify App Store or upload a CSV. We ask only what it cannot prove.",
+ "headline": "Shopify Digital Product Passport",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Shopify Digital Product Passport (DPP) Tool",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_INTEGRATION",
+ "url": "https://activatedigital.ai/shopify-digital-product-passport"
+}

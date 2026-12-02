@@ -1,0 +1,42 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/product-history-value",
+ "title": "Can a Product’s History Change What It Is Worth?",
+ "description": "See when item identity, lifecycle history and current market data can produce an item-specific value, and why a DPP does not guarantee resale uplift.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "Yes, but only when the market has enough reliable item history and current pricing data to value **this specific product**, rather than just its model or category.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.carfax.com/value/",
+   "name": "CARFAX, History-Based Value. Used for VIN-specific valuation and the history factors CARFAX says it incorporates. The source is first-party platform evidence, not an independent validation of model accuracy."
+  },
+  {
+   "url": "https://support.carfax.com/article/what-is-carfax-value-and-how-is-it-calculated2",
+   "name": "CARFAX Support, What is CARFAX Value and how is it calculated?. Used for CARFAX's stated VIN-specific inputs and its explicit warning that it does not have the complete history of every vehicle."
+  },
+  {
+   "url": "https://www.carfaxforlenders.com/products/history-based-value/",
+   "name": "CARFAX for Lenders, History-Based Value. Used for lender applications including loan-to-value, collections prioritisation and remarketing. These are deployed use claims, not universal causal ROI evidence."
+  },
+  {
+   "url": "https://www.cat.com/en_GB/support/maintenance/sos-services/analysis-value.html",
+   "name": "Caterpillar, Value of Cat S.O.S Fluid Analysis. Used only as a non-vehicle analogue showing that an equipment manufacturer treats detailed condition/service history as potentially relevant to resale value. It is not treated as proof of an item-specific market valuation engine or generic price uplift."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#item-level-identity"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/product-history-value",
+  "markdown": "https://activatedigital.ai/knowledge/guides/product-history-value.md",
+  "json": "https://activatedigital.ai/knowledge/guides/product-history-value.json"
+ }
+}

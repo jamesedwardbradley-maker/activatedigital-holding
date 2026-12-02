@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/product-image-metadata",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Add product identity",
+  "target": "https://activatedigital.ai/product-image-metadata#main"
+ },
+ "applicationCategory": "MultimediaApplication",
+ "dateModified": "2026-09-24",
+ "description": "Which product is in this picture? Write product identity into the image file's metadata, so a machine can tell, without changing a single visible pixel.",
+ "headline": "Put product identity inside the image. Nothing about it looks different.",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Product Image Metadata Tool",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_UTILITY",
+ "url": "https://activatedigital.ai/product-image-metadata"
+}

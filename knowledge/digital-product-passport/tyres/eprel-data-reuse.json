@@ -1,0 +1,73 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse",
+ "title": "Which Tyre Label and EPREL Data Can You Reuse for a Future Tyre DPP?",
+ "description": "Which tyre label and EPREL data is regulated today, what can be reused for Digital Product Passport readiness and what tyre DPP rules are not yet final.",
+ "territory": "dpp",
+ "category": "tyres",
+ "direct_answer": "Tyre suppliers already manage a large part of the product identity and performance data for the EU tyre label and EPREL. That data is worth reusing as a future DPP readiness layer.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/tyres#legislation-32020r0740",
+   "celex": "32020R0740",
+   "name": "Regulation (EU) 2020/740 on tyre labelling. EUR-Lex",
+   "legislationDate": "2020-05-25"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport. Current implementation timeline, including Q3-Q4 2027 indicative sector-specific delegated acts for textiles, aluminium and tyres."
+  },
+  {
+   "url": "https://eprel.ec.europa.eu/screen/product/tyres",
+   "name": "EPREL Public website, tyres. Current public product records demonstrate the live structured publication of tyre classification, performance, supplier data, labels and product information sheets."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "ESPR and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final. Tyres are on the ESPR priority development track."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "European Commission, DPP FAQs. Explains that ESPR does not create a general passport obligation for every product and that requirements are developed product by product."
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
+   "name": "European Commission, EPREL. General official explanation of the European Product Registry for Energy Labelling and public product information."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#eprel",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#item-level-identity",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [
+  {
+   "state": "reuse existing record",
+   "point": "Tyre identity and label performance data",
+   "because": "Suppliers already manage it for the EU tyre label and EPREL."
+  }
+ ],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse.json"
+ }
+}

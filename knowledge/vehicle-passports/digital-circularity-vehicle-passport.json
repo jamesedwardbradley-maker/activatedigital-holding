@@ -1,0 +1,84 @@
+{
+ "url": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport",
+ "title": "EU Vehicle Passport (DCVP): What Changes for Cars and Vans from 2032?",
+ "description": "From 1 September 2032, each vehicle within the adopted Article 13 of Regulation (EU) 2026/1738 must have a Digital Circularity Vehicle Passport, or DCVP.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "From **1 September 2032**, each vehicle within the adopted Article 13 of Regulation (EU) 2026/1738 must have a Digital Circularity Vehicle Passport, or DCVP. In practical terms, the core scope is ordinary **M1 passenger cars and N1 light commercial vehicles**, subject to the Regulation's exclusions. Heavy M2/M3/N2/N3/O vehicles, L-category vehicles and special-purpose vehicles are expressly outside Article 13.",
+ "last_verified": "2026-10-21",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-10-21",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport#legislation-32024r1257",
+   "celex": "32024R1257",
+   "name": "Regulation (EU) 2024/1257 on Euro 7",
+   "legislationDate": "2024-04-24"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport#legislation-32025r1707",
+   "celex": "32025R1707",
+   "name": "Commission Implementing Regulation (EU) 2025/1707 on Euro 7 vehicle information requirements",
+   "legislationDate": "2025-07-25"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport#legislation-32026r1738",
+   "celex": "32026R1738",
+   "name": "Regulation (EU) 2026/1738 on circularity requirements for vehicle design and management of end-of-life vehicles",
+   "legislationDate": "2026-07-08"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en",
+   "name": "European Commission, End-of-Life Vehicles"
+  },
+  {
+   "url": "https://catena-x.net/wp-content/uploads/2026/02/20260209_Catena-X_Expert-Group_Digital-Product-Passport.pdf",
+   "name": "Catena-X Digital Product Passport Expert Group, 2026 profile"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [
+  {
+   "fact": "The Commission must adopt the Article 13(6) implementing acts by 14 August 2030. Those acts settle the access solution, the storage and persistence model, third-party update rules, access rights and the location of the data carrier.",
+   "event": "Commission adopts the Article 13(6) DCVP implementing acts",
+   "source": "/knowledge/vehicle-passports/digital-circularity-vehicle-passport"
+  }
+ ],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport",
+  "markdown": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport.md",
+  "json": "https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport.json"
+ }
+}

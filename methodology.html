@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<script src="/assets/outage.js?v=392d046b"></script>
+<meta charset="utf-8"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product truth methodology | ActivateDigital.ai</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"],"founder":{"@id":"https://activatedigital.ai/about#james-bradley"}},{"@type":"Person","@id":"https://activatedigital.ai/about#james-bradley","name":"James Bradley","jobTitle":"Founder","url":"https://activatedigital.ai/about#james-bradley","worksFor":{"@id":"https://activatedigital.ai/#org"},"sameAs":["https://www.linkedin.com/in/jamesedwardbradley/"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<meta name="description" content="The public methodology behind ActivateDigital&#x27;s product truth architecture: control pillars, method families, decision states, system laws and revalidation.">
+<link rel="canonical" href="https://activatedigital.ai/methodology">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:title" content="Product truth methodology | ActivateDigital.ai">
+<meta property="og:description" content="The public methodology behind ActivateDigital&#x27;s product truth architecture: control pillars, method families, decision states, system laws and revalidation.">
+<meta property="og:url" content="https://activatedigital.ai/methodology">
+<meta property="og:image" content="https://activatedigital.ai/og-signal.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product truth methodology | ActivateDigital.ai">
+<meta name="twitter:description" content="The public methodology behind ActivateDigital&#x27;s product truth architecture: control pillars, method families, decision states, system laws and revalidation.">
+<meta name="twitter:image" content="https://activatedigital.ai/og-signal.jpg">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-extrabold.a7d0a50f.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-semibold.400c6bfd.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<style>
+:root{--cobalt:#0B67D0;--cobalt-dark:#0757B8;--cobalt-100:#D6E8FB;--cobalt-050:#EBF4FD;
+--navy:#0A1A30;--ink:#1d1d1f;--ink-soft:#424247;--ink-faint:#6e6e73;--ink-subtle:#707074;
+--paper:#fff;--surface:#F4F8FD;--rule:#ECECF0;--rule-mid:#D2D2D7}
+
+.pp-skip{position:absolute;left:-9999px}
+.pp-skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:10px 14px;
+border-radius:8px;box-shadow:0 8px 24px -14px rgba(16,22,35,.5)}
+
+.mth{--cobalt:#0B67D0;
+  --cobalt-2:#3B8EE8;
+  --cobalt-pale:#EAF3FF;
+  --ink:#0D1726;
+  --navy:#07182D;
+  --soft:#556274;
+  --muted:#7E8998;
+  --rule:#E5EAF0;
+  --wash:#F7F9FC;
+  --wash-blue:#F5F9FF;
+  --white:#fff;
+  --green:#147A4A;
+  --amber:#9B6500;
+  --red:#9F3C43;
+  --purple:#6656A8;
+  --shadow:0 34px 90px -62px rgba(7,24,45,.45);}
+.mth .page{max-width:1200px;margin:auto;padding:72px 30px 96px}
+.mth .eyebrow{font:800 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cobalt)}
+.mth .kicker-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mth .public-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:999px;background:var(--wash-blue);color:#31577F;font:700 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}
+.mth .public-pill:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cobalt)}
+.mth h1{font-size:clamp(48px,7vw,86px);line-height:.94;letter-spacing:-.06em;margin:18px 0 24px;max-width:11.5ch;font-weight:760}
+.mth h1 .mth-cob{color:var(--cobalt)}
+.mth .lede{max-width:860px;font-size:20px;line-height:1.58;color:var(--soft);margin:0}
+.mth .lede strong{color:var(--ink);font-weight:720}
+.mth .hero-sub{margin-top:18px;font:600 12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#748195;letter-spacing:.015em}
+.mth .hero-system{margin-top:52px;background:linear-gradient(180deg,#fff 0%,#FAFCFF 100%);border-radius:28px;box-shadow:var(--shadow);outline:1px solid var(--rule);overflow:hidden}
+.mth .system-top{display:grid;grid-template-columns:1.35fr 1fr 1fr}
+.mth .plane{padding:28px 28px 30px;min-height:216px;position:relative}
+.mth .plane+.plane:before{content:"";position:absolute;left:0;top:28px;bottom:28px;width:1px;background:var(--rule)}
+.mth .plane-no{font:800 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.15em;color:var(--cobalt)}
+.mth .plane h2{font-size:29px;letter-spacing:-.035em;margin:14px 0 10px;line-height:1.05}
+.mth .plane p{font-size:14px;line-height:1.58;color:var(--soft);margin:0;max-width:35ch}
+.mth .micro-flow{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:20px}
+.mth .micro-flow span{font:700 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#3E4D61;background:#fff;box-shadow:0 0 0 1px var(--rule);border-radius:7px;padding:8px 9px}
+.mth .micro-flow i{font-style:normal;color:var(--cobalt);font-weight:800}
+.mth .govern-list,.mth .activate-list{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:20px}
+.mth .govern-list span,.mth .activate-list span{font-size:12px;color:#455266;background:#fff;border-radius:8px;padding:9px 10px;box-shadow:0 0 0 1px var(--rule)}
+.mth .system-foot{display:grid;grid-template-columns:repeat(5,1fr);background:var(--navy);color:#fff}
+.mth .metric{padding:18px 22px;min-height:78px}
+.mth .metric+.metric{border-left:1px solid rgba(255,255,255,.09)}
+.mth .metric b{display:block;font-size:24px;letter-spacing:-.035em;margin-bottom:4px}
+.mth .metric span{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#AAB9CC;line-height:1.35}
+.mth .section{margin-top:90px}
+.mth .section-head{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start;margin-bottom:30px}
+.mth .section-no{font:800 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--cobalt);letter-spacing:.14em;text-transform:uppercase;padding-top:7px}
+.mth .section h2{font-size:clamp(32px,4vw,46px);line-height:1.02;letter-spacing:-.045em;margin:0 0 13px;max-width:17ch}
+.mth .section-intro{color:var(--soft);font-size:17px;line-height:1.65;max-width:800px;margin:0}
+.mth .section-intro strong{color:var(--ink)}
+.mth .architecture{position:relative;margin-top:36px;padding:24px 0 2px}
+.mth .arch-line{position:absolute;left:7%;right:7%;top:60px;height:1px;background:linear-gradient(90deg,transparent,var(--cobalt) 10%,var(--cobalt) 90%,transparent);opacity:.34}
+.mth .arch-grid{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.mth .arch-node{background:#fff;border-radius:18px;box-shadow:0 10px 34px -30px rgba(7,24,45,.6),0 0 0 1px var(--rule);padding:18px 16px 17px;min-height:175px}
+.mth .arch-dot{width:10px;height:10px;border-radius:50%;background:var(--cobalt);box-shadow:0 0 0 6px #fff;margin-bottom:19px}
+.mth .arch-node small{font:800 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:var(--muted)}
+.mth .arch-node b{display:block;font-size:15px;margin:8px 0 7px;line-height:1.2}
+.mth .arch-node p{margin:0;font-size:11px;line-height:1.5;color:var(--soft)}
+.mth .arch-note{margin-top:17px;color:var(--muted);font-size:12px;line-height:1.5}
+.mth .formal-wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:18px}
+.mth .formal-panel{background:var(--navy);color:#fff;border-radius:24px;padding:30px 30px 28px;min-height:350px;position:relative;overflow:hidden}
+.mth .formal-panel:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(83,153,230,.18);border-radius:50%;right:-110px;top:-110px;box-shadow:0 0 0 46px rgba(83,153,230,.03),0 0 0 94px rgba(83,153,230,.02)}
+.mth .formal-panel .eyebrow{color:#8CC1F9;position:relative;z-index:1}
+.mth .formula{position:relative;z-index:1;margin:35px 0 24px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(22px,3vw,34px);line-height:1.45;letter-spacing:-.035em;color:#fff}
+.mth .formula .blue{color:#8CC1F9}
+.mth .formal-panel p{position:relative;z-index:1;color:#C2CFDE;line-height:1.6;font-size:14px;max-width:62ch;margin:0}
+.mth .formal-panel .state-line{position:relative;z-index:1;margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font:600 11px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;color:#AFC0D3}
+.mth .legend-panel{border-radius:24px;background:var(--wash);padding:28px 28px 24px}
+.mth .legend-panel h3{font-size:20px;letter-spacing:-.02em;margin:0 0 18px}
+.mth .symbol-row{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.mth .symbol-row:first-of-type{border-top:0;padding-top:0}
+.mth .symbol{font:800 14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--cobalt)}
+.mth .symbol-copy b{display:block;font-size:13px;margin-bottom:3px}
+.mth .symbol-copy span{display:block;color:var(--soft);font-size:12px;line-height:1.45}
+.mth .formal-caveat{margin-top:15px;font-size:11px;line-height:1.5;color:var(--muted)}
+.mth .contract{margin-top:20px;border-radius:24px;background:#0B1422;color:#DDE7F2;padding:0;overflow:hidden;box-shadow:var(--shadow)}
+.mth .contract-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.08)}
+.mth .contract-bar b{font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#91C3F8;letter-spacing:.08em}
+.mth .contract-bar span{font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#74859A}
+.mth .contract-body{display:grid;grid-template-columns:1fr 1fr}
+.mth .contract-col{padding:22px 24px}
+.mth .contract-col+.contract-col{border-left:1px solid rgba(255,255,255,.08)}
+.mth .code-line{display:grid;grid-template-columns:108px 1fr;gap:12px;padding:8px 0;font:500 12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace}
+.mth .code-key{color:#78B4F1}
+.mth .code-val{color:#DCE6F2}
+.mth .code-muted{color:#8291A5}
+.mth .evidence-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mth .evidence-card{background:#fff;border-radius:18px;padding:20px 18px 18px;box-shadow:0 0 0 1px var(--rule);min-height:155px}
+.mth .evidence-card .tag{font:800 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--cobalt);letter-spacing:.12em;text-transform:uppercase}
+.mth .evidence-card h3{font-size:16px;letter-spacing:-.015em;margin:12px 0 7px}
+.mth .evidence-card p{margin:0;font-size:12px;line-height:1.5;color:var(--soft)}
+.mth .evidence-rule{margin-top:18px;background:var(--wash-blue);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:180px 1fr;gap:20px;align-items:start}
+.mth .evidence-rule b{font:800 10px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.09em;color:var(--cobalt);text-transform:uppercase}
+.mth .evidence-rule p{font-size:14px;line-height:1.55;color:#405269;margin:0}
+.mth .route-band{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:22px}
+.mth .route-item{background:var(--wash);border-radius:14px;padding:16px 13px;min-height:113px}
+.mth .route-item small{font:800 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);letter-spacing:.1em}
+.mth .route-item b{display:block;font-size:13px;margin:9px 0 5px;line-height:1.25}
+.mth .route-item span{display:block;color:var(--soft);font-size:11px;line-height:1.45}
+.mth .route-disclaimer{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.5}
+.mth .state-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.mth .state-card{border-radius:17px;padding:20px 17px 18px;background:#fff;box-shadow:0 0 0 1px var(--rule);min-height:158px}
+.mth .state-code{font:800 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;margin-bottom:14px}
+.mth .state-card h3{font-size:16px;margin:0 0 7px;letter-spacing:-.015em}
+.mth .state-card p{margin:0;color:var(--soft);font-size:12px;line-height:1.48}
+.mth .state-card.est .state-code{color:var(--green)}
+.mth .state-card.chk .state-code{color:var(--amber)}
+.mth .state-card.unk .state-code{color:#667386}
+.mth .state-card.na .state-code{color:var(--purple)}
+.mth .state-card.con .state-code{color:var(--red)}
+.mth .refusal{margin-top:18px;background:var(--navy);color:#fff;border-radius:20px;padding:22px 24px;display:grid;grid-template-columns:220px 1fr;gap:26px}
+.mth .refusal strong{font-size:21px;letter-spacing:-.025em;line-height:1.2}
+.mth .refusal p{margin:0;color:#C5D1DF;font-size:14px;line-height:1.58}
+.mth .laws{counter-reset:law;background:#fff;border-radius:24px;box-shadow:0 0 0 1px var(--rule);overflow:hidden}
+.mth .law{counter-increment:law;display:grid;grid-template-columns:74px 260px 1fr 235px;gap:18px;padding:22px 24px;align-items:start}
+.mth .law+.law{border-top:1px solid var(--rule)}
+.mth .law-no:before{content:"L" counter(law,decimal-leading-zero);font:800 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;color:var(--cobalt)}
+.mth .law h3{font-size:15px;margin:0;line-height:1.25;letter-spacing:-.01em}
+.mth .law p{font-size:13px;line-height:1.55;color:var(--soft);margin:0}
+.mth .law-code{font:600 10.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#42536A;background:var(--wash);border-radius:9px;padding:9px 10px}
+.mth .audit-wrap{display:grid;grid-template-columns:1fr .8fr;gap:18px}
+.mth .audit-vector{background:var(--wash);border-radius:22px;padding:26px}
+.mth .audit-vector .eyebrow{margin-bottom:16px}
+.mth .vector{font:600 12px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace;color:#405269;word-break:break-word}
+.mth .vector strong{color:var(--cobalt);font-weight:800}
+.mth .trigger-panel{background:#fff;border-radius:22px;padding:26px;box-shadow:0 0 0 1px var(--rule)}
+.mth .trigger-panel h3{font-size:20px;margin:0 0 14px;letter-spacing:-.02em}
+.mth .triggers{display:grid;gap:9px}
+.mth .trigger{display:flex;align-items:flex-start;gap:10px;color:#455468;font-size:13px;line-height:1.45}
+.mth .trigger:before{content:"↻";color:var(--cobalt);font-weight:800}
+.mth .audit-foot{margin-top:18px;font-size:13px;line-height:1.55;color:var(--soft)}
+.mth .boundary{background:var(--navy);border-radius:28px;color:#fff;padding:34px 34px 30px}
+.mth .boundary .eyebrow{color:#8CC1F9}
+.mth .boundary h2{font-size:34px;letter-spacing:-.035em;line-height:1.05;margin:12px 0 13px;max-width:20ch}
+.mth .boundary-intro{color:#C7D3E1;line-height:1.6;max-width:850px;margin:0 0 25px;font-size:15px}
+.mth .boundary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mth .boundary-card{background:rgba(255,255,255,.055);border-radius:16px;padding:19px 18px;min-height:205px}
+.mth .boundary-card .tag{font:800 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8CC1F9;letter-spacing:.12em;text-transform:uppercase}
+.mth .boundary-card h3{font-size:16px;margin:11px 0 10px}
+.mth .boundary-card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.mth .boundary-card li{font-size:12px;line-height:1.45;color:#C0CDDC;padding-left:14px;position:relative}
+.mth .boundary-card li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:#6EA8E6}
+.mth .assurance{margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.11);color:#B8C7D8;font-size:12px;line-height:1.6}
+.mth .assurance strong{color:#fff}
+.mth .mth-foot{margin-top:28px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#7A8696;font-size:11px;line-height:1.5}
+.mth .mth-foot strong{color:#536173}
+@media(max-width:980px){.mth .system-top{grid-template-columns:1fr}
+.mth .plane+.plane:before{top:0;left:26px;right:26px;bottom:auto;width:auto;height:1px}
+.mth .plane{min-height:auto}
+.mth .system-foot{grid-template-columns:repeat(5,1fr)}
+.mth .section-head{grid-template-columns:1fr;gap:8px}
+.mth .arch-grid{grid-template-columns:repeat(3,1fr)}
+.mth .arch-line{display:none}
+.mth .formal-wrap,.mth .audit-wrap{grid-template-columns:1fr}
+.mth .evidence-grid{grid-template-columns:repeat(2,1fr)}
+.mth .route-band{grid-template-columns:repeat(3,1fr)}
+.mth .state-grid{grid-template-columns:repeat(2,1fr)}
+.mth .law{grid-template-columns:56px 220px 1fr}
+.mth .law-code{grid-column:3}}
+@media(max-width:700px){.mth .page{padding:48px 18px 64px}
+.mth h1{font-size:52px;max-width:12ch}
+.mth .lede{font-size:18px}
+.mth .system-foot{grid-template-columns:1fr 1fr}
+.mth .metric+.metric{border-left:0;border-top:1px solid rgba(255,255,255,.09)}
+.mth .metric:nth-child(even){border-left:1px solid rgba(255,255,255,.09)}
+.mth .section{margin-top:70px}
+.mth .arch-grid{grid-template-columns:1fr 1fr}
+.mth .contract-body{grid-template-columns:1fr}
+.mth .contract-col+.contract-col{border-left:0;border-top:1px solid rgba(255,255,255,.08)}
+.mth .evidence-grid{grid-template-columns:1fr 1fr}
+.mth .evidence-rule{grid-template-columns:1fr;gap:8px}
+.mth .route-band{grid-template-columns:1fr 1fr}
+.mth .refusal{grid-template-columns:1fr;gap:10px}
+.mth .law{grid-template-columns:42px 1fr;gap:10px 14px}
+.mth .law p,.mth .law-code{grid-column:2}
+.mth .law-code{margin-top:2px}
+.mth .boundary-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.mth h1{font-size:44px}
+.mth .arch-grid,.mth .evidence-grid,.mth .route-band,.mth .state-grid{grid-template-columns:1fr}
+.mth .system-foot{grid-template-columns:1fr 1fr}
+.mth .formal-panel,.mth .legend-panel,.mth .boundary{padding:24px 20px}
+.mth .code-line{grid-template-columns:86px 1fr;font-size:11px}}
+.mth .method-framework{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:28px}
+.mth .method-pillar{border:1px solid var(--rule);border-radius:20px;background:#fff;overflow:hidden;min-width:0}
+.mth .method-pillar-head{padding:18px 18px 16px;background:linear-gradient(180deg,#F8FBFF,#F3F7FC);border-bottom:1px solid var(--rule)}
+.mth .method-pillar-head small{font:800 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--cobalt);letter-spacing:.12em}
+.mth .method-pillar-head h3{font-size:18px;margin:8px 0 6px;letter-spacing:-.02em}
+.mth .method-pillar-head p{font-size:12.5px;line-height:1.5;color:var(--soft);margin:0}
+.mth .method-family{padding:16px 18px}
+.mth .method-family+.method-family{border-top:1px solid var(--rule)}
+.mth .method-family .mf-no{font:800 9.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);letter-spacing:.1em}
+.mth .method-family b{display:block;font-size:14px;margin:7px 0 5px}
+.mth .method-family span{display:block;font-size:12px;line-height:1.5;color:var(--soft)}
+.mth .method-note{margin-top:14px;padding:13px 16px;border-radius:12px;background:var(--wash);font-size:12.5px;line-height:1.55;color:var(--soft)}
+.mth .method-note strong{color:var(--ink)}
+@media(max-width:1040px){.mth .method-framework{grid-template-columns:repeat(2,1fr)}
+.mth .method-pillar:last-child{grid-column:span 2}}
+@media(max-width:620px){.mth .method-framework{grid-template-columns:1fr}
+.mth .method-pillar:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){}
+.mth{overflow:hidden;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+
+
+.mth .mth-hero{position:relative}
+.mth .mth-core{position:absolute;top:-6px;right:-10px;width:320px;height:320px;display:grid;place-items:center;pointer-events:none}
+.mth .mth-core>*{grid-area:1/1}
+.mth .mth-orbits{width:100%;height:100%;overflow:visible}
+.mth .mth-orbits .o{fill:none;stroke:var(--cobalt);transform-box:fill-box;transform-origin:center}
+.mth .mth-orbits .o1{stroke-opacity:.18;stroke-width:1;stroke-dasharray:2 7;animation:mthTurn 90s linear infinite}
+.mth .mth-orbits .o2{stroke-opacity:.26;stroke-width:1.2;stroke-dasharray:46 14 4 14;animation:mthTurn 60s linear infinite reverse}
+.mth .mth-orbits .o3{stroke-opacity:.14;stroke-width:1}
+.mth .mth-orbits .n{transform-origin:200px 200px;fill:var(--cobalt-2)}
+.mth .mth-orbits .n1{animation:mthTurn 24s linear infinite;opacity:.7}
+.mth .mth-orbits .n2{animation:mthTurn 17s linear infinite reverse;opacity:.55}
+.mth .mth-orbits .n3{animation:mthTurn 11s linear infinite;opacity:.8}
+.mth .mth-sweep{width:72%;height:72%;border-radius:50%;
+  background:conic-gradient(from 0deg,rgba(59,142,232,0) 0deg,rgba(59,142,232,.22) 40deg,rgba(59,142,232,0) 80deg);
+  -webkit-mask:radial-gradient(circle,transparent 54%,#000 55%,#000 70%,transparent 71%);mask:radial-gradient(circle,transparent 54%,#000 55%,#000 70%,transparent 71%);
+  animation:mthTurn 7s linear infinite}
+.mth .mth-halo{width:52%;height:52%;border-radius:50%;background:radial-gradient(circle,rgba(59,142,232,.38),rgba(11,103,208,.12) 46%,transparent 70%);animation:mthBreathe 4.8s ease-in-out infinite}
+.mth .mth-mark{width:46%;height:auto;filter:drop-shadow(0 18px 36px rgba(11,103,208,.35));animation:mthHover 4.8s ease-in-out infinite}
+@keyframes mthTurn{to{transform:rotate(360deg)}}
+@keyframes mthBreathe{0%,100%{transform:scale(.9);opacity:.55}50%{transform:scale(1.12);opacity:1}}
+@keyframes mthHover{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@media(max-width:1100px){.mth .mth-core{width:240px;height:240px;top:10px;right:-20px}}
+@media(max-width:820px){.mth .mth-core{position:relative;top:auto;right:auto;width:190px;height:190px;margin:0 0 6px -14px}}
+@media(prefers-reduced-motion:reduce){.mth .mth-core *{animation:none!important}}
+.mth .mth-more{display:inline-block;margin-top:10px;font-size:12px;font-weight:650;color:var(--cobalt);text-decoration:none}
+.mth .mth-more::after{content:" \2192"}
+.mth .mth-more:hover{text-decoration:underline}
+.mth .law p .mth-more{display:block;margin-top:6px}
+.mth .mth-in{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+
+@media (max-width:720px){.mth .arch-node,.mth .evidence-card,.mth .route-item,.mth .state-card,.mth .boundary-card,.mth .formal-panel{min-height:0}}
+
+@media (max-width:720px){.mth .eyebrow,.mth .public-pill,.mth .plane-no,.mth .micro-flow span,.mth .metric span,.mth .section-no,.mth .arch-node small,.mth .arch-node p,.mth .formal-panel .state-line,.mth .formal-caveat,.mth .contract-bar b,.mth .contract-bar span,.mth .evidence-card .tag,.mth .evidence-rule b,.mth .route-item small,.mth .route-item span,.mth .route-disclaimer,.mth .state-code,.mth .law-no:before,.mth .law-code,.mth .boundary-card .tag,.mth .mth-foot,.mth .code-line,.mth .method-pillar-head small,.mth .method-family .mf-no{font-size:12px}}
+</style>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+</head>
+<body>
+<a class="pp-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  <div class="sig-mob"><a class="sig-mob-cta" href="/workspace">Open Workspace</a><a href="/account">Your account</a><a href="/partners">Partner Hub</a><a href="/products">All products</a><a href="/about#contact">Talk to us</a></div>
+</aside>
+</header>
+<main class="mth" id="main" data-ad-m="article-body">
+<div class="page">
+    <header class="mth-hero">
+      <div class="mth-core" aria-hidden="true">
+        <svg class="mth-orbits" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+          <circle class="o o1" cx="200" cy="200" r="188"/>
+          <circle class="o o2" cx="200" cy="200" r="150"/>
+          <circle class="o o3" cx="200" cy="200" r="116"/>
+          <g class="n n1"><circle cx="200" cy="12" r="4"/></g>
+          <g class="n n2"><circle cx="200" cy="50" r="3"/></g>
+          <g class="n n3"><circle cx="200" cy="84" r="2.5"/></g>
+        </svg>
+        <span class="mth-sweep"></span>
+        <span class="mth-halo"></span>
+        <img class="mth-mark" src="/assets/signal-mark.svg" alt="" width="148" height="148">
+      </div>
+      <div class="kicker-row">
+        <div class="eyebrow">ActivateDigital methodology</div>
+        <div class="public-pill">Public architecture</div>
+      </div>
+      <h1>A <span class="mth-cob">governed</span> architecture for <span class="mth-cob">product truth</span>.</h1>
+      <p class="lede">
+        ActivateDigital resolves fragmented, differently scoped and sometimes conflicting product information into a <strong>versioned, auditable product record</strong>. The architecture is designed to operate across different product domains and attribute models under explicit evidence, identity, dependency, method and governance controls. Where the basis is insufficient, the system preserves uncertainty rather than manufacturing completeness.
+      </p>
+      <div class="hero-sub">PUBLIC PRINCIPLES + CONTROL MODEL / DETAILED RESOLVER IMPLEMENTATION PROPRIETARY</div>
+
+      <section class="hero-system" aria-label="Truth Govern Activate operating model">
+        <div class="system-top">
+          <div class="plane">
+            <div class="plane-no">01 / TRUTH</div>
+            <h2>Resolve what can be established.</h2>
+            <p>Product truth is constructed from observations that have been bound, qualified and resolved under an attribute-specific contract.</p>
+            <div class="micro-flow" aria-label="Truth resolution flow">
+              <span>OBSERVE</span><i>→</i><span>BIND</span><i>→</i><span>QUALIFY</span><i>→</i><span>RESOLVE</span>
+            </div>
+          </div>
+          <div class="plane">
+            <div class="plane-no">02 / GOVERN</div>
+            <h2>Keep the basis attached.</h2>
+            <p>A result remains connected to the evidence, method, state and version that produced it.</p>
+            <div class="govern-list">
+              <span>provenance</span><span>conflicts</span><span>versions</span><span>revalidation</span>
+              <span>permissions</span><span>reasons</span>
+            </div>
+          </div>
+          <div class="plane">
+            <div class="plane-no">03 / ACTIVATE</div>
+            <h2>Project trusted identity.</h2>
+            <p>The governed record can be shaped for multiple destinations without reconstructing product truth each time.</p>
+            <div class="activate-list">
+              <span>passport</span><span>retail</span><span>API</span><span>measurement</span>
+              <span>protection</span><span>experiences</span>
+            </div>
+          </div>
+        </div>
+        <div class="system-foot" aria-label="Public methodology structure">
+          <div class="metric"><b>5</b><span>control pillars</span></div>
+          <div class="metric"><b>10</b><span>method families</span></div>
+          <div class="metric"><b>5</b><span>decision states</span></div>
+          <div class="metric"><b>13</b><span>system laws</span></div>
+          <div class="metric"><b>1</b><span>governed architecture</span></div>
+        </div>
+      </section>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Resolution architecture</div>
+        <div>
+          <h2>Truth is resolved, not merged.</h2>
+          <p class="section-intro">A product record can contain facts, claims, documents, model outputs and conflicting observations at different scopes. The system separates <strong>acquisition from qualification, qualification from decision and decision from publication</strong>.</p>
+        </div>
+      </div>
+
+      <div class="architecture" aria-label="Resolution architecture stages">
+        <div class="arch-line"></div>
+        <div class="arch-grid">
+          <article class="arch-node"><div class="arch-dot"></div><small>01</small><b>Acquire observations</b><p>Land source material without rewriting what was received.</p></article>
+          <article class="arch-node"><div class="arch-dot"></div><small>02</small><b>Bind identity + scope</b><p>Attach observations to the product, variant, component, organisation or market they actually describe.</p></article>
+          <article class="arch-node"><div class="arch-dot"></div><small>03</small><b>Qualify evidence</b><p>Determine source kind, authority, currency and whether the observation may influence the attribute.</p></article>
+          <article class="arch-node"><div class="arch-dot"></div><small>04</small><b>Resolve attribute</b><p>Apply declared dependencies, approved methods and bounded inference under the attribute contract.</p></article>
+          <article class="arch-node"><div class="arch-dot"></div><small>05</small><b>Govern truth state</b><p>Return a value or refusal state with reason, provenance, versions and retained conflicts.</p></article>
+          <article class="arch-node"><div class="arch-dot"></div><small>06</small><b>Project output</b><p>Expose only the permitted representation for the destination and audience.</p></article>
+        </div>
+        <p class="arch-note">The architecture is dependency-aware rather than uniformly linear. Different attributes can take different governed routes and can stop independently when their evidence standard is not met.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Resolution framework</div>
+        <div>
+          <h2>Five control pillars. Ten governed method families.</h2>
+          <p class="section-intro">The public framework describes the recurring classes of operation used to establish and maintain product truth across domains. It is intentionally one level above domain-specific attribute models and the proprietary resolver implementation.</p>
+        </div>
+      </div>
+
+      <div class="method-framework" aria-label="Five methodology pillars and ten method families">
+        <article class="method-pillar">
+          <div class="method-pillar-head"><small>01 / QUALIFY</small><h3>Establish admissibility.</h3><p>Determine what may legitimately influence the truth being resolved.</p></div>
+          <div class="method-family"><div class="mf-no">MF01</div><b>Evidence Qualification</b><span>Assess whether an observation is attributable, relevant and admissible for the claim in question.</span></div>
+          <div class="method-family"><div class="mf-no">MF02</div><b>Canonicalisation</b><span>Convert heterogeneous observations into controlled representations without severing them from source evidence.</span></div>
+        </article>
+        <article class="method-pillar">
+          <div class="method-pillar-head"><small>02 / BIND</small><h3>Establish context.</h3><p>Know exactly what the evidence and dependencies belong to.</p></div>
+          <div class="method-family"><div class="mf-no">MF03</div><b>Identity Binding</b><span>Bind observations to the correct product, variant, component, actor, scope and version before they influence a result.</span></div>
+          <div class="method-family"><div class="mf-no">MF04</div><b>Dependency Resolution</b><span>Consume governed upstream truth through declared dependencies rather than independently reconstructing the same fact downstream.</span></div>
+        </article>
+        <article class="method-pillar">
+          <div class="method-pillar-head"><small>03 / RESOLVE</small><h3>Establish supportable truth.</h3><p>Use governed pathways while keeping unsupported certainty out.</p></div>
+          <div class="method-family"><div class="mf-no">MF05</div><b>Progressive Resolution</b><span>Apply an appropriate governed resolution pathway and stop when the required evidentiary basis is reached or cannot be reached safely.</span></div>
+          <div class="method-family"><div class="mf-no">MF06</div><b>Controlled Inference</b><span>Permit derivation or model-assisted proposals only within defined decision boundaries and evidence controls.</span></div>
+        </article>
+        <article class="method-pillar">
+          <div class="method-pillar-head"><small>04 / GOVERN</small><h3>Control the decision.</h3><p>Preserve disagreement, uncertainty and the basis for every state.</p></div>
+          <div class="method-family"><div class="mf-no">MF07</div><b>Conflict Adjudication</b><span>Retain competing credible observations until governed qualification and precedence controls can resolve or escalate them.</span></div>
+          <div class="method-family"><div class="mf-no">MF08</div><b>Decision State Assignment</b><span>Return an explicit truth state rather than allowing a candidate or missing value to masquerade as certainty.</span></div>
+        </article>
+        <article class="method-pillar">
+          <div class="method-pillar-head"><small>05 / ASSURE</small><h3>Keep truth valid.</h3><p>Carry the basis forward and reconsider it when that basis changes.</p></div>
+          <div class="method-family"><div class="mf-no">MF09</div><b>Provenance Binding</b><span>Keep the result connected to the evidence, transformation, method and version that produced it.</span></div>
+          <div class="method-family"><div class="mf-no">MF10</div><b>Revalidation</b><span>Identify when material changes to evidence, dependencies, methods or governing conditions require targeted review.</span></div>
+        </article>
+      </div>
+      <div class="method-note"><strong>Public method families, not an internal method catalogue.</strong> Domain implementations can contain different attribute models, method implementations, evidence requirements and dependency structures beneath this framework. Those details remain controlled or proprietary.</div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Public resolution calculus</div>
+        <div>
+          <h2>Each attribute is a controlled resolution function.</h2>
+          <p class="section-intro">The expression below is a public abstraction of the operating model, not implementation syntax. It makes the important constraint visible: <strong>a product value is a function of admissible evidence, bound identity, governed dependencies, an approved method/version and system governance</strong>.</p>
+        </div>
+      </div>
+
+      <div class="formal-wrap">
+        <div class="formal-panel">
+          <div class="eyebrow">Attribute truth function</div>
+          <div class="formula">
+            T<sub>a</sub><sup>v</sup> = R<sub>a</sub>(<span class="blue">E<sub>a</sub></span>, I, D<sub>a</sub>, M<sub>a</sub><sup>v</sup> | G)
+          </div>
+          <p><strong style="color:#fff">R<sub>a</sub></strong> is the resolver contract for attribute <em>a</em>. The exact resolver, route precedence, thresholds, source orchestration and rule configuration are not disclosed publicly.</p>
+          <div class="state-line">state(T<sub>a</sub>) ∈ { ESTABLISHED, CHECK, UNKNOWN, NOT_APPLICABLE, CONFLICTED }</div>
+        </div>
+        <div class="legend-panel">
+          <h3>Public semantics</h3>
+          <div class="symbol-row"><div class="symbol">T<sub>a</sub><sup>v</sup></div><div class="symbol-copy"><b>Governed truth result</b><span>The attribute result at an explicit resolver or rule version.</span></div></div>
+          <div class="symbol-row"><div class="symbol">E<sub>a</sub></div><div class="symbol-copy"><b>Admissible evidence</b><span>Qualified observations whose identity, scope and evidence conditions permit use.</span></div></div>
+          <div class="symbol-row"><div class="symbol">I</div><div class="symbol-copy"><b>Bound identity</b><span>The product or actor identity against which evidence is interpreted.</span></div></div>
+          <div class="symbol-row"><div class="symbol">D<sub>a</sub></div><div class="symbol-copy"><b>Governed dependencies</b><span>Upstream truth consumed through the contract, not independently re-solved downstream.</span></div></div>
+          <div class="symbol-row"><div class="symbol">M<sub>a</sub><sup>v</sup></div><div class="symbol-copy"><b>Approved method + version</b><span>The named normalisation, calculation, register or model method where one applies.</span></div></div>
+          <div class="symbol-row"><div class="symbol">G</div><div class="symbol-copy"><b>Governance constraints</b><span>Evidence, uncertainty, conflict, version, publication and lifecycle rules.</span></div></div>
+          <div class="formal-caveat">This notation documents the architecture. It is intentionally not a disclosure of the underlying resolver implementation.</div>
+        </div>
+      </div>
+
+      <div class="contract" aria-label="Attribute contract structure">
+        <div class="contract-bar"><b>ATTRIBUTE RESOLUTION CONTRACT</b><span>PUBLIC STRUCTURE / PRIVATE IMPLEMENTATION</span></div>
+        <div class="contract-body">
+          <div class="contract-col">
+            <div class="code-line"><span class="code-key">OUTPUT</span><span class="code-val">definition + semantic scope</span></div>
+            <div class="code-line"><span class="code-key">REQUIRES</span><span class="code-val">declared upstream truth + contextual inputs</span></div>
+            <div class="code-line"><span class="code-key">EVIDENCE</span><span class="code-val">typed observations + admissibility conditions</span></div>
+            <div class="code-line"><span class="code-key">METHOD</span><span class="code-val">named method / model / register + version</span></div>
+          </div>
+          <div class="contract-col">
+            <div class="code-line"><span class="code-key">PROHIBITS</span><span class="code-val">unsupported inference + invalid substitutions</span></div>
+            <div class="code-line"><span class="code-key">RETURNS</span><span class="code-val">value + state + reason + provenance</span></div>
+            <div class="code-line"><span class="code-key">AUDIT</span><span class="code-val">route + evidence ids + transform + versions</span></div>
+            <div class="code-line"><span class="code-key">LIFECYCLE</span><span class="code-val">revalidation on material basis change</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Evidence architecture</div>
+        <div>
+          <h2>Evidence is typed before it is trusted.</h2>
+          <p class="section-intro">Where information came from is not enough. The model retains <strong>what kind of evidence it is, what it is scoped to, when it was observed and what claim it can support</strong>. Transforming evidence does not erase its origin.</p>
+        </div>
+      </div>
+
+      <div class="evidence-grid">
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Product master</h3><p>Structured catalogue observations from systems such as PIM, ERP, commerce platforms or controlled uploads.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Technical document</h3><p>Original document, revision, hash, extracted observations and identity binding remain connected.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Certificate</h3><p>Scheme, certificate identifier, holder, scope, dates and verification state are retained separately.</p><a class="mth-more" href="/knowledge/evidence/documents">What a document can support</a></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Regulatory declaration</h3><p>Declared claim, issuing actor, scope, basis, date and any supporting identifiers remain separately attributable.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Operator master</h3><p>Legal entity, roles, issued identifiers and registrations at organisation and market scope.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Merchant assertion</h3><p>The exact question, stated value, actor, scope, timestamp and supersession relationship.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>External product page</h3><p>Fetched source, retrieval time, identity binding and exact structured field or retained excerpt.</p></article>
+        <article class="evidence-card"><div class="tag">Evidence object</div><h3>Model execution</h3><p>Method/version, input fingerprint, request payload, raw response, output and execution time.</p></article>
+      </div>
+
+      <div class="evidence-rule">
+        <b>Evidence qualification rule</b>
+        <p><strong>Discovery is not evidence.</strong> A search result can locate a candidate source. It does not establish a product fact. A fetched source may become evidence only after the applicable identity, scope and evidence controls are satisfied.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Resolution strategy</div>
+        <div>
+          <h2>Progressive evidence, bounded intervention.</h2>
+          <p class="section-intro">The operating principle is <strong>minimum customer input, maximum defensible record</strong>. The system attempts to use evidence already held or obtainable through governed routes before asking a person to recreate it. Human input is treated as a typed assertion or bounded decision, not as a shortcut around the evidence model.</p>
+        </div>
+      </div>
+
+      <div class="route-band" aria-label="Public route families">
+        <div class="route-item"><small>ROUTE FAMILY</small><b>Held evidence</b><span>Connected catalogue and product observations already under control.</span></div>
+        <div class="route-item"><small>ROUTE FAMILY</small><b>Existing documents</b><span>Technical, supplier, certificate and declaration evidence already available.</span></div>
+        <div class="route-item"><small>ROUTE FAMILY</small><b>Governed derivation</b><span>Deterministic dependency or calculation routes using established upstream truth.</span></div>
+        <div class="route-item"><small>ROUTE FAMILY</small><b>Authoritative systems</b><span>Registers, APIs and named official or controlled models where applicable.</span></div>
+        <div class="route-item"><small>ROUTE FAMILY</small><b>External discovery</b><span>Targeted discovery used to locate exact sources, never treated as truth by itself.</span></div>
+        <div class="route-item"><small>ROUTE FAMILY</small><b>Bounded confirmation</b><span>A controlled question, assertion or evidence request for the genuine residual gap.</span></div>
+      </div>
+      <div class="route-disclaimer">These are public route families, not a disclosure of exact route order, evidence precedence, source weights, thresholds or orchestration.</div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Decision state model</div>
+        <div>
+          <h2>Completeness is not the objective. Defensibility is.</h2>
+          <p class="section-intro">The resolver can decline to establish a value. That is a controlled outcome, not a system failure. <strong>Uncertainty, conflict and applicability are represented explicitly</strong> so a plausible answer cannot silently acquire the status of truth.</p>
+        </div>
+      </div>
+
+      <div class="state-grid">
+        <article class="state-card est"><div class="state-code">ESTABLISHED</div><h3>Evidence standard met</h3><p>Supported by an accepted route and the evidence required by the attribute contract.</p></article>
+        <article class="state-card chk"><div class="state-code">CHECK</div><h3>Bounded decision needed</h3><p>A candidate, partial truth or missing gate requires confirmation before establishment.</p></article>
+        <article class="state-card unk"><div class="state-code">UNKNOWN</div><h3>Not safely established</h3><p>The value is absent, insufficiently supported or not safely inferable from what is known.</p></article>
+        <article class="state-card na"><div class="state-code">NOT_APPLICABLE</div><h3>Positive basis required</h3><p>Non-applicability is asserted only when the applicability logic itself is supported.</p></article>
+        <article class="state-card con"><div class="state-code">CONFLICTED</div><h3>Credible evidence disagrees</h3><p>Incompatible credible observations remain visible until an explicit rule or correction resolves them.</p><a class="mth-more" href="/knowledge/evidence/conflicting-values#conflict-example">One conflict, kept in view</a></article>
+      </div>
+
+      <div class="refusal">
+        <strong>The ability to refuse is part of the architecture.</strong>
+        <p>Missing units are not silently defaulted. Unknown shares are not fabricated to make a total reach 100%. “Not found” is not converted into “none”. A candidate is not promoted because it looks plausible. The system is designed to preserve the boundary between what is known, what is proposed and what remains unresolved.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">System laws</div>
+        <div>
+          <h2>Principles guide the design. Laws constrain the machine.</h2>
+          <p class="section-intro">These invariants define behaviour that a compliant resolver is not permitted to violate, regardless of product category or downstream destination.</p>
+        </div>
+      </div>
+
+      <div class="laws">
+        <article class="law"><div class="law-no"></div><h3>Raw evidence is append-only.</h3><p>The landed observation remains available as received. Cleaning, normalisation and correction create governed downstream representations rather than rewriting source history.</p><div class="law-code">raw(t+1) never overwrites raw(t)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Identity precedes influence.</h3><p>An observation cannot influence product truth until it is bound to the identity and scope it actually describes.</p><div class="law-code">influence(o,Tₐ) ⇒ bound(o,I,scope)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Discovery is not evidence.</h3><p>A mechanism that locates a source does not, by that act alone, satisfy the evidentiary standard for a product fact.</p><div class="law-code">discover(x) ≠ qualify(x)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Proposal is not decision.</h3><p>A parsed candidate, inferred mapping or model proposal remains distinct from an established value until the applicable controls are satisfied.</p><div class="law-code">candidate(x) ≠ established(x)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Uncertainty must survive.</h3><p>Insufficient evidence cannot be converted into an apparently normal value merely to complete a record.</p><div class="law-code">¬sufficient(Eₐ) ⇒ stateₐ ≠ ESTABLISHED</div></article>
+        <article class="law"><div class="law-no"></div><h3>Scope cannot widen silently.</h3><p>A product, variant, component, organisation or market assertion cannot acquire a broader scope than its evidence supports without an explicit rule.</p><div class="law-code">scope(output) ⊆ supported_scope(evidence)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Downstream consumes governed upstream truth.</h3><p>A dependent resolver reads the governed result of its dependency. It does not reach around that contract and independently re-solve the upstream fact.</p><div class="law-code">Rᵦ consumes Tₐ, not raw(Eₐ)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Arrival order does not determine truth.</h3><p>Precedence is governed by explicit qualification and authority rules, not by which observation arrived last.</p><div class="law-code">precedence ≠ f(arrival_time)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Conflict is retained until resolved.</h3><p>Competing credible observations remain part of the record until a governed rule selects, rejects, supersedes or escalates them.</p><div class="law-code">credible(e₁) ∧ credible(e₂) ∧ e₁≠e₂ ⇒ retain(e₁,e₂)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Every result keeps its basis.</h3><p>Transformation, calculation, normalisation and publication must not sever a result from the evidence, method and version that produced it.</p><div class="law-code">Tₐ ⇒ provenance(Tₐ)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Methods do not drift quietly.</h3><p>Method, rule and model versions are explicit. A changed basis must be visible and capable of triggering review rather than silently changing an established answer.</p><div class="law-code">result carries method@v + rule@v</div></article>
+        <article class="law"><div class="law-no"></div><h3>Dependency change can invalidate truth.</h3><p>When an upstream fact, evidence item, method, regulatory basis or merchant correction changes materially, affected downstream outputs can be invalidated and recomputed. <a class="mth-more" href="/knowledge/product-data/overwrite-version-or-new-product">What a change does to the record</a></p><div class="law-code">Δbasis ⇒ invalidate(affected downstream)</div></article>
+        <article class="law"><div class="law-no"></div><h3>Not applicable requires a basis.</h3><p>Absence of evidence is not evidence of non-applicability. The NOT_APPLICABLE state requires a positive applicability determination.</p><div class="law-code">NOT_APPLICABLE ⇒ applicability_proof</div></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-no">Audit + lifecycle</div>
+        <div>
+          <h2>A truth result is a record of how it was reached.</h2>
+          <p class="section-intro">The governed output is not just a value. It carries enough structured context to explain the selected route, reproduce the basis of the decision and determine when the result has become stale.</p>
+        </div>
+      </div>
+
+      <div class="audit-wrap">
+        <div class="audit-vector">
+          <div class="eyebrow">Audit vector</div>
+          <div class="vector">
+            A<sub>a</sub> = &lt;<br>
+            &nbsp;&nbsp;<strong>attribute</strong>,<br>
+            &nbsp;&nbsp;<strong>selected_route</strong>,<br>
+            &nbsp;&nbsp;<strong>method@version</strong>,<br>
+            &nbsp;&nbsp;<strong>input_evidence_ids</strong>,<br>
+            &nbsp;&nbsp;<strong>source_refs</strong>,<br>
+            &nbsp;&nbsp;<strong>normalisation_or_calculation</strong>,<br>
+            &nbsp;&nbsp;<strong>state + reason</strong>,<br>
+            &nbsp;&nbsp;<strong>resolver@version</strong>,<br>
+            &nbsp;&nbsp;<strong>superseded_or_conflicting_evidence</strong><br>
+            &gt;
+          </div>
+        </div>
+        <div class="trigger-panel">
+          <h3>Revalidation triggers</h3>
+          <div class="triggers">
+            <div class="trigger">A governed dependency changes.</div>
+            <div class="trigger">Source evidence is revised or replaced.</div>
+            <div class="trigger">A method or model version changes.</div>
+            <div class="trigger">The regulatory or methodological basis changes.</div>
+            <div class="trigger">A merchant correction supersedes an earlier assertion.</div>
+          </div>
+          <p class="audit-foot">Revalidation is targeted. A changed input should be capable of invalidating the outputs that depend on it without forcing unrelated truth to be reconstructed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section boundary">
+      <div class="eyebrow">Methodology disclosure boundary</div>
+      <h2>Open about the control model. Deliberately private about the resolver.</h2>
+      <p class="boundary-intro">A methodology should be inspectable without making the implementation reproducible by a third party. So ActivateDigital separates the public architecture from controlled evidence and proprietary resolution logic. You can still test it from the outside, with your own products: <a class="mth-in" href="/knowledge/guides/choose-digital-product-passport-software#representative-pilot">run a representative-product pilot</a>.</p>
+      <div class="boundary-grid">
+        <article class="boundary-card">
+          <div class="tag">Public</div>
+          <h3>Architecture + principles</h3>
+          <ul>
+            <li>truth states and their semantics</li>
+            <li>evidence and provenance principles</li>
+            <li>attribute contract structure</li>
+            <li>system laws and lifecycle controls</li>
+            <li>output definitions where disclosure is appropriate</li>
+          </ul>
+        </article>
+        <article class="boundary-card">
+          <div class="tag">Controlled</div>
+          <h3>Evidence + actor detail</h3>
+          <ul>
+            <li>source evidence and documents</li>
+            <li>actor and supplier information</li>
+            <li>restricted provenance detail</li>
+            <li>assurance material shared under suitable controls</li>
+          </ul>
+        </article>
+        <article class="boundary-card">
+          <div class="tag">Proprietary</div>
+          <h3>Resolution implementation</h3>
+          <ul>
+            <li>exact route precedence and source weighting</li>
+            <li>thresholds and decision parameters</li>
+            <li>resolver orchestration and decision configuration</li>
+            <li>model payloads, mappings and internal knowledge packs</li>
+            <li>acceptance tests, test corpora and implementation code</li>
+          </ul>
+        </article>
+      </div>
+      <p class="boundary-intro">For the roles around the published record, access and accountability, read <a class="mth-in" href="/position">where we stand on governed product identity</a>. This methodology explains how the engine decides; our position sets out how that work should sit within the wider system.</p>
+      <div class="assurance"><strong>Regulators and assurance partners.</strong> Appropriate technical detail can be made available where necessary for regulatory engagement, assurance or due diligence, subject to suitable confidentiality and information-access controls.</div>
+    </section>
+
+    <div class="mth-foot">
+      <div><strong>ActivateDigital.ai</strong> · Product truth methodology</div>
+      <div>Public architecture · Resolution implementation proprietary</div>
+    </div>
+</div>
+</main>
+<footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

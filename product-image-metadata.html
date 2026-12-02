@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<script src="/assets/outage.js?v=392d046b"></script>
+<meta charset="utf-8"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product Image Metadata Tool</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://activatedigital.ai/product-image-metadata", "@type": "SoftwareApplication", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Product image metadata tool", "dateModified": "2026-09-24", "description": "Which product is in this picture? Write product identity into the image file's metadata, so a machine can tell, without changing a single visible pixel.", "headline": "Put product identity inside the image file", "inLanguage": "en-GB", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "name": "Product Image Metadata Tool", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "operatingSystem": "Web browser", "potentialAction": {"@type": "UseAction", "name": "Add product identity", "target": {"@type": "EntryPoint", "urlTemplate": "https://activatedigital.ai/product-image-metadata#main"}}, "provider": {"@id": "https://activatedigital.ai/#org"}, "publisher": {"@id": "https://activatedigital.ai/#org"}, "url": "https://activatedigital.ai/product-image-metadata"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"],"founder":{"@id":"https://activatedigital.ai/about#james-bradley"}},{"@type":"Person","@id":"https://activatedigital.ai/about#james-bradley","name":"James Bradley","jobTitle":"Founder","url":"https://activatedigital.ai/about#james-bradley","worksFor":{"@id":"https://activatedigital.ai/#org"},"sameAs":["https://www.linkedin.com/in/jamesedwardbradley/"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<meta name="description" content="Which product is in this picture? Write product identity into the image file&#x27;s metadata, so a machine can tell, without changing a single visible pixel.">
+<link rel="canonical" href="https://activatedigital.ai/product-image-metadata">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:title" content="Product Image Metadata Tool">
+<meta property="og:description" content="Which product is in this picture? Write product identity into the image file&#x27;s metadata, so a machine can tell, without changing a single visible pixel.">
+<meta property="og:url" content="https://activatedigital.ai/product-image-metadata">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/product-image-metadata.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Image Metadata Tool">
+<meta name="twitter:description" content="Which product is in this picture? Write product identity into the image file&#x27;s metadata, so a machine can tell, without changing a single visible pixel.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/product-image-metadata.jpg">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-extrabold.a7d0a50f.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-semibold.400c6bfd.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/tools.css?v=fa742e78">
+<style>
+:root{--cobalt:#0B67D0;--cobalt-dark:#0757B8;--cobalt-100:#D6E8FB;--cobalt-050:#EBF4FD;
+--navy:#0A1A30;--ink:#1d1d1f;--ink-soft:#424247;--ink-faint:#6e6e73;--ink-subtle:#707074;
+--paper:#fff;--surface:#F4F8FD;--rule:#ECECF0;--rule-mid:#D2D2D7}
+
+.pp-skip{position:absolute;left:-9999px}
+.pp-skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:10px 14px;
+border-radius:8px;box-shadow:0 8px 24px -14px rgba(16,22,35,.5)}
+
+
+.ps,.ps-foot{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',
+Helvetica,Arial,sans-serif}
+.ps{--ps-ink:#1d1d1f;--ps-soft:#424247;--ps-faint:#6e6e73;--ps-navy:#0A1A30;
+--ps-cob:#0B67D0;--ps-cob-d:#0757B8;--ps-rule:#ECECF0;--ps-wash:#F6F9FE;
+--ps-shell:1200px;--ps-read:64ch;
+color:var(--ps-ink);background:#fff;letter-spacing:-.011em;
+-webkit-font-smoothing:antialiased}
+.ps a{color:inherit}
+.ps p a,.ps li a,.ps .ps-figd a,.ps .ps-lim a,.ps .ps-cols a{color:var(--ps-cob-d);
+text-decoration:none;border-bottom:1px solid #D6E8FB}
+.ps p a:hover,.ps li a:hover,.ps .ps-figd a:hover{border-bottom-color:var(--ps-cob)}
+.ps-reveal p a,.ps-reveal li a{color:#9CC6F4;border-bottom-color:rgba(156,198,244,.4)}
+
+
+.ps-crumb{padding:18px 0 0;font-size:13px;color:var(--ps-faint)}
+.ps-crumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.ps-crumb li{display:flex;gap:6px;align-items:center}
+.ps-crumb i{font-style:normal;color:#C7CBD3}
+.ps-crumb a{color:var(--ps-faint);text-decoration:none;border-bottom:0}
+.ps-crumb a:hover{color:var(--ps-cob-d)}
+.ps :focus-visible{outline:2px solid var(--ps-cob);outline-offset:3px}
+.ps img{max-width:100%}
+.ps-in{max-width:var(--ps-shell);margin-inline:auto;padding-inline:clamp(20px,4vw,44px)}
+.ps-skip{position:absolute;left:-9999px}
+.ps-skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:10px 14px;
+border-radius:8px;box-shadow:0 8px 24px -14px rgba(16,22,35,.5)}
+
+
+.ps-hero{padding:clamp(40px,6vw,88px) 0 clamp(32px,4vw,56px)}
+.ps-hero .ps-in{display:grid;gap:clamp(28px,4vw,56px);align-items:center;
+grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.ps-hero .ps-in{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}}
+.ps-eb{margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.14em;
+text-transform:uppercase;color:var(--ps-cob)}
+.ps-hero h1{margin:0 0 18px;font-size:clamp(34px,4.6vw,56px);line-height:1.03;
+letter-spacing:-.035em;color:var(--ps-navy);max-width:18ch}
+.ps-tag{margin:0 0 14px;font-size:clamp(19px,1.9vw,24px);line-height:1.3;font-weight:650;
+letter-spacing:-.018em;color:var(--ps-navy);max-width:30ch}
+.ps-sup{margin:0 0 26px;font-size:clamp(16px,1.45vw,18.5px);line-height:1.58;
+color:var(--ps-soft);max-width:46ch}
+.ps-acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(max-width:560px){.ps-acts>a{flex:1 1 100%;justify-content:center;text-align:center}}
+.ps a.ps-b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;
+padding:0 30px;border-radius:999px;background:var(--ps-cob);color:#fff;font-size:16.5px;
+font-weight:650;text-decoration:none;box-shadow:0 14px 30px -18px rgba(11,103,208,.95);
+transition:background .18s ease,transform .18s ease}
+.ps a.ps-b{column-gap:.28em}.ps a.ps-b .adb{--adb-accent:currentColor}
+.ps a.ps-b:hover{background:var(--ps-cob-d);transform:translateY(-1px)}
+.ps a.ps-b2{display:inline-flex;align-items:center;min-height:52px;font-size:15.5px;
+font-weight:550;color:var(--ps-soft);text-decoration:none}
+.ps a.ps-b2:hover{color:var(--ps-cob-d)}
+.ps-note{margin:14px 0 0;font-size:13.5px;color:var(--ps-faint)}
+
+
+
+.ps-hero.is-billboard{padding:clamp(20px,3vh,36px) 0 0;background:#F5F7FA}
+.ps-hero.is-billboard .ps-in{grid-template-columns:minmax(0,1fr);gap:clamp(14px,2vh,24px)}
+@media(min-width:900px){.ps-hero.is-billboard .ps-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ps-bb-k{margin:0 0 4px;font-size:14px;color:#5B6677}
+.ps-bb-h{margin:0;max-width:none;display:flex;flex-direction:column;letter-spacing:-.03em}
+.ps-bb-big{font-size:clamp(76px,10.5vw,140px);font-weight:800;line-height:.95;color:#0B1220}
+.ps-bb-sub{font-size:clamp(24px,2.9vw,38px);font-weight:700;line-height:1.1;margin:4px 0 10px;color:#0B1220}
+.ps-bb-row{margin:0 0 16px;font-size:clamp(14px,1.5vw,18px);color:#3B4658}
+.ps-bb-row b{color:#0B1220;font-size:1.25em}
+.ps-bb-fine{margin:12px 0 0;font-size:14px;line-height:1.4;color:#4A5568;max-width:540px}
+.ps-bb-fine a{color:#0B1220}
+.ps-bb-pic{margin:0;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible;aspect-ratio:1096/1000;width:100%;max-width:548px;justify-self:end}
+.ps-bb-pic img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:899px){.ps-bb-pic{display:none}}
+.ps-hero.is-billboard a.ps-b,.ps-hero.is-billboard a.ad-shopify-install.ad-shopify-install,.ps-hero.is-billboard a.ad-wporg-install.ad-wporg-install{background:#2366e9;border:1px solid #2366e9;border-radius:999px;box-shadow:none;color:#fff;-webkit-text-fill-color:#fff}
+.ps-hero.is-billboard a.ps-b:hover,.ps-hero.is-billboard a.ad-shopify-install.ad-shopify-install:hover,.ps-hero.is-billboard a.ad-wporg-install.ad-wporg-install:hover{background:#1b52bd;border-color:#1b52bd}
+.ps-hero.is-billboard a.ad-shopify-install.ad-shopify-install:focus-visible,.ps-hero.is-billboard a.ad-wporg-install.ad-wporg-install:focus-visible{outline:3px solid #2366e9;outline-offset:2px}
+.ps-hero.is-billboard .ad-shopify-flag{display:none}
+.ps-hero.is-billboard a.ps-b2{border:1.5px solid #2366e9;border-radius:999px;padding:0 22px;color:#2366e9;background:#fff;font-weight:700}
+.ps-hero.is-billboard a.ps-b2:hover{color:#1b52bd;border-color:#1b52bd}
+.ps-proof.is-bcards{background:#F5F7FA;padding:0}
+.ps-proof.is-bcards .ps-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-block:14px 18px}
+.ps-bc{background:#fff;border:1px solid #E3E8EF;border-radius:12px;padding:12px 14px}
+.ps-bc-k{margin:0;font-size:13px;color:#4A5568}
+.ps-bc-t{margin:2px 0;font-size:clamp(15px,1.6vw,20px);font-weight:700;color:#0B1220;line-height:1.2}
+.ps-bc-n{margin:0;font-size:13px;color:#4A5568}
+@media(max-width:700px){.ps-proof.is-bcards .ps-in{grid-template-columns:1fr;gap:6px;padding-block:8px 12px}.ps-bc{padding:7px 12px}.ps-bc-n{display:none}}
+
+
+.ps-fold{display:flex;flex-direction:column}
+.ps-fold.is-screen{min-height:calc(100svh - 54px)}
+.ps-fold>.ps-hero{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center}
+.ps-fold>.ps-hero>.ps-in{width:100%;box-sizing:border-box}
+.ps-fold>:last-child{flex:0 0 auto}
+@media(max-width:860px){.ps-fold.is-screen{min-height:0;display:block}}
+
+
+.ps-proof{border-top:1px solid var(--ps-rule);border-bottom:1px solid var(--ps-rule);
+background:var(--ps-wash)}
+.ps-proof .ps-in{display:grid;gap:clamp(18px,3vw,40px);padding-block:clamp(26px,3.4vw,40px);
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.ps-fig{font-size:clamp(30px,3.4vw,40px);font-weight:700;letter-spacing:-.035em;
+color:var(--ps-navy);line-height:1;margin:0 0 8px}
+.ps-fig em{font-style:normal;color:var(--ps-cob)}
+.ps-fig.is-label{font-size:clamp(20px,1.9vw,24px);letter-spacing:-.02em;line-height:1.15}
+.ps-figd{margin:0;font-size:14.5px;line-height:1.5;color:var(--ps-soft)}
+.ps-figd a{color:var(--ps-cob-d)}
+
+
+.ps-sec{padding-block:clamp(44px,5.5vw,84px)}
+.ps-sec+.ps-sec{border-top:1px solid var(--ps-rule)}
+.ps-h2{margin:0 0 14px;font-size:clamp(24px,2.6vw,32px);line-height:1.15;
+letter-spacing:-.03em;color:var(--ps-navy);max-width:22ch}
+.ps-lede{margin:0 0 28px;font-size:16.5px;line-height:1.6;color:var(--ps-soft);
+max-width:var(--ps-read)}
+.ps-sec p{font-size:16px;line-height:1.62;color:var(--ps-soft);max-width:var(--ps-read)}
+
+
+.ps-flow{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));
+list-style:none;margin:0;padding:0;counter-reset:ps}
+.ps-flow li{position:relative;padding:22px 24px;border:1px solid var(--ps-rule);
+border-radius:16px;background:#fff}
+.ps-flow .k{display:block;font-size:12px;font-weight:700;letter-spacing:.13em;
+text-transform:uppercase;color:var(--ps-cob);margin-bottom:10px}
+.ps-flow b{display:block;font-size:17px;font-weight:650;letter-spacing:-.02em;
+margin-bottom:7px;color:var(--ps-ink)}
+.ps-flow span.d{font-size:14.5px;line-height:1.55;color:var(--ps-faint)}
+.ps-uses{margin:18px 0 0;padding:18px 22px;border-radius:16px;background:var(--ps-wash);
+max-width:none}
+.ps-uses b{display:block;font-size:15px;font-weight:700;color:var(--ps-navy);margin-bottom:4px}
+.ps-uses p{margin:0;font-size:15px;line-height:1.55;color:var(--ps-soft);max-width:var(--ps-read)}
+
+
+.ps-reveal{background:var(--ps-navy);color:#fff}
+.ps-reveal .ps-h2{color:#fff}
+.ps-reveal .ps-lede,.ps-reveal p{color:#C3CEDC}
+.ps-reveal .ps-in{padding-block:clamp(44px,5.5vw,84px)}
+.ps-reveal .ps-grid{display:grid;gap:14px;margin:26px 0 0;padding:0;list-style:none;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.ps-reveal .ps-grid li{padding:20px 22px;border-radius:14px;
+background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1)}
+.ps-reveal .ps-grid b{display:block;font-size:16px;margin-bottom:6px;color:#fff}
+.ps-reveal .ps-grid span{font-size:14.5px;line-height:1.55;color:#AEBCCD}
+.ps-reveal a{color:#9CC6F4}
+
+
+.ps-trust .ps-in{display:grid;gap:clamp(20px,3vw,44px);
+grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.ps-trust .ps-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ps-lim{margin:0;padding:20px 22px;border-left:3px solid var(--ps-cob);
+background:var(--ps-wash);border-radius:0 12px 12px 0}
+.ps-lim b{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;
+text-transform:uppercase;color:var(--ps-cob-d);margin-bottom:8px}
+
+
+.ps-ev{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px}
+.ps-ev a{display:inline-block;padding-top:6px;font-size:14.5px;color:var(--ps-cob-d);text-decoration:none;
+border-bottom:1px solid var(--ps-cob-100,#D6E8FB)}
+.ps-ev a:hover{border-bottom-color:var(--ps-cob)}
+
+
+.ps-sec.ps-gs1{padding-block:clamp(20px,2.6vw,32px)}
+.ps-sec.ps-gs1+.ps-sec{border-top:0}
+.ps-gs1 .box{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:18px 22px;
+border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px var(--ps-rule,#E3E8EF),inset 3px 0 0 #F26334}
+.ps-gs1 p{flex:1 1 420px;margin:0;font-size:16px;line-height:1.55;color:var(--ps-ink,#0A1A30);max-width:none}
+.ps-gs1 p b{font-weight:640}
+.ps-gs1 .ps-gs1-go{display:flex;flex-wrap:wrap;gap:8px 22px}
+.ps-gs1 .ps-gs1-go a{font-weight:620;font-size:15px;color:var(--ps-cob-d);text-decoration:none;white-space:nowrap}
+.ps-gs1 .ps-gs1-go a:hover{text-decoration:underline}
+
+
+.ps-sec.ps-dl{padding-block:clamp(28px,3.4vw,44px)}
+.ps-dl .box{display:grid;gap:22px 40px;padding:clamp(22px,3vw,34px);border-radius:22px;background:#fff;
+border-top:4px solid var(--ps-cob);box-shadow:0 1px 2px rgba(16,22,35,.04),0 22px 44px -32px rgba(16,22,35,.22),inset 0 0 0 1px var(--ps-rule,#E3E8EF)}
+@media(min-width:900px){.ps-dl .box{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.ps-dl .ps-dl-head{display:flex;gap:16px;align-items:flex-start}
+.ps-dl .ps-dl-head img{width:48px;height:48px;flex:none;border-radius:50%}
+.ps-dl h2{margin:0 0 6px;font-size:clamp(21px,2vw,26px);line-height:1.2;letter-spacing:-.02em;color:var(--ps-navy)}
+.ps-dl .ps-dl-head p{margin:0;font-size:16px;line-height:1.55;color:var(--ps-soft);max-width:44ch}
+.ps-dl .ps-acts{margin-top:22px}
+.ps-dl .ps-dl-meta{margin:10px 0 0;font-size:13.5px;color:var(--ps-faint)}
+.ps-dl ol{margin:0;padding:0;list-style:none;counter-reset:dl}
+.ps-dl ol li{counter-increment:dl;position:relative;margin:0 0 12px;padding:12px 16px 12px 58px;border-radius:14px;
+background:var(--ps-cob-50,#F1F7FE);font-size:15.5px;line-height:1.5;color:var(--ps-ink,#0A1A30)}
+.ps-dl ol li::before{content:counter(dl);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:30px;height:30px;
+border-radius:50%;display:grid;place-items:center;background:var(--ps-cob);color:#fff;font-size:14px;font-weight:700}
+.ps-dl ol li b{font-weight:650}
+.ps-dl .ps-dl-after{margin:6px 0 0;font-size:14.5px;line-height:1.55;color:var(--ps-soft)}
+@media(max-width:560px){.ps-dl .ps-dl-head{display:block}.ps-dl .ps-dl-head img{width:40px;height:40px;margin-bottom:12px}}
+
+
+.ps-det .ps-in{display:grid;gap:clamp(22px,3vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:940px){.ps-det .ps-in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.ps-det .ps-h2{position:sticky;top:96px;align-self:start}
+.ps-det p{margin:0 0 16px}
+.ps-det ul{margin:0 0 16px;padding-left:20px;max-width:var(--ps-read)}
+.ps-det li{font-size:16px;line-height:1.6;color:var(--ps-soft);margin-bottom:9px}
+.ps-rows{margin:0 0 16px;border-top:1px solid var(--ps-rule)}
+.ps-rows>div{display:grid;gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--ps-rule);
+grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.ps-rows>div{grid-template-columns:minmax(0,.42fr) minmax(0,1fr)}}
+.ps-rows b{font-size:15px;font-weight:650;color:var(--ps-ink);letter-spacing:-.015em}
+.ps-rows span{font-size:15px;line-height:1.55;color:var(--ps-faint);min-width:0;overflow-wrap:anywhere}
+
+
+.ps-why{background:var(--ps-wash)}
+.ps-why .ps-cols{display:grid;gap:14px;margin:26px 0 0;padding:0;list-style:none;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ps-why .ps-cols li{background:#fff;border:1px solid var(--ps-rule);border-radius:16px;
+padding:22px 24px}
+.ps-why .ps-cols .u{display:block;font-size:12px;font-weight:700;letter-spacing:.13em;
+text-transform:uppercase;color:var(--ps-faint);margin-bottom:10px}
+.ps-why .ps-cols b{display:block;font-size:16.5px;font-weight:650;letter-spacing:-.02em;
+margin-bottom:8px;color:var(--ps-navy)}
+.ps-why .ps-cols span.d{font-size:15px;line-height:1.55;color:var(--ps-soft)}
+.ps-why .ps-cols .o{display:block;margin-top:12px;padding-top:12px;
+border-top:1px solid var(--ps-rule);font-size:14px;line-height:1.5;color:var(--ps-faint)}
+
+
+.ps-ban{position:relative;margin:0;overflow:hidden;background:#EEF1F5}
+.ps-ban img{display:block;width:100%;height:100%;object-fit:cover}
+.ps-ban.is-ban{aspect-ratio:1376/430}
+.ps-ban.is-strip{aspect-ratio:1376/232}
+@media(max-width:700px){.ps-ban.is-ban{aspect-ratio:16/10}
+  .ps-ban.is-strip{aspect-ratio:16/7}}
+.ps-ban figcaption{position:absolute;left:0;right:0;bottom:0;
+padding:clamp(20px,4vw,40px) clamp(20px,4vw,44px);
+background:linear-gradient(180deg,rgba(10,26,48,0) 0%,rgba(10,26,48,.72) 100%);
+color:#fff}
+.ps-ban figcaption b{display:block;font-size:clamp(19px,2.2vw,27px);font-weight:650;
+letter-spacing:-.025em;line-height:1.15;max-width:22ch}
+.ps-ban figcaption span{display:block;margin-top:7px;font-size:15px;line-height:1.5;
+color:#D5DDE8;max-width:48ch}
+
+@media(max-width:700px){.ps-ban.is-ban,.ps-ban.is-strip{aspect-ratio:auto}
+  .ps-ban.is-ban img{aspect-ratio:16/10}.ps-ban.is-strip img{aspect-ratio:16/7}
+  .ps-ban figcaption{position:static;background:#0A1A30;padding:18px 20px 22px}}
+
+
+.ps-close{padding-block:clamp(40px,5vw,72px)}
+.ps-close .box{background:var(--ps-navy);border-radius:22px;padding:clamp(34px,4.5vw,58px);
+text-align:center;color:#fff}
+.ps-close h2{margin:0 0 12px;font-size:clamp(26px,3vw,38px);line-height:1.1;
+letter-spacing:-.03em;color:#fff}
+.ps-close p{margin:0 auto 26px;max-width:46ch;color:#C3CEDC;font-size:16.5px}
+.ps-close a.ps-b{background:#fff;color:var(--ps-navy);box-shadow:none}
+.ps-close .ps-b:hover{background:#E9EFF7}
+@media(max-width:560px){.ps-close .box{padding:30px 22px;text-align:left}.ps-close p{line-height:1.55}
+  .ps-close .box>a.ps-b{display:flex;box-sizing:border-box;width:100%;justify-content:center}}
+
+
+.ps-util .ps-hero{padding-bottom:clamp(20px,2.5vw,32px)}
+.ps-util .ps-hero .ps-in{grid-template-columns:minmax(0,1fr)}
+.ps-util .ps-hero h1{max-width:20ch}
+.ps-tool{padding-bottom:clamp(36px,4vw,56px)}
+.ps-tool .mount{border:1px solid var(--ps-rule);border-radius:18px;overflow:hidden;
+background:#fff;box-shadow:0 1px 2px rgba(16,22,35,.05),0 24px 50px -38px rgba(16,22,35,.5)}
+
+.ps-th{position:relative;display:block;border-radius:20px;overflow:hidden;
+background:linear-gradient(180deg,#FBFCFE 0%,#F2F6FC 100%);border:1px solid #E4EBF4;
+box-shadow:0 1px 2px rgba(16,22,35,.05),0 30px 60px -44px rgba(16,22,35,.6);
+text-decoration:none;color:inherit}
+.ps-th:hover{box-shadow:0 1px 2px rgba(16,22,35,.06),0 34px 66px -40px rgba(16,22,35,.62)}
+.ps-th svg{display:block;width:100%;height:auto}
+.ps-th .cap{position:absolute;left:16px;bottom:14px;font-size:12px;color:#6e6e73;
+background:rgba(255,255,255,.86);padding:4px 10px;border-radius:999px;
+backdrop-filter:blur(4px)}
+.ps-th .row{opacity:0}
+.ps-th .bar{transform-origin:left center;transform:scaleX(1)}
+@media(prefers-reduced-motion:no-preference){
+  .ps-th .row{animation:psrow 8s var(--d,0s) infinite both}
+  .ps-th .bar{animation:psbar 8s .9s infinite both}
+  .ps-th .pulse{animation:pspulse 8s 1.4s infinite both}
+}
+@keyframes psrow{0%{opacity:0;transform:translateY(6px)}
+  12%{opacity:1;transform:none}86%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+@keyframes psbar{0%{transform:scaleX(.06)}38%{transform:scaleX(1)}
+  100%{transform:scaleX(1)}}
+@keyframes pspulse{0%{opacity:.25}20%{opacity:1}100%{opacity:1}}
+.ps-th.is-pic{display:block;aspect-ratio:1136/852;max-width:568px;width:100%;justify-self:end;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.ps-th.is-pic:hover{box-shadow:none}
+.ps-th.is-pic img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:899px){.ps-th.is-pic{display:none}}
+.ps-th.is-photo{aspect-ratio:4/3;background:#EEF1F5}
+.ps-th.is-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.ps-th.is-video{aspect-ratio:4/3;background:#EEF1F5}
+.ps-th.is-video video,.ps-th.is-video img{display:block;width:100%;height:100%;object-fit:cover}
+.ps-th.is-video .fb{display:none}
+@media (prefers-reduced-motion:reduce){.ps-th.is-video video{display:none}.ps-th.is-video .fb{display:block}}
+.ps-th.is-screen{background:#F4F6F9;padding:0}
+.ps-th.is-screen .win{display:flex;align-items:center;gap:6px;padding:11px 14px;
+background:#fff;border-bottom:1px solid #E4EBF4}
+.ps-th.is-screen .win i{width:9px;height:9px;border-radius:50%;background:#E4EBF4}
+.ps-th.is-screen .win b{margin-left:8px;font-size:12.5px;font-weight:650;color:#0A1A30}
+.ps-th.is-screen img{display:block;width:100%;height:auto}
+.ps-th.is-screen .pd-v,.ps-th.is-screen .pd-s{height:auto;aspect-ratio:1280/736}
+.ps-th.is-screen .cap{left:auto;right:14px}
+
+.ps-th.is-screen{position:relative;overflow:visible;padding:clamp(6px,.8vw,10px);border-radius:clamp(16px,1.9vw,24px);
+background:linear-gradient(160deg,#2B3442 0%,#151B25 45%,#0B0F16 100%);
+box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),inset 0 2px 0 rgba(255,255,255,.08),
+0 2px 3px rgba(10,16,26,.18),0 28px 50px -22px rgba(10,16,26,.45),0 60px 110px -50px rgba(10,26,48,.55)}
+.ps-th.is-screen:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),inset 0 2px 0 rgba(255,255,255,.1),
+0 2px 3px rgba(10,16,26,.2),0 32px 56px -22px rgba(10,16,26,.5),0 66px 120px -50px rgba(10,26,48,.6)}
+.ps-th.is-screen::before{content:"";position:absolute;inset:6% -3% -5% 4%;z-index:-1;border-radius:inherit;
+background:radial-gradient(60% 60% at 60% 55%,rgba(11,103,208,.16),transparent 70%);filter:blur(18px)}
+.ps-th.is-screen::after{content:"";position:absolute;top:50%;left:calc(clamp(6px,.8vw,10px)/2 - 2px);width:4px;height:4px;
+margin-top:-2px;border-radius:50%;background:#2E3846;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.ps-th.is-screen .win{border-radius:clamp(10px,1.2vw,14px) clamp(10px,1.2vw,14px) 0 0}
+.ps-th.is-screen .pd-v,.ps-th.is-screen .pd-s,.ps-th.is-screen>img{border-radius:0 0 clamp(10px,1.2vw,14px) clamp(10px,1.2vw,14px)}
+.ps-th.is-screen .cap{right:calc(clamp(6px,.8vw,10px) + 14px);bottom:calc(clamp(6px,.8vw,10px) + 14px)}
+video.pd-v,img.pd-s{width:100%;height:100%;object-fit:cover;object-position:center top}video.pd-v{display:block}img.pd-s.pd-s{display:none}@media (prefers-reduced-motion:reduce){video.pd-v.pd-v{display:none}img.pd-s.pd-s{display:block}}
+
+.ps-util{--ps-line:rgba(10,26,48,.09);--ps-mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+@media(min-width:980px){.ps-util .ps-hero .ps-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ps-util .ps-eb{font:500 12px/1.2 var(--ps-mono);letter-spacing:.12em}
+.ps-util .ps-hero h1{font-weight:800;letter-spacing:-.035em;max-width:16ch}
+.ps-util .ps-hero h1 span{color:var(--ps-cob)}
+.ps-util a.ps-b{border-radius:14px}
+.ps-pic{position:relative;margin:0 0 28px}
+.ps-pic img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:18px}
+.ps-chip{position:absolute;left:-18px;bottom:-24px;display:flex;flex-direction:column;gap:4px;
+padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.94);
+border:1px solid var(--ps-line);box-shadow:0 24px 48px -28px rgba(10,26,48,.5);
+-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.ps-chip span{font:500 12px/1.2 var(--ps-mono);letter-spacing:.1em;text-transform:uppercase;
+color:var(--ps-faint)}
+.ps-chip b{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:650;
+color:var(--ps-navy)}
+.ps-chip b::before{content:"";width:9px;height:9px;border-radius:50%;background:#18A06A;
+box-shadow:0 0 0 4px rgba(24,160,106,.16)}
+@media(max-width:700px){.ps-chip{left:12px;bottom:-20px;padding:11px 14px}
+  .ps-chip b{font-size:14px}}
+.ps-util .ps-tool .mount{border-color:var(--ps-line);border-radius:16px;
+box-shadow:0 1px 2px rgba(10,26,48,.04),0 30px 60px -40px rgba(10,26,48,.45)}
+.ps-util .ps-h2{font-weight:800;letter-spacing:-.032em;font-size:clamp(26px,2.8vw,36px)}
+.ps-util .ps-rows,.ps-util .ps-rows>div{border-color:var(--ps-line)}
+.ps-util .ps-lim{border-radius:0 14px 14px 0}
+.ps-tools{padding-block:clamp(28px,4vw,48px) 0}
+.ps-tools .box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+gap:16px 32px;padding:20px 22px;border-radius:16px;background:rgba(11,103,208,.06);
+border:1px solid rgba(11,103,208,.16)}
+.ps-tools p{margin:0;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ps-tools p b{font-size:17px;color:var(--ps-navy)}
+.ps-tools p span{font-size:14.5px;color:var(--ps-faint)}
+.ps-tools .box>div{display:flex;flex-wrap:wrap;gap:8px}
+.ps .ps-tools a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;
+border-radius:10px;background:var(--ps-cob);color:#fff;font-size:14px;font-weight:600;
+text-decoration:none;white-space:nowrap;border:0;transition:background .2s,transform .2s}
+.ps .ps-tools a:hover{background:var(--ps-cob-d);transform:translateY(-1px)}
+.ps .ps-tools a.is-all{background:transparent;color:var(--ps-cob);
+box-shadow:inset 0 0 0 1px rgba(11,103,208,.35)}
+@media(max-width:700px){.ps-tools p{display:block}.ps-tools p span{display:block;margin-top:4px}}
+.ps-util .ps-close .box{background:radial-gradient(60% 90% at 85% 0%,rgba(11,103,208,.45),
+transparent 60%),var(--ps-navy)}
+.ps-close .ps-acts{justify-content:center}
+.ps-close a.ps-b-ghost{background:transparent;color:#fff;
+box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.ps-close a.ps-b-ghost:hover{background:rgba(255,255,255,.08)}
+</style>
+<link rel="stylesheet" href="/assets/cta-components.css?v=5872d9e7">
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+</head>
+<body>
+<a class="ps-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  <div class="sig-mob"><a class="sig-mob-cta" href="/workspace">Open Workspace</a><a href="/account">Your account</a><a href="/partners">Partner Hub</a><a href="/products">All products</a><a href="/about#contact">Talk to us</a></div>
+</aside>
+</header>
+<main class="ps ps-util" id="main" data-ad-m="product-surface" data-ad-surface="PRODUCT_UTILITY" data-ad-product="image_metadata">
+<div class="ps-fold">
+<section class="ps-hero"><div class="ps-in">
+  <div>
+    <p class="ps-eb">Image metadata</p>
+    <h1>Put product identity inside the image. <span>Nothing about it looks different.</span></h1>
+    <p class="ps-sup">The identity travels with the file, so a machine reading the picture can tell you which product it is. <a href="/knowledge/guides/ai-agent-act-on-specific-product">Helping an agent act on a specific product</a></p>
+    <div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="primary-cta" data-ad-action="image_metadata.use" data-ad-product="image_metadata" data-ad-impression>Add product identity</a></div>
+    <p class="ps-note">Runs in your browser. The image does not leave it.</p>
+  </div>
+  <div><figure class="ps-pic"><img sizes="(max-width: 1023px) 90vw, 580px" src="/assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.webp" alt="A phone scans the QR code on the tag of a denim jacket while a man and his daughter look on in a clothing shop." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w320.webp 320w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w640.webp 640w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w960.webp 960w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.webp 1376w"><figcaption class="ps-chip"><span>Inside the image</span><b>GTIN and Digital Link written in</b></figcaption></figure></div>
+</div></section>
+<section class="ps-tool"><div class="ps-in"><div class="mount" data-ad-tool="image-embed" data-ad-m="utility-mount"></div><ul class="ps-ev"><li><a href="/knowledge/evidence/what-a-scan-tells-you">What a scan tells you&nbsp;&rarr;</a></li></ul></div></section>
+</div>
+<section class="ps-sec ps-gs1"><div class="ps-in"><div class="box"><p><b>No GTIN yet?</b> GS1 UK issues GTINs in the UK, with the barcodes that carry them. Your own GTINs are recognised by retailers and marketplaces worldwide, and they're what the GS1 Digital Link on a passport is built from.</p><div class="ps-gs1-go"><a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener" data-ad-m="gs1-get">Get one from GS1 UK&nbsp;&#8599;</a><a href="/gtin-checker">Already have one? Check it&nbsp;&rarr;</a></div></div></div></section>
+<section class="ps-sec ps-det"><div class="ps-in"><div><h2 class="ps-h2">What gets written into the file</h2></div><div><p class="ps-lede">Every field is optional. Fill in what you have and it goes into the image as standard metadata, in a form other software already knows how to read.</p><div class="ps-rows"><div><b>Product name and brand</b><span>Written as the title and creator in an XMP packet, the metadata format most image software reads.</span></div><div><b>GTIN</b><span>Written as a PLUS Product in Image entry, the published standard field for naming a product shown in a picture.</span></div><div><b>Digital Link</b><span>Where a scan of the product resolves. Leave it empty and it is built from the GTIN on GS1's resolver at id.gs1.org.</span></div><div><b>Product URL</b><span>The page the product lives on, kept beside the Digital Link so a reader can find both.</span></div><div><b>PNG and JPEG</b><span>Product identity is added as standard metadata that compatible software can read. Any existing XMP packet is replaced. The image data itself is not re-encoded.</span></div></div><ul class="ps-ev"><li><a href="/knowledge/guides/ai-agent-act-on-specific-product">Helping an agent act on a specific product&nbsp;&rarr;</a></li></ul></div></div></section>
+<section class="ps-sec ps-det"><div class="ps-in"><div><h2 class="ps-h2">Image metadata questions</h2></div><div><div class="ps-rows"><div><b>Does the picture change?</b><span>No. Only the metadata around the image data changes, so it looks exactly as it did.</span></div><div><b>Is my image uploaded?</b><span>No. It is read and rewritten in your browser, and you download the new file.</span></div><div><b>Do I need a GTIN?</b><span>No. A GTIN is what makes the identity unambiguous, so add it if the product has one. <a href="/gtin-checker">Check it first</a></span></div><div><b>Will it survive being uploaded somewhere?</b><span>Not always. Many platforms re-encode images and strip metadata on the way through. Upload the file where you need it, download what the platform serves back and run that through the <a href="/inspect-product-image">image inspector</a> to see what survived.</span></div><div><b>Why put identity in an image at all?</b><span>Pictures get copied, shared and passed to software a long way from the page they came from. Identity inside the file lets whatever finds the picture tell which product it shows and where its record lives.</span></div></div><ul class="ps-ev"><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What product data AI shopping agents need&nbsp;&rarr;</a></li></ul></div></div></section>
+<section class="ps-sec ps-trust"><div class="ps-in"><div><h2 class="ps-h2">What this tool settles</h2><p>It runs where you are, on what you give it, and tells you the answer immediately. No account, no upload and no record kept.</p></div><aside class="ps-lim"><b>What it does not settle</b><p>Metadata can be stripped. Platforms re-encode images and many remove everything on the way through, so treat this as identity that survives where it survives, not as permanent. <a href="/knowledge/evidence/what-a-scan-tells-you">What a machine can actually read</a></p></aside></div></section>
+<section class="ps-tools"><div class="ps-in"><div class="box"><p><b>Free tools</b><span>No account, no card. Use them now.</span></p><div><a href="/gtin-checker" data-ad-m="tools-strip">GTIN Checker</a><a href="/gs1-digital-link-generator" data-ad-m="tools-strip">Digital Link</a><a href="/dpp-readiness-checker" data-ad-m="tools-strip">Passport Readiness</a><a href="/inspect-product-image" data-ad-m="tools-strip">Image inspector</a><a class="is-all" href="/products" data-ad-m="tools-strip">All products</a></div></div></div></section>
+<section class="ps-close"><div class="ps-in"><div class="box"><h2>Check it survived</h2><p>Run the file back through the inspector and see what a machine still reads. <a href="/inspect-product-image">Inspect an image</a></p><div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="final-cta" data-ad-action="image_metadata.use" data-ad-product="image_metadata">Add product identity</a><a class="ps-b ps-b-ghost ad-passport-start" href="/workspace?upload=1" data-ad-m="close-publish">Publish a passport now</a></div></div></div></section>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try-->
+</main>
+<footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/tools.js?v=77ee2772"></script>
+<script>(function(){{var m=document.querySelector("[data-ad-tool]");if(m&&window.ADTools){{ADTools.open(m.getAttribute("data-ad-tool"),m);}}}})();</script>
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing",
+ "title": "The registrations that gate a listing are about your company, not your products",
+ "description": "Almost everything blocking a marketplace listing today is a fact about the business, not the garment: producer registration and an EU responsible person.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "There are two records here and most tooling has only modelled one.",
+ "last_verified": "2026-08-30",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-08-30",
+ "dateModified": "2026-08-30",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epr"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing.json"
+ }
+}

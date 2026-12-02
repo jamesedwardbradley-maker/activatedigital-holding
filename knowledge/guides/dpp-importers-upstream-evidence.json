@@ -1,0 +1,65 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence",
+ "title": "DPPs for Importers: What Data and Evidence to Get From the Manufacturer",
+ "description": "If you import into the EU, the DPP job starts before the border. Confirm the product rule, then build a manufacturer-to-importer handoff for the evidence.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "If you are the EU importer of a product that is actually covered by an applicable DPP rule, you need enough upstream information and evidence to verify that the manufacturer has done the work the law requires before you place the product on the market.",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
+   "name": "European Commission, Digital Product Passport: Economic operators. Checked 3 September 2026"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "European Commission, Digital Product Passport FAQs. Checked 3 September 2026"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "European Commission, Digital Product Passport Registry. Checked 3 September 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the DPP Registry. EUR-Lex"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance",
+  "https://activatedigital.ai/knowledge/glossary#placing-on-the-market",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence",
+  "markdown": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence.md",
+  "json": "https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence.json"
+ }
+}

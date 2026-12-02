@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<script src="/assets/outage.js?v=392d046b"></script>
+<script>document.documentElement.className+=" sk-js ad-boot";
+ 
+(function(){try{
+  for(var i=0;i<localStorage.length;i++){
+    var k=localStorage.key(i);
+    if(!k||k.indexOf("firebase:authUser:")!==0)continue;
+    var u=JSON.parse(localStorage.getItem(k)||"null");
+    if(u&&u.uid){
+      document.documentElement.className+=" ad-signed";
+       
+      if(!/[?&]preview=1/.test(location.search)&&sessionStorage.getItem("ad_preview_v1")!=="1"){
+        document.documentElement.className+=" ad-hold";
+        setTimeout(function(){document.documentElement.classList.remove("ad-hold");},4000);
+      }
+      var n=(u.displayName||u.email||"").split("@")[0].split(/\s+/)[0];
+      window.__adSess={n:n?n.charAt(0).toUpperCase()+n.slice(1):""};
+    }
+    break;
+  }
+  localStorage.removeItem("ad_sess_v1");
+}catch(e){}})();</script>
+<meta charset="utf-8"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<script defer src="/assets/ad-session.js?v=2d238d2a"></script>
+<script defer src="/assets/ad-enter.js?v=b114eedf"></script>
+<style id="ad-hop-css">html.ad-hop body,html.ad-hold body{visibility:hidden}html.ad-hold{background:#fff}</style>
+
+<script id="ad-ws-hop">
+(function(){
+  var p=location.pathname;
+  if(p!=="/"&&p!=="/index.html")return;
+  if(/[?&](demo|example|preview)=/.test(location.search))return;
+  try{ if(!/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie))return; }catch(e){return;}
+  var R=document.documentElement;
+  R.className+=(R.className?" ":"")+"ad-hop";
+   
+  setTimeout(function(){R.className=R.className.replace(/\bad-hop\b/,"");},2000);
+  location.replace("/workspace");
+})();
+</script>
+
+<script id="ad-ws-route">
+(function(){
+  if(/[?&](demo|example)=/.test(location.search))return;
+  (function w(){
+    if(window.SignalAuth&&typeof window.SignalAuth.onChange==="function"){
+      window.SignalAuth.onChange(function(u){if(u)location.replace("/workspace");});
+      return;
+    }
+    setTimeout(w,80);
+  })();
+})();
+</script>
+<meta name="description" content="Digital Product Passport software for every product category, from textiles and batteries to toys. Upload your data and our engine builds the DPP.">
+<link rel="canonical" href="https://activatedigital.ai/home2">
+<meta name="robots" content="noindex, follow">
+<meta property="og:locale" content="en_GB">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:title" content="Digital Product Passport (DPP) Software | ActivateDigital.ai">
+<meta property="og:description" content="Digital Product Passport software for every product category, from textiles and batteries to toys. Upload your data and our engine builds the DPP.">
+<meta property="og:url" content="https://activatedigital.ai/home2">
+<meta property="og:image" content="https://activatedigital.ai/og-signal.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Product Passport (DPP) Software | ActivateDigital.ai">
+<meta name="twitter:image" content="https://activatedigital.ai/og-signal.jpg">
+<meta name="twitter:description" content="Digital Product Passport software for every product category, from textiles and batteries to toys. Upload your data and our engine builds the DPP.">
+<title>Previous homepage | ActivateDigital.ai</title>
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-bold.6f56409f.woff2">
+<link rel="preload" as="image" fetchpriority="high" media="(min-width:1024px)" href="/assets/hero-jacket.webp">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/gen/home2-01.98b4ebb8.css">
+<style id="mobile-fixes">
+
+@media(max-width:640px){
+  html{overflow-x:clip}
+  .results{padding:0 15px}
+  #swrap .grid2,#swrap .grid4{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+  .idfields{grid-template-columns:1fr;gap:8px 12px}
+  .idcard,.pass-col,.pgrid,.prods,.rest-col,.rgrid{max-width:100%;min-width:0}
+  .results{padding:0 13px}
+  .mrz{font-size:9px;letter-spacing:.05em;overflow-x:auto;white-space:nowrap}
+}
+</style>
+<link rel="stylesheet" href="/assets/activate-theme.css?v=e695c4f7">
+<style id="sig-bg-system">
+html,body{background:radial-gradient(56% 46% at 80% 4%, var(--sig-glow-a,rgba(120,170,235,0)) 0%, rgba(120,170,235,0) 60%),radial-gradient(50% 44% at 12% 2%, var(--sig-glow-b,rgba(150,180,225,0)) 0%, rgba(150,180,225,0) 58%),radial-gradient(80% 62% at 50% 118%, var(--sig-glow-c,rgba(120,170,235,0)) 0%, rgba(120,170,235,0) 64%),linear-gradient(180deg,var(--sig-bg-top,#FFFFFF) 0%,var(--sig-bg-mid,#FFFFFF) 50%,var(--sig-bg-bot,#FFFFFF) 100%),var(--sig-bg-base,#FFFFFF) !important;background-attachment:fixed !important;background-repeat:no-repeat !important}
+body::before,body::after{display:none !important;background:none !important;content:none !important}</style>
+  <link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+  <script defer src="/assets/site-header.js?v=df909a6b"></script>
+
+<style id="sl-hero-css">
+:root{
+  --sl-cobalt:#0B67D0;--sl-cobalt-d:#0757B8;--sl-cobalt-400:#3B8EE8;--sl-cobalt-050:#EBF4FD;--sl-cobalt-100:#D6E8FB;
+  --sl-navy:#0A1A30;--sl-navy-2:#12233c;--sl-ink:#141821;--sl-soft:#4b5563;
+  --sl-good:#14874A;--sl-good-d:#146C43;--sl-rule:#e9ecf2;--sl-warm:#F7F6F3;--sl-card:#ffffff;
+  --sl-mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --sl-shadow:0 24px 60px -30px rgba(10,26,48,.45);
+}
+#landing.lp-wrap{min-height:auto;display:block;justify-content:flex-start;margin-top:0;padding:0}
+@media (min-width:901px){#landing.lp-wrap{min-height:auto;margin-top:0;padding:0}}
+.lp-trust.sl-pagefoot{position:static;left:auto;right:auto;bottom:auto;margin:0;padding:26px 24px 30px;border-top:1px solid var(--sl-rule)}
+
+.slwrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+
+.slhero{position:relative;padding:0 0 30px;text-align:center}
+.slhero>.slwrap{position:relative;z-index:1}
+.slhead{font-size:clamp(34px,5.4vw,58px);line-height:1.12;letter-spacing:-.03em;margin:6px auto 0;max-width:16ch;font-weight:800;color:var(--sl-ink)}
+.slhead .slcob{background:linear-gradient(120deg,var(--sl-cobalt),var(--sl-cobalt-400));-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 0 .08em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.slsub{font-size:clamp(16px,2vw,19px);color:var(--sl-soft);max-width:60ch;margin:26px auto 0}
+
+
+.slhubwrap{margin:65px auto 0;max-width:1000px;perspective:1400px;will-change:transform;transition:transform 1150ms cubic-bezier(.22,1,.36,1)}
+.sl-lede{min-height:72vh;display:flex;flex-direction:column;justify-content:center}
+html.sl-anim .slhubwrap{transform:translateY(16vh)}
+@media (prefers-reduced-motion:reduce){html.sl-anim .slhubwrap{transform:none}}
+.slhub{position:relative;border-radius:22px;padding:22px;background:linear-gradient(160deg,var(--sl-navy),var(--sl-navy-2) 70%,#0b2f57);box-shadow:var(--sl-shadow),0 0 0 1px rgba(255,255,255,.04) inset;transition:transform .25s ease;transform-style:preserve-3d;will-change:transform}
+.slhub::after{content:"";position:absolute;inset:0;border-radius:22px;pointer-events:none;background:radial-gradient(600px 200px at 50% -10%,rgba(59,142,232,.25),transparent 70%)}
+.slhubtop{display:flex;align-items:center;gap:8px;padding:0 4px 14px;color:#9fb6d4;font-size:0.75rem}
+.slhubtop .sldot{width:10px;height:10px;border-radius:50%}
+.slhubtop .sldot.r{background:#ff5f57}.slhubtop .sldot.y{background:#febc2e}.slhubtop .sldot.g{background:#28c840}
+.slhubtop .slttl{margin-left:8px;font-family:var(--sl-mono);letter-spacing:.04em}
+.slhubtop .slhublogo{margin-left:auto;width:20px;height:20px;display:block}
+.slhubgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:stretch}
+.slpanel{position:relative;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:15px;padding:16px;min-height:236px}
+.slpanel .slplab{font-size:0.65625rem;letter-spacing:.11em;text-transform:uppercase;color:#7f9bbd;font-weight:700;margin-bottom:12px}
+
+
+.sltermline{font-family:var(--sl-mono);font-size:0.84375rem;color:#cfe0f5;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.08);border-radius:9px;padding:11px 12px;display:flex;align-items:center;gap:8px;min-height:42px}
+.sltermline .slpmpt{color:var(--sl-cobalt-400)}
+.slcaret{display:inline-block;width:8px;height:16px;background:var(--sl-cobalt-400);margin-left:1px;animation:slblink 1s steps(1) infinite;vertical-align:-3px}
+@keyframes slblink{50%{opacity:0}}
+.sldropnote{margin-top:12px;font-size:0.71875rem;color:#7f9bbd;text-align:center}
+.slinstage{position:relative;min-height:96px}
+.slinstage .slfly,.slinstage .sltermline{position:absolute;left:0;right:0;top:8px}
+.slfly{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:11px 12px;color:#dce7f5;transform:translateX(-230px);opacity:0}
+.slfly.slfly-in{transform:translateX(0);opacity:1;transition:transform .9s cubic-bezier(.2,.75,.25,1),opacity .75s}
+.slfly.slfly-out{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .68s,transform .68s}
+.slfly b{display:block;color:#fff;font-size:0.78125rem}.slfly span{color:#9fb6d4;font-size:0.6875rem}
+.slfic{width:30px;height:34px;border-radius:5px;color:#fff;font-size:8px;font-weight:800;display:flex;align-items:flex-end;justify-content:center;padding-bottom:3px;flex:none}
+.slfic.slxls{background:#1D7C4D}.slfic.slimg{background:#5b6cff}
+.slinstage .sltermline{opacity:0;transition:opacity .45s}
+.slinstage .sltermline.slshow{opacity:1}
+.slupmark{display:flex;justify-content:center;margin:12px 0 8px}
+.slupmark svg{width:42px;height:42px;color:var(--sl-cobalt-400);animation:slbreathe 3.8s ease-in-out infinite}
+@keyframes slbreathe{0%,100%{transform:scale(1);opacity:.6}50%{transform:scale(1.11);opacity:1}}
+
+
+.slpipe{display:flex;flex-direction:column;gap:9px}
+.slstep{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:10px 12px;opacity:.45;transition:opacity .53s,border-color .53s,background .53s}
+.slstep .sltick{width:20px;height:20px;border-radius:50%;flex:none;border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.6875rem;transition:all .45s}
+.slstep .slst{font-size:0.78125rem;color:#cfe0f5}
+.slstep.slon{opacity:1;border-color:rgba(24,165,88,.45);background:rgba(24,165,88,.10)}
+.slstep.slon .sltick{background:var(--sl-good);border-color:var(--sl-good);box-shadow:0 0 0 0 rgba(24,165,88,.6);animation:slpop .75s}
+@keyframes slpop{0%{transform:scale(.5)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+
+
+.slout{position:relative}
+.slostage{position:relative;min-height:190px}
+.slocard{position:absolute;left:0;right:0;top:4px;border-radius:14px;overflow:hidden;border:1px solid rgba(120,170,240,.28);background:linear-gradient(160deg,#0e2b4e,#0e2c52);opacity:0;transform:translateY(28px);z-index:1;transition:opacity .6s ease,transform .7s cubic-bezier(.2,.75,.25,1)}
+.slocard.slup{opacity:1;transform:translateY(0);box-shadow:0 0 26px -6px rgba(59,142,232,.55);z-index:3}
+.slocard.slaway{opacity:0;transform:translateX(155%);z-index:3;transition:opacity .55s ease,transform .6s cubic-bezier(.5,0,.85,.2)}
+.slocard .sloh{padding:12px 14px;color:#fff}
+.slocard .sloh .slcat{font-family:var(--sl-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#9DC3F0}
+.slocard .sloh b{display:block;font-size:0.90625rem;margin-top:3px;letter-spacing:-.01em}
+.slocard .sloh small{font-size:0.6875rem;color:rgba(255,255,255,.72);font-weight:400}
+.sl-ocpass .sloh{background:linear-gradient(150deg,#0b3a6b,#0a2036)}
+.sl-ocretail .sloh{background:linear-gradient(150deg,#0d5a3a,#0a3326)}
+.sl-occonsumer .sloh{background:linear-gradient(150deg,#123f7a,#0a2036)}
+.slocard .slob{padding:12px 14px;background:rgba(255,255,255,.03);font-size:0.71875rem;color:#cfe0f5;display:flex;gap:12px;align-items:center}
+.slorow{display:flex;align-items:center;gap:7px;margin-top:6px}
+.slorow:first-child{margin-top:0}
+.slorow .slck{color:#7ef0b0;flex:none;font-size:0.75rem}
+.slochip{display:inline-block;font-size:0.625rem;color:#cfe0f5;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:6px;padding:3px 8px;margin:6px 5px 0 0}
+.slqr{width:60px;height:60px;border-radius:8px;background:#fff;padding:5px;flex:none}
+.slqr svg{width:100%;height:100%;display:block}
+.slvbadge{display:inline-flex;align-items:center;gap:5px;font-size:0.65625rem;font-weight:700;color:#c9f2da;background:rgba(24,165,88,.18);border:1px solid rgba(24,165,88,.4);border-radius:99px;padding:3px 9px;margin-top:6px}
+.slgsline{margin-top:9px;font-family:var(--sl-mono);font-size:9.5px;color:#8fb3dd;word-break:break-all}
+.sloutwait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#6f8bad;font-size:0.75rem;transition:opacity .3s}
+.slhubgrid .slpanel{overflow:visible}
+@media(max-width:820px){.slhubgrid{grid-template-columns:1fr}.slpanel{min-height:0}}
+
+
+.slsec{padding:64px 0 10px}
+.slsec .slkicker{text-align:center;font-size:clamp(26px,3.4vw,36px);font-weight:800;letter-spacing:-.02em;color:var(--sl-cobalt);margin:0 auto 14px}
+.slsec .sllede{text-align:center;color:var(--sl-soft);max-width:56ch;margin:0 auto 34px;font-size:1rem}
+.slsteps3{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:1040px){.slsteps3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.slsteps3{grid-template-columns:1fr}}
+.slscard{position:relative;background:var(--sl-card);border:1px solid var(--sl-rule);border-radius:18px;padding:22px 22px 20px;transition:transform .18s,box-shadow .18s,border-color .18s;overflow:hidden}
+.slscard:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(10,26,48,.4);border-color:var(--sl-cobalt-100)}
+.slscard::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--sl-cobalt),var(--sl-cobalt-400))}
+.slscard .slsn{font-family:var(--sl-mono);font-size:0.75rem;color:var(--sl-cobalt-d);font-weight:700}
+.slscard .slsi{width:44px;height:44px;border-radius:12px;background:var(--sl-cobalt-050);color:var(--sl-cobalt-d);display:flex;align-items:center;justify-content:center;margin:12px 0 14px}
+.slscard .slsi svg{width:23px;height:23px}
+.slscard h3{font-size:1.09375rem;margin:0 0 6px;letter-spacing:-.01em;color:var(--sl-ink)}
+.slscard p{margin:0;color:var(--sl-soft);font-size:0.875rem;line-height:1.55}
+.slscard .sltags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+.slscard .sltag{font-size:0.6875rem;font-weight:600;color:var(--sl-soft);background:var(--sl-warm);border:1px solid var(--sl-rule);border-radius:7px;padding:3px 8px}
+
+
+.slbadges{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:40px auto 0;max-width:900px}
+.slbadge{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--sl-rule);border-radius:14px;padding:13px 17px;box-shadow:0 10px 30px -24px rgba(10,26,48,.5)}
+.slbadge .slbic{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:none}
+.slbadge .slbic.slg{background:rgba(24,165,88,.12);color:var(--sl-good-d)}
+.slbadge .slbic svg{width:20px;height:20px}
+.sltk{stroke-dasharray:26;stroke-dashoffset:26}
+.slbadges.slgo .slbadge:nth-child(1) .sltk{animation:sldraw .55s ease .05s forwards}
+.slbadges.slgo .slbadge:nth-child(2) .sltk{animation:sldraw .55s ease .18s forwards}
+.slbadges.slgo .slbadge:nth-child(3) .sltk{animation:sldraw .55s ease .31s forwards}
+.slbadges.slgo .slbadge:nth-child(4) .sltk{animation:sldraw .55s ease .44s forwards}
+@keyframes sldraw{to{stroke-dashoffset:0}}
+.slbadge .slbv{font-size:1.1875rem;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--sl-ink)}
+.slbadge .slbl{font-size:0.75rem;color:var(--sl-soft);margin-top:2px}
+
+
+.sl-cardhost{max-width:484px;margin:36px auto 0;text-align:center}
+.sl-cardhost .lp-card{margin:0 auto}
+.sl-cardhost .lp-cardh{text-align:center;margin:0 0 16px}
+.sl-cardhost .lp-cta{justify-content:center;max-width:360px;margin-left:auto;margin-right:auto}
+.sl-cardhost .lp-cta .lp-b{flex:1 1 0;min-width:0;padding:0}
+.sl-cardhost .lp-note{margin-top:16px;font-size:0.8125rem;color:var(--ink-subtle);font-weight:400}
+.sl-cardhost .lp-card.open .lp-fold{margin-top:42px}
+.sl-cardhost .scanmsg{margin-top:14px}
+
+  </style><link rel="stylesheet" id="saHeroCSS" href="/assets/gen/home2-02.354c3776.css">
+
+<link rel="stylesheet" href="/assets/cta-components.css?v=5872d9e7">
+<link rel="stylesheet" href="/assets/shopify-install.css?v=2e483fab">
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+</head>
+<body class="lp-on">
+<a class="sig-skip" href="#main">Skip to content</a>
+
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  <div class="sig-mob"><a class="sig-mob-cta" href="/workspace">Open Workspace</a><a href="/account">Your account</a><a href="/partners">Partner Hub</a><a href="/products">All products</a><a href="/about#contact">Talk to us</a></div>
+</aside>
+</header>
+
+<main id="main">
+
+  <script>try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('sl-anim');}catch(e){}</script>
+  <section id="landing" class="lp-wrap sk-root">
+
+<section class="sk-hero sa-hero sa-hero2">
+  <img class="sa-shot" alt="" aria-hidden="true" src="/assets/hero-jacket.webp" width="796" height="820" decoding="async" fetchpriority="high">
+  <img class="sa-shot-b" alt="" aria-hidden="true" src="/assets/hero-battery.webp" width="762" height="356" decoding="async">
+  <div class="sk-wrap">
+    <p class="sa-eb sk-reveal"><span class="sa-vh">Digital Product Passport software</span></p>
+    <h1 class="sk-reveal"><span class="sa-vh">Digital Product Passport software: upload and activate a product passport.</span><span class="sa-bill" aria-hidden="true"><span class="sa-l1">Upload <i class="sa-op">&gt;</i> <span class="sa-act"><i class="sa-brc">{</i>Activate<i class="sa-brc">}</i></span></span><span class="sa-l2"><i class="sa-op">&gt;</i> Product Passport.</span></span></h1>
+
+<div class="sk-cta sk-reveal">
+      <div class="sk-lp-card" id="drop">
+        <div class="sk-lp-cta">
+          <button type="button" class="sk-lp-b sk-solid ad-passport-start" data-ad-m="primary-cta" id="uploadNow"><span class="sk-lp-t">Start now</span></button>
+        </div>
+        <div class="sk-lp-fold" id="lpFold">
+          <div class="sk-lp-opts">
+            <button type="button" class="sk-lp-opt ad-passport-start" data-ad-m="primary-cta" id="optFile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4.5"/><path d="M8 8l4-4 4 4"/><path d="M5 20h14"/></svg>Upload a file</button>
+            <button type="button" class="sk-lp-opt ad-passport-start" data-ad-m="primary-cta" id="optPhoto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5h3L8.5 6.5h7L17 8.5h3a1 1 0 0 1 1 1v8.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.2"/></svg>Take a photo</button>
+            <button type="button" class="sk-lp-opt ad-passport-start" data-ad-m="primary-cta" id="camstart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>Scan a barcode</button>
+            <button type="button" class="sk-lp-opt ad-passport-start" data-ad-m="primary-cta" id="optCode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="2.2"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M8 14h8"/></svg>Enter a code</button>
+          </div>
+          <div class="sk-lp-code" id="codeWrap">
+            <input id="gtin" type="text" placeholder="GTIN, EAN, UPC, SKU or product code" autocomplete="off" inputmode="numeric" aria-label="Product code">
+            <button type="button" class="sk-lp-go" id="go" aria-label="Continue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="sk-scanmsg" id="scanmsg" style="display:none"></div>
+    </div>
+    <p class="sa-sub sk-reveal">An engine that builds your passport with you</p>
+
+    <div class="ad-hi" id="adHome" hidden>
+      <p class="ad-hi-eb">
+        <span class="ad-when-a">Welcome back</span><span class="ad-when-p">You're in</span>
+        <span class="ad-chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.4" rx="1.6"/><path d="M5.6 7V4.8a2.4 2.4 0 0 1 4.8 0V7"/></svg>Access pending</span>
+      </p>
+
+      <p class="ad-hi-h" id="adHiH">Welcome back</p>
+      <script>(function(){try{var o=window.__adSess;if(!o||!o.n)return;var e=document.getElementById("adHiH");if(!e)return;var h=new Date().getHours();e.textContent=(h<12?"Good morning":(h<18?"Good afternoon":"Good evening"))+", "+o.n;}catch(e){}})();</script>
+
+      <p class="ad-hi-sub ad-when-a">Start a product record, then continue in your workspace.</p>
+      <p class="ad-hi-sub ad-when-p">The market is already being tracked for you, and Knowledge updates now come straight to your inbox. Product access is pending approval. We'll email you the moment it's ready.</p>
+
+      <div class="ad-act-w">
+        <div class="ad-act" id="adAct" data-open="0">
+          <button type="button" class="ad-act-go" id="adActGo" data-qa="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15.5V4"/><path d="M7.5 8.5 12 4l4.5 4.5"/><path d="M4.5 20h15"/></svg>Add a product</button>
+          <button type="button" class="ad-act-cv" id="adActCv" aria-expanded="false" aria-controls="adDoors" aria-label="Show every way to add a product"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+      </div>
+      <p class="ad-act-hint">Six ways in: a file, a photograph, a barcode, a code, your store or nothing at all. <button type="button" class="ad-act-more" id="adActMore">See them</button></p>
+
+      <div class="ad-doors" id="adDoors" data-open="0">
+        <div class="ad-doors-c">
+          <div data-ad-lock data-why="Product access is pending approval">
+            <div class="ad-doors-g">
+              <button type="button" class="ad-door" data-qa="file"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7A1.6 1.6 0 0 0 5.4 5.1v13.8A1.6 1.6 0 0 0 7 20.5h10a1.6 1.6 0 0 0 1.6-1.6V8.1z"/><path d="M14 3.5V8h4.6"/><path d="M8.5 13h7M8.5 16.5h4"/></svg></span><span class="ad-door-t"><b>A file</b><span>CSV, Excel or PDF</span></span></button>
+              <button type="button" class="ad-door" data-qa="photo"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3L8.5 6.5h7L17 8.5h3a1 1 0 0 1 1 1v8.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.2"/></svg></span><span class="ad-door-t"><b>A photograph</b><span>Label or packaging</span></span></button>
+              <button type="button" class="ad-door" data-qa="scan"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></span><span class="ad-door-t"><b>A barcode</b><span>Straight from the shelf</span></span></button>
+              <button type="button" class="ad-door" data-qa="code"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.2"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M8 14h8"/></svg></span><span class="ad-door-t"><b>A code</b><span>GTIN, EAN, UPC or SKU</span></span></button>
+              <button type="button" class="ad-door" id="adHiStore"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7.4l2.8-2.8a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7-.4l-2.8 2.8a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg></span><span class="ad-door-t"><b>Your store</b><span>Shopify catalogue</span></span></button>
+              <button type="button" class="ad-door" id="adHiBlank"><span class="ad-door-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7A1.6 1.6 0 0 0 5.4 5.1v13.8A1.6 1.6 0 0 0 7 20.5h10a1.6 1.6 0 0 0 1.6-1.6V8.1z"/><path d="M14 3.5V8h4.6"/><path d="M12 11.4l.85 1.9 1.9.85-1.9.85-.85 1.9-.85-1.9-1.9-.85 1.9-.85z"/></svg></span><span class="ad-door-t"><b>Nothing at all</b><span>The engine helps</span></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ad-inst mk-card">
+        <div class="ad-inst-r">
+          <p class="ad-inst-h"><b>Business radar</b><a class="ad-inst-go" href="/workspace">Workspace<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a></p>
+          <div class="ad-figs ad-hi-kpi" id="adHiKpi">
+            <div class="ad-hi-k"><b>0</b><span>products</span></div>
+            <div class="ad-hi-k"><b>&mdash;</b><span>complete</span></div>
+            <div class="ad-hi-k"><b>&mdash;</b><span>retail ready</span></div>
+          </div>
+          <p class="ad-inst-foot"><span class="ad-txt ad-when-a">Pick up where you left off.</span><span class="ad-txt ad-when-p">Nothing here yet. Your first record starts the moment access opens.</span></p>
+        </div>
+
+        <div class="ad-inst-div" aria-hidden="true"></div>
+
+        <div class="ad-inst-r">
+          <span class="ad-sweep" aria-hidden="true"></span>
+          <p class="ad-inst-h"><b>Market radar</b><a class="ad-inst-go" href="/knowledge/regulation/what-applies-today">What applies now<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a></p>
+          <div class="ad-figs">
+            <div class="ad-hi-k"><b id="mkTot">&mdash;</b><span>tracked</span></div>
+            <div class="ad-hi-k"><b id="mkLive">&mdash;</b><span>in force</span></div>
+            <div class="ad-hi-k is-hot"><b id="mkDays">&mdash;</b><span>to next date</span></div>
+          </div>
+          <p class="ad-inst-foot"><span class="ad-tick" id="mkTick">&mdash;</span><a class="ad-txt" id="mkUntil" href="/knowledge/regulation/what-applies-today">until the next date on the radar</a></p>
+        </div>
+      </div>
+
+      <div class="ad-list">
+        <p class="ad-list-h">
+          <b class="ad-when-a">Next up</b><b class="ad-when-p">Dates coming</b>
+          <a class="ad-when-a" href="/workspace">All products</a><a class="ad-when-p" href="/knowledge/topics/regulation-market-access">All regulation</a>
+        </p>
+        <div class="ad-when-a" id="adHiResume" hidden><div class="ad-hi-rows" id="adHiRows"></div></div>
+        <div class="mk-list ad-when-p" id="mkList" aria-busy="true"><span class="mk-sk"></span><span class="mk-sk"></span><span class="mk-sk"></span></div>
+      </div>
+    </div>
+
+    <div class="sa-claimrow"><div class="sa-claim"><a class="sa-prod" href="/textile-digital-product-passport-software"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.6 3.4 4.4 5.7 2.9 10l3.3 1.2v9.4h11.6v-9.4L21.1 10l-1.5-4.3-4.2-2.3"/><path d="M8.6 3.4c1.1 2.3 5.7 2.3 6.8 0"/></svg><span>Textiles Passport</span></a><span class="sa-fig" data-count="22">22</span><a class="sa-req" href="/knowledge/category/textiles">EU ESPR requirements</a><a class="sa-beta" href="/textile-digital-product-passport-software" aria-label="Textiles Passport, live beta"><span class="sa-beta-d" aria-hidden="true"></span>Live beta</a></div><div class="sa-claim"><a class="sa-prod" href="/battery-passport-software"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7.4" width="16.6" height="9.2" rx="2.4"/><path d="M21.4 10.6v2.8"/><path d="M5.9 10.6v2.8M9.4 10.6v2.8M12.9 10.6v2.8"/></svg><span>Battery Passport</span></a><span class="sa-fig" data-count="32">32</span><a class="sa-req" href="/knowledge/category/batteries">(EU) 2023/1542 requirements</a><a class="sa-beta" href="/battery-passport-software" aria-label="Battery Passport, live beta"><span class="sa-beta-d" aria-hidden="true"></span>Live beta</a></div></div>
+
+    <div class="sa-scroll" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></div>
+  </div>
+
+  <div class="sa-sys" aria-hidden="true">
+
+    <div class="sn n-in">
+      <svg width="206" height="96" viewBox="0 0 206 96" aria-hidden="true" focusable="false">
+        <rect class="ln" x="1" y="12" width="98" height="76" rx="5"/>
+        <path class="ln hair" d="M1 26h98"/>
+        <rect class="okf" x="7" y="17.2" width="4.4" height="4.4" rx="1"/>
+        <text class="mn" x="15" y="21.6">range_export.csv</text>
+        <text class="mnk" x="7" y="34">GTIN</text>
+        <text class="mnk" x="32" y="34">PRODUCT</text>
+        <text class="mnk" x="68" y="34">MATERIAL</text>
+        <path class="ln hair" d="M1 37.5h98"/>
+        <rect class="hiBg" x="1.6" y="52" width="96.8" height="13"/>
+        <rect class="hiBar" x="1" y="52" width="2" height="13"/>
+        <text class="mnv" x="7" y="47.4">&#8230;441</text>
+        <rect class="fx" x="32" y="43.2" width="26" height="2.2" rx="1.1"/>
+        <text class="mnv" x="7" y="60.4">&#8230;900</text>
+        <rect class="fx" x="32" y="56.2" width="30" height="2.2" rx="1.1"/>
+        <rect class="fx" x="68" y="56.2" width="22" height="2.2" rx="1.1"/>
+        <text class="mnv" x="7" y="73.4">&#8230;772</text>
+        <rect class="fx" x="35" y="69.2" width="20" height="2.2" rx="1.1"/>
+        <rect class="fx" x="68" y="69.2" width="13" height="2.2" rx="1.1"/>
+        <path class="ln hair" d="M1 51.5h98M1 64.5h98"/>
+        <rect class="scan" x="1.6" y="38.5" width="96.8" height="1" style="--sy:38px"/>
+        <path class="ln" d="M104 50h8"/>
+        <path class="ln" d="M113.5 46.6l3.4 3.4-3.4 3.4"/>
+        <rect class="ln" x="122" y="6" width="83" height="84" rx="5"/>
+        <path class="ln" d="M128.5 14.8l3.0 -2.3 1.8 1.3 1.8 -1.3 3.0 2.3 0.0 0.0l1.8 2.1 -1.8 0.8v7.8h-6.7v-7.8l-1.8 -0.8 Z"/>
+        <text class="tv" x="145" y="18.4">Trail Shell Jacket</text>
+        <text class="mnk" x="145" y="25">PRODUCT RECORD &#183; 001</text>
+        <path class="ln hair" d="M122 31h83"/>
+        <g class="fv f1"><text class="mnk" x="128" y="40">GTIN</text><text class="mnv2" x="128" y="48.4">5012345678900</text></g>
+        <g class="fv f2"><text class="mnk" x="128" y="59">MATERIAL</text><text class="tv" x="128" y="67.4">78% recycled wool</text></g>
+        <g class="fv f3"><text class="mnk" x="128" y="78">ORIGIN</text><text class="tv" x="128" y="86.4">Portugal</text>
+          <path class="ln ok" d="M186 83.4l2.2 2.2 3.8-4.6"/></g>
+      </svg>
+    </div>
+
+    <div class="sn n-id">
+      <svg width="176" height="94" viewBox="0 0 176 94" aria-hidden="true" focusable="false">
+        <rect class="fx bc" x="5.0" y="14" width="1" height="40"/><rect class="fx bc" x="7.1" y="14" width="2" height="40"/><rect class="fx bc" x="10.2" y="14" width="1" height="40"/><rect class="fx bc" x="12.3" y="14" width="1" height="34"/><rect class="fx bc" x="14.4" y="14" width="2" height="34"/><rect class="fx bc" x="17.5" y="14" width="1" height="34"/><rect class="fx bc" x="19.6" y="14" width="2" height="34"/><rect class="fx bc" x="22.7" y="14" width="1" height="34"/><rect class="fx bc" x="24.8" y="14" width="1" height="34"/><rect class="fx bc" x="26.9" y="14" width="3" height="34"/><rect class="fx bc" x="31.0" y="14" width="1" height="34"/><rect class="fx bc" x="33.1" y="14" width="1" height="34"/><rect class="fx bc" x="35.2" y="14" width="2" height="40"/><rect class="fx bc" x="38.3" y="14" width="1" height="40"/><rect class="fx bc" x="40.4" y="14" width="2" height="40"/><rect class="fx bc" x="43.5" y="14" width="1" height="34"/><rect class="fx bc" x="45.6" y="14" width="1" height="34"/><rect class="fx bc" x="47.7" y="14" width="2" height="34"/><rect class="fx bc" x="50.8" y="14" width="1" height="34"/><rect class="fx bc" x="52.9" y="14" width="3" height="34"/><rect class="fx bc" x="57.0" y="14" width="1" height="34"/><rect class="fx bc" x="59.1" y="14" width="1" height="34"/><rect class="fx bc" x="61.2" y="14" width="2" height="34"/><rect class="fx bc" x="64.3" y="14" width="1" height="40"/><rect class="fx bc" x="66.4" y="14" width="1" height="40"/><rect class="fx bc" x="68.5" y="14" width="2" height="40"/>
+        <text class="mnv2" x="10" y="62">5 012345 678900</text>
+        <rect class="gtHi" x="8" y="55" width="60" height="9" rx="2"/>
+        <path class="ln" d="M84 44h8"/>
+        <path class="ln" d="M93.5 40.6l3.4 3.4-3.4 3.4"/>
+        <circle class="fx dot" cx="85.5" cy="44" r="1.6" style="--tx:6px"/>
+        <rect class="ln" x="104" y="4" width="68" height="86" rx="6"/>
+        <circle class="ln" cx="138" cy="13.5" r="3.4"/>
+        <text class="mnk mid" x="138" y="26">GTIN 5012345678900</text>
+        <rect class="ln" x="122.40" y="30.40" width="10.00" height="10.00" stroke-width=".8"/><rect class="fx" x="125.60" y="33.60" width="3.60" height="3.60"/><rect class="ln" x="144.00" y="30.40" width="10.00" height="10.00" stroke-width=".8"/><rect class="fx" x="147.20" y="33.60" width="3.60" height="3.60"/><rect class="ln" x="122.40" y="52.00" width="10.00" height="10.00" stroke-width=".8"/><rect class="fx" x="125.60" y="55.20" width="3.60" height="3.60"/><rect class="fx qm q2" x="122.00" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q3" x="125.60" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q1" x="129.20" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="132.80" y="33.60" width="3.60" height="3.60"/><rect class="fx qm q3" x="132.80" y="37.20" width="3.60" height="3.60"/><rect class="fx qm q1" x="132.80" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="132.80" y="51.60" width="3.60" height="3.60"/><rect class="fx qm q3" x="136.40" y="37.20" width="3.60" height="3.60"/><rect class="fx qm q1" x="136.40" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="136.40" y="48.00" width="3.60" height="3.60"/><rect class="fx qm q3" x="136.40" y="51.60" width="3.60" height="3.60"/><rect class="fx qm q1" x="136.40" y="55.20" width="3.60" height="3.60"/><rect class="fx qm q2" x="136.40" y="58.80" width="3.60" height="3.60"/><rect class="fx qm q3" x="140.00" y="30.00" width="3.60" height="3.60"/><rect class="fx qm q1" x="140.00" y="33.60" width="3.60" height="3.60"/><rect class="fx qm q2" x="140.00" y="48.00" width="3.60" height="3.60"/><rect class="fx qm q3" x="140.00" y="55.20" width="3.60" height="3.60"/><rect class="fx qm q1" x="140.00" y="58.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="143.60" y="55.20" width="3.60" height="3.60"/><rect class="fx qm q3" x="143.60" y="58.80" width="3.60" height="3.60"/><rect class="fx qm q1" x="147.20" y="40.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="147.20" y="44.40" width="3.60" height="3.60"/><rect class="fx qm q3" x="147.20" y="51.60" width="3.60" height="3.60"/><rect class="fx qm q1" x="147.20" y="58.80" width="3.60" height="3.60"/><rect class="fx qm q2" x="150.80" y="48.00" width="3.60" height="3.60"/><rect class="fx qm q3" x="150.80" y="51.60" width="3.60" height="3.60"/><rect class="fx qm q1" x="150.80" y="58.80" width="3.60" height="3.60"/>
+        <text class="mnc mid" x="138" y="76">DIGITAL LINK</text>
+      </svg>
+    </div>
+
+    <div class="sn n-ev">
+      <svg width="202" height="104" viewBox="0 0 202 104" aria-hidden="true" focusable="false">
+        <rect class="ln" x="1" y="4" width="48" height="38" rx="4"/>
+        <path class="ln pdf" d="M36 4h9a4 4 0 0 1 4 4v3H36z"/>
+        <text class="mnp" x="38.5" y="9.6">PDF</text>
+        <text class="mnk" x="6" y="19">SPECIFICATION</text>
+        <rect class="fx" x="6" y="23" width="31" height="2" rx="1"/>
+        <rect class="fx" x="6" y="28" width="21" height="2" rx="1"/>
+        <rect class="fx" x="6" y="33" width="27" height="2" rx="1"/>
+        <rect class="ln" x="1" y="62" width="48" height="38" rx="4"/>
+        <path class="ln" d="M6.5 72.0l3.4 -4.0 2.1 2.2 2.1 -2.2 3.4 4.0 0.0 0.0l2.1 3.5 -2.1 1.3v13.2h-7.5v-13.2l-2.1 -1.3 Z"/>
+        <text class="mnk" x="24" y="77">CARE LABEL</text>
+        <rect class="fx" x="24" y="81" width="19" height="2" rx="1"/>
+        <rect class="fx" x="24" y="86" width="13" height="2" rx="1"/>
+        <path class="ln eA" d="M49 23h13l11 21" style="--L:38"/>
+        <path class="ln eB" d="M49 81h13l11-21" style="--L:38"/>
+        <circle class="fx dot" cx="50.5" cy="23" r="1.6" style="--tx:11px"/>
+        <circle class="fx dot d2" cx="50.5" cy="81" r="1.6" style="--tx:11px"/>
+        <rect class="ln" x="76" y="36" width="76" height="32" rx="4"/>
+        <text class="mnk" x="82" y="48">MATERIAL</text>
+        <text class="tv2 av" x="82" y="60.5">78% recycled wool</text>
+        <circle class="ln ok vk" cx="172" cy="44" r="8" style="--L:51"/>
+        <path class="ln ok vt" d="M168.4 44.2l2.6 2.6 5-6" style="--L:12"/>
+        <text class="mnc2 mid vl" x="172" y="62">VERIFIED</text>
+      </svg>
+    </div>
+
+    <div class="sn n-out">
+      <svg width="208" height="112" viewBox="0 0 208 112" aria-hidden="true" focusable="false">
+        <rect class="ln" x="1" y="30" width="62" height="52" rx="4"/>
+        <path class="ln" d="M7.0 38.0l2.5 -2.0 1.5 1.1 1.5 -1.1 2.5 2.0 0.0 0.0l1.5 1.8 -1.5 0.7v6.6h-5.5v-6.6l-1.5 -0.7 Z"/>
+        <text class="mnk" x="21" y="41">PRODUCT RECORD</text>
+        <rect class="fx" x="21" y="44" width="24" height="2" rx="1"/>
+        <path class="ln hair" d="M1 51h62"/>
+        <text class="mnk" x="7" y="60">GTIN</text><rect class="fx" x="34" y="57" width="22" height="2" rx="1"/>
+        <text class="mnk" x="7" y="69">MATL</text><rect class="fx" x="34" y="66" width="22" height="2" rx="1"/>
+        <text class="mnk" x="7" y="78">ORIGIN</text><rect class="fx" x="34" y="75" width="14" height="2" rx="1"/>
+        <path class="ln ok" d="M51 74.6l1.9 1.9 3.3-4"/>
+        <path class="ln f1" d="M67 56h8V22h9" style="--L:51"/>
+        <path class="ln f2" d="M67 56h17" style="--L:17"/>
+        <path class="ln f3" d="M67 56h8v34h9" style="--L:51"/>
+        <g class="op o1">
+          <rect class="ln" x="86" y="5" width="24" height="36" rx="4"/>
+          <path class="ln hair" d="M94 9.5h8"/>
+          <rect class="ln" x="89" y="13" width="18" height="16" rx="1.5"/>
+          <path class="ln" d="M94.5 17.5l1.8 -2.0 1.1 1.1 1.1 -1.1 1.8 2.0 0.0 0.0l1.1 1.8 -1.1 0.7v6.6h-4.1v-6.6l-1.1 -0.7 Z"/>
+          <path class="ln ok" d="M101.5 25l1.4 1.4 2.4-2.9"/>
+          <rect class="fx" x="89" y="32.5" width="14" height="1.8" rx=".9"/>
+          <rect class="fx" x="89" y="36" width="9" height="1.8" rx=".9"/>
+          <text class="mnc" x="116" y="21">PASSPORT</text>
+          <text class="mnk" x="116" y="28">consumer view</text>
+        </g>
+        <g class="op o2">
+          <rect class="ln" x="86" y="44" width="24" height="26" rx="3"/>
+          <circle class="ln" cx="98" cy="48.5" r="1.7"/>
+          <rect class="ln" x="91.00" y="53.40" width="5.50" height="5.50" stroke-width=".8"/><rect class="fx" x="92.70" y="55.10" width="2.10" height="2.10"/><rect class="ln" x="99.40" y="53.40" width="5.50" height="5.50" stroke-width=".8"/><rect class="fx" x="101.10" y="55.10" width="2.10" height="2.10"/><rect class="ln" x="91.00" y="61.80" width="5.50" height="5.50" stroke-width=".8"/><rect class="fx" x="92.70" y="63.50" width="2.10" height="2.10"/><rect class="fx qm q2" x="96.90" y="59.30" width="2.10" height="2.10"/><rect class="fx qm q3" x="96.90" y="61.40" width="2.10" height="2.10"/><rect class="fx qm q1" x="99.00" y="61.40" width="2.10" height="2.10"/><rect class="fx qm q2" x="99.00" y="63.50" width="2.10" height="2.10"/><rect class="fx qm q3" x="99.00" y="65.60" width="2.10" height="2.10"/><rect class="fx qm q1" x="101.10" y="63.50" width="2.10" height="2.10"/><rect class="fx qm q2" x="101.10" y="65.60" width="2.10" height="2.10"/><rect class="fx qm q3" x="103.20" y="59.30" width="2.10" height="2.10"/><rect class="fx qm q1" x="103.20" y="65.60" width="2.10" height="2.10"/>
+          <text class="mnc" x="116" y="55">DIGITAL LINK</text>
+          <text class="mnk" x="116" y="62">one code, many uses</text>
+        </g>
+        <g class="op o3">
+          <rect class="ln" x="86" y="74" width="24" height="32" rx="3"/>
+          <path class="ln hair" d="M86 81h24"/>
+          <rect class="okf" x="89" y="76.4" width="3" height="3" rx=".8"/>
+          <rect class="fx" x="89" y="85" width="16" height="1.8" rx=".9"/>
+          <rect class="fx" x="89" y="89.5" width="11" height="1.8" rx=".9"/>
+          <rect class="fx" x="89" y="94" width="14" height="1.8" rx=".9"/>
+          <rect class="okf prog" x="86" y="102.6" width="24" height="1.6"/>
+          <text class="mnc" x="116" y="88">RETAILER PACK</text>
+          <text class="mnk" x="116" y="95">submission ready</text>
+        </g>
+      </svg>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="adstory">
+
+  <section class="adstory-master" aria-labelledby="adstoryMasterTitle">
+    <div class="adstory-wrap">
+      <div class="adstory-master-intro sk-reveal">
+        <h2 id="adstoryMasterTitle">Connect. Build. Activate.</h2>
+        <p>Bring what you have. The engine builds the governed record. You activate it.</p>
+      </div>
+      <nav class="sk-reveal" aria-label="How it works">
+        <ol class="adstory-map">
+          <li><a href="#connect"><small>01</small><b>Connect</b><strong>Bring what you already have.</strong><span>Shopify, spreadsheets, PDFs, photos, barcodes. We&rsquo;ve built 20+ ways in.</span><em>Go to Connect <span aria-hidden="true">&darr;</span></em></a></li>
+          <li><a href="#build"><small>02</small><b>Build</b><strong>The engine builds the record.</strong><span>You review it and approve it. What can&rsquo;t be established stays marked unknown.</span><em>Go to Build <span aria-hidden="true">&darr;</span></em></a></li>
+          <li class="is-goal"><a href="#activate-live"><small>03</small><b>Activate</b><strong>Your passport is live.</strong><span>At its own GS1 Digital Link, with the product pack alongside.</span><em>Go to Activate <span aria-hidden="true">&darr;</span></em></a></li>
+        </ol>
+      </nav>
+      <a class="adstory-after sk-reveal" href="#deploy"><small>After activation</small><span><b>Deploy.</b> Put the identity to work across the business <span aria-hidden="true">&rarr;</span></span></a>
+    </div>
+  </section>
+
+  <section class="adstory-chapter adstory-resolve" id="truth" aria-label="Connect, build, activate">
+
+    <section class="adstory-cba" id="connect" aria-labelledby="cbaConnectTitle">
+      <div class="adstory-wrap">
+        <div class="adstory-cba-grid">
+          <div class="adstory-cba-copy sk-reveal">
+            <p class="adstory-no">01</p>
+            <h2 id="cbaConnectTitle"><span class="adstory-stage">Connect</span> <span class="adstory-outcome">Bring what you already have.</span></h2>
+            <p class="adstory-cba-lede">No giant forms and no rebuilding your data first. Start from the systems, documents, images and codes you already use.</p>
+            <p class="adstory-cba-tip"><b>Got a GTIN?</b> It gives the strongest product identity to resolve against, and it&rsquo;s one every major retailer will accept. <a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener">No GTIN yet? Get one from GS1 UK &#8599;</a> <a href="/gtin-checker">Already have one? Check it &rarr;</a></p>
+            <div class="adstory-cba-actions">
+              <button type="button" class="adstory-cba-btn ad-passport-start" data-ad-m="connect-cta" data-start-now aria-controls="drop" aria-expanded="false">Upload what you have</button>
+              <a class="ad-shopify-install adstory-cba-install" href="https://apps.shopify.com/activatedigital-dpp" target="_blank" rel="noopener" data-ad-m="connect-install" data-ad-action="shopify.install" data-ad-product="shopify" aria-label="Install on Shopify, for textile passports" aria-describedby="ad-shopify-tip-1"><svg class="ad-shopify-install-ic" viewBox="0 0 74.6 85" width="18" height="20" aria-hidden="true" focusable="false"><path fill="#fff" d="M65.32 16.36a.82.82 0 00-.74-.69l-6.32-.12s-5-4.89-5.53-5.39a2.09 2.09 0 00-1.85-.23l-2.53.78a17 17 0 00-1.21-3c-1.79-3.42-4.41-5.23-7.59-5.23h-.65c-.22 0-.19-.23-.29-.33A6.67 6.67 0 0033.33 0c-4.09.12-8.17 3.08-11.48 8.33a33.08 33.08 0 00-4.59 11.93l-8.07 2.5c-2.37.75-2.45.82-2.76 3.06C6.19 27.59 0 75.59 0 75.59l52 9L74.55 79s-9.17-62.22-9.23-62.64zm-19.58-4.84l-4 1.25a22.27 22.27 0 00-1.24-7.45c3.07.59 4.6 4.1 5.24 6.2zM39 13.59l-8.69 2.69a20.56 20.56 0 014.39-8.51 9 9 0 012.95-2.15A19.55 19.55 0 0139 13.59zm-5.58-10.8a4.3 4.3 0 012.47.64 12 12 0 00-3.18 2.48 23.69 23.69 0 00-5.39 11.3l-7.14 2.21C21.57 12.86 27.08 3 33.4 2.81z M64.58 15.67l-6.32-.12s-5-4.89-5.53-5.39a1.33 1.33 0 00-.7-.32v74.75L74.58 79s-9.2-62.23-9.26-62.65a.81.81 0 00-.74-.68z"/><path fill="#111" d="M39.52 27.27l-2.62 9.8A15 15 0 0030.52 36c-5.08.33-5.14 3.53-5.09 4.33.28 4.39 11.81 5.34 12.46 15.61.51 8.08-4.28 13.6-11.19 14a16.77 16.77 0 01-12.86-4.3l1.76-7.47s4.59 3.46 8.27 3.23a3.24 3.24 0 003.18-3.3v-.18c-.36-5.72-9.75-5.39-10.34-14.78-.5-7.91 4.69-15.92 16.15-16.64 4.4-.36 6.66.77 6.66.77z"/></svg><span>Install on Shopify</span><span class="ad-shopify-flag" aria-hidden="true">Textiles app</span><span class="ad-shopify-tooltip" id="ad-shopify-tip-1" role="tooltip">Textiles is also on Shopify. Build your first passport free works for every product.</span></a>
+            </div>
+          </div>
+          <figure class="adstory-evidence-visual is-flow sk-reveal">
+            <img sizes="(max-width: 1023px) 92vw, 520px" src="/assets/editorial/document-evidence/evidence-sources-to-record-03.webp" alt="A tech pack, range sheet, certificate, supplier file, product page, care label, barcode tags and the products themselves, each connected into one governed record for a jacket: identity, materials, origin, care and compliance with their sources, and footprint still to confirm." width="1600" height="893" loading="lazy" decoding="async" srcset="/assets/editorial/document-evidence/evidence-sources-to-record-03.w320.webp 320w, /assets/editorial/document-evidence/evidence-sources-to-record-03.w640.webp 640w, /assets/editorial/document-evidence/evidence-sources-to-record-03.w960.webp 960w, /assets/editorial/document-evidence/evidence-sources-to-record-03.webp 1600w">
+            <details class="adstory-ways">
+              <summary><b>20+</b><span>ways to upload</span><em>See list</em></summary>
+              <ul class="adstory-ways-list" aria-label="Ways to connect"><li>Shopify</li><li>WooCommerce</li><li>CSV / Excel</li><li>PDF</li><li>Photo</li><li>Barcode</li><li>GS1 / GTIN</li><li>Spec sheet</li><li>PIM</li><li>PLM</li><li>ERP</li><li>API</li><li>Tech pack</li><li>Certificate</li><li>Test report</li><li>Care label</li><li>Supplier file</li><li>Product page</li><li>Product catalogue</li><li>Marketplace feed</li></ul>
+            </details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="adstory-cba" id="build" aria-labelledby="cbaBuildTitle">
+      <div class="adstory-wrap">
+        <div class="adstory-cba-grid">
+          <div class="adstory-cba-copy sk-reveal">
+            <p class="adstory-no">02</p>
+            <h2 id="cbaBuildTitle"><span class="adstory-stage">Build</span> <span class="adstory-outcome">The engine builds the record. You review and approve it.</span></h2>
+            <ol class="adstory-cba-flow" aria-label="How a passport gets built">
+              <li>Engine builds</li><li>You review</li><li>You approve</li>
+            </ol>
+            <details class="adstory-more">
+              <summary>How the engine decides</summary>
+              <ul>
+                <li><b>Evidence first.</b> Each value is tied to the document, identifier or source it came from.</li>
+                <li><b>Conflicts come to you.</b> When two sources disagree you see both and choose.</li>
+                <li><b>Unknown stays unknown.</b> A gap is shown as a gap, never filled with a guess.</li>
+                <li><b>Category rules.</b> Each category has its own logic, and only permitted calculations are used.</li>
+                <li><b>You approve.</b> Nothing is published until you have reviewed it.</li>
+                <li><b>Better evidence later?</b> Upload it and run the engine again. Nobody fills gaps by hand.</li>
+              </ul>
+            </details>
+            <div class="adstory-cba-actions">
+              <a class="adstory-cba-btn" href="/methodology">Read the methodology</a>
+              <a class="adstory-cba-sec" href="/knowledge/guides/shopify">What Shopify already answers &rarr;</a>
+              <a class="adstory-cba-sec" href="/products">All products and tools &rarr;</a>
+            </div>
+          </div>
+          <figure class="adstory-claims sk-reveal" aria-label="What the engine resolves">
+            <div class="adstory-claims-row">
+              <div class="adstory-claim" id="truth-textiles">
+                <small>Textiles <i>Live beta</i><span class="adstory-claim-brand"><img src="/assets/shopify-logo-primary.svg" alt="Shopify" width="304" height="87"></span></small>
+                <b>22<em aria-hidden="true">/</em>22<sup class="adstory-fn">*</sup></b> <span>attributes in our textile model, mapped to <a class="adstory-claim-ref" href="/knowledge/category/textiles">EU ESPR</a>. A full passport, resolved in 6 questions with the engine.</span>
+                <div class="adstory-steps" aria-hidden="true"><i class="s1" style="flex:6">6</i><i class="s2" style="flex:5">11</i><i class="s3" style="flex:4">15</i><i class="s4" style="flex:2">17</i><i class="s5" style="flex:5">22</i></div>
+                <p class="adstory-steps-k"><em><i class="s1"></i>In the store</em> <em><i class="s2"></i>Established</em> <em><i class="s3"></i>Calculated</em> <em><i class="s4"></i>One answer</em> <em><i class="s5"></i>Five questions</em></p>
+                <a href="/textile-digital-product-passport-software">Textile passport <span aria-hidden="true">&rarr;</span></a>
+              </div>
+              <div class="adstory-claim" id="truth-batteries">
+                <small>Batteries <i>Live beta</i></small>
+                <b>32<em aria-hidden="true">/</em>32<sup class="adstory-fn">**</sup></b> <span>fields in our battery model, each mapped to <a class="adstory-claim-ref" href="/knowledge/category/batteries">(EU) 2023/1542</a> and built from documents you already hold.</span>
+                <a href="/battery-passport-software">Battery passport <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+            <figcaption><span class="adstory-fnote">*Per product, on our 22-attribute textile readiness model, our own tracking set rather than a statutory list. Which store facts are present varies by store.</span><span class="adstory-fnote">**An operational model, not a statutory list. The Commission&rsquo;s guidance maps the law into 71 data points, and not every one applies to every battery.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="adstory-cba" id="activate-live" aria-labelledby="cbaActivateTitle">
+      <div class="adstory-wrap">
+        <div class="adstory-cba-grid">
+          <div class="adstory-cba-copy sk-reveal">
+            <p class="adstory-no">03</p>
+            <h2 id="cbaActivateTitle"><span class="adstory-stage">Activate</span> <span class="adstory-outcome">Your passport is live.</span></h2>
+            <p class="adstory-cba-lede">Approve the record and publish. The passport goes live on dppcode.org at its own GS1 Digital Link, with the 2D code your customer scans.</p>
+            <div class="adstory-cba-actions">
+              <button type="button" class="adstory-cba-btn ad-passport-start" data-ad-m="activate-cta" data-start-now aria-controls="drop" aria-expanded="false">Start with one product</button>
+              <a class="adstory-cba-sec" href="#live-passport">See a live passport &darr;</a>
+            </div>
+          </div>
+          <div class="adstory-unlock sk-reveal">
+            <small>One governed record. Different destinations.</small>
+            <ul class="adstory-dest">
+              <li><b>Digital Product Passport</b><span>Live on dppcode.org</span></li>
+              <li><b>GS1 Digital Link and 2D code</b><span>One code on the product, many uses</span></li>
+              <li><b>Product pack</b><span>For buyers, retailers and marketplaces</span></li>
+              <li><a href="#live-passport"><b>Your customer&rsquo;s scan</b><span>See a live one below</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="adstory-live sk-reveal" id="live-passport" aria-labelledby="adstoryLiveTitle">
+          <div class="adstory-live-copy">
+            <p class="adstory-live-chain">Governed record &rarr; Published edition &rarr; Public identity</p>
+            <h3 id="adstoryLiveTitle">Live. And only the beginning.</h3>
+            <p>Organic Cotton Crew Tee, published at its GS1 Digital Link. Scroll it here or open the real one.</p>
+            <a class="adstory-live-cta" href="https://dppcode.org/p/9506000134352" target="_blank" rel="noopener noreferrer">Open the live passport <span aria-hidden="true">&rarr;</span></a>
+            <a class="adstory-live-sec" href="/gs1-digital-link-generator">Build a GS1 Digital Link &#8599;</a>
+            <form class="adstory-qr" data-qr novalidate>
+              <label for="adQrGtin">Make the code your customer scans</label>
+              <div class="adstory-qr-row"><input id="adQrGtin" type="text" inputmode="numeric" autocomplete="off" placeholder="Your GTIN, e.g. 05012345000015"><button type="submit">Make it</button></div>
+              <p class="adstory-qr-msg" aria-live="polite"></p>
+              <div class="adstory-qr-out" hidden><div class="adstory-qr-code"></div><div class="adstory-qr-txt"><small>Your GS1 Digital Link</small><a href="https://dppcode.org/" target="_blank" rel="noopener noreferrer">dppcode.org</a><span>The address your passport lives at once it&rsquo;s published.</span></div></div>
+            </form>
+          </div>
+          <div class="adstory-phone">
+            <div class="adstory-phone-bar"><span>dppcode.org/p/9506000134352</span><b>Live</b></div>
+            <div class="adstory-phone-screen" tabindex="0" aria-label="The published passport for GTIN 09506000134352. Scrollable.">
+              <img sizes="290px" src="/assets/editorial/product-identity/live-passport-crew-tee-9506000134352-mobile-01.webp" alt="The published Digital Product Passport for the Organic Cotton Crew Tee: identity, materials, origin, footprint, compliance and care." width="780" height="11269" loading="lazy" decoding="async" fetchpriority="low" srcset="/assets/editorial/product-identity/live-passport-crew-tee-9506000134352-mobile-01.w320.webp 320w, /assets/editorial/product-identity/live-passport-crew-tee-9506000134352-mobile-01.w640.webp 640w, /assets/editorial/product-identity/live-passport-crew-tee-9506000134352-mobile-01.webp 780w">
+            </div>
+          </div>
+        </div>
+        <a class="adstory-next" href="#deploy" aria-label="Next: Deploy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+
+  </section>
+
+  <section class="adstory-cba adstory-deploy" id="deploy" aria-labelledby="cbaDeployTitle">
+    <div class="adstory-wrap">
+      <div class="adstory-deploy-head sk-reveal">
+        <p class="adstory-after-eb">After activation</p>
+        <h2 id="cbaDeployTitle"><span class="adstory-stage">Deploy</span> <span class="adstory-outcome">The passport gets you live. The identity takes you further.</span></h2>
+        <p class="adstory-cba-lede">You came for the passport. The same governed identity can now protect your products, measure what better product data earns and keep your partners on the current record. Join us in building truly data-driven products.</p>
+        <ul class="adstory-status-key" aria-label="What the badges mean">
+          <li><i class="adstory-badge is-beta">Beta</i>working, taking founding clients</li>
+          <li><i class="adstory-badge is-closed">Closed Beta</i>accepting partners, ask to join</li>
+        </ul>
+      </div>
+
+      <div class="adstory-tiles sk-reveal">
+        <article id="deploy-protect"><i class="adstory-badge is-beta">Beta</i><h3>Protect</h3><p class="adstory-tile-hook">Same unit. Three cities. 28 minutes.</p><p>Scans add signals around each identity, so duplicate or impossible journeys show up.</p><a href="/activate-track">How Activate&amp;Track works &rarr;</a></article>
+        <article id="deploy-measure"><i class="adstory-badge is-beta">Beta</i><h3>Measurement</h3><p class="adstory-tile-hook">Did better product data change the outcome?</p><p>Join product, passport, retail, media and sales data on the same identities.</p><a href="/activate-measure">How Activate&amp;Measure works &rarr;</a></article>
+        <article id="partner-hub"><i class="adstory-badge is-closed">Closed Beta</i><h3>Partner hub</h3><p class="adstory-tile-hook">Launching with a retailer? Send one link.</p><p>Partners see the current approved data and pack. You decide who sees what.</p><button type="button" class="adstory-linkbtn" data-ct-open data-ct-interest="Partnership" data-ct-msg="I&rsquo;d like to join the partner hub closed beta.">Ask to join &rarr;</button></article>
+        <article id="lifecycle"><i class="adstory-badge is-closed">Closed Beta</i><h3>Lifecycle</h3><p class="adstory-tile-hook">Keep the identity useful after launch.</p><p>Through updates, repair, resale and recall.</p><button type="button" class="adstory-linkbtn" data-ct-open data-ct-interest="Partnership" data-ct-msg="I&rsquo;d like to join the Lifecycle closed beta.">Ask to join &rarr;</button></article>
+        <article><i class="adstory-badge is-closed">Closed Beta</i><h3>Digital experiences</h3><p class="adstory-tile-hook">Build on the activated identity.</p><p>Consumer, retailer and operational experiences from the same record.</p><button type="button" class="adstory-linkbtn" data-ct-open data-ct-interest="Partnership" data-ct-msg="I&rsquo;d like to join the Digital experiences closed beta.">Ask to join &rarr;</button></article>
+        <article><i class="adstory-badge is-closed">Closed Beta</i><h3>API and agents</h3><p class="adstory-tile-hook">Governed identity for other systems.</p><p>Give your systems and AI agents product identity they can trust.</p><button type="button" class="adstory-linkbtn" data-ct-open data-ct-interest="Partnership" data-ct-msg="I&rsquo;d like to join the API and agents closed beta.">Ask to join &rarr;</button></article>
+      </div>
+      <p class="adstory-member">Already activated products? <a href="/workspace">Open Workspace &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="adstory-know" aria-labelledby="adKnowT">
+    <div class="adstory-wrap">
+      <div class="adstory-know-head sk-reveal">
+        <h2 id="adKnowT">Need the detail?</h2>
+        <p>Our methodology, regulatory guidance and product data research, kept current.</p>
+      </div>
+      <ul class="adstory-know-list sk-reveal">
+        <li><a href="/methodology"><b>Methodology</b><span>How evidence is chosen, conflicts are handled and unknowns are shown.</span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><b>What applies today</b><span>The dates on the regulation radar and the products they reach.</span></a></li>
+        <li><a href="/knowledge/digital-product-passport"><b>Digital Product Passports by category</b><span>Textiles, batteries and the categories coming next.</span></a></li>
+        <li><a href="/knowledge"><b>Knowledge Hub</b><span>Guidance and market intelligence for product teams.</span></a></li>
+      </ul>
+      <div class="adstory-know-read sk-reveal"><div><h3>Connecting your data</h3><ul><li><a href="/knowledge/guides/the-data-you-already-have">Build a textile passport from the data you already have</a></li><li><a href="/knowledge/guides/shopify">Which Shopify fields can a passport use?</a></li><li><a href="/knowledge/guides/first-product-identifier-small-business">Your first product identifier: GTIN, SKU and barcode</a></li><li><a href="/knowledge/digital-product-passport/textiles/tech-pack-dpp-readiness">What a tech pack can establish</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">Connecting ERP, PIM and PLM without a second product master</a></li></ul></div><div><h3>Building the record</h3><ul><li><a href="/knowledge/fields">The 22 attributes in our textile readiness model</a></li><li><a href="/knowledge/digital-product-passport/batteries/71-data-points">The 71 battery data points, and which are required</a></li><li><a href="/knowledge/evidence/conflicting-values">When a test contradicts a supplier declaration</a></li><li><a href="/knowledge/evidence/stating-what-you-do-not-know">What you may publish when you don&rsquo;t know</a></li></ul></div><div><h3>Going live</h3><ul><li><a href="/knowledge/passport/what-happens-when-you-scan">What happens between a scan and a passport</a></li><li><a href="/knowledge/fields/gs1-digital-link">GS1 Digital Link, and how it carries a passport</a></li><li><a href="/knowledge/regulation/what-a-retailer-actually-asks-for">Do retailers require a passport?</a></li><li><a href="/knowledge/guides/does-better-product-information-sell-more">What is the return on better product data?</a></li></ul></div></div>
+    </div>
+  </section>
+</div>
+
+<section class="sk-band sk-close nk-end" aria-labelledby="nkEndTitle">
+  
+  <div class="sk-wrap">
+    <h2 id="nkEndTitle">Start with one product.</h2>
+    <p>Upload what you already have. See what the engine builds. Then decide what you want to do with it.</p>
+    <div class="nk-btns">
+      <button type="button" class="sk-lp-b sk-solid ad-passport-start" data-ad-m="primary-cta" data-start-now aria-controls="drop" aria-expanded="false">Start with one product</button>
+      <span class="nk-subwrap">
+        <button type="button" class="sk-lp-b sk-ghost" data-ad-m="primary-cta" id="nkContact" data-ct-open>Contact us</button>
+      </span>
+    </div>
+  </div>
+</section>
+
+<input id="file" type="file" accept=".csv,text/csv,.xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,application/pdf,image/*" style="display:none" aria-label="Upload a product data file">
+<input id="photo" type="file" accept="image/*" capture="environment" style="display:none" aria-label="Take or choose a product photo">
+</section>
+
+  <div class="results" id="results" style="display:none">
+    <div class="res-head"><span class="t" id="res-t">Activated</span><div class="res-actions"><button type="button" class="rbtn" id="dlClean">↓ Clean CSV</button><button type="button" class="rbtn" id="dlAudit">↓ Audit log</button><button type="button" class="clr" id="clr">clear ✕</button></div></div>
+    <div class="res-insight" id="res-insight" style="display:none"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="grid" id="grid"></div>
+    <section id="s1" class="pgsec plain" style="display:none">
+      <div class="pgwrap">
+        <div class="pghead"><div class="pgnum">1</div><div class="stx"><h2>Product Toolkit</h2><p>The product ActivateDigital built from your upload. Every product includes its digital identity, consumer insights pack, compliance review and category benchmark. Open any card to explore the detail and complete what's missing.</p></div></div>
+        <div class="prods" id="products"></div>
+      </div>
+    </section>
+    <div id="swrap" style="display:none">
+  <section id="s2" class="pgsec tint">
+    <div class="pgwrap">
+      <div class="pghead"><div class="pgnum">2</div><div class="stx"><h2>Destination Packages</h2><p>Prepared for where it needs to go. Choose a destination and ActivateDigital builds the package, completes everything it can automatically and shows only what's still needed.</p></div></div>
+      <div class="dsbox"><div class="dsearch"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a1a1a6" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="dsearch-input" autocomplete="off" placeholder="Search destinations, such as Tesco, Amazon, Shopify, GS1" aria-label="Search destinations"></div><div class="dmenu" id="dmenu" style="display:none"></div></div>
+      
+      <div class="hint">Start with General Submission. Select an organisation and the package adapts to its requirements.</div>
+      <div id="ws-host"></div>
+    </div>
+  </section>
+  <section id="s3" class="pgsec plain">
+    <div class="pgwrap">
+      <div class="pghead"><div class="pgnum">3</div><div class="stx"><h2>My Packages</h2><p>Everything you have prepared for this product, in one place. Open, download, duplicate or start again.</p></div></div>
+      <div id="pkg-host"></div>
+    </div>
+  </section>
+  <section id="s4" class="pgsec tint">
+    <div class="pgwrap">
+      <div class="pghead"><div class="pgnum">4</div><div class="stx"><h2>Activity</h2><p>A quiet record of what has happened with this product.</p></div></div>
+      <div id="act-host"></div>
+    </div>
+  </section>
+</div>
+    <footer class="sg-foot">
+  <p class="sg-foot-co">ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.</p>
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+  </div>
+
+<link rel="stylesheet" href="/assets/gen/home2-03.6cc212d5.css">
+
+</main>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet"></div></div>
+<div class="ov" id="camov"><div class="sheet" id="camsheet" style="max-width:480px"></div></div>
+<div class="ov" id="mapov"><div class="sheet wide" id="mapsheet"></div></div>
+
+<div class="ad-ct" id="adCt" role="dialog" aria-modal="true" aria-labelledby="adCtH" hidden>
+  <div class="ad-ct-bd" data-ct-dismiss></div>
+  <div class="ad-ct-dev">
+    <div class="ad-ct-screen">
+      <button type="button" class="ad-ct-x" id="adCtX" aria-label="Close">&#10005;</button>
+      <form class="ad-ct-form" id="adCtForm" novalidate>
+        <h2 id="adCtH">Hey you, go on, ask something</h2>
+        <p class="ad-ct-sub">A question, a partnership or a diligence review. A person comes back to you.</p>
+        <div class="ad-ct-chips" id="adCtChips">
+          <button type="button" class="ad-ct-chip on" data-v="Just saying hi">Just saying hi</button>
+          <button type="button" class="ad-ct-chip" data-v="Product question">Product</button>
+          <button type="button" class="ad-ct-chip" data-v="Partnership">Partnership</button>
+          <button type="button" class="ad-ct-chip" data-v="Regulatory and compliance">Regulatory</button>
+          <button type="button" class="ad-ct-chip" data-v="Technical diligence">Technical diligence</button>
+        </div>
+        <div class="ad-ct-fld" id="adCtF-name"><input id="adCtIn-name" name="name" type="text" autocomplete="name" required aria-required="true" placeholder="Your name" aria-label="Your name"><div class="ad-ct-err">Please add your name.</div></div>
+        <div class="ad-ct-fld" id="adCtF-email"><input id="adCtIn-email" name="email" type="email" autocomplete="email" required aria-required="true" placeholder="you@company.com" aria-label="Your email"><div class="ad-ct-err">Please add a valid email.</div></div>
+        <div class="ad-ct-fld" id="adCtF-msg"><textarea id="adCtIn-msg" name="message" rows="3" required aria-required="true" placeholder="A little about you and your product" aria-label="Your message"></textarea><div class="ad-ct-err">Please add a short message.</div></div>
+        <button type="submit" class="ad-ct-send" id="adCtSend"><span class="ad-ct-send-t">Send</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></button>
+        <div class="ad-ct-fb" id="adCtFb" role="alert" hidden></div>
+      </form>
+      <div class="ad-ct-thanks" id="adCtThanks" role="status" tabindex="-1">
+        <div class="ad-ct-tick"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="M20 6.5L9.2 17.3 4 12.1"/></svg></div>
+        <h2>Thanks, chat soon!</h2>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script id="ad-contact-js" src="/assets/gen/home2-04.f130cb35.js"></script>
+
+<script>(function(){
+var SRC=["/assets/gen/home2-05.8e956e78.js", "/assets/gen/home2-06.71ba7fa5.js"],OWN=["camov", "camstart", "clr", "dlAudit", "dlClean", "file", "go", "gtin", "mapov", "ov", "uploadNow"],EV=["pointerdown","touchstart","keydown","dragenter","dragover","focusin"];
+var started=false,done=false,clickQ=null,dropQ=null;
+function owned(t){for(;t&&t!==document;t=t.parentNode){if(t.id&&OWN.indexOf(t.id)>=0)return t;}return null;}
+function start(){if(started)return;started=true;
+ for(var i=0;i<SRC.length;i++){var s=document.createElement("script");s.src=SRC[i];s.async=false;
+  if(i===SRC.length-1){s.onload=ready;s.onerror=ready;}document.head.appendChild(s);}
+ for(var j=0;j<EV.length;j++)document.removeEventListener(EV[j],start,true);}
+function hold(e){if(done)return;
+ if(e.type==="dragover"||e.type==="drop"){e.preventDefault();if(e.type==="drop")dropQ={t:e.target,dt:e.dataTransfer};start();return;}
+ var t=owned(e.target);if(t)clickQ={t:t,type:e.type};}
+function ready(){done=true;
+ document.removeEventListener("click",hold,true);document.removeEventListener("change",hold,true);
+ document.removeEventListener("dragover",hold,true);document.removeEventListener("drop",hold,true);
+ try{document.dispatchEvent(new CustomEvent("ad:deferred-ready"));}catch(e){}
+ if(dropQ){try{var d=new DragEvent("drop",{bubbles:true,cancelable:true,dataTransfer:dropQ.dt});dropQ.t.dispatchEvent(d);}catch(e){}dropQ=null;}
+ else if(clickQ){try{clickQ.t.dispatchEvent(clickQ.type==="change"?new Event("change",{bubbles:true}):new MouseEvent("click",{bubbles:true,cancelable:true,view:window}));}catch(e){}clickQ=null;}}
+for(var k=0;k<EV.length;k++)document.addEventListener(EV[k],start,true);
+document.addEventListener("click",hold,true);document.addEventListener("change",hold,true);
+document.addEventListener("dragover",hold,true);document.addEventListener("drop",hold,true);
+})();</script>
+
+
+<!--ad-market-feed-data-->
+<script type="application/json" id="adMarketFeedData">{"version":1,"verified":"2026-09-20","durable":"/knowledge/regulation/what-applies-today","total":11,"live":3,"rows":[{"n":"EUDR","st":"FUTURE MAIN APPLICATION / SCOPE NOW UPDATED","now":false,"dt":"30 Dec 2026 - main application for relevant operators and traders","act":"Re-run CN scope decisions against the amended Annex, record the Annex version used and collect plot/supply-chain evidence for products within the 30 Dec 2026 scope. Separate additions expressly deferred by the amendment to 30 Dec 2027.","href":"/knowledge/regulation/eudr-scope"},{"n":"Textile EPR under the amended Waste Framework Directive","st":"DIRECTIVE / COUNTRY LAYER","now":false,"dt":"17 Jun 2027 - transposition deadline","act":"Map Member State exposure and producer-role assumptions rather than using one EU-wide operational rule.","href":"/knowledge/regulation/textile-epr"},{"n":"Environmental claims rules","st":"DIRECTIVE / COUNTRY LAYER","now":false,"dt":"27 Sep 2026 - application","act":"Complete claim, label and substantiation review now and keep the separate Green Claims proposal out of the current-law answer.","href":"/knowledge/regulation/eu-environmental-claims-27-september-2026"}]}</script>
+<!--/ad-market-feed-data-->
+<script id="ad-paint-js" src="/assets/gen/home2-07.d86d88c1.js"></script>
+
+<script src="/assets/gen/home2-08.98c544e3.js"></script>
+<script defer src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script defer src="/assets/access-gate.js?v=9b237cc5"></script>
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<script id="swrap-js" src="/assets/gen/home2-09.960333af.js"></script>
+<script src="/assets/gen/home2-10.eeb7d419.js"></script>
+  <footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script id="sl-hero-js" src="/assets/gen/home2-11.92c55b8c.js"></script>
+<script id="upload-handoff-js">
+ 
+ 
+function adWireHandoff(){
+  if(typeof runList!=="function"||runList.__adHandoff) return;
+  runList = function(list, meta){
+    try{ sessionStorage.setItem("signal_pending_upload", JSON.stringify({ list: list||[], meta: meta||null })); }catch(e){}
+    try{ location.href = "/workspace?upload=1"; }catch(e){ location.assign("/workspace?upload=1"); }
+  };
+  runList.__adHandoff = 1;
+  try{ window.runList = runList; }catch(e){}
+}
+adWireHandoff();
+document.addEventListener("ad:deferred-ready", adWireHandoff);
+</script>
+
+<script id="nsk-anim" src="/assets/gen/home2-12.a54f9999.js"></script>
+<script id="tg-anim">
+ 
+(function(){
+  var blocks=[].slice.call(document.querySelectorAll('.v4-run'));
+  if(!blocks.length)return;
+  var calm=false; try{calm=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
+  if(calm||!('IntersectionObserver' in window)){
+    blocks.forEach(function(b){b.classList.add('is-on');});
+  }else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        e.target.classList.add('is-on');
+        io.unobserve(e.target);
+      });
+    },{threshold:.1,rootMargin:'0px 0px -10% 0px'});
+    blocks.forEach(function(b){io.observe(b);});
+  }
+
+   
+  var fr=document.querySelector('.v4-screen iframe');
+  if(fr){
+    fr.addEventListener('load',function(){fr.setAttribute('data-loaded','1');});
+  }
+})();
+</script>
+<script id="readiness-dialog-js">
+(function(){
+  var d=document.getElementById('readinessDialog'),o=document.getElementById('openReadiness'),x=document.getElementById('closeReadiness');
+  if(!d||!o||!x)return;
+  function open(){if(d.showModal)d.showModal();else d.setAttribute('open','');}
+  function close(){if(d.close)d.close();else d.removeAttribute('open');}
+  o.addEventListener('click',open);x.addEventListener('click',close);
+  d.addEventListener('click',function(e){if(e.target===d)close();});
+})();
+</script>
+<script id="v4-gtin-js">
+(function(){
+  var d=document.getElementById('v4gd'),i=document.getElementById('v4gdI'),r=document.getElementById('v4gdR'),
+      o=document.querySelector('.v4-gt');
+  if(!d||!i||!r||!o)return;
+  function say(c,t){r.className='v4-gd-r'+(c?' is-'+c:'');r.textContent=t}
+  function check(){
+    var v=i.value.replace(/\D/g,'');
+    if(!v)return say('','Type or paste a GTIN-8, 12, 13 or 14.');
+    if([8,12,13,14].indexOf(v.length)<0)
+      return say('bad','That is '+v.length+' digits. A GTIN is 8, 12, 13 or 14.');
+    var b=v.slice(0,-1),last=+v.slice(-1),sum=0,k;
+    for(k=0;k<b.length;k++)sum+=(+b.charAt(b.length-1-k))*(k%2?1:3);
+    var want=(10-sum%10)%10;
+    if(want===last)say('ok','Valid GTIN-'+v.length+'. The check digit agrees.');
+    else say('bad','The check digit is '+last+' and should be '+want+'. This is not a GTIN.');
+  }
+  o.addEventListener('click',function(){
+    if(!i.value)i.value=o.getAttribute('data-gtin')||'';
+    check();
+    if(d.showModal)d.showModal();else d.setAttribute('open','');
+    i.focus();i.select();
+  });
+  i.addEventListener('input',check);
+})();
+</script>
+
+<script id="nk-ask-js">
+ 
+(function(){
+  var wrap=document.querySelector("[data-ask]"); if(!wrap) return;
+  try{ if(matchMedia("(prefers-reduced-motion:reduce)").matches) return; }catch(e){}
+  var slots=[].filter.call(wrap.querySelectorAll(".nk-slot"),function(s){return s.children.length>1;});
+  if(!slots.length) return;
+  var n=0,held=false;
+  function hold(v){held=v;}
+  wrap.addEventListener("mouseenter",function(){hold(true);});
+  wrap.addEventListener("mouseleave",function(){hold(false);});
+  wrap.addEventListener("focusin",function(){hold(true);});
+  wrap.addEventListener("focusout",function(){hold(false);});
+   
+  function arm(slot){
+    slots.forEach(function(s){s.classList.remove("is-next");});
+    if(!slot)return;
+    void slot.offsetWidth;
+    slot.classList.add("is-next");
+  }
+  function turn(){
+    if(!held && !document.hidden){
+      var slot=slots[n%slots.length],items=slot.children;
+      var cur=slot.querySelector(".is-on"),i=[].indexOf.call(items,cur);
+      var next=items[(i+1)%items.length];
+      cur.classList.remove("is-on");cur.classList.add("is-out");cur.setAttribute("tabindex","-1");
+      next.classList.add("is-on");next.removeAttribute("tabindex");
+      setTimeout(function(){cur.classList.remove("is-out");},360);
+      n++;
+    }
+    arm(slots[n%slots.length]);
+    setTimeout(turn,6000);
+  }
+  arm(slots[0]);
+  setTimeout(turn,6000);
+})();
+</script>
+
+<script>
+ 
+(function(){
+  var f=document.querySelector('[data-qr]');
+  if(!f||typeof qrcode!=='function')return;
+  var inp=f.querySelector('input'),msg=f.querySelector('.adstory-qr-msg'),out=f.querySelector('.adstory-qr-out');
+  function checks(d){var n=d.length,s=0;for(var i=0;i<n-1;i++){s+=+d[n-2-i]*(i%2?1:3);}return (10-s%10)%10===+d[n-1];}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=(inp.value||'').replace(/\D/g,'');
+    if([8,12,13,14].indexOf(d.length)<0){msg.textContent='A GTIN has 8, 12, 13 or 14 digits.';out.hidden=true;return;}
+    if(!checks(d)){msg.textContent='The check digit doesn\u2019t add up. Worth checking the number.';out.hidden=true;return;}
+    var g=('00000000000000'+d).slice(-14),url='https://dppcode.org/01/'+g,qr=qrcode(0,'M');
+    qr.addData(url);qr.make();
+    out.querySelector('.adstory-qr-code').innerHTML=qr.createSvgTag({cellSize:4,margin:2,scalable:true});
+    var a=out.querySelector('a');a.href=url;a.textContent='dppcode.org/01/'+g;
+    msg.textContent='';out.hidden=false;
+  });
+})();
+</script>
+
+<script>
+ 
+(function(){
+  var el=document.querySelector('.adstory-phone-screen');
+  if(!el||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var on=false,held=false,pause=0,last=0;
+  function stop(){held=true;}
+  ['wheel','touchstart','pointerdown','keydown'].forEach(function(t){el.addEventListener(t,stop,{passive:true});});
+  function tick(t){
+    if(!on||held)return;
+    var dt=last?Math.min(t-last,50):16;last=t;
+    if(pause>0){pause-=dt;}
+    else if(el.scrollTop+el.clientHeight>=el.scrollHeight-1){el.scrollTop=0;pause=1800;}
+    else{el.scrollTop+=dt*0.045;}
+    requestAnimationFrame(tick);
+  }
+  new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;last=0;pause=1200;requestAnimationFrame(tick);}else if(!v){on=false;}},{threshold:.35}).observe(el);
+})();
+</script>
+
+<script>
+ 
+(function(){
+  var supported={truth:1,govern:1,activate:1,"connect":1,"build":1,"activate-live":1,"live-passport":1,"truth-textiles":1,"truth-batteries":1,"deploy":1,"deploy-protect":1,"deploy-measure":1,"partner-hub":1};
+  var active=false,observer=null,timers=[];
+  function target(){var id=decodeURIComponent(location.hash.slice(1));return supported[id]?document.getElementById(id):null;}
+  function clearTimers(){timers.forEach(clearTimeout);timers=[];}
+  function stop(){active=false;clearTimers();if(observer){observer.disconnect();observer=null;}}
+  function align(){
+    if(!active)return;var node=target();if(!node)return;
+    var top=node.getBoundingClientRect().top,offset=84;
+    if(Math.abs(top-offset)>2)window.scrollTo(0,window.scrollY+top-offset);
+  }
+  function settle(){
+    stop();if(!target())return;active=true;
+    [0,80,240,650,1400,2600].forEach(function(delay){timers.push(setTimeout(align,delay));});
+    if("ResizeObserver" in window){observer=new ResizeObserver(align);observer.observe(document.body);}
+    timers.push(setTimeout(stop,5000));
+  }
+  ["wheel","touchstart","pointerdown","keydown"].forEach(function(type){window.addEventListener(type,stop,{passive:true});});
+  window.addEventListener("hashchange",settle);
+  window.addEventListener("load",settle,{once:true});
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",settle,{once:true});else settle();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(align);
+})();
+</script>
+
+<script defer src="/assets/ad-preview.js?v=24bb0ccc"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

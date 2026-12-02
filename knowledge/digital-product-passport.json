@@ -1,0 +1,133 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport",
+ "title": "Digital Product Passport Requirements by Product Category",
+ "description": "Compare EU Digital Product Passport (DPP) requirements by product category: current status, data, dates, access and what is still being developed.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "There is **no single universal Digital Product Passport checklist**. The EU's Digital Product Passport framework sets common rules for how passports work, including product identification, data carriers, interoperability, persistence and controlled access.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/construction-products#legislation-32024r3110",
+   "celex": "32024R3110",
+   "name": "Regulation (EU) 2024/3110 on construction products, especially Articles 75-80. EUR-Lex",
+   "legislationDate": "2024-11-27"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
+   "celex": "32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants",
+   "legislationDate": "2026-02-11"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope#legislation-32002r0178",
+   "celex": "32002R0178",
+   "name": "Regulation (EC) No 178/2002, General Food Law. EU law, in force. Food definition and Article 18 traceability.",
+   "legislationDate": "2002-01-28"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope#legislation-32011r1169",
+   "celex": "32011R1169",
+   "name": "Regulation (EU) No 1169/2011 on the provision of food information to consumers. Especially Article 9 on mandatory particulars and Article 26 on origin/provenance where applicable.",
+   "legislationDate": "2011-10-25"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/tyres#legislation-32020r0740",
+   "celex": "32020R0740",
+   "name": "Regulation (EU) 2020/740 on tyre labelling. EUR-Lex",
+   "legislationDate": "2020-05-25"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/beauty-device-regulatory-classification#legislation-32009r1223",
+   "celex": "32009R1223",
+   "name": "Regulation (EC) 1223/2009 on cosmetic products, EU; In force; current consolidated framework. Cosmetic product definition as substance/mixture; responsible person/PIF/safety/notification/labelling framework.",
+   "legislationDate": "2009-11-30"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
+   "name": "ESPR and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final. EUR-Lex"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission: Textile apparel and the Digital Product Passport."
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
+   "name": "Study in support of the Digital Product Passport for textiles, JRC/Product Bureau supporting material, May 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
+   "name": "European Commission: The Digital Product Passport Registry is now live, 20 July 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/iron-steel_en",
+   "name": "European Commission: Digital Product Passport for Iron & Steel."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission: Digital Product Passport implementation timeline."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#legitimate-interest",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport.json"
+ }
+}

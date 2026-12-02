@@ -1,0 +1,63 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration",
+ "title": "Can One Product Identity Orchestrate Warranty, Repair and Returns?",
+ "description": "Product identity can join warranty, repair, recall, parts and returns workflows, but identity is not ownership, entitlement or action authority.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "Yes. A persistent product identity can act as the join key across warranty, repair, recall, parts, service history and returns systems. But the identifier should not become the master truth for every underlying fact. A safe system keeps product identity, claimant relationship, entitlement, evidence, policy and action authority separate, and it must be able to return **unknown** or **review** when the required proof is missing.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration#legislation-32019l0771",
+   "celex": "32019L0771",
+   "name": "Directive (EU) 2019/771, Directive 2011/83/EU and Directive (EU) 2024/1799 for the separation and jurisdictional nature of statutory rights, withdrawal and repair obligations.",
+   "legislationDate": "2019-05-20"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link URI Syntax 1.7.0 and GS1 Resolver Standard for machine-resolvable identity and link discovery, not entitlement."
+  },
+  {
+   "url": "https://www.servicenow.com/docs/r/manufacturing/warranty-claims-SOAP-API.html",
+   "name": "ServiceNow warranty claims, RMA orchestration and AI-agent release material for production workflow patterns and human handoff."
+  },
+  {
+   "url": "https://developer.ebay.com/api-docs/buy/browse/types/gct:CompatibilityResponse",
+   "name": "eBay compatibility for compatible, not-compatible and undetermined states."
+  },
+  {
+   "url": "https://www.ford.co.uk/support/how-tos/ford-services/parts-and-service/how-do-i-find-the-service-history-for-my-vehicle",
+   "name": "First-party service documentation from Ford service history, Ford recalls, Apple Parts and Service History, Apple Repair Assistant, Samsung SmartThings Home Care, Tesla service visits and Tesla remote diagnostics for deployed workflow patterns."
+  },
+  {
+   "url": "https://www.nhtsa.gov/recalls",
+   "name": "NHTSA recalls and NHTSA datasets/APIs for the boundary between authoritative recall data and downstream service execution."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000156/f-20260630.htm",
+   "name": "Ford Q2 2026 Form 10-Q for warranty-accounting scale, explicitly not software-addressable savings."
+  },
+  {
+   "url": "https://doi.org/10.1108/IJPDLM-10-2020-0334",
+   "name": "Peer-reviewed research on footwear returns, remote diagnosis simulation and manufacturer-agnostic appliance monitoring for bounded economics and counterevidence."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration",
+  "markdown": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration.md",
+  "json": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration.json"
+ }
+}

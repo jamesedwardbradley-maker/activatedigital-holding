@@ -1,0 +1,31 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/marketplace-gates",
+ "title": "Why a listing gets refused: what the law requires, and what the platform adds",
+ "description": "A refused listing has two possible causes and they are fixed in different places. What a distance offer must show by law, and what the platform adds.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "If a listing is blocked, start with the block itself rather than guessing at the law. Record five things before deciding what the requirement means: what is blocked, who imposed it, what source supports it, whether any claimed legal basis has been verified separately, and what happens next.",
+ "last_verified": "2026-08-28",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-08-28",
+ "dateModified": "2026-08-28",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/marketplace-gates",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/marketplace-gates.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/marketplace-gates.json"
+ }
+}

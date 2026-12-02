@@ -1,0 +1,49 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/registry-test-environment",
+ "title": "How to Use the EU DPP Registry Test Environment",
+ "description": "What the EU DPP Registry sandbox can test, how it differs from production, current Battery registration limits and what businesses should rehearse now.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "**The EU DPP Registry test environment lets a business rehearse organisation enrolment and the registration workflow without changing production Registry data, and successful Battery DPP registration is not available in it.**",
+ "last_verified": "2026-11-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-11-07",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "European Commission, The DPP Registry"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
+   "name": "European Commission, DPP Registry User Guide for Economic Operators, v1.03, last published 16 September 2026, especially Chapters 6 and 8"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [
+  {
+   "fact": "Successful Battery DPP registration is not yet available because the Battery semantic catalogue and content have not yet been defined.",
+   "event": "Commission defines the Battery semantic catalogue and content in the DPP Registry",
+   "source": "/knowledge/regulation/registry-test-environment"
+  },
+  {
+   "fact": "The operational source is Registry User Guide v1.03, published 16 September 2026.",
+   "event": "Commission publishes a Registry User Guide later than v1.03",
+   "source": "/knowledge/regulation/registry-test-environment"
+  }
+ ],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/registry-test-environment",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/registry-test-environment.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/registry-test-environment.json"
+ }
+}

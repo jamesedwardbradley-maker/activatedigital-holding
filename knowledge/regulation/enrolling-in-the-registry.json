@@ -1,0 +1,52 @@
+{
+ "url": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry",
+ "title": "How to Enrol Your Organisation in the EU DPP Registry",
+ "description": "An EU Login gets a person in; it does not verify the business. DPP Registry enrolment: organisation verification, QSeal or QES, Commission declaration.",
+ "territory": "reg",
+ "category": null,
+ "direct_answer": "Before a business can register a Digital Product Passport in the EU Registry, the organisation behind it has to be verified. An EU Login gets a person into the system. It does **not** verify the business.",
+ "last_verified": "2026-10-07",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-10-07",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry#legislation-32014r0910",
+   "celex": "32014R0910",
+   "name": "Regulation (EU) No 910/2014 on electronic identification and trust services, as amended",
+   "legislationDate": "2014-07-23"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "European Commission, The DPP Registry"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
+   "name": "European Commission, DPP Registry User Guide for Economic Operators, v1.03, last published 16 September 2026"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#proof-of-registration",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry",
+  "markdown": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry.md",
+  "json": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry.json"
+ }
+}

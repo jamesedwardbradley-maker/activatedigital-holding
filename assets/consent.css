@@ -1,0 +1,68 @@
+
+.ad-ck{position:fixed;left:20px;bottom:20px;z-index:4000;width:min(384px,calc(100vw - 32px));
+  box-sizing:border-box;padding:18px 20px 16px;
+  background:var(--paper,#fff);border:1px solid var(--rule,#E4EAF2);border-radius:var(--rcard,14px);
+  box-shadow:0 1px 2px rgba(16,22,35,.05),0 30px 74px -36px rgba(10,26,48,.42);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  color:var(--ink,#1d1d1f)}
+.ad-ck[hidden]{display:none}
+
+body.ad-consent-open #_satoast,body.ad-consent-open #sa-toast,body.ad-consent-open #ws-toast{
+  bottom:calc(var(--ad-consent-clearance,220px) + 24px)!important}
+.ad-ck-h{margin:0 0 7px;font-family:var(--mono,ui-monospace,'SF Mono',Menlo,Consolas,monospace);
+  font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-subtle,#8a8a8f)}
+.ad-ck-p{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-soft,#4a4a52);max-width:40ch}
+.ad-ck-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ad-ck-b{appearance:none;font:inherit;font-size:13px;font-weight:540;line-height:1;
+  padding:10px 16px;min-height:38px;border-radius:9px;cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s}
+.ad-ck-no{background:var(--paper,#fff);color:var(--ink,#1d1d1f);border:1px solid var(--rule,#E4EAF2)}
+.ad-ck-no:hover{background:var(--surface,#f5f5f7);border-color:var(--ink-faint,#b9c2d0)}
+.ad-ck-yes{background:var(--cobalt,#0B67D0);color:#fff;border:1px solid var(--cobalt,#0B67D0)}
+.ad-ck-yes:hover{background:var(--cobalt-dark,#0A55AC);border-color:var(--cobalt-dark,#0A55AC)}
+.ad-ck-b:focus-visible,.ad-ck-pv:focus-visible,.ad-ck-link:focus-visible{
+  outline:2px solid var(--cobalt,#0B67D0);outline-offset:2px}
+.ad-ck-pv{margin-left:auto;font-size:12px;color:var(--ink-subtle,#8a8a8f);text-decoration:none}
+.ad-ck-pv:hover{color:var(--cobalt-dark,#0A55AC);text-decoration:underline}
+
+.ad-ck-link{appearance:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;
+  color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;
+  text-decoration-color:var(--rule,#D3DBE6)}
+.ad-ck-link:hover{color:var(--cobalt,#0B67D0);text-decoration-color:var(--cobalt,#0B67D0)}
+.k-ft .ad-ck-link{font-size:inherit}
+@media (max-width:640px){
+  .ad-ck{left:12px;right:12px;bottom:12px;width:auto;padding:18px 18px 16px}
+  .ad-ck-p{max-width:none}
+  .ad-ck-b{flex:1 1 auto;min-height:44px;font-size:14px}
+  .ad-ck-pv{flex:1 0 100%;margin:10px 0 0;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.ad-ck-b{transition:none}}
+
+
+@media (pointer:coarse){.ad-ck-link{display:inline-flex;align-items:center;min-height:44px}}
+
+
+.ad-ck{left:0;right:0;bottom:0;width:auto;max-width:none;border-radius:0;border-width:1px 0 0;
+  padding:0 24px;min-height:56px;display:flex;align-items:center;gap:16px;
+  box-shadow:0 -1px 2px rgba(60,64,67,.12),0 -2px 6px 1px rgba(60,64,67,.06)}
+.ad-ck-h{margin:0;flex:none;font-family:inherit;font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink,#1d1d1f)}
+.ad-ck-p{margin:0;flex:1 1 auto;min-width:0;max-width:none;font-size:14px;line-height:1.35;color:var(--ink-soft,#4a4a52)}
+.ad-ck-r{flex:none;flex-wrap:nowrap;margin-left:auto;gap:8px}
+.ad-ck-b{min-height:36px;padding:0 16px}
+.ad-ck-yes{background:#2366e9;border-color:#2366e9}
+.ad-ck-yes:hover{background:#1b52bd;border-color:#1b52bd}
+.ad-ck-pv{margin-left:8px;order:-1;white-space:nowrap}
+@media (max-width:900px){
+  .ad-ck{flex-wrap:wrap;gap:6px 12px;padding:8px 16px 8px}
+  .ad-ck-h{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+  .ad-ck-p{flex:1 0 100%;font-size:12.5px;line-height:1.35}
+  .ad-ck-r{flex:1 0 100%;margin-left:0;display:flex}
+  .ad-ck-b{flex:1 1 0;min-height:38px}
+  .ad-ck-p{font-size:12.5px}
+  .ad-ck-pv{flex:0 0 auto;margin:0;order:0;align-self:center}
+}
+
+
+.ad-ck .ad-ck-pv{color:var(--ink-soft,#4a4a52);text-decoration:underline;text-underline-offset:3px}
+.ad-ck .ad-ck-pv:hover{color:#1b52bd}

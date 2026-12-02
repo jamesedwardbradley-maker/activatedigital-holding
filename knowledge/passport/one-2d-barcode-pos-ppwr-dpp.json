@@ -1,0 +1,67 @@
+{
+ "url": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp",
+ "title": "Can One 2D Barcode Handle Checkout, Packaging Information and a Passport?",
+ "description": "One 2D barcode can sometimes support checkout, packaging information and a Digital Product Passport.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "**One physical 2D barcode can support several jobs. It works only when the legal requirements, product identity, encoded syntax, scanner estate and web architecture are compatible.**",
+ "last_verified": "2026-09-03",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-03",
+ "dateModified": "2026-09-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
+   "celex": "32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants",
+   "legislationDate": "2026-02-11"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr#legislation-32025r0040",
+   "celex": "32025R0040",
+   "name": "Regulation (EU) 2025/40 - PPWR",
+   "legislationDate": "2024-12-19"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
+   "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline 1.1.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link Standard: URI Syntax 1.7.0"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-datamatrix",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#gtin",
+  "https://activatedigital.ai/knowledge/glossary#ppwr",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp",
+  "markdown": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp.md",
+  "json": "https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp.json"
+ }
+}

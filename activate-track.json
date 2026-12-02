@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/activate-track",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Open Activate&Track",
+  "target": "https://activatedigital.ai/workspace?open=protect"
+ },
+ "applicationCategory": "SecurityApplication",
+ "dateModified": "2026-11-06",
+ "description": "Give every unit its own identity and label, and group units into projects. Protect, our copy detection, is coming. A scan never proves an item is genuine.",
+ "headline": "A shared QR code is the same on every item. Give each unit its own.",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Activate&Track | Unit identity and labels for products",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_FLAGSHIP",
+ "url": "https://activatedigital.ai/activate-track"
+}

@@ -1,0 +1,45 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs",
+ "title": "Barcode, Passport or Digital Twin: How Much Digital State Does a Product Need?",
+ "description": "Choose the minimum digital state a physical-product decision actually needs, from an identifier or resolver to event history, sensing or a digital twin.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "Most products do **not** need a full digital twin. They need the minimum digital state required to make the decision you actually care about.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link URI Syntax 1.7.0: current infrastructure for persistent, Web-addressable product identity."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1-Conformant Resolver Standard 1.2.1: current mechanism for resolving stable product identity to changing resources and services."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/epcis/2.0.1/",
+   "name": "GS1 EPCIS 2.0.1: mature event model for what, when, where, why and how, including sensor elements that can support condition histories."
+  },
+  {
+   "url": "https://www.gs1.org/standards/epcis",
+   "name": "GS1 EPCIS and CBV overview: overview of event, location, movement, chain-of-custody and sensor-data capabilities across organisations."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#item-level-identity",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs",
+  "markdown": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs.md",
+  "json": "https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs.json"
+ }
+}

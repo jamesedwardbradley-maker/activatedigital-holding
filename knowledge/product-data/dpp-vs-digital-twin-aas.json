@@ -1,0 +1,82 @@
+{
+ "url": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas",
+ "title": "Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)",
+ "description": "Compare a Digital Product Passport, digital twin and Asset Administration Shell, including IDTA’s AAS-to-DPP pathway and when a simpler DPP is enough.",
+ "territory": "data",
+ "category": null,
+ "direct_answer": "A **Digital Product Passport** is a governed set of product information with regulatory identity, access and interoperability requirements. A **digital twin** is a broader virtual representation of an asset, system or process and may include synchronised state, behaviour or lifecycle information. An **Asset Administration Shell**, or AAS, is a standardised industrial way to represent an asset and organise its information into submodels.",
+ "last_verified": "2026-09-06",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-09-06",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.2/annex/dpp.html",
+   "name": "IDTA AAS v3.2 Digital Product Passport annex"
+  },
+  {
+   "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.2/index.html",
+   "name": "IDTA Specification of the Asset Administration Shell Part 1 v3.2"
+  },
+  {
+   "url": "https://webstore.iec.ch/en/publication/65628",
+   "name": "IEC 63278-1:2023 Asset Administration Shell structure"
+  },
+  {
+   "url": "https://www.iso.org/standard/75066.html",
+   "name": "ISO 23247-1:2021 Digital twin framework for manufacturing"
+  },
+  {
+   "url": "https://www.iso.org/standard/87426.html",
+   "name": "ISO 23247-6:2026 Digital twin composition"
+  },
+  {
+   "url": "https://catenax-ev.github.io/docs/standards/CX-0002-DigitalTwinsInCatenaX",
+   "name": "Catena-X CX-0002 Digital Twins in Catena-X"
+  },
+  {
+   "url": "https://catenax-ev.github.io/docs/standards/CX-0143-UseCaseCircularEconomyDigitalProductPassportStandard/introduction",
+   "name": "Catena-X CX-0143 Digital Product Passport use case standard"
+  },
+  {
+   "url": "https://zenodo.org/records/19885638",
+   "name": "CIRPASS-2: Interoperability between AAS and RDF approaches for DPPs"
+  },
+  {
+   "url": "https://publications.tno.nl/publication/34644258/tsRVzgt8/tammet-2025-simplest.pdf",
+   "name": "CIRPASS-2 / TNO: The simplest possible Digital Product Passport system"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#pim",
+  "https://activatedigital.ai/knowledge/glossary#plm",
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas",
+  "markdown": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas.md",
+  "json": "https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas.json"
+ }
+}

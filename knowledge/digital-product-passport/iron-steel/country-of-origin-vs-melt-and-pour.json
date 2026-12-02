@@ -1,0 +1,48 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour",
+ "title": "Country of Origin vs Country of Melt and Pour for Steel",
+ "description": "Steel origin and melt and pour differ. The EU evidence route from 1 October 2026, MTCs and heat numbers, ahead of a steel Digital Product Passport (DPP).",
+ "territory": "dpp",
+ "category": "iron-steel",
+ "direct_answer": "**Customs origin, country of melt and pour, later processing, the production site and the producer's legal address are different facts, even when they happen to contain the same country name.**",
+ "last_verified": "2026-09-24",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-24",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour#legislation-32026r1384",
+   "celex": "32026R1384",
+   "name": "Regulation (EU) 2026/1384, Article 4 basis for melt-and-pour evidence for covered imports.",
+   "legislationDate": "2026-06-17"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence#legislation-32026r1963",
+   "celex": "32026R1963",
+   "name": "Commission Implementing Regulation (EU) 2026/1963, especially Articles 1 to 3.",
+   "legislationDate": "2026-08-28"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://taxation-customs.ec.europa.eu/customs/rules-origin-goods/non-preferential-rules-origin_en",
+   "name": "European Commission: Non-preferential rules of origin."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#jrc",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi",
+ "title": "Can You Scan a Medicine Package to Open Regulator-Authorised ePI?",
+ "description": "Regulator-authorised electronic product information exists in the EU, but scanning any medicine pack to reach the current authorised ePI is not yet deployed.",
+ "territory": "impl",
+ "category": null,
+ "direct_answer": "Yes, the regulator-authorised digital information rail now exists. No, there is not yet a universal EU route where scanning any medicine package takes a consumer straight to the correct, current regulator-authorised electronic product information, or ePI.",
+ "last_verified": "2026-09-04",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-04",
+ "dateModified": "2026-09-04",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://epi-dev.ema.europa.eu/fhirig/1.0.0/releases.html",
+   "name": "European Medicines Agency, EMRN ePI Implementation Guide releases, v1.0.0 final, 1 September 2026: final structured implementation milestone. It does not prove universal package-scan deployment."
+  },
+  {
+   "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/electronic-product-information-epi",
+   "name": "European Medicines Agency, Electronic product information (ePI): regulator definition and implementation context for authorised ePI."
+  },
+  {
+   "url": "https://plm-portal.ema.europa.eu/Guidance/article/KA-01024/en-us",
+   "name": "European Medicines Agency PLM, ePI Navigation guide for Applicants: product/ePI linking, CAP requirements and data-carrier identifier relationships."
+  },
+  {
+   "url": "https://epi.developer.ema.europa.eu/api-details",
+   "name": "European Medicines Agency, ePI public API: official programmatic access layer."
+  },
+  {
+   "url": "https://plm-portal.ema.europa.eu/Guidance/article/KA-01113/en-us/",
+   "name": "European Medicines Agency PLM, package scan reflection / consultation: evidence that an EU-wide package-scan route remains under development rather than universally deployed."
+  },
+  {
+   "url": "https://plm-portal.ema.europa.eu/ePIAll/",
+   "name": "European Medicines Agency PLM, ePI pilot browser: pilot evidence only, not a current-authoritative medicine-advice surface."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#plm",
+  "https://activatedigital.ai/knowledge/glossary#qr-code",
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi",
+  "markdown": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi.md",
+  "json": "https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi.json"
+ }
+}

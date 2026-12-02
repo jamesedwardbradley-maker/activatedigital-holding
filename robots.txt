@@ -1,0 +1,53 @@
+# ActivateDigital Knowledge
+# The crawlers below are named individually and allowed everything. Allow: / for * already
+# says that, and a bot that reads only its own group does not see it: several of these
+# check for their own user-agent first and fall back to nothing rather than to *.
+# Naming them costs nothing and removes the ambiguity.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://activatedigital.ai/sitemap.xml
+
+# Plain-text map of the estate for answer engines.
+# https://activatedigital.ai/llms.txt
+# https://activatedigital.ai/llms-full.txt

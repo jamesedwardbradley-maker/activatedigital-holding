@@ -1,0 +1,41 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information",
+ "title": "What Allergen Information Must Be in a Toy Digital Product Passport?",
+ "description": "Which fragrance allergens a toy Digital Product Passport (DPP) must list under Regulation (EU) 2025/2509, the 10 mg/kg threshold and the main exclusions.",
+ "territory": "dpp",
+ "category": "toys",
+ "direct_answer": "Yes. The adopted EU Toy Safety Regulation requires allergen-related information in the Digital Product Passport, but it is a **narrow fragrance-allergen requirement**, not a universal allergen, chemical or material disclosure rule.",
+ "last_verified": "2026-09-01",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-09-01",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#sds",
+  "https://activatedigital.ai/knowledge/glossary#traceability"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information.json"
+ }
+}

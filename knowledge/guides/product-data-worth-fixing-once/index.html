@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Product Attributes Are Worth Fixing Once</title>
+<meta name="description" content="Only two attributes in an apparel catalogue pay off in more than one place. Three more look as though they do and fail silently in both directions.">
+<link rel="canonical" href="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Which Product Attributes Are Worth Fixing Once">
+<meta property="og:description" content="Only two attributes in an apparel catalogue pay off in more than one place. Three more look as though they do and fail silently in both directions.">
+<meta property="og:url" content="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once">
+<meta property="og:site_name" content="ActivateDigital.ai">
+<meta property="og:image" content="https://activatedigital.ai/assets/social/knowledge-guides-product-data-worth-fixing-once.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Which Product Attributes Are Worth Fixing Once">
+<meta name="twitter:description" content="Only two attributes in an apparel catalogue pay off in more than one place. Three more look as though they do and fail silently in both directions.">
+<meta name="twitter:image" content="https://activatedigital.ai/assets/social/knowledge-guides-product-data-worth-fixing-once.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<script id="ad-signed-head">
+ 
+(function(){var s=false;
+try{s=/(?:^|;\s*)ad_signed=1(?:\s*;|\s*$)/.test(document.cookie);}catch(e){}
+if(!s){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+if(k&&k.indexOf("firebase:authUser:")===0){var u=JSON.parse(localStorage.getItem(k)||"null");
+if(u&&u.uid){s=true;break;}}}}catch(e){}}
+document.documentElement.setAttribute("data-ad-signed",s?"in":"out");})();
+(function(){var r=document.documentElement;
+if(r.getAttribute("data-kx-pin")==="on"){r.classList.add("kx-pinned");}})();
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-regular.8909904a.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-semibold.f9a06e79.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/jetbrains-mono-regular.14425ba9.woff2">
+<link rel="stylesheet" href="/assets/activate-base.css?v=5267b55f">
+<link rel="stylesheet" href="/assets/site-header.css?v=6eb6fe44">
+<link rel="stylesheet" href="/assets/kx-legacy.css?v=39ef9426">
+<link rel="stylesheet" href="/assets/kx.css?v=58ba1ed2">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once", "url": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once", "name": "Which Product Facts Actually Change a Business Decision?", "description": "Only two attributes in an apparel catalogue pay off in more than one place. Three more look as though they do and fail silently in both directions.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://activatedigital.ai/#site"}, "headline": "Which Product Facts Actually Change a Business Decision?", "publisher": {"@id": "https://activatedigital.ai/#org"}, "dateModified": "2026-08-30", "author": {"@id": "https://activatedigital.ai/#org"}, "image": "https://activatedigital.ai/assets/social/knowledge-guides-product-data-worth-fixing-once.jpg", "datePublished": "2026-08-30", "mentions": [{"@id": "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gs1-digital-link"}, {"@id": "https://activatedigital.ai/knowledge/glossary#economic-operator"}, {"@id": "https://activatedigital.ai/knowledge/glossary#sku"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gpsr"}, {"@id": "https://activatedigital.ai/knowledge/glossary#carbon-footprint"}, {"@id": "https://activatedigital.ai/knowledge/glossary#digital-product-passport"}, {"@id": "https://activatedigital.ai/knowledge/glossary#gtin"}]}
+</script><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://activatedigital.ai/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge", "item": "https://activatedigital.ai/knowledge"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://activatedigital.ai/knowledge/guides"}, {"@type": "ListItem", "position": 4, "name": "Your product data is a mess. Which parts are worth fixing once?", "item": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once"}]}
+</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once#faq", "isPartOf": {"@id": "https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once"}, "mainEntity": [{"@type": "Question", "name": "Which product data should I fix first?", "acceptedAnswer": {"@type": "Answer", "text": "Start with facts that change a material decision or output, especially where they are reused widely, carry high risk or block other work."}}, {"@type": "Question", "name": "What product data has the highest business value?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal field list. Value depends on what the fact changes, who depends on it, how often it is reused and what happens if it is wrong."}}, {"@type": "Question", "name": "Should I aim for 100% product-data completeness?", "acceptedAnswer": {"@type": "Answer", "text": "Completeness is useful as a control metric, but it should not be the only priority metric. Define completeness against the decision, channel or output being supported."}}, {"@type": "Question", "name": "How do I prioritise missing attributes?", "acceptedAnswer": {"@type": "Answer", "text": "Assess decision impact, frequency of use, risk, actor demand, evidence cost, reuse, change rate and dependency. Use a qualitative view before inventing a numerical score."}}, {"@type": "Question", "name": "What makes a product attribute decision-critical?", "acceptedAnswer": {"@type": "Answer", "text": "A different value or evidence status changes a consequential decision, action or output."}}, {"@type": "Question", "name": "Which product facts should be fixed centrally?", "acceptedAnswer": {"@type": "Answer", "text": "Prioritise facts that are reused across several systems or outputs and where one governed correction can prevent repeated downstream work."}}, {"@type": "Question", "name": "Should I calculate carbon if the source data is incomplete?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. If the calculation depends on weak weight, material, geography or methodology inputs, fix the dependencies first unless an immediate requirement justifies a controlled interim method."}}, {"@type": "Question", "name": "When is UNKNOWN better than a guessed value?", "acceptedAnswer": {"@type": "Answer", "text": "When the evidence does not support a defensible assertion and the downstream process can represent uncertainty. If UNKNOWN blocks a mandatory outcome, acquiring the missing evidence becomes higher priority."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://activatedigital.ai/#org","name":"ActivateDigital.ai","alternateName":"ActivateDigital","legalName":"SIGNALANALYTICS.AI LTD","url":"https://activatedigital.ai/","logo":"https://activatedigital.ai/assets/activatedigital-logo-512.png","description":"ActivateDigital.ai is a UK product-intelligence software company that turns product evidence into governed records for Digital Product Passports, GS1 Digital Links, retailer data and product decisions.","contactPoint":{"@type":"ContactPoint","contactType":"General enquiries","url":"https://activatedigital.ai/about#contact","availableLanguage":"English"},"foundingDate":"2025-10-21","identifier":[{"@type":"PropertyValue","name":"UK company number","value":"16798718"},{"@type":"PropertyValue","name":"ICO registration","value":"ZC137914"}],"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"European Union"},{"@type":"Place","name":"United Kingdom"}],"sameAs":["https://find-and-update.company-information.service.gov.uk/company/16798718"]},{"@type":"WebSite","@id":"https://activatedigital.ai/#site","url":"https://activatedigital.ai/","name":"ActivateDigital.ai","alternateName":"ActivateDigital","inLanguage":"en-GB","publisher":{"@id":"https://activatedigital.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://activatedigital.ai/knowledge?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="alternate" type="text/markdown" href="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once.md"><link rel="alternate" type="application/json" href="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once.json"></head>
+<body>
+<a class="kx-skip" href="#main">Skip to content</a>
+<header class="sig-hdr">
+  <div class="sig-hdr-in">
+    <a class="sig-logo" href="/" aria-label="ActivateDigital home"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="ActivateDigital" width="148" height="28"></a>
+    <nav class="sig-nav" aria-label="Primary">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+    <button type="button" class="sig-find" data-ad-find aria-label="Search Knowledge"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.6"/><path d="m17 17-3.8-3.8"/></svg><span class="sig-find-t">Knowledge</span><kbd class="sig-find-k" aria-hidden="true">⌘K</kbd></button>
+    <span class="sig-auth-wrap" data-signed="unknown"><span id="signalAuth" class="sig-auth-slot"><a class="sa-open" id="saSignin" href="/workspace">Open Workspace</a></span></span>
+    <button type="button" class="sig-burger" id="sigBurger" aria-label="Open menu" aria-expanded="false" aria-controls="sigDrawer"><span></span><span></span><span></span></button>
+  </div>
+  <div class="sig-scrim" id="sigScrim" hidden></div>
+  <aside class="sig-drawer" id="sigDrawer" aria-hidden="true" aria-label="Menu">
+    <div class="sig-drawer-top">
+      <span class="sig-logo sig-logo-sm"><img class="sig-lockup" src="/assets/activatedigital-lockup.svg" alt="" width="148" height="28"></span>
+      <button type="button" class="sig-drawer-x" id="sigDrawerX" aria-label="Close menu">&#10005;</button>
+    </div>
+    <nav aria-label="Menu links">
+      <!--kx-nav-about--><!--/kx-nav-about-->
+      <!--kx-nav-knowledge-->
+<details class="sig-res" data-ad-res>
+        <summary data-nav="knowledge">Knowledge</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/about"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M12.9 7.1 11.35 11.35 7.1 12.9 8.65 8.65Z"/></svg>About</a></p>
+      <p class="sig-res-note"><a href="/about">Who we are, what we build and why.</a></p>
+      <p class="sig-res-lbl"><a href="/methodology"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="12.8" height="12.8" rx="2"/><path d="M3.6 8.3h12.8"/><path d="M8.3 8.3v8.1"/></svg>Methodology</a></p>
+      <p class="sig-res-note"><a href="/methodology">Principles, system laws and the control architecture behind every record.</a></p>
+      <p class="sig-res-lbl"><a href="/position"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16V3.5h9.5l-2 3.2 2 3.3H5"/></svg>Where we stand</a></p>
+      <p class="sig-res-note"><a href="/position">Who does what in a Digital Product Passport, and our view.</a></p>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl"><a href="/knowledge"><svg class="sig-res-ic" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Knowledge</a></p>
+      <p class="sig-res-note"><a href="/knowledge">Evidence-led answers on product regulation, passports, product data and the proof behind them.</a></p>
+      <ul class="sig-res-doors sig-res-doors-k">
+        <li><a href="/knowledge/start"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg><span><b>Where do I start</b><small>Find the route through Knowledge that matches your question.</small></span></a></li>
+        <li><a href="/knowledge/regulation/what-applies-today"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.6"/><path d="M10 6.3V10l2.5 1.5"/></svg><span><b>What applies today</b><small>See current and upcoming regulatory obligations.</small></span></a></li>
+        <li><a href="/knowledge/category"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.5" width="13.6" height="9.8" rx="1.7"/><path d="M3.2 7.2h13.6M7.5 3.5v3.7M5 16.4h10"/></svg><span><b>Product categories</b><small>Find guidance for your product and sector.</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+      <details class="sig-res" data-ad-res>
+        <summary data-nav="products">Products &amp; Tools</summary>
+        <div class="sig-res-p">
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Utilities</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/gtin-checker" data-tool="gtin"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>GTIN Checker</b><small>Check a GTIN</small></span></a></li>
+        <li><a href="/gs1-digital-link-generator" data-tool="digital-link"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Digital Link</b><small>Build a GS1 Digital Link</small></span></a></li>
+        <li><a href="/dpp-readiness-checker" data-tool="readiness"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Passport Readiness</b><small>Check how ready your product data is</small></span></a></li>
+        <li><a href="/product-image-metadata" data-tool="image-embed"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image metadata</b><small>Put product identity inside the image file</small></span></a></li>
+        <li><a href="/inspect-product-image" data-tool="image-inspect"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Image inspector</b><small>See what a machine can read from your image</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Products</p>
+      <p class="sig-res-note">For your platform</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/shopify-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Shopify</b><small>Build your Digital Product Passport from your Shopify store</small></span></a></li>
+        <li><a href="/woocommerce-digital-product-passport"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>WooCommerce</b><small>Live on WordPress.org</small></span></a></li>
+      </ul>
+      <p class="sig-res-note">For your category</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/textile-digital-product-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Textiles</b><small>Build a textile Digital Product Passport from the data you already have</small></span></a></li>
+        <li><a href="/battery-passport-software"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b>Batteries</b><small>Build an EU Battery Passport from a product number and a name</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-sec">
+      <p class="sig-res-lbl">Intelligence</p>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-track"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Track</i></span></b><small>Give every unit its own identity and label. Protect, copy detection, is coming</small></span></a></li>
+      </ul>
+      <ul class="sig-res-doors sig-res-doors-p">
+        <li><a href="/activate-measure"><svg class="sig-res-doori" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.1"/><path d="M10 3.4v2.3M10 14.3v2.3M3.4 10h2.3M14.3 10h2.3"/></svg><span><b><span class="adb">Activate<i>&amp;Measure</i></span></b><small>Sales, ad costs and your own costs in one checkable sum. In beta</small></span></a></li>
+      </ul>
+      </div>
+<div class="sig-res-foot"><a class="sig-res-partner" href="/partners">Partner Hub</a><a class="sa-open sa-open-sm" href="/workspace">Open Workspace</a></div>
+      </div>
+      </details>
+<!--/kx-nav-knowledge-->
+    </nav>
+  </aside>
+</header>
+<div class="kx-bar">
+  <button class="kx-bar-b" data-kx-open aria-expanded="false" aria-controls="kxnav" aria-label="Open Knowledge menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></svg></button>
+  <span class="kx-bar-t" data-kx-here><a href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><i></i></span>
+</div>
+<div class="kx-scrim"></div>
+  <div class="kx-prog" data-kx-progress aria-hidden="true"><i></i></div>
+<div class="kx-shell kx-art kx-has-rail kx-band">
+  <aside class="kx-nav" id="kxnav" role="navigation" aria-label="Knowledge"><button class="kx-drawer-x" data-kx-close aria-label="Close Knowledge menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="kx-nav-main" data-kx-nav-main>
+<p class="kx-nav-h kx-nav-h1">QUICK LINKS</p>
+<ul class="kx-nav-l is-plain">
+<li><a href="/knowledge/start" title="Where do I start"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="4.6" cy="15.2" r="1.9"/><path d="M6.9 15.2h4.7a2.9 2.9 0 0 0 0-5.8H8.4a2.9 2.9 0 0 1 0-5.8h5.9"/><path d="m12.3 2.2 2.3 1.4-2.3 1.4"/></svg></span><span class="kx-lb">Where do I start</span><span class="kx-dk" aria-hidden="true">Where to Start</span></a></li>
+<li><a href="/knowledge/regulation/what-applies-today" title="What applies today"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.8"/><path d="M10 5.9V10l2.8 1.7"/></svg></span><span class="kx-lb">What applies today</span><span class="kx-dk" aria-hidden="true">Applies Today</span></a></li>
+<li><a href="/knowledge/small-business" title="Small business"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 7.6h13.2l-1 8.4a1.2 1.2 0 0 1-1.2 1H5.6a1.2 1.2 0 0 1-1.2-1Z"/><path d="M7.2 7.6V5.9a2.8 2.8 0 0 1 5.6 0v1.7"/></svg></span><span class="kx-lb">Small business</span><span class="kx-dk" aria-hidden="true">Small firms</span></a></li>
+</ul>
+<p class="kx-nav-h">SECTOR DIRECTORY</p><ul class="kx-nav-l" data-kx-sec="categories"><li class="kx-terr-row"><a href="/knowledge/category" title="Product categories"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3.2" width="14" height="10.4" rx="1.8"/><path d="M3 7.2h14M7.6 3.2v4M4.8 16.8h10.4"/></svg></span><span class="kx-lb">Product categories</span><span class="kx-dk" aria-hidden="true">Categories</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-cat" aria-label="Expand product categories"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-cat" hidden role="region" aria-label="Product categories"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/category">Product categories</a><ul class="kx-sub2"><li><a href="/knowledge/category/batteries">Batteries</a></li><li><a href="/knowledge/category/detergents">Detergents</a></li><li><a href="/knowledge/category/toys">Toys</a></li><li><a href="/knowledge/category/iron-steel">Iron and steel</a></li><li><a href="/knowledge/category/construction-products">Construction products</a></li><li><a href="/knowledge/category/aluminium">Aluminium</a></li><li><a href="/knowledge/category/tyres">Tyres</a></li><li><a href="/knowledge/category/textiles">Textiles</a></li><li><a href="/knowledge/category/food-supplements">Food supplements</a></li><li><a href="/knowledge/category/footwear">Footwear</a></li><li><a href="/knowledge/category/ict-electronics">ICT and electronics</a></li></ul></div></li></ul>
+<p class="kx-nav-h">KNOWLEDGE TOPICS</p>
+<ul class="kx-nav-l" data-kx-sec="territories">
+<li class="kx-terr-row"><a href="/knowledge/topics/digital-product-passports" title="Product Passports"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.2" y="2.8" width="13.6" height="14.4" rx="2"/><path d="M6.4 6.2h3v3h-3zM6.4 11.4h3M6.4 13.8h6.4M12.2 6.2h1.4M12.2 8.6h1.4"/></svg></span><span class="kx-lb">Product Passports</span><span class="kx-dk" aria-hidden="true">Passports</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-dpp" aria-label="Expand Digital Product Passports"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-dpp" hidden role="region" aria-label="Digital Product Passports"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/digital-product-passports">Digital Product Passports</a><ul class="kx-sub2"><li><a href="/knowledge/digital-product-passport">Digital Product Passport Requirements by Product Category</a></li><li><a href="/knowledge/digital-product-passport/aluminium">Aluminium Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity">Alloy, Temper and Batch: What Actually Identifies Aluminium?</a></li><li><a href="/knowledge/digital-product-passport/batteries">Battery Digital Product Passport Requirements</a></li><li><a href="/knowledge/digital-product-passport/batteries/2027-readiness">How Do You Prepare a Battery Passport for February 2027 While Rules Move?</a></li><li><a href="/knowledge/digital-product-passport/batteries/71-data-points">What Are the 71 Battery Passport Data Points, and Which Are Actually Required?</a></li><li><a href="/knowledge/digital-product-passport/batteries/access-rights">Which Battery Passport Data Is Public, Restricted or Limited to…</a></li><li><a href="/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027">EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0…</a></li><li><a href="/knowledge/digital-product-passport/batteries/carbon-footprint">Can You Estimate a Battery&#x27;s Carbon Footprint for the EU Battery Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/regulation-market-access" title="Regulation &amp; Market"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3.4v13.2M5.6 4.6h8.8"/><path d="M5.6 4.6 3.2 10h4.8ZM14.4 4.6 12 10h4.8Z"/><path d="M7.2 16.6h5.6"/></svg></span><span class="kx-lb">Regulation &amp; Market</span><span class="kx-dk" aria-hidden="true">Regulation</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-reg" aria-label="Expand Regulation &amp; Market Access"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-reg" hidden role="region" aria-label="Regulation &amp; Market Access"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/regulation-market-access">Regulation &amp; Market Access</a><ul class="kx-sub2"><li><a href="/knowledge/regulation/beauty-device-regulatory-classification">Is a Beauty Device a Cosmetic Product, Electronic Product or Medical Device?</a></li><li><a href="/knowledge/regulation/connected-toy-regulatory-classification">Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?</a></li><li><a href="/knowledge/regulation/customs-and-the-border">Digital Product Passports and EU Customs: What Is Live</a></li><li><a href="/knowledge/regulation/cyber-resilience-act-reporting">Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now</a></li><li><a href="/knowledge/regulation/destroying-unsold-stock">EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026</a></li><li><a href="/knowledge/regulation/dpp-non-compliance">What Happens If You Do Not Comply with a Digital Product Passport Requirement?</a></li><li><a href="/knowledge/regulation/dpp-supply-chain-traceability">Does a Digital Product Passport Require Supply Chain Traceability?</a></li><li><a href="/knowledge/regulation/dpp-vs-epd">Digital Product Passport vs EPD: What Is the Difference?</a></li><li><a href="/knowledge/regulation/dpp-vs-eprel">DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/product-data-architecture" title="Data &amp; Architecture"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.8 17 6.4 10 10 3 6.4Z"/><path d="m3 10 7 3.6L17 10"/><path d="m3 13.6 7 3.6 7-3.6"/></svg></span><span class="kx-lb">Data &amp; Architecture</span><span class="kx-dk" aria-hidden="true">Data</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-data" aria-label="Expand Product Data &amp; Architecture"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-data" hidden role="region" aria-label="Product Data &amp; Architecture"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/product-data-architecture">Product Data &amp; Architecture</a><ul class="kx-sub2"><li><a href="/knowledge/glossary">Knowledge Terminology Glossary</a></li><li><a href="/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data">Can You Track Products with BLE or UWB Without Tracking People?</a></li><li><a href="/knowledge/guides/dpp-erp-pim-plm-integration">How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master</a></li><li><a href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</a></li><li><a href="/knowledge/guides/what-does-not-map">Where Product Data Stops Meaning the Same Thing</a></li><li><a href="/knowledge/labs/product-events-without-manual-scan">How Can Product Presence Become a Business Event Without a Manual Scan?</a></li><li><a href="/knowledge/product-data/data-spaces-catena-x">What Is a Data Space, and How Does Catena-X Fit DPP Architecture?</a></li><li><a href="/knowledge/product-data/dpp-vs-digital-twin-aas">Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)</a></li><li><a href="/knowledge/product-data/epcis-events-vs-product-master-data">What Do EPCIS Events Add to Product Master Data?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/evidence-trust" title="Evidence &amp; Trust"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.6 16 4.6v5.1c0 3.2-2.3 6.1-6 7.7-3.7-1.6-6-4.5-6-7.7V4.6Z"/><path d="m7.4 9.8 1.9 1.9 3.4-3.6"/></svg></span><span class="kx-lb">Evidence &amp; Trust</span><span class="kx-dk" aria-hidden="true">Evidence</span></a><button class="kx-terr-t" type="button" aria-expanded="false" aria-controls="kxt-evid" aria-label="Expand Evidence &amp; Trust"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-evid" hidden role="region" aria-label="Evidence &amp; Trust"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/evidence-trust">Evidence &amp; Trust</a><ul class="kx-sub2"><li><a href="/knowledge/evidence">Passport Evidence: How We Know, and What a Blank Means</a></li><li><a href="/knowledge/evidence/chain-of-custody-models">Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves</a></li><li><a href="/knowledge/evidence/chemical-data">Chemical Data, and Whether It Reaches the Garment</a></li><li><a href="/knowledge/evidence/claims-and-substantiation">What a Passport Field Can and Cannot Prove</a></li><li><a href="/knowledge/evidence/conflicting-values">When a Test Contradicts a Supplier Declaration</a></li><li><a href="/knowledge/evidence/documents">Certificates, Declarations and Test Reports</a></li><li><a href="/knowledge/evidence/durability-and-repairability">Durability and Repairability in a Textile DPP</a></li><li><a href="/knowledge/evidence/environmental-figures">Carbon, Water and Environmental Data in a Textile DPP</a></li><li><a href="/knowledge/evidence/how-product-evidence-travels-downstream">How Should Product Evidence Travel Downstream?</a></li></ul></div></li>
+<li class="kx-terr-row"><a href="/knowledge/topics/implementation-decisions" aria-current="true" title="Implement &amp; Decide"><span class="kx-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="4.4" r="1.7"/><circle cx="5" cy="15.4" r="1.7"/><circle cx="15" cy="15.4" r="1.7"/><path d="M10 6.1v3.3M10 9.4H5v4.3M10 9.4h5v4.3"/></svg></span><span class="kx-lb">Implement &amp; Decide</span><span class="kx-dk" aria-hidden="true">Decide</span></a><button class="kx-terr-t" type="button" aria-expanded="true" aria-controls="kxt-impl" aria-label="Collapse Implementation &amp; Decisions"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button><div class="kx-terr-p" id="kxt-impl" role="region" aria-label="Implementation &amp; Decisions"><button class="kx-sub-back" type="button" data-kx-sub-back>← Back to Main</button><a class="kx-fly-title" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><ul class="kx-sub2"><li><a href="/knowledge/guides/product-data-worth-fixing-once" aria-current="page">Which Product Attributes Are Worth Fixing Once</a></li><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a></li><li><a href="/knowledge/guides/does-better-product-information-sell-more">What Is the Return on Better Product Data?</a></li><li><a href="/knowledge/guides/what-a-working-programme-looks-like">Why Some Product Passport Programmes Last</a></li><li><a href="/knowledge/guides/what-to-do-now">How to Prepare for a Digital Product Passport</a></li></ul></div></li>
+</ul>
+<!--kx-railnext--><div class="kx-rn"><p class="kx-nav-h kx-rn-h"><span class="kx-ic kx-rn-ic"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2.4a4.7 4.7 0 0 0-2.8 8.5c.5.4.8 1 .8 1.6v.4h4v-.4c0-.6.3-1.2.8-1.6A4.7 4.7 0 0 0 10 2.4Z"/><path d="M8.2 15.4h3.6"/><path d="M8.9 17.3h2.2"/></svg></span><span class="kx-lb">This might be useful</span></p><ul class="kx-sub2 kx-rn-l"><li><a class="kx-rn-a" href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp" data-k-pn="next" data-k-pn-pos="rail">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</a></li></ul></div><!--/kx-railnext-->
+</div></aside><main class="kx-main" id="main" data-ad-m="article-body"><div class="kx-ctx-fr" data-kx-context aria-hidden="true"><span class="kx-ctx"><a class="kx-ctx-t" href="/knowledge/topics/implementation-decisions">Implementation &amp; Decisions</a><i class="kx-ctx-d" aria-hidden="true">/</i><span class="kx-ctx-s" data-kx-section></span></span></div><nav class="k-crumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge">Knowledge</a></li>
+    <li><i aria-hidden="true">/</i><a href="/knowledge/guides">Guides</a></li>
+    <li><i aria-hidden="true">/</i><span aria-current="page">Your product data is a mess. Which parts are worth fixing once?</span></li>
+  </ol>
+</nav>
+<div class="k-ph">
+  <h1>Which Product Facts Actually Change a Business Decision?</h1>
+
+  <p class="k-def" data-ad-object="deck" data-ad-width="prose">Every supplier sends a different format, half the attributes are missing, the feed throws errors and nobody has ever agreed what the categories mean. That's the ordinary condition of an apparel catalogue and it isn't a failure of discipline. Only two of your attributes pay off in more than one place, three of them will waste your time by looking as though they do, and one of them is permanent work that never finishes.</p>
+<div class="k-ph-meta">
+    <dl class="k-dates"><div><dt>Reading time</dt><dd>21 min</dd></div><nav class="kx-article-utility" aria-label="Article utilities"><button type="button" data-kx-search-launch aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><span>Search</span></button><button type="button" data-kx-contents-launch aria-haspopup="dialog"><span>Contents</span><span aria-hidden="true">&#8595;</span></button></nav><div class="k-by"><dt>Written by</dt><dd><a href="/about">ActivateDigital</a></dd></div><div><dt>Sources as at</dt><dd><time datetime="2026-08-30">30 August 2026</time></dd></div><div><dt>Published</dt><dd><time datetime="2026-08-30">30 August 2026</time></dd></div><div><dt>Sources</dt><dd><a href="#sources">4</a></dd></div></dl>
+    <details class="k-sh" data-k-share data-ad-m="share">
+  <summary class="k-sh-t"><svg class="k-ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.2 6.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M5.8 12.1a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="M14.2 17.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z"/><path d="m7.6 9 4.8-2.4M7.6 11l4.8 2.4"/></svg>Share</summary>
+  <div class="k-sh-p">
+    <a class="k-sh-a" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fproduct-data-worth-fixing-once" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="k-sh-a" href="https://x.com/intent/post?url=https%3A%2F%2Factivatedigital.ai%2Fknowledge%2Fguides%2Fproduct-data-worth-fixing-once&text=Which%20Product%20Attributes%20Are%20Worth%20Fixing%20Once%2C%20and%20Which%20Are%20Not" target="_blank" rel="noopener noreferrer">X</a>
+
+    <button type="button" class="k-sh-a k-sh-c" data-k-copy data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once" hidden><span data-k-copy-l>Copy link</span></button>
+    <button type="button" class="k-sh-a k-sh-n" data-k-native data-k-enhance data-k-url="https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once" data-k-title="Which Product Attributes Are Worth Fixing Once | ActivateDigital" hidden>Share&#8230;</button>
+  </div>
+</details>
+  </div><!--kx-s2hero--><figure class="k-hero k-fy50"><div class="k-hero-f"><img sizes="(max-width: 1600px) 95vw, 1520px" src="/assets/editorial/documentary/workshop-furniture-wooden-chair-01.webp" alt="A finished wooden chair on a bench in a joinery workshop with timber and drawings around it." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/documentary/workshop-furniture-wooden-chair-01.w320.webp 320w, /assets/editorial/documentary/workshop-furniture-wooden-chair-01.w640.webp 640w, /assets/editorial/documentary/workshop-furniture-wooden-chair-01.w960.webp 960w, /assets/editorial/documentary/workshop-furniture-wooden-chair-01.webp 1376w"></div></figure><!--/kx-s2hero-->
+
+</div>
+
+<!--kx-answer-first-->
+
+<!--/kx-answer-first-->
+<section class="k-sec k-ans" id="the-short-answer" data-toc="In 60 seconds" data-kx-depth="answer" data-kx-answer="primary" data-ad-object="answer" data-ad-role="direct-answer" data-ad-width="prose" data-ad-end="object">
+  <h2 id="the-short-answer-2-h">In 60 seconds</h2>
+<p>Sort your attributes by how many destinations one correct value serves. There are four groups and they behave completely differently.</p><!--kx-sum--><ul class="k-sum" aria-label="At a glance" data-ad-object="answer" data-ad-role="answer-summary" data-ad-width="prose"><li>Only <strong>two</strong> attributes pay off everywhere: the product <span class="kx-t-w">identifier<a class="kx-t" data-kx-t="unique-product-identifier" href="/knowledge/glossary#unique-product-identifier" aria-label="Definition of Unique Product Identifier"></a></span> and the party record about your company.</li><li>Material, weight and brand are false friends. They exist in every system under the same name and mean different things.</li><li>Recycled content, recyclability and care instructions have no standard home in any commerce or search feed specification checked.</li><li>Product category spans five or more non-mappable hierarchies. A crosswalk per destination is permanent maintenance.</li><li>No study measures duplicate attribute entry inside one company, so no cost figure appears on the page.</li></ul><!--/kx-sum--><!--kx-more--><div class="k-ans-more" id="answer-more">
+<div class="k-tw kc-defw is-prose" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="decision-action" data-ad-role-source="reviewed" class="k-tbl kc-def is-multi is-prose">
+<thead><tr><th scope="col" data-kc-c="k">Group</th><th scope="col" data-kc-c="v" data-kc-h="Attributes">Attributes</th><th scope="col" data-kc-c="v" data-kc-h="Fix it once?">Fix it once?</th></tr></thead>
+<tbody>
+<tr><td data-kc-c="k"><strong>Universal</strong></td><td data-kc-c="v" data-kc-h="Attributes">The product identifier, and the party record about your company</td><td data-kc-c="v" data-kc-h="Fix it once?">Yes. One correct value serves every destination there is.</td></tr>
+<tr><td data-kc-c="k"><strong>False friends</strong></td><td data-kc-c="v" data-kc-h="Attributes">Material, weight, brand</td><td data-kc-c="v" data-kc-h="Fix it once?">No. They exist in every system under the same name and mean different things.</td></tr>
+<tr><td data-kc-c="k"><strong>Single destination</strong></td><td data-kc-c="v" data-kc-h="Attributes">Colour, size, gender and age group on one side; recycled content, care instructions and producer registration on the other</td><td data-kc-c="v" data-kc-h="Fix it once?">No, and that is fine. Fix them where they are used.</td></tr>
+<tr><td data-kc-c="k"><strong>Never</strong></td><td data-kc-c="v" data-kc-h="Attributes">Product category</td><td data-kc-c="v" data-kc-h="Fix it once?">It has no crosswalk. Maintaining one is a standing job, not a project.</td></tr>
+</tbody>
+</table></div>
+<p>Most catalogue clean-up effort goes into the last three groups, because that is where the errors are visible. The gain is in the first.</p>
+</div><!--/kx-more--></section>
+<!--kx-tools--><div class="kx-tools" data-kx-tools><div class="kx-toolsearch" data-kx-tool="search"><form data-kx-search data-ad-m="search" role="search" aria-label="Search Knowledge"><label class="kx-skip" for="kxq-art">Search Knowledge</label><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="5.4"/><path d="m13.1 13.1 3 3"/></svg><input id="kxq-art" type="search" autocomplete="off" spellcheck="false" placeholder="Search Knowledge" role="combobox" aria-autocomplete="list" aria-controls="kxq-art-results" aria-expanded="false"></form><ul id="kxq-art-results" class="kx-results kx-toolresults" data-kx-results data-ad-m="search-results" role="listbox" aria-label="Search results from all Knowledge" aria-live="polite" hidden></ul></div></div><!--/kx-tools--><!--kx-gs1--><aside class="k-gs1" aria-label="Get a GTIN from GS1 UK"><p><b>Need a GTIN for your own products?</b> <span class="kx-t-w">GS1<a class="kx-t" data-kx-t="gs1" href="/knowledge/glossary#gs1" aria-label="What is GS1?"></a></span> UK issues them in the UK, with the barcodes that carry them. Your own GTINs are recognised by retailers and marketplaces worldwide, and they are what a GS1 Digital <span class="kx-t-w">Link<a class="kx-t" data-kx-t="gs1-digital-link" href="/knowledge/glossary#gs1-digital-link" aria-label="Definition of GS1 Digital Link"></a></span> on your passport is built from.</p><p class="k-gs1-go"><a href="https://www.gs1uk.org/about-us/membership/get-a-barcode" target="_blank" rel="noopener">Get one from GS1 UK&nbsp;&#8599;</a><a href="/gtin-checker">Already have one? Check it&nbsp;&rarr;</a></p></aside><!--/kx-gs1-->
+<!--kx-journey--><nav class="kx-journey" aria-label="From product identity to lifecycle use" data-ad-object="journey" data-ad-role="guided-route" data-ad-width="wide"><p class="kx-journey-k">Journey · 4 of 9</p><ol><li><a class="kx-journey-a" href="/knowledge/product-identity"><span class="kx-journey-n">01</span><span class="kx-journey-stage">START</span><span class="kx-journey-title">Product Identity: Where Do I Start, and What Does It Unlock?</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-identity-business-value"><span class="kx-journey-n">02</span><span class="kx-journey-stage">VALUE</span><span class="kx-journey-title">Before the Passport: What Is Product Identity Actually Worth?</span></a></li><li><a class="kx-journey-a" href="/knowledge/fields/identifiers"><span class="kx-journey-n">03</span><span class="kx-journey-stage">IDENTITY</span><span class="kx-journey-title">Product identifiers: how many you need, what they cost and which rules are law</span></a></li><li><a class="kx-journey-a is-current" href="/knowledge/guides/product-data-worth-fixing-once" aria-current="page"><span class="kx-journey-n">04</span><span class="kx-journey-stage">DATA</span><span class="kx-journey-title">Which Product Facts Actually Change a Business Decision?</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp"><span class="kx-journey-n">05</span><span class="kx-journey-stage">CONNECT</span><span class="kx-journey-title">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</span></a></li><li><a class="kx-journey-a" href="/knowledge/fields/gs1-digital-link"><span class="kx-journey-n">06</span><span class="kx-journey-stage">DIGITAL LINK</span><span class="kx-journey-title">GS1 Digital Link : What It Is, What Resolves It and How It Carries a Passport</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-identity-external-data-context"><span class="kx-journey-n">07</span><span class="kx-journey-stage">USE</span><span class="kx-journey-title">What Changes When Product Identity Becomes a Join Key for External Data?</span></a></li><li><a class="kx-journey-a" href="/knowledge/passport/from-question-to-published-passport"><span class="kx-journey-n">08</span><span class="kx-journey-stage">PASSPORT</span><span class="kx-journey-title">From Question to Published Passport: The Five Steps, and Who Does Each One</span></a></li><li><a class="kx-journey-a" href="/knowledge/guides/product-code-after-sale-services"><span class="kx-journey-n">09</span><span class="kx-journey-stage">LIFECYCLE</span><span class="kx-journey-title">What Can a Product Code Do After the Sale?</span></a></li></ol></nav><!--/kx-journey-->
+
+<details class="k-toc-inline">
+  <summary>Jump around this page</summary>
+  <ul>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#the-two-that-genuinely-pay-off-once">The two worth fixing</a></li>
+<li><a href="#the-three-that-waste-your-time-by-lookin">The three false friends</a></li>
+<li><a href="#the-ones-that-only-ever-serve-one-destin">Single-destination attributes</a></li>
+<li><a href="#the-one-that-never-finishes">The one that never ends</a></li>
+<li><a href="#what-nobody-can-tell-you-including-us">What nobody can tell you</a></li>
+<li><a href="#what-to-do-first">What to do first</a></li>
+<li><a href="#what-this-page-is-not">What this is not</a></li>
+<li><a href="#what-would-change-this-page">What would change this</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</details>
+
+<section class="k-sec" id="the-two-that-genuinely-pay-off-once" data-toc="The two worth fixing" data-kx-depth="why">
+  <h2 id="the-two-that-genuinely-pay-off-once-2-h">The two that genuinely pay off once</h2>
+<p><strong>The product identifier.</strong> It's the only universal join key in the whole chain. It's present in commerce feeds, marketplace listings, retailer onboarding and the open web vocabulary, and it's what a passport hangs off. It is also the field merchants most commonly cannot supply, and the one where an error becomes permanent, because a code goes onto goods and the goods go into somebody's wardrobe. What allocating one commits you to, how many a range needs and what it costs by country is a subject of its own.</p>
+<p><strong>The party record.</strong> Who made this, who imports it, who answers for it inside the Union and which producer schemes the company is registered with. It's small and stable, changes rarely and applies to a whole catalogue, not to a product. Every system that can stop you trading asks for it, and almost every system a merchant uses stores it in the wrong place, so it gets typed again every time. That's a separate subject, on <a class="k-lnk" href="/knowledge/regulation/registrations-that-gate-a-listing">the registrations that gate a listing</a>.</p>
+<p>Between them those two carry more reuse than every other attribute combined. They are also the two nobody enjoys working on, because neither of them makes a product page look better.</p>
+</section>
+
+<section class="k-sec" id="the-three-that-waste-your-time-by-lookin" data-toc="The three false friends" data-kx-depth="why">
+  <h2 id="the-three-that-waste-your-time-by-looking-univer-h">The three that waste your time by looking universal</h2>
+<p>These appear in commerce systems and in regulatory formats under the same name and describe different objects. They fail silently in both directions, which is what makes them expensive: a value good enough for a feed is not a compliance value, and a compliance value pushed back the other way arrives as a string the feed cannot use.</p>
+<p><strong>Material.</strong> A shopping feed wants a primary material as a short string, used to filter and display. Textile labelling wants a percentage per fibre, drawn from a closed statutory list, held per component so that a shell, a lining and a trim do not collapse into one word.</p>
+<p><strong>Weight.</strong> A commerce system means shipping weight, for rate calculation. Producer responsibility reporting means mass placed on the market, which is the basis of a fee.</p>
+<p><strong>Brand.</strong> A feed wants a marketing string. The regulatory side wants a legally accountable entity with an address.</p>
+<p>The full account of why one word ends up meaning two things, and the three harder pairs sitting underneath these, is on <a class="k-lnk" href="/knowledge/guides/what-does-not-map">where product data stops meaning the same thing</a>. For planning, a clean-up project that maps by field name and calls that reuse will under-deliver on one side and over-claim on the other.</p>
+</section>
+
+<section class="k-sec" id="the-ones-that-only-ever-serve-one-destin" data-toc="Single-destination attributes" data-kx-depth="why">
+  <h2 id="the-ones-that-only-ever-serve-one-destination-h">The ones that only ever serve one destination</h2>
+<p>A lot of effort goes into treating these as though they should reconcile.</p>
+<p><strong>Commerce only.</strong> Colour, size, gender and age group appear in no regulatory instrument. Colour normalisation against an enumerated marketplace list is a real and irritating problem with no compliance counterpart. Size on some marketplaces is a structured hierarchy of gender, age range, size system, size class and body type, and none of that reaches a passport.</p>
+<p><strong>Regulatory only.</strong> <a class="k-lnk" href="/knowledge/fields/recycled-content">Recycled content</a>, recyclability and care instructions have no standard home in any commerce or search feed specification we checked. That data has to be sourced, verified and maintained entirely outside the commerce stack, and there is no reuse argument in either direction. Producer registration numbers are the same shape and worse, because they are not a product attribute at all.</p>
+<p>The consequence is a relief, not a problem. You don't have to reconcile these. You have to know which side of the line each one sits on and stop paying twice to make them agree.</p>
+</section>
+
+<section class="k-sec" id="the-one-that-never-finishes" data-toc="The one that never ends" data-kx-depth="why">
+  <h2 id="the-one-that-never-finishes-2-h">The one that never finishes</h2>
+<p>Product category classification is the starkest non-overlap in the whole picture. A global classification standard, a shopping taxonomy, a marketplace browse tree, a passport's own scheme and a different national schedule for every producer responsibility scheme are five or more mutually non-mappable hierarchies for the same underlying concept.</p>
+<p>There is no mapping. Anything claiming to structure once and publish everywhere has to maintain a crosswalk per destination, and that crosswalk is permanent maintenance rather than a one-off. Budget it as a standing cost or do not promise the outcome.</p>
+</section>
+
+<section class="k-sec" id="what-nobody-can-tell-you-including-us" data-toc="What nobody can tell you" data-kx-depth="why">
+  <h2 id="what-nobody-can-tell-you-including-us-2-h">What nobody can tell you, including us</h2>
+<p>The claim underneath this whole subject is that the same attribute gets collected repeatedly inside one company for different purposes. It is almost certainly true and <strong>no study anywhere measures it.</strong></p>
+<p>The EU-funded project that studied passport costs for smaller businesses directly reported that providers themselves would not supply quantitative figures, for commercial reasons and in some cases because they did not know. The widely quoted claim that one in four product records is wrong has no primary document behind it; the nearest real source is a UK grocery data quality report from 2009, measuring a different construct in a different sector. Two vendor figures for returns caused by poor content differ from each other and neither publishes a sample size.</p>
+<p>So there is no number for how much duplicate entry costs you, and anybody quoting one is quoting something else. What the return on this work is, and what it would take to establish it, is <a class="k-lnk" href="/knowledge/guides/does-better-product-information-sell-more">a page of its own</a>.</p>
+</section>
+
+<section class="k-sec k-act" id="what-to-do-first" data-toc="What to do first" data-kx-depth="why" data-ad-object="callout" data-ad-role="action" data-ad-width="prose" data-ad-end="object">
+  <h2 id="what-to-do-first-2-h">What to do first</h2>
+<p><strong>Fix identifiers before anything visible.</strong> They are the join key, the error is permanent once goods ship, and every other improvement is easier once products can be told apart reliably.</p>
+<p><strong>Pull the party record out of your product rows.</strong> One list, keyed on the legal entity and on country and scheme. It is an afternoon and it stops the re-typing permanently.</p>
+<p><strong>Stop trying to reconcile the single-destination attributes.</strong> Decide which side of the line each one lives on and leave it there.</p>
+<p><strong>Treat composition as the exception worth doing properly.</strong> It's the one attribute with a genuine commerce destination and a genuine compliance destination, and the only place the reuse argument is strong once the semantics are carried, not the string. What the field is allowed to say and the four rules that already bind it are set out on <a class="k-lnk" href="/knowledge/fields/fibre-composition">fibre composition</a>.</p>
+<p><strong>Do not buy a crosswalk.</strong> Buy, or build, the discipline of recording where each value came from. The mapping to each destination changes; the provenance does not. Running that over your own catalogue in a day is set out on <a class="k-lnk" href="/knowledge/guides/the-data-you-already-have">the product data you already have</a>.</p>
+  <!--pub-patch-->
+  <p>You can <a href="/dpp-readiness-checker">see how much of a record is already usable</a> before deciding what is worth fixing. It runs on your own data, in your browser.</p>
+  <!--/pub-patch-->
+</section>
+
+<section class="k-sec" id="what-this-page-is-not" data-toc="What this is not" data-kx-depth="why">
+  <h2 id="what-this-page-is-not-2-h">What this page is not</h2>
+<p>It is not an argument for a product information platform. That is a decade-old category with funded incumbents and it solves a broader problem than this one. This page asks the narrower question of which apparel product attributes repay being fixed once.</p>
+<p>It is not a data governance framework. The audience for those is engineering and the answer would be the wrong one.</p>
+<p>It is not a claim that regulatory work fixes your feed. Most of what breaks a feed is commerce-only data that no instrument has any interest in.</p>
+</section>
+
+<section class="k-sec k-lim" id="what-would-change-this-page" data-toc="What would change this" data-kx-depth="why" data-ad-object="source-note" data-ad-width="prose">
+  <h2 id="what-would-change-this-page-2-h">What would change this page</h2>
+<p>A commerce or feed specification adding a home for recycled content, care instructions or a textile certification. That would move an attribute from the regulatory-only group into the universal one and change the sequencing above.</p>
+<p>Any published measurement of duplicate attribute entry inside a single company. It would be the first, and it would let this page carry a number instead of an argument.</p>
+</section>
+
+<!--dpp-expansion-->
+<section class="k-sec" id="dpp-cross-category" data-toc="Across DPP categories" data-kx-depth="why">
+  <h2 id="dpp-cross-category-h">Which Product Facts Actually Change a Business Decision?</h2>
+</section>
+
+<section class="k-sec" id="dpp-direct-answer" data-toc="Direct answer" data-kx-depth="detail" data-ad-end="object">
+  <h2 id="dpp-direct-answer-h">Direct answer</h2>
+  <p>Fix the product facts that change an important decision, output, eligibility rule or action before you spend heavily making every record look complete.</p>
+<p>Ask more than <strong>“is this field missing?”</strong></p>
+<ul><li>What changes if this value is wrong or unknown?</li><li>Who requires, uses, verifies or blocks an outcome because of it?</li><li>How many outputs depend on it?</li><li>Is it an upstream dependency for other facts?</li><li>What evidence is needed to establish it correctly?</li><li>Can fixing it once remove repeated work elsewhere?</li></ul>
+<p>A product fact is often high-value when changing the value changes something consequential: whether a product can be listed, which legal requirement applies, whether a claim can be published, whether a retailer accepts a feed, whether a procurement rule passes, whether a warning appears or whether another calculation can be trusted.</p>
+<blockquote class="kc-key" data-kc-l="Do this" data-kc-k="act" data-ad-object="callout" data-ad-role="action" data-ad-width="prose"><p><strong>Fix facts that change decisions before facts that merely improve the appearance of completeness.</strong></p></blockquote>
+<p>That is a prioritisation rule, not a claim that only immediately decision-changing data matters. Foundational identity, hierarchy and evidence controls can have high infrastructure value because many future decisions depend on them.</p>
+  <h3 id="dpp-evidence-labels-used-on-this-page">Evidence labels used on this page</h3>
+  <div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="Direct answer, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="inferred" class="k-tbl kc-def is-prose"><thead><tr><th scope="col">Label</th><th scope="col">Meaning</th></tr></thead><tbody><tr><th scope="row"><strong>[REGULATION]</strong></th><td>A legal requirement or legal example, limited to the cited scope</td></tr><tr><th scope="row"><strong>[STANDARD]</strong></th><td>A formal standard or specification</td></tr><tr><th scope="row"><strong>[PRACTICE]</strong></th><td>Evidence-backed information-governance practice</td></tr><tr><th scope="row"><strong>[RECOMMENDATION]</strong></th><td>ActivateDigital governance recommendation</td></tr><tr><th scope="row"><strong>[SYNTHESIS]</strong></th><td>An analytical model used to explain prioritisation</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sec" id="dpp-why-all-product-data-is-not-equally-valuable" data-toc="Why all product data is not equally va" data-kx-depth="why">
+  <h2 id="dpp-why-all-product-data-is-not-equally-valuable-h">Why all product data is not equally valuable</h2>
+  <p>A catalogue can contain hundreds of attributes. They do not all carry the same operational weight.</p>
+<p>One missing field may be cosmetic. Another may stop a product from being listed. A third may be the evidence dependency behind a sustainability claim. A fourth may be used by six systems and corrected manually in each one.</p>
+<p>Treating those four gaps as equivalent creates expensive remediation programmes with weak priorities.</p>
+  <h3 id="dpp-completeness-is-useful-but-incomplete-as-a-decision-metr">Completeness is useful, but incomplete as a decision metric</h3>
+  <p>A completeness percentage can tell you how much of an expected schema has been populated. It cannot, by itself, tell you whether the record can perform its intended job.</p>
+<p><strong>Record A is 95% complete</strong>, but the missing or unreliable fields include:</p>
+<ul><li>product identity</li><li><span class="kx-t-w">manufacturer<a class="kx-t" data-kx-t="economic-operator" href="/knowledge/glossary#economic-operator" aria-label="Definition of economic operator"></a></span> legal identity</li><li>a required warning</li><li>composition</li><li>compliance state.</li></ul>
+<p><strong>Record B is 70% complete</strong>, but it contains every field needed for the immediate release decision, current retailer feed and required online information.</p>
+<p>For that immediate job, Record B may be more operationally ready.</p>
+<p>Completeness isn't meaningless. Read it <strong>against a purpose</strong>:</p>
+<ul><li>complete for which decision?</li><li>complete for which channel?</li><li>complete for which regulation?</li><li>complete for which claim?</li><li>complete for which calculation?</li></ul>
+</section>
+
+<section class="k-sec" id="dpp-what-counts-as-a-decision-changing-product-fact" data-toc="What counts as a decision-changing pro" data-kx-depth="why">
+  <h2 id="dpp-what-counts-as-a-decision-changing-product-fact-h">What counts as a decision-changing product fact?</h2>
+  <p><strong>[SYNTHESIS]</strong> A decision-changing fact is a product assertion where a different value, status or confidence level can change a material outcome.</p>
+<p>The outcome can be regulatory, commercial, operational or customer-facing.</p>
+<p>Examples include:</p>
+<ul><li>a manufacturer location that changes which responsible-person information is needed</li><li>a product identifier that determines whether two feeds refer to the same <span class="kx-t-w">SKU<a class="kx-t" data-kx-t="sku" href="/knowledge/glossary#sku" aria-label="What is SKU?"></a></span></li><li>a composition value that changes a labelling or claim rule</li><li>a certification status that controls tender eligibility</li><li>an allergen result that changes a warning</li><li>an evidence status that determines whether a claim can be substantiated</li><li>product weight that changes a calculation or logistics rule</li><li>repair information that materially changes consumer or service action.</li></ul>
+<p>If correcting an attribute does not change any current or foreseeable decision, output or dependency, it may reasonably sit behind a fact that does.</p>
+</section>
+
+<section class="k-sec" id="dpp-a-practical-taxonomy-of-decisions" data-toc="A practical taxonomy of decisions" data-kx-depth="detail">
+  <h2 id="dpp-a-practical-taxonomy-of-decisions-h">A practical taxonomy of decisions</h2>
+  <p>This is a working taxonomy, not a universal industry standard.</p>
+<div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="A practical taxonomy of decisions, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-def is-multi is-prose"><thead><tr><th scope="col" data-kc-c="k">Decision type</th><th scope="col" data-kc-c="v" data-kc-h="Core question">Core question</th><th scope="col" data-kc-c="v" data-kc-h="Example fact">Example fact</th></tr></thead><tbody><tr><th scope="row" data-kc-c="k"><strong>Regulatory</strong></th><td data-kc-c="v" data-kc-h="Core question">Can the product be placed or made available in this context? Which rule applies?</td><td data-kc-c="v" data-kc-h="Example fact">manufacturer location, classification, conformity state</td></tr><tr><th scope="row" data-kc-c="k"><strong>Publication</strong></th><td data-kc-c="v" data-kc-h="Core question">Can this claim, warning or value be published?</td><td data-kc-c="v" data-kc-h="Example fact">substantiation status, allergen result, recycled-content evidence</td></tr><tr><th scope="row" data-kc-c="k"><strong>Channel</strong></th><td data-kc-c="v" data-kc-h="Core question">Will a retailer, marketplace or distributor accept the record?</td><td data-kc-c="v" data-kc-h="Example fact">identifier, required attribute, image or package information</td></tr><tr><th scope="row" data-kc-c="k"><strong>Product identity</strong></th><td data-kc-c="v" data-kc-h="Core question">Are these records the same model, variant, batch or SKU?</td><td data-kc-c="v" data-kc-h="Example fact">GTIN, model code, variant relationship</td></tr><tr><th scope="row" data-kc-c="k"><strong>Evidence</strong></th><td data-kc-c="v" data-kc-h="Core question">Is the fact sufficiently substantiated for its intended use?</td><td data-kc-c="v" data-kc-h="Example fact">source, test result, certificate validity</td></tr><tr><th scope="row" data-kc-c="k"><strong>Commercial</strong></th><td data-kc-c="v" data-kc-h="Core question">Can this product enter a tender, market, programme or customer requirement?</td><td data-kc-c="v" data-kc-h="Example fact">certification, origin, supplier/facility status</td></tr><tr><th scope="row" data-kc-c="k"><strong>Operational</strong></th><td data-kc-c="v" data-kc-h="Core question">What workflow, supplier action or escalation should happen?</td><td data-kc-c="v" data-kc-h="Example fact">failed test, expiring evidence, missing critical input</td></tr><tr><th scope="row" data-kc-c="k"><strong>Consumer decision support</strong></th><td data-kc-c="v" data-kc-h="Core question">Does the information change selection, use, maintenance, repair or disposal?</td><td data-kc-c="v" data-kc-h="Example fact">fit, ingredients, warning, care, repairability</td></tr></tbody></table></div>
+<p>The same fact can sit in several categories. Manufacturer legal identity, for example, can affect a regulatory check, an online offer, a retailer feed and customer service.</p>
+<p>That overlap is why some facts are worth fixing centrally.</p>
+</section>
+
+<section class="k-sec" id="dpp-who-cares-enough-to-act-pay-or-block" data-toc="Who cares enough to act, pay or block?" data-kx-depth="detail">
+  <h2 id="dpp-who-cares-enough-to-act-pay-or-block-h">Who cares enough to act, pay or block?</h2>
+  <blockquote class="kc-key" data-kc-l="Key point" data-kc-k="key" data-ad-object="callout" data-ad-role="important-distinction" data-ad-width="prose"><p><strong>Who cares enough about this fact to act, pay, choose, enforce or block an outcome?</strong></p></blockquote>
+<p>This adds an incentive test that simple data-quality scoring misses.</p>
+<div class="k-tw kc-defw is-prose" tabindex="0" role="region" aria-label="Who cares enough to act, pay or block?, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-def is-multi is-prose"><thead><tr><th scope="col" data-kc-c="k">Actor</th><th scope="col" data-kc-c="v" data-kc-h="What they may do with the fact">What they may do with the fact</th><th scope="col" data-kc-c="v" data-kc-h="Why it creates value or risk">Why it creates value or risk</th></tr></thead><tbody><tr><th scope="row" data-kc-c="k"><strong>Regulator / market-surveillance authority</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">assess compliance or request evidence</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">can restrict, investigate or require corrective action</td></tr><tr><th scope="row" data-kc-c="k"><strong>Retailer</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">accept or reject an item or feed</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">controls access to a sales channel</td></tr><tr><th scope="row" data-kc-c="k"><strong>Marketplace</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">validate structured listing requirements</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">can block publication or reduce discoverability</td></tr><tr><th scope="row" data-kc-c="k"><strong>Procurement team</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">qualify a supplier or product</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">controls tender or customer eligibility</td></tr><tr><th scope="row" data-kc-c="k"><strong>Brand / manufacturer</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">publish a claim or release a product</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">bears legal and reputational risk</td></tr><tr><th scope="row" data-kc-c="k"><strong>Consumer</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">compare, select, use or avoid a product</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">information can change purchase and safe use</td></tr><tr><th scope="row" data-kc-c="k"><strong>Repairer / recycler</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">identify product, material or service route</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">information can change lifecycle action</td></tr><tr><th scope="row" data-kc-c="k"><strong>Internal operations team</strong></th><td data-kc-c="v" data-kc-h="What they may do with the fact">trigger review, supplier action or escalation</td><td data-kc-c="v" data-kc-h="Why it creates value or risk">wrong data creates repeated manual work or risk</td></tr></tbody></table></div>
+<p>“Who pays?” should not be reduced to immediate revenue. A regulator may create enforcement risk rather than purchase value. A consumer warning can matter because it protects safe use. An evidence field can matter because it prevents an unsupported claim.</p>
+<p>The stronger question is <strong>who has a consequential dependency on the fact?</strong></p>
+</section>
+
+<section class="k-sec" id="dpp-product-fact-decision-chain" data-toc="Product fact -&gt; decision chain" data-kx-depth="why">
+  <h2 id="dpp-product-fact-decision-chain-h">Product fact -&gt; decision chain</h2>
+  <p><strong>[SYNTHESIS]</strong> Use this chain to expose why a field matters:</p>
+<p><strong>PRODUCT FACT -&gt; RULE / QUESTION -&gt; DECISION -&gt; ACTION / OUTPUT -&gt; ACTOR -&gt; VALUE / RISK</strong></p>
+  <h3 id="dpp-example-1-manufacturer-establishment">Example 1: manufacturer establishment</h3>
+  <p><strong>[REGULATION]</strong> Assume a non-food consumer product is within the scope of the EU General Product Safety <span class="kx-t-w">Regulation<a class="kx-t" data-kx-t="gpsr" href="/knowledge/glossary#gpsr" aria-label="What is GPSR?"></a></span>, is sold online in the EU and the manufacturer is not established in the Union. Article 19 requires the distance-sales offer to show the responsible person&#x27;s name, postal address and electronic address.<sup><a href="#src-dpp-1" aria-label="Source 1">1</a></sup></p>
+<p><code class="k-mono">manufacturer established outside EU</code> -&gt; <code class="k-mono">what responsible-person information must the online offer display?</code> -&gt; <code class="k-mono">responsible-person details required for this offer</code> -&gt; <code class="k-mono">publish the correct details</code> -&gt; <code class="k-mono">merchant / regulator / consumer</code> -&gt; <code class="k-mono">market-access and compliance risk</code></p>
+<p>The manufacturer-location fact is valuable because it changes a required output.</p>
+  <h3 id="dpp-example-2-product-identity">Example 2: product identity</h3>
+  <p><code class="k-mono">GTIN maps to two different variants</code> -&gt; <code class="k-mono">are channel records referring to the same saleable item?</code> -&gt; <code class="k-mono">NO / conflict</code> -&gt; <code class="k-mono">stop feed propagation and resolve identity</code> -&gt; <code class="k-mono">retailer / operations / consumer</code> -&gt; <code class="k-mono">listing integrity and order accuracy</code></p>
+  <h3 id="dpp-example-3-recycled-content-claim">Example 3: recycled-content claim</h3>
+  <p><code class="k-mono">recycled content = 40%, evidence status UNKNOWN</code> -&gt; <code class="k-mono">is the public claim substantiated?</code> -&gt; <code class="k-mono">not established</code> -&gt; <code class="k-mono">withhold or qualify claim until evidence is resolved</code> -&gt; <code class="k-mono">brand / consumer / regulator</code> -&gt; <code class="k-mono">claims risk and trust</code></p>
+  <h3 id="dpp-example-4-certificate-expiry">Example 4: certificate expiry</h3>
+  <p><code class="k-mono">certificate expires in 30 days</code> -&gt; <code class="k-mono">does customer qualification require a current certificate?</code> -&gt; <code class="k-mono">renewal or replacement evidence needed</code> -&gt; <code class="k-mono">open owner task before expiry</code> -&gt; <code class="k-mono">procurement / account team</code> -&gt; <code class="k-mono">revenue continuity and eligibility</code></p>
+  <h3 id="dpp-example-5-derived-carbon-figure">Example 5: derived carbon figure</h3>
+  <p><code class="k-mono">product weight evidence is disputed</code> -&gt; <code class="k-mono">can the current carbon calculation be trusted?</code> -&gt; <code class="k-mono">not yet</code> -&gt; <code class="k-mono">fix the weight dependency before recalculation</code> -&gt; <code class="k-mono">sustainability / customer / reporting team</code> -&gt; <code class="k-mono">avoids false precision and rework</code></p>
+</section>
+
+<section class="k-sec" id="dpp-a-prioritisation-framework-for-deciding-what-to-fix-firs" data-toc="A prioritisation framework for decidin" data-kx-depth="why">
+  <h2 id="dpp-a-prioritisation-framework-for-deciding-what-to-fix-firs-h">A prioritisation framework for deciding what to fix first</h2>
+  <p><strong>[RECOMMENDATION]</strong> Do not start with a fake universal score. Start with eight questions.</p>
+  <h3 id="dpp-1-decision-impact">1. Decision impact</h3>
+  <p>What changes if the fact is wrong, missing, expired or unknown?</p>
+<p>High-impact facts can change market access, safety, claims, eligibility, release or a major commercial output.</p>
+  <h3 id="dpp-2-frequency-of-use">2. Frequency of use</h3>
+  <p>How many decisions, systems or outputs consume the same fact?</p>
+<p>A fact used in six places has greater “fix once” value than one used in a single annual report.</p>
+  <h3 id="dpp-3-risk">3. Risk</h3>
+  <p>What is the consequence of using the wrong value?</p>
+<p>Consider legal, safety, customer, operational and reputational risk rather than revenue alone.</p>
+  <h3 id="dpp-4-actor-demand">4. Actor demand</h3>
+  <p>Who requires the fact and how strongly can they enforce that requirement?</p>
+<p>A hard retailer gate is different from an optional merchandising preference.</p>
+  <h3 id="dpp-5-evidence-cost">5. Evidence cost</h3>
+  <p>How difficult is it to establish the fact correctly?</p>
+<p>High-value does not mean easy. The evidence cost helps sequence work and identify where a temporary UNKNOWN state may be rational.</p>
+  <h3 id="dpp-6-reuse-value">6. Reuse value</h3>
+  <p>Can one governed correction remove repeated manual work in several systems?</p>
+<p>This is where central product truth earns disproportionate value.</p>
+  <h3 id="dpp-7-change-rate">7. Change rate</h3>
+  <p>How often does the fact change and how quickly must downstream systems react?</p>
+<p>A stable identifier and a frequently changing availability field need different controls.</p>
+  <h3 id="dpp-8-dependency">8. Dependency</h3>
+  <p>Do other facts, calculations or rules depend on it?</p>
+<p>An upstream input can deserve priority even if users never see it directly.</p>
+  <h3 id="dpp-use-judgement-not-arithmetic-theatre">Use judgement, not arithmetic theatre</h3>
+  <p>A simple High / Medium / Low assessment across these dimensions is often enough to expose priority.</p>
+<p>If a business later wants a numerical model, it should define weights around its own decisions and evidence costs. A universal “data value score” would create false precision.</p>
+</section>
+
+<section class="k-sec" id="dpp-high-value-facts-are-contextual-not-a-universal-top-ten" data-toc="High-value facts are contextual, not a" data-kx-depth="detail">
+  <h2 id="dpp-high-value-facts-are-contextual-not-a-universal-top-ten-h">High-value facts are contextual, not a universal top ten</h2>
+  <p>The same field can have very different value by business context.</p>
+<div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="High-value facts are contextual, not a universal top ten, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="decision-action" data-ad-role-source="reviewed" class="k-tbl kc-mx is-prose"><thead><tr><th scope="col" data-kc-c="k">Fact</th><th scope="col" data-kc-h="When it can be high-value">When it can be high-value</th><th scope="col" data-kc-h="When it may be lower priority">When it may be lower priority</th></tr></thead><tbody><tr><th scope="row" data-kc-c="k"><strong>GTIN / product identity</strong></th><td data-kc-h="When it can be high-value">joins listings, orders, evidence and variants</td><td data-kc-h="When it may be lower priority">internal-only prototype with no channel use</td></tr><tr><th scope="row" data-kc-c="k"><strong>Manufacturer legal identity</strong></th><td data-kc-h="When it can be high-value">regulatory outputs, retailer feeds, labels, support</td><td data-kc-h="When it may be lower priority">rarely lower where regulated product data is in scope</td></tr><tr><th scope="row" data-kc-c="k"><strong>Responsible-person details</strong></th><td data-kc-h="When it can be high-value">applicable EU online product offers and compliance</td><td data-kc-h="When it may be lower priority">products / markets where the rule does not apply</td></tr><tr><th scope="row" data-kc-c="k"><strong>Composition</strong></th><td data-kc-h="When it can be high-value">labelling, claims, restrictions, consumer choice</td><td data-kc-h="When it may be lower priority">products where no decision or output consumes it</td></tr><tr><th scope="row" data-kc-c="k"><strong>Product weight</strong></th><td data-kc-h="When it can be high-value">logistics, calculations, regulated fields</td><td data-kc-h="When it may be lower priority">low if only an unused merchandising detail</td></tr><tr><th scope="row" data-kc-c="k"><strong>Country of origin / manufacture</strong></th><td data-kc-h="When it can be high-value">customs, procurement, claims, customer rules</td><td data-kc-h="When it may be lower priority">low if the output does not require it and definition is unresolved</td></tr><tr><th scope="row" data-kc-c="k"><strong>Allergen status</strong></th><td data-kc-h="When it can be high-value">safety warning, labelling, consumer choice</td><td data-kc-h="When it may be lower priority">irrelevant to products without that risk territory</td></tr><tr><th scope="row" data-kc-c="k"><strong>Conformity state</strong></th><td data-kc-h="When it can be high-value">product release and regulated market access</td><td data-kc-h="When it may be lower priority">not a generic field outside relevant regimes</td></tr><tr><th scope="row" data-kc-c="k"><strong>Carbon figure</strong></th><td data-kc-h="When it can be high-value">customer requirement, adopted disclosure, validated claim</td><td data-kc-h="When it may be lower priority">defer if no current use and underlying inputs are weak</td></tr><tr><th scope="row" data-kc-c="k"><strong>Recycled content</strong></th><td data-kc-h="When it can be high-value">claim, tender, regulated output</td><td data-kc-h="When it may be lower priority">defer if not used and evidence is expensive or uncertain</td></tr><tr><th scope="row" data-kc-c="k"><strong>Classification / code</strong></th><td data-kc-h="When it can be high-value">determines regulation, duty, feed or eligibility</td><td data-kc-h="When it may be lower priority">lower where no downstream rule consumes it</td></tr><tr><th scope="row" data-kc-c="k"><strong>Supplier / facility</strong></th><td data-kc-h="When it can be high-value">traceability, certification scope, procurement</td><td data-kc-h="When it may be lower priority">lower if only a free-text duplicate of another governed entity</td></tr><tr><th scope="row" data-kc-c="k"><strong>Certification</strong></th><td data-kc-h="When it can be high-value">retailer, tender or scheme eligibility</td><td data-kc-h="When it may be lower priority">lower if no actor requires that scheme</td></tr></tbody></table></div>
+<p>The goal is not to rank these permanently. It is to reveal <strong>why the fact matters here</strong>.</p>
+</section>
+
+<section class="k-sec" id="dpp-facts-that-are-expensive-to-perfect-but-low-impact" data-toc="Facts that are expensive to perfect bu" data-kx-depth="why">
+  <h2 id="dpp-facts-that-are-expensive-to-perfect-but-low-impact-h">Facts that are expensive to perfect but low-impact</h2>
+  <p>Product-data programmes often become expensive because “complete everything” feels safer than making choices.</p>
+<p>That can lead teams to:</p>
+<ul><li>enrich long-tail descriptive fields before fixing identity</li><li>calculate environmental figures before stabilising their inputs</li><li>research optional attributes with no current consumer or channel use</li><li>overwrite UNKNOWN with weak guesses to improve dashboards</li><li>manually repair the same fact in several systems rather than fix the upstream owner.</li></ul>
+<p><strong>[RECOMMENDATION]</strong> It can be rational to defer a field when:</p>
+<ul><li>no material decision or output currently depends on it</li><li>evidence acquisition is disproportionately expensive</li><li>a stronger upstream dependency must be fixed first</li><li>the value is genuinely unknown</li><li>the business can safely represent the gap without inventing an answer.</li></ul>
+<p>Deferral should be visible, not forgotten. Record why it is deferred and what event would raise its priority.</p>
+</section>
+
+<section class="k-sec" id="dpp-derived-fields-fix-dependencies-before-outputs" data-toc="Derived fields: fix dependencies befor" data-kx-depth="why">
+  <h2 id="dpp-derived-fields-fix-dependencies-before-outputs-h">Derived fields: fix dependencies before outputs</h2>
+  <p>A derived value can look like one field while depending on several upstream facts.</p>
+<p>A carbon <span class="kx-t-w">footprint<a class="kx-t" data-kx-t="carbon-footprint" href="/knowledge/glossary#carbon-footprint" aria-label="Definition of carbon footprint"></a></span>, for example, may depend on product weight, material composition, geography, process data and a chosen methodology.</p>
+<p>If those inputs are weak, “fix carbon” can become the wrong remediation task.</p>
+<p>A stronger sequence may be:</p>
+<ol><li>establish product identity and scope</li><li>verify weight and composition</li><li>confirm the methodology and geography</li><li>calculate the derived figure</li><li>store the derivation and evidence links</li><li>publish only when the intended claim or output is supportable.</li></ol>
+<p>This principle applies beyond environmental data. Risk classifications, eligibility states, warning logic and readiness statuses can all be derived from upstream facts.</p>
+<p>So the dependency graph is part of priority.</p>
+</section>
+
+<section class="k-sec" id="dpp-reuse-and-fix-once-value" data-toc="Reuse and “fix once” value" data-kx-depth="why">
+  <h2 id="dpp-reuse-and-fix-once-value-h">Reuse and “fix once” value</h2>
+  <p>Some attributes are worth fixing centrally because they recur.</p>
+<blockquote class="kc-key" data-kc-l="Do this" data-kc-k="act" data-ad-object="callout" data-ad-role="action" data-ad-width="prose"><p><strong>Fix once where the same governed fact changes several decisions or outputs.</strong></p></blockquote>
+<p>Take manufacturer legal identity. One corrected record may feed:</p>
+<ul><li>regulated online product information</li><li>retailer feeds</li><li>product labels</li><li>declarations</li><li>a Digital Product <span class="kx-t-w">Passport<a class="kx-t" data-kx-t="digital-product-passport" href="/knowledge/glossary#digital-product-passport" aria-label="Definition of Digital Product Passport"></a></span> where applicable</li><li>customs or compliance workflows</li><li>customer service.</li></ul>
+<p>That is more than completeness. It is <strong>reuse value</strong>.</p>
+<p>The same logic applies to product identity, controlled composition, classification and evidence references.</p>
+</section>
+
+<section class="k-sec" id="dpp-unknown-and-deferral-are-valid-states" data-toc="UNKNOWN and deferral are valid states" data-kx-depth="why">
+  <h2 id="dpp-unknown-and-deferral-are-valid-states-h">UNKNOWN and deferral are valid states</h2>
+  <p>A missing value and an unknown value are not always the same thing.</p>
+<ul><li><strong>Missing</strong> can mean the field has not been populated.</li><li><strong>UNKNOWN</strong> can mean the organisation has looked and does not have sufficient evidence to assert a value.</li><li><strong>Conflicted</strong> can mean credible evidence supports incompatible values.</li><li><strong>Deferred</strong> can mean the field is intentionally not being enriched yet because a higher-priority dependency comes first.</li></ul>
+<p>These states prevent weak guesses from masquerading as product truth.</p>
+<p><strong>[RECOMMENDATION]</strong> Use UNKNOWN when the evidence does not support a defensible assertion and the downstream decision can tolerate that state. If a channel or legal rule cannot tolerate UNKNOWN, that fact moves up the priority queue because the missing evidence now blocks an outcome.</p>
+</section>
+
+<section class="k-sec" id="dpp-worked-example-20-issues-which-five-should-be-fixed-firs" data-toc="Worked example: 20 issues, which five " data-kx-depth="detail">
+  <h2 id="dpp-worked-example-20-issues-which-five-should-be-fixed-firs-h">Worked example: 20 issues, which five should be fixed first?</h2>
+  <p>Assume a non-food consumer product is sold online in the EU and through a major retailer. The manufacturer is outside the EU. The business finds 20 data issues in one record.</p>
+<div class="k-tw kc-mxw is-prose" tabindex="0" role="region" aria-label="Worked example: 20 issues, which five should be fixed first?, scrollable table" data-ad-object="table" data-ad-width="wide"><table data-ad-table-role="reference" data-ad-role-source="reviewed" class="k-tbl kc-mx is-prose"><thead><tr><th scope="col" data-kc-c="k">#</th><th scope="col" data-kc-h="Issue">Issue</th><th scope="col" data-kc-h="Initial view">Initial view</th></tr></thead><tbody><tr><th scope="row" data-kc-c="k">1</th><td data-kc-h="Issue">GTIN is linked to two variants</td><td data-kc-h="Initial view">identity conflict</td></tr><tr><th scope="row" data-kc-c="k">2</th><td data-kc-h="Issue">Manufacturer legal name differs across systems</td><td data-kc-h="Initial view">inconsistent core fact</td></tr><tr><th scope="row" data-kc-c="k">3</th><td data-kc-h="Issue">Responsible-person details are missing from the EU online record</td><td data-kc-h="Initial view">regulatory output blocker in this scenario</td></tr><tr><th scope="row" data-kc-c="k">4</th><td data-kc-h="Issue">Required warning text is missing for the target market</td><td data-kc-h="Initial view">safety / publication blocker</td></tr><tr><th scope="row" data-kc-c="k">5</th><td data-kc-h="Issue">Recycled-content claim says 40% but supporting evidence is not established</td><td data-kc-h="Initial view">claim substantiation risk</td></tr><tr><th scope="row" data-kc-c="k">6</th><td data-kc-h="Issue">Package depth is blank</td><td data-kc-h="Initial view">retailer data gap</td></tr><tr><th scope="row" data-kc-c="k">7</th><td data-kc-h="Issue">Marketing colour says “stone” in one feed and “oat” in another</td><td data-kc-h="Initial view">merchandising inconsistency</td></tr><tr><th scope="row" data-kc-c="k">8</th><td data-kc-h="Issue">Long description is six months old</td><td data-kc-h="Initial view">content freshness</td></tr><tr><th scope="row" data-kc-c="k">9</th><td data-kc-h="Issue">Product net weight differs by 30 g between two sources</td><td data-kc-h="Initial view">evidence conflict</td></tr><tr><th scope="row" data-kc-c="k">10</th><td data-kc-h="Issue">Country-of-manufacture evidence is incomplete</td><td data-kc-h="Initial view">unresolved fact</td></tr><tr><th scope="row" data-kc-c="k">11</th><td data-kc-h="Issue">HS classification has not been reviewed this year</td><td data-kc-h="Initial view">review gap</td></tr><tr><th scope="row" data-kc-c="k">12</th><td data-kc-h="Issue">One lifestyle image is missing</td><td data-kc-h="Initial view">merchandising gap</td></tr><tr><th scope="row" data-kc-c="k">13</th><td data-kc-h="Issue">Certification expires in 40 days</td><td data-kc-h="Initial view">future eligibility risk</td></tr><tr><th scope="row" data-kc-c="k">14</th><td data-kc-h="Issue">Supplier facility name is duplicated under two spellings</td><td data-kc-h="Initial view">entity hygiene</td></tr><tr><th scope="row" data-kc-c="k">15</th><td data-kc-h="Issue">Carbon footprint is blank</td><td data-kc-h="Initial view">derived-field gap</td></tr><tr><th scope="row" data-kc-c="k">16</th><td data-kc-h="Issue">Care wording could be clearer</td><td data-kc-h="Initial view">content quality</td></tr><tr><th scope="row" data-kc-c="k">17</th><td data-kc-h="Issue">Spare-part availability is UNKNOWN</td><td data-kc-h="Initial view">lifecycle gap</td></tr><tr><th scope="row" data-kc-c="k">18</th><td data-kc-h="Issue">Packaging material family is missing</td><td data-kc-h="Initial view">enrichment gap</td></tr><tr><th scope="row" data-kc-c="k">19</th><td data-kc-h="Issue">Search synonym is missing</td><td data-kc-h="Initial view">discoverability gap</td></tr><tr><th scope="row" data-kc-c="k">20</th><td data-kc-h="Issue">Internal product subtitle is inconsistent</td><td data-kc-h="Initial view">internal presentation gap</td></tr></tbody></table></div>
+  <h3 id="dpp-the-first-five">The first five</h3>
+  <p>1. Fix the <span class="kx-t-w">GTIN<a class="kx-t" data-kx-t="gtin" href="/knowledge/glossary#gtin" aria-label="What is GTIN?"></a></span> / variant conflict</p>
+<p><strong>Why first:</strong> identity is a dependency. Until the business knows which saleable item the record refers to, evidence and fixes can be attached to the wrong product.</p>
+<p><strong>Decision impact:</strong> channel, fulfilment and evidence integrity. <strong>Reuse:</strong> very high. <strong>Actor:</strong> retailer, operations, customer. <strong>Priority:</strong> <strong>FIRST</strong>.</p>
+<p>2. Fix manufacturer legal identity</p>
+<p><strong>Why:</strong> it is a reused core fact and also determines the context for the responsible-person requirement in this scenario.</p>
+<p><strong>Decision impact:</strong> regulatory and publication. <strong>Reuse:</strong> high across several outputs. <strong>Actor:</strong> merchant, regulator, retailer. <strong>Priority:</strong> <strong>VERY HIGH</strong>.</p>
+<p>3. Establish and publish the responsible-person details</p>
+<p><strong>Why:</strong> under the assumed <a class="k-lnk" href="/knowledge/regulation/gpsr-online-listing-product-information">GPSR</a> scenario, the online offer requires this information when the manufacturer is not established in the Union.<sup><a href="#src-dpp-1" aria-label="Source 1">1</a></sup></p>
+<p><strong>Decision impact:</strong> a required public output. <strong>Actor:</strong> regulator, merchant, consumer. <strong>Priority:</strong> <strong>VERY HIGH</strong>.</p>
+<p>4. Resolve the required warning</p>
+<p><strong>Why:</strong> a missing required warning is a safety and publication problem, not a cosmetic completeness issue.</p>
+<p><strong>Decision impact:</strong> safe sale and publication. <strong>Actor:</strong> consumer, compliance team, retailer. <strong>Priority:</strong> <strong>VERY HIGH</strong>.</p>
+<p>5. Stop or substantiate the recycled-content claim</p>
+<p><strong>Why:</strong> a public claim with unestablished evidence creates a decision now: prove it, qualify it or stop publishing it.</p>
+<p><strong>Decision impact:</strong> claim publication. <strong>Actor:</strong> brand, consumer, regulator. <strong>Priority:</strong> <strong>HIGH</strong>.</p>
+  <h3 id="dpp-what-happens-to-the-other-15">What happens to the other 15?</h3>
+  <p>They do not disappear.</p>
+<p>The certification expiry may become urgent because of a customer qualification rule. Package depth may become a hard retailer gate. Country of manufacture may become critical for a tender or customs process. The 30 g weight conflict should be resolved before a dependent calculation uses it.</p>
+<p>But a blank carbon field should <strong>not automatically outrank</strong> an identity conflict or unsupported public claim. If no current output needs carbon and its inputs are weak, it is rational to defer calculation while fixing the upstream data.</p>
+<p>The core rule: <strong>priority follows consequences and dependencies, not row count</strong>.</p>
+</section>
+
+<section class="k-sec" id="dpp-common-mistakes" data-toc="Common mistakes" data-kx-depth="why">
+  <h2 id="dpp-common-mistakes-h">Common mistakes</h2>
+  <h3 id="dpp-chasing-100-completeness-without-a-decision-map">Chasing 100% completeness without a decision map</h3>
+  <p>A perfect percentage can still hide the five fields that block the business outcome.</p>
+  <h3 id="dpp-treating-every-field-as-the-same-risk">Treating every field as the same risk</h3>
+  <p>A colour-name inconsistency and a missing required warning are not equivalent defects.</p>
+  <h3 id="dpp-prioritising-the-visible-output-instead-of-the-upstream-">Prioritising the visible output instead of the upstream dependency</h3>
+  <p>Fixing a carbon number without fixing disputed weight or composition creates repeated rework.</p>
+  <h3 id="dpp-asking-who-pays-only-in-revenue-terms">Asking “who pays?” only in revenue terms</h3>
+  <p>Regulators, consumers, repairers and internal operators can create important value or risk without being direct buyers of the data.</p>
+  <h3 id="dpp-filling-unknown-with-a-guess">Filling UNKNOWN with a guess</h3>
+  <p>A guessed value can convert a transparent evidence gap into false product truth.</p>
+  <h3 id="dpp-fixing-the-same-value-in-each-channel">Fixing the same value in each channel</h3>
+  <p>If one fact is repeatedly corrected downstream, move upstream and govern it once.</p>
+  <h3 id="dpp-building-a-universal-top-ten-fields-list">Building a universal “top ten fields” list</h3>
+  <p>Field value depends on product category, business model, channel, law, customer requirement and current objective.</p>
+</section>
+
+<section class="k-sec" id="dpp-direct-questions" data-toc="Direct questions" data-kx-depth="why">
+  <h2 id="dpp-direct-questions-h">Direct questions</h2>
+  <h3 id="dpp-which-product-data-should-i-fix-first">Which product data should I fix first?</h3>
+  <p>Start with facts that change a material decision or output, especially where they are reused widely, carry high risk or block other work.</p>
+  <h3 id="dpp-what-product-data-has-the-highest-business-value">What product data has the highest business value?</h3>
+  <p>There is no universal field list. Value depends on what the fact changes, who depends on it, how often it is reused and what happens if it is wrong.</p>
+  <h3 id="dpp-should-i-aim-for-100-product-data-completeness">Should I aim for 100% product-data completeness?</h3>
+  <p>Completeness is useful as a control metric, but it should not be the only priority metric. Define completeness against the decision, channel or output being supported.</p>
+  <h3 id="dpp-how-do-i-prioritise-missing-attributes">How do I prioritise missing attributes?</h3>
+  <p>Assess decision impact, frequency of use, risk, actor demand, evidence cost, reuse, change rate and dependency. Use a qualitative view before inventing a numerical score.</p>
+  <h3 id="dpp-what-makes-a-product-attribute-decision-critical">What makes a product attribute decision-critical?</h3>
+  <p>A different value or evidence status changes a consequential decision, action or output.</p>
+  <h3 id="dpp-which-product-facts-should-be-fixed-centrally">Which product facts should be fixed centrally?</h3>
+  <p>Prioritise facts that are reused across several systems or outputs and where one governed correction can prevent repeated downstream work.</p>
+  <h3 id="dpp-should-i-calculate-carbon-if-the-source-data-is-incomple">Should I calculate carbon if the source data is incomplete?</h3>
+  <p>Not automatically. If the calculation depends on weak weight, material, geography or methodology inputs, fix the dependencies first unless an immediate requirement justifies a controlled interim method.</p>
+  <h3 id="dpp-when-is-unknown-better-than-a-guessed-value">When is UNKNOWN better than a guessed value?</h3>
+  <p>When the evidence does not support a defensible assertion and the downstream process can represent uncertainty. If UNKNOWN blocks a mandatory outcome, acquiring the missing evidence becomes higher priority.</p>
+</section>
+
+<section class="k-sec" id="dpp-what-would-change-this-page" data-toc="What would change this page?" data-kx-depth="why">
+  <h2 id="dpp-what-would-change-this-page-h">What would change this page?</h2>
+  <p>Revisit priorities when the business objective, product category, applicable regulation, customer requirement, channel gate or evidence cost changes. The framework is an ActivateDigital prioritisation recommendation, not a universal product-data ranking.</p>
+</section>
+<!--/dpp-expansion-->
+<section class="k-next k-kg" aria-labelledby="k-next-h" data-ad-m="read-next" data-ad-object="keep-exploring" data-ad-width="prose">
+  <h2 class="k-next-h kx-sec-ic" id="k-next-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.4" cy="6.3" r="1.75"/><circle cx="14.6" cy="5.7" r="1.75"/><circle cx="10" cy="14.4" r="1.75"/><path d="M7.15 6.15 12.85 5.85"/><path d="M6.35 7.9 9.05 12.8"/><path d="M13.7 7.35 11 12.75"/></svg>Keep exploring</h2>
+  <p class="k-kg-lead">The question this one usually raises next.</p>
+  <ul class="k-kg-l">
+    <li class="k-kg-1"><a class="k-kg-a" href="/knowledge/guides/what-does-not-map"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Implementation</span><span class="k-kg-t">Where product data stops meaning the same thing</span><span class="k-kg-d">Why one word ends up meaning two things, and what fails in both directions.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+  </ul>
+  <p class="k-kg-h2">Also worth reading</p>
+  <ul class="k-kg-l k-kg-lr">
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/guides/the-data-you-already-have"><span class="kc-rel" data-rel="compare">Compare</span><span class="k-kg-k">Implementation</span><span class="k-kg-t">The product data you already have, and which of it a passport can use</span><span class="k-kg-d">Where each value actually lives, and the four questions that decide whether one can be published.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+    <li class="k-kg-2"><a class="k-kg-a" href="/knowledge/fields/identifiers"><span class="kc-rel" data-rel="another">Another angle</span><span class="k-kg-k">Passport information</span><span class="k-kg-t">Identifiers, and what allocating one commits you to</span><span class="k-kg-d">The join key, what a catalogue actually needs and what it costs.</span><span class="k-kg-go" aria-hidden="true">&#8594;</span></a></li>
+
+    <!--dpp-sources-->
+    <li id="src-dpp-1">
+      <div class="k-src-t"><a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj" rel="noopener"><strong>Regulation (EU) 2023/988 on general product safety</strong>, Article 19. Used for the scoped distance-sales example: where the Regulation applies and the manufacturer is not established in the Union, the online offer must include the responsible person&#x27;s name, postal address and electronic address.</a></div>
+      <p class="k-src-l"><a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj" rel="noopener">View official source</a></p>
+    </li>
+    <li id="src-dpp-2">
+      <div class="k-src-t"><a href="https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/preparing-technical-documentation/index_en.htm" rel="noopener"><strong>European Commission / Your Europe, Preparing technical documentation</strong>, last checked by the Commission 12 July 2026. Used for the wider distinction between technical evidence and operational product data.</a></div>
+      <p class="k-src-l"><a href="https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/preparing-technical-documentation/index_en.htm" rel="noopener">View official source</a></p>
+    </li>
+    <li id="src-dpp-3">
+      <div class="k-src-t"><a href="https://www.w3.org/TR/prov-primer/" rel="noopener"><strong>W3C PROV Model Primer / PROV Data Model</strong>, used as a formal provenance reference for retaining origin and derivation context. It is not treated as a legal product-data requirement.</a></div>
+      <p class="k-src-l"><a href="https://www.w3.org/TR/prov-primer/" rel="noopener">View official source</a></p><p class="k-src-l"><a href="https://www.w3.org/TR/prov-dm/" rel="noopener">https://www.w3.org/TR/prov-dm/</a></p>
+    </li>
+    <li id="src-dpp-4">
+      <div class="k-src-t"><strong>ActivateDigital's Knowledge pages on passports</strong>, used for the existing “fix once”, evidence, UNKNOWN, scope and readiness guidance. Existing public Knowledge is editorial/context material rather than independent regulatory authority.</div>
+
+    </li>
+    <!--/dpp-sources-->
+  </ul>
+</section>
+
+<section class="k-try" aria-labelledby="k-try-h" data-ad-m="cta" data-ad-object="cta" data-ad-role="product-cta" data-ad-width="prose" data-ad-end="object">
+  <div class="k-try-t">
+    <p class="k-try-h" id="k-try-h">Start with the data you already have.</p>
+    <p class="k-try-d">No clean dataset required. ActivateDigital structures what you give it and shows what is still missing.</p>
+  </div>
+  <div class="k-try-r">
+    <a class="k-try-b" href="/" data-ws="/workspace">Activate my product<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></a>
+    <a class="k-try-s" href="/about#engine">What happens between evidence and an answer</a>
+  </div>
+</section>
+<!--kx-continuity--><nav class="kx-pn" aria-label="Continue reading" data-kx-mode="sequence" data-ad-object="continuity" data-ad-width="prose"><p class="kx-pn-c">From product identity to lifecycle use &middot; 4 of 9</p><div class="kx-pn-in"><a class="kx-pn-a kx-pn-p" href="/knowledge/fields/identifiers" data-k-pn="prev" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.4 10H4.6"/><path d="M8.4 5.9 4.3 10l4.1 4.1"/></svg>Previous</span><span class="kx-pn-t">Barcodes and Product Identifiers: What You Need</span></a><a class="kx-pn-a kx-pn-n" href="/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp" data-k-pn="next" data-k-pn-pos="foot"><span class="kx-pn-l"><svg class="kx-ui" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 10h11.8"/><path d="M11.6 5.9 15.7 10l-4.1 4.1"/></svg>Next</span><span class="kx-pn-t">How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP</span></a></div></nav><!--/kx-continuity-->
+<!--pub-links-->
+<section class="k-sec k-xref" id="pub-related" data-toc="Related" data-kx-depth="why" data-ad-object="xref" data-ad-width="prose" data-ad-end="object">
+  <h2 id="pub-related-h">Related</h2>
+  <ul><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What Product Data Do AI Shopping Agents Need?</a>: which governed facts are worth exposing to AI shopping agents</li><li><a href="/knowledge/product-data/product-data-syndication">What Is Product Data Syndication? How Product Data Becomes Retailer Feeds</a>: how governed product data becomes retailer and marketplace feeds</li></ul>
+</section>
+<!--/pub-links-->
+<section class="k-sec" id="sources" data-toc="Sources" data-kx-depth="source" data-kx-role="source-section">
+  <h2 class="kx-sec-ic" id="sources-2-h"><svg class="kx-ic" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.5V4.8a1.1 1.1 0 0 1 1.1-1.1h4.2l3.2 3.2v6.5a1.1 1.1 0 0 1-1.1 1.1h-1.5"/><rect x="3.5" y="6.5" width="8.8" height="9.8" rx="1.4"/><path d="M6 10h3.8M6 12.9h3.8"/></svg>Sources</h2>
+  <ul class="k-src">
+    <li>
+      <div class="k-src-t">A cross-system attribute reuse analysis across seven product data systems, compiled 27 August 2026</div>
+      <div class="k-src-m"><span>Field research</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">The load bearing source. Used for the four groups, for the two universal attributes, for the three false friends, for the commerce-only and regulatory-only sets, and for the finding that product category classification has no cross-system mapping.</p>
+    </li>
+    <li>
+      <div class="k-src-t">A European Commission funded study on passport service provision</div>
+      <div class="k-src-m"><span>Institutional research</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">Cited for one claim: that potential providers were reluctant to supply quantitative figures for commercial reasons and in some cases did not have them.</p>
+    </li>
+    <li>
+      <div class="k-src-t">A UK grocery product data quality report, October 2009</div>
+      <div class="k-src-m"><span>Industry research</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">Cited only as the traceable origin of a widely restated figure, and for what it actually measured.</p>
+    </li>
+    <li>
+      <div class="k-src-t">Search demand evidence on merchant product data language, compiled 27 August 2026</div>
+      <div class="k-src-m"><span>Field research</span></div>
+      <p class="k-src-n" data-ad-object="source-note" data-ad-width="prose">Used for the merchant vocabulary in the opening and for the observation that this demand is served by feed tools, product information vendors and platform help centres rather than by anybody connecting it to product compliance. Demand in that research is qualitative throughout and no volume figure exists, so none appears here.</p>
+    </li>
+  </ul>
+  <p class="k-src-asat">Sources as at 30 August 2026.</p>
+</section>
+</main><aside class="kx-rail" data-kx-rail aria-label="Article tools" data-ad-m="rail"><div class="kx-rail-slot" data-kx-slot="an"></div><div class="kx-rail-toc"><p class="kx-rail-h">Jump around this page</p><ul class="kx-toc" data-kx-toc>
+<li><a href="#the-short-answer">In 60 seconds</a></li>
+<li><a href="#the-two-that-genuinely-pay-off-once">The two worth fixing</a></li>
+<li><a href="#the-three-that-waste-your-time-by-lookin">The three false friends</a></li>
+<li><a href="#the-ones-that-only-ever-serve-one-destin">Single-destination attributes</a></li>
+<li><a href="#the-one-that-never-finishes">The one that never ends</a></li>
+<li><a href="#what-nobody-can-tell-you-including-us">What nobody can tell you</a></li>
+<li><a href="#what-to-do-first">What to do first</a></li>
+<li><a href="#what-this-page-is-not">What this is not</a></li>
+<li><a href="#what-would-change-this-page">What would change this</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul></div></aside>
+</div>
+<!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try--><footer class="sg-foot">
+  <p class="sg-foot-ttl">Standards and regulation we reference</p>
+  <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
+</footer>
+<script type="application/json" id="kx-terms">{"carbon-footprint":{"d":"A calculated figure for the greenhouse gas emissions attributed to a product, which depends entirely on the method and boundary used.","l":"Carbon footprint","r":"/knowledge/evidence/environmental-figures","rl":"What an environmental figure on a passport is actually counting"},"digital-product-passport":{"d":"A set of product-specific data made electronically accessible through a data carrier under the applicable DPP rules.","l":"Digital Product Passport","r":"/knowledge/digital-product-passport","rl":"Digital Product Passport Requirements by Product Category"},"economic-operator":{"d":"A legally defined market actor with obligations under the applicable EU product legislation.","l":"Economic operator","r":"/knowledge/regulation/who-carries-the-obligation","rl":"Who carries the Digital Product Passport obligation?"},"gpsr":{"d":"The EU regulation setting general safety duties and the product information an online listing has to show.","f":"General Product Safety Regulation","l":"GPSR","r":"/knowledge/regulation/gpsr-online-listing-product-information","rl":"What product information must an EU online listing show under the GPSR"},"gs1":{"d":"The standards organisation behind the identification keys, barcodes and data standards used across retail and supply chains.","l":"GS1"},"gs1-digital-link":{"d":"A GS1 standard family for expressing GS1 identifiers in web-addressable form and linking them to online information/services.","l":"GS1 Digital Link","r":"/knowledge/fields/gs1-digital-link","rl":"GS1 Digital Link for Digital Product Passports"},"gtin":{"d":"A GS1 identification key for trade items.","f":"Global Trade Item Number","l":"GTIN","r":"/knowledge/fields/gs1-application-identifiers-dpp","rl":"GS1 Application Identifiers for Digital Product Passports"},"sku":{"d":"A seller's own code for a distinct sellable item, set by the business rather than by any standard.","f":"Stock Keeping Unit","l":"SKU","r":"/knowledge/product-data/model-variant-sku-facts","rl":"Which product facts belong at model, variant and SKU level"},"unique-product-identifier":{"d":"A unique identifier used to identify the product at the granularity required by the applicable DPP rules.","l":"Unique Product Identifier","r":"/knowledge/fields/identifiers","rl":"Product identifiers"}}</script>
+<script src="/assets/site-header.js?v=df909a6b"></script>
+<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/kx.js?v=9d99edb0"></script>
+
+<script defer src="/assets/analytics.js?v=4c9834a6"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+</body>
+</html>

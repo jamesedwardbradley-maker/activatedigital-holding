@@ -1,0 +1,64 @@
+{
+ "url": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation",
+ "title": "Do ISO/IEC JTC 5 and ISO 25534-1 Change the EU DPP Standards?",
+ "description": "ISO/IEC JTC 5 now coordinates global DPP standardisation, but its first project ISO 25534-1 sits at stage 10.99 and is not a published standard yet.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "ISO/IEC JTC 5 was created in 2026 to coordinate international Digital Product Passport standardisation across sectors and systems. Its first project, ISO/AWI 25534-1, is still under development at ISO stage 10.99, “new project approved”. It is not a published International Standard.",
+ "last_verified": "2026-09-06",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-09-06",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://www.iso.org/committee/11760382.html",
+   "name": "ISO/IEC JTC 5, Digital Product Passport, ISO, committee record checked 6 September 2026."
+  },
+  {
+   "url": "https://www.iso.org/standard/90652.html",
+   "name": "ISO/AWI 25534-1, Digital product passport, Part 1: Overview and fundamental principles, ISO, stage record checked 6 September 2026."
+  },
+  {
+   "url": "https://www.iso.org/home/insights-news/resources/digital-product-passports-explained.html",
+   "name": "Digital product passports explained, ISO."
+  },
+  {
+   "url": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-75-din/",
+   "name": "New ISO/IEC JTC 5 Digital Product Passport Bridges European Development and Global Standardization, CEN-CENELEC / DIN, 29 July 2026."
+  },
+  {
+   "url": "https://unece.org/trade/uncefact/highlights-2026",
+   "name": "UN/CEFACT Highlights 2026, UNECE, used only to show that international DPP standardisation is not a single-framework process."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#cen-cenelec-jtc-24",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#harmonised-standard",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#presumption-of-conformity"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation",
+  "markdown": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation.md",
+  "json": "https://activatedigital.ai/knowledge/status/global-dpp-standardisation.json"
+ }
+}

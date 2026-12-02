@@ -1,0 +1,59 @@
+{
+ "url": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream",
+ "title": "How Should Product Evidence Travel Downstream?",
+ "description": "Do not hand off only the value. The nine things that should travel with a product fact so a downstream business can reuse, verify or challenge it.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "Do not hand off only the value. Preserve enough context to know what the value describes, how it was established, which product, model, batch or item it belongs to, who issued or holds the evidence and whether it is still current.",
+ "last_verified": "2026-09-10",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-10",
+ "dateModified": "2026-09-10",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://csrc.nist.gov/pubs/ir/8536/final",
+   "name": "NIST IR 8536, Supply Chain Traceability: Manufacturing Meta-Framework, NIST, September 2026."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/epcis/artefacts",
+   "name": "EPCIS / CBV 2.0.1, GS1."
+  },
+  {
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "name": "Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025."
+  },
+  {
+   "url": "https://untp.unece.org/docs/specification/DigitalTraceabilityEvents/",
+   "name": "UN Transparency Protocol: Digital Traceability Events, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026."
+  },
+  {
+   "url": "https://untp.unece.org/docs/specification/DigitalProductPassport/",
+   "name": "UN Transparency Protocol: Digital Product Passport, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026."
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#epcis",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream",
+  "markdown": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream.md",
+  "json": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream.json"
+ }
+}

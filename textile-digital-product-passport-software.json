@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/textile-digital-product-passport-software",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Build a Textile Passport",
+  "target": "https://activatedigital.ai/workspace?create=textiles"
+ },
+ "applicationCategory": "BusinessApplication",
+ "dateModified": "2026-10-01",
+ "description": "Upload the textile data you already have. Our engine builds your Digital Product Passport across 22 governed attributes and asks only for what it can't prove.",
+ "headline": "Textile Digital Product Passport software",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Textile Digital Product Passport (DPP) Software",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_CATEGORY",
+ "url": "https://activatedigital.ai/textile-digital-product-passport-software"
+}

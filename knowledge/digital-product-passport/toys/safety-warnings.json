@@ -1,0 +1,35 @@
+{
+ "url": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings",
+ "title": "Are Toy Safety Warnings Mandatory in the Toy Digital Product Passport?",
+ "description": "Annex VI of Regulation (EU) 2025/2509 says what the toy Digital Product Passport must carry and what it may. Which warnings stay on the toy itself.",
+ "territory": "dpp",
+ "category": "toys",
+ "direct_answer": "**No. Toy safety warnings are not universally mandatory fields in the Toy Digital Product Passport. Regulation (EU) 2025/2509 draws a line between what the passport must carry and what stays on the product itself.**",
+ "last_verified": "2026-09-02",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-09-02",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  }
+ ],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#traceability",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings",
+  "markdown": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings.md",
+  "json": "https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings.json"
+ }
+}

@@ -1,0 +1,18 @@
+
+html.ui-v2{
+  --v2-bg:var(--ad-surface); --v2-bg-soft:var(--ad-page); --v2-bg-hover:#e8eef8;
+  --v2-line:var(--ad-line); --v2-line-strong:var(--ad-line-strong);
+  --v2-ink:var(--ad-ink); --v2-ink-2:var(--ad-muted); --v2-ink-3:var(--ad-subtle);
+  --v2-accent:var(--ad-blue); --v2-accent-ink:#fff; --v2-accent-wash:var(--ad-blue-wash); --v2-accent-line:#cddafa;
+  --v2-ok:var(--ad-teal); --v2-warn:var(--ad-amber); --v2-warn-bg:var(--ad-amber-wash); --v2-bad:var(--ad-danger); --v2-slate:var(--ad-subtle);
+  
+  --v2-t12:var(--ad-text-caption); --v2-t13:var(--ad-text-small); --v2-t14:var(--ad-text-small);
+  --v2-t16:var(--ad-text-body); --v2-t20:20px; --v2-t28:var(--ad-text-page);
+  --v2-s1:4px; --v2-s2:8px; --v2-s3:12px; --v2-s4:16px; --v2-s5:24px; --v2-s6:32px;
+  --v2-r:var(--ad-radius-control); --v2-r-sm:6px;
+  --v2-shadow-float:0 8px 28px #18212e1f,0 1px 2px #18212e0f;
+  
+  --v2-d1:150ms; --v2-d2:200ms; --v2-d3:300ms; --v2-ease:cubic-bezier(.2,.7,.2,1); --v2-spring:cubic-bezier(.34,1.3,.5,1);
+  --v2-bar-h:64px; --v2-rail-w:232px;
+}
+@media (prefers-reduced-motion:reduce){html.ui-v2{--v2-d1:0ms;--v2-d2:0ms;--v2-d3:0ms}}

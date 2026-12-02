@@ -1,0 +1,28 @@
+{
+ "@context": "https://schema.org",
+ "@id": "https://activatedigital.ai/dpp-readiness-checker",
+ "@type": "SoftwareApplication",
+ "action": {
+  "@type": "Action",
+  "name": "Check readiness",
+  "target": "https://activatedigital.ai/dpp-readiness-checker#main"
+ },
+ "applicationCategory": "UtilitiesApplication",
+ "dateModified": "2026-09-24",
+ "description": "Is your product data ready for a Digital Product Passport (DPP)? Put one product in and see which facts are usable, unsupported or missing.",
+ "headline": "Digital Product Passport readiness checker",
+ "inLanguage": "en-GB",
+ "isPartOf": {
+  "@id": "https://activatedigital.ai/#site"
+ },
+ "name": "Digital Product Passport Readiness Checker",
+ "operatingSystem": "Web browser",
+ "provider": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "publisher": {
+  "@id": "https://activatedigital.ai/#org"
+ },
+ "surface": "PRODUCT_UTILITY",
+ "url": "https://activatedigital.ai/dpp-readiness-checker"
+}

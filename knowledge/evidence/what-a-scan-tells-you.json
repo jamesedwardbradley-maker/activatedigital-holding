@@ -1,0 +1,24 @@
+{
+ "url": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you",
+ "title": "What a scan actually tells you",
+ "description": "The four field measurements of consumer scanning that carry real denominators, what a resolver log can honestly produce.",
+ "territory": "evid",
+ "category": null,
+ "direct_answer": "A code on a garment produces one thing when somebody points a phone at it. A request arrives at a server, carrying a time, an identifier and whatever the requesting device chooses to disclose about itself. Everything beyond that is inference, and most of the inference in circulation has no population underneath it.",
+ "last_verified": "2026-08-28",
+ "verified_label": "Sources as at",
+ "datePublished": "2026-08-28",
+ "dateModified": "2026-08-28",
+ "legislation": [],
+ "primary_sources": [],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#resolver"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you",
+  "markdown": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you.md",
+  "json": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you.json"
+ }
+}
