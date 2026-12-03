@@ -5,12 +5,29 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Do not treat every product change the same way. Classify it first, because the correct action depends on whether the change affects identity, truth, scope, a sellable configuration, identifier rules or historical traceability.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://www.gs1.org/1/gtinrules/en/rule/263/declared-formulation-or-functionality",
+   "name": "GS1 GTIN Management Standard, Rule 2: Declared formulation or functionality"
+  },
+  {
+   "url": "https://www.gs1.org/1/gtinrules/en/minimum-requirements",
+   "name": "GS1 GTIN Management Standard, Minimum requirements"
+  },
+  {
+   "url": "https://docs.carbon-transparency.org/tr/data-exchange-protocol/latest/",
+   "name": "PACT Technical Specifications for PCF Data Exchange, version 3.0.3"
+  },
+  {
+   "url": "https://www.w3.org/TR/prov-overview/",
+   "name": "W3C PROV Overview"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

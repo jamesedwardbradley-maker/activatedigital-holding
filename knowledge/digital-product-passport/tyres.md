@@ -1,7 +1,7 @@
 # Tyre Digital Product Passport Requirements: Current Status and Timeline
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/tyres
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What is currently known about EU tyre Digital Product Passport requirements, how tyre-label and EPREL data differ from future DPP rules and what to prepare now.
 
 ## In 60 seconds
@@ -11,7 +11,7 @@ Tyres do **not currently have an adopted product-specific Digital Product Passpo
 - No adopted product-specific tyre Digital Product Passport requirement under the ESPR.
 - The Commission timeline puts textiles, aluminium and tyres at **Q3 to Q4 2027**, indicative, for adoption of ESPR delegated acts.
 - Inclusion in the Working Plan does not itself make a passport mandatory.
-- Economic operators get a transition period of at least 18 months after adoption.
+- The Commission says operators will get at least 18 months after adoption; the ESPR counts its minimum from entry into force and allows less in duly justified cases.
 Tyres are an ESPR priority product group and the European Commission is developing product-specific rules. The Commission's current DPP roadmap places the tyre [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides) in **Q3-Q4 2027**. That is an **indicative planned adoption window**, not a compliance deadline.
 
 Tyres already have a substantial structured EU product-information regime under **Regulation (EU) 2020/740 on tyre labelling**. Suppliers must register covered tyre types in the product database before placing them on the Union market, and the regime includes a tyre type identifier, the tyre label, a product information sheet and performance data.

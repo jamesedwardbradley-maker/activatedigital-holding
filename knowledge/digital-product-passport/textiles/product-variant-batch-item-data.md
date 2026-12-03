@@ -1,7 +1,7 @@
 # How Should Textile Brands Structure Product, Variant, Batch and Item Data Before Final DPP Rules?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/textiles/product-variant-batch-item-data
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: How textile brands can structure product, variant, batch and item data before final EU DPP rules, without hard-coding unconfirmed granularity.
 
 ## In 60 seconds

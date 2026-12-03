@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "It depends on **which data is being changed, which actor is making the change and what the applicable product law allows that actor to do**.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -23,7 +23,20 @@
    "legislationDate": "2026-07-16"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 9(2)(f) to (i), 10, 11 and the value-chain definitions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 Relevant here: Articles 4, 5, 6, 6a, 8, 10, 19 and 20."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

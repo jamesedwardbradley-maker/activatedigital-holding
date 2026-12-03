@@ -1,7 +1,7 @@
 # DPP vs SCIP: Does a Digital Product Passport Replace a SCIP Notification?
 
 Source: https://activatedigital.ai/knowledge/regulation/dpp-vs-scip
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A DPP does not automatically replace a SCIP notification. See which identifiers and substance facts may be reused and which records stay separate.
 
 ## In 60 seconds
@@ -213,5 +213,5 @@ The questions this page usually raises next.
 - [**ECHA, Suppliers of articles** - duty holders, threshold, date and information to collect](https://echa.europa.eu/en-GB/scip-suppliers-of-articles) Official guidance
 - [**Regulation (EU) 2024/1781 (ESPR), Articles 9-13** - DPP content, granularity, identifiers and Registry framework](https://eur-lex.europa.eu/eli/reg/2024/1781/oj) EU law
 - [**ECHA, SCIP format** - XML/IUCLID format and current version](https://echa.europa.eu/en/scip-format) Official guidance
-- [**European Commission, DPP Registry now live, 20 July 2026](https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en)** - decentralised data and central registration metadata European Commission
+- [**European Commission, DPP Registry now live, 20 July 2026** - decentralised data and central registration metadata](https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en) European Commission
 - [**Commission Implementing Regulation (EU) 2026/1778, Article 12** - DPP semantic repository and evidence links](https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj) Delegated or implementing act

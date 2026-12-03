@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Do not map product IDs as bare `key = value` pairs. Build a crosswalk that records what each identifier identifies, who owns it and at what product level, so every match can be explained and reviewed later.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

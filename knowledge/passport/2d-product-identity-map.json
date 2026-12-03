@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "Choosing a 2D code for a Digital Product Passport is not one decision. It is at least four.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -31,6 +31,14 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised DPP standards"
+  },
+  {
    "url": "https://knowledge.bsigroup.com/products/digital-product-passport-unique-identifiers",
    "name": "BS EN 18219:2026, Digital product passport - Unique identifiers, public scope"
   },
@@ -45,6 +53,10 @@
   {
    "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
    "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline 1.1.0"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries"
   }
  ],
  "glossary_terms": [

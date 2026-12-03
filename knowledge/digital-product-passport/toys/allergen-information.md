@@ -1,7 +1,7 @@
 # What Allergen Information Must Be in a Toy Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/toys/allergen-information
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What allergen data must a Toy DPP contain under EU Regulation 2025/2509? See specified fragrance allergens, the 10 mg/kg threshold and key exclusions.
 
 ## In 60 seconds

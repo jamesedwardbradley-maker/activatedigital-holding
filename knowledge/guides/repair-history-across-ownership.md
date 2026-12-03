@@ -1,7 +1,7 @@
 # Can Repair History Follow a Product to Its Next Owner?
 
 Source: https://activatedigital.ai/knowledge/guides/repair-history-across-ownership
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Repair history can already follow a product to its next owner inside governed ecosystems such as Apple and Ford. See why that is not a portable cross-brand record and why persistence does not prove ownership or transfer warranty.
 
 ## In 60 seconds
@@ -175,7 +175,7 @@ The test is whether the system can answer these six questions without conflating
 - What warranty or service entitlement, if any, transfers?
 If one answer is being used as a shortcut for another, the architecture is too loose.
 
-## Maturity as at 4 September 2026
+## Maturity as at 3 December 2026
 
 - **NOW:** Apple iPhone Parts and Service History can remain visible to a new owner on supported devices. Ford's VIN-linked Digital Service Record carries history to subsequent owners and allows controlled independent-repairer contributions. EU automotive law provides a mature sector precedent for repairer access/write to manufacturer-held central records.
 - **EMERGING:** similar item-linked history in more product categories, DPP access models for lifecycle actors and common semantics for service events and evidence status.

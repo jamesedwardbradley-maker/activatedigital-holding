@@ -154,8 +154,9 @@
     history = await get('history', {id: current.unit_id, limit: '20'});
     if (!keepReview && !review && options && options.session && turn === generation) {
       try {
-        var r = await fetch('/batteries/api/session/' + encodeURIComponent(options.session) + '/service-review?event=replace_module', {credentials: 'same-origin'});
-        var found = r.ok ? await r.json() : null; if (found && (found.open || []).length) review = found;
+        var r = await fetch('/batteries/api/session/' + encodeURIComponent(options.session) + '/service-review', {credentials: 'same-origin'});
+        var found = r.ok ? await r.json() : null;
+        if (turn === generation && found && found.receipt) review = found;
       } catch (_) {}
     }
   }
@@ -219,6 +220,7 @@
     var T = P().T, fromBattery = !!(options && options.session), title = (focus && focus.name) || (current ? kindOf(current) : w('service_title'));
     var sub = current ? esc(serialLabel(current)) + (current.revision ? ' · <span class="cs-pill">' + esc(kids.length === 1 ? T.part_1 : T.parts_n.replace('{n}', kids.length)) + '</span>' : '') : '';
     var html = '<div class="cs-workspace cs-page">' + head(title, sub, !fromBattery || (options && options.fromList));
+    if (options && options.historyUrl) html += '<p><a href="' + esc(options.historyUrl) + '">Back to passport history</a></p>';
     var message = notice || (draft && draft.phase === 'conflict' ? w('stale_version') : '');
     if (message) html += '<p class="cs-notice" role="status">' + esc(message) + '</p>';
     if (!current) {
@@ -378,7 +380,15 @@
       }
     },
     back: async function () { current = history = receipt = locationRead = opened = review = focus = entryTarget = options = draft = compared = batteries = null; notHeld = false; kids = []; notice = ''; acceptContext(await still(client.current(null))); return loadHome(); },
-    print: function () { try { sessionStorage.setItem('ad_label_preselect', JSON.stringify({gtin: focus && focus.gtin, issued: focus && focus.uid, serial: focus && focus.serial, owner: auth && auth.user && auth.user.uid})); } catch (_) {} if (window.SignalHub) window.SignalHub.go('labels'); },
+    print: function () {
+      var battery = batteryFocus(context);
+      if (battery && current) {
+        var target = {gtin: battery.gtin, issued: battery.uid, serial: battery.serial, owner: auth && auth.user && auth.user.uid};
+        if (current.unit_id !== context.battery_unit_id) target.unit_ids = [current.unit_id];
+        try { sessionStorage.setItem('ad_label_preselect', JSON.stringify(target)); } catch (_) {}
+      }
+      if (window.SignalHub) window.SignalHub.go('labels');
+    },
     scan: function () { ADCodeScanner.open({words: context.words, onValue: function (value) { var input = host && host.querySelector('[name=identity]'); if (input) { input.value = value; task(actions.open); } }}); },
     member: async function (target) { current = (await get('asset', {id: target.dataset.unit})).asset; opened = null; history = receipt = locationRead = null; await view(true); },
     location: async function () { locationRead = null; locationRead = await get('location', {id: current.unit_id}); },
@@ -487,6 +497,16 @@
     },
     leave: function () { capture(); if (window.ADCodeScanner) ADCodeScanner.close(); if (host) { generation++; client.reset(); host.onclick = host.onchange = host.onkeydown = null; host = null; } },
     render: async function (element, target, extra) {
+      if (!target && !extra && location.pathname.replace(/\/$/, '') === '/workspace/components') {
+        var session = new URLSearchParams(location.search).get('battery');
+        if (session && /^J-[a-f0-9]{12}$/.test(session)) {
+          var historyUrl = '/workspace/product/' + encodeURIComponent('BT-' + session) + '#history';
+          var product = window.SignalBatteries && window.SignalBatteries.row('BT-' + session);
+          target = {session: session};
+          extra = {session: session, name: product && product.name, historyUrl: historyUrl,
+            openPassport: function () { location.assign(historyUrl); }};
+        }
+      }
       var key=JSON.stringify([target||null,extra&&extra.session||null]);
       if(host===element&&renderKey===key&&element.querySelector('.cs-workspace'))return;
       renderKey=key;

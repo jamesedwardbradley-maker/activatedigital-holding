@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "**One physical 2D barcode can support several jobs. It works only when the legal requirements, product identity, encoded syntax, scanner estate and web architecture are compatible.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -36,6 +36,22 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng",
+   "name": "Regulation (EU) 2025/40 on packaging and packaging waste"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  },
   {
    "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
    "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline 1.1.0"

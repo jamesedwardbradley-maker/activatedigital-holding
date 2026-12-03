@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "A data space is not the database where a Digital Product Passport lives. It is the environment around cross-company data exchange: who can participate, how data can be discovered, what policies apply, how agreements are made and how selected information moves between parties.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -30,6 +30,18 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, ESPR"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised DPP standards"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 on the DPP Registry"
+  },
   {
    "url": "https://blueprint.dssc.eu/",
    "name": "Data Spaces Support Centre Blueprint v3.0"

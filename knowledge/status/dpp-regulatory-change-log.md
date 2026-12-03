@@ -1,7 +1,7 @@
 # Digital Product Passport Regulatory Change Log
 
 Source: https://activatedigital.ai/knowledge/status/dpp-regulatory-change-log
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: A dated record of material EU Digital Product Passport legal, standards and Registry changes, with the Knowledge pages each change affects.
 
 ## In 60 seconds
@@ -12,7 +12,7 @@ There is no single DPP clock. A change log should tell you **what moved**, not r
 - Regulation (EU) 2026/1778 was published on 17 July 2026 and entered into force on 6 August 2026.
 - Decision (EU) 2026/1736 cited six DPP harmonised-standard references. No later OJ decision adding EN 18239 and EN 18246 was located to 20 September 2026.
 - Regulation (EU) 2026/1738 entered into force on 13 August 2026. Its DCVP obligation starts on 1 September 2032, adopted.
-- The iron and steel delegated act and the battery access-rights implementing act are both shown at Q4 2026, indicative.
+- The iron and steel delegated act is shown at Q4 2026 and the battery access-rights implementing act at Q1 2027, both indicative.
 This page records material source changes that alter a Digital Product Passport legal status, standards position, Registry workflow, official guidance state or a current answer elsewhere in ActivateDigital Knowledge. It is not a DPP news feed.
 
 If you need the business decision rather than the source history, use the [DPP Regulation Action Radar](https://activatedigital.ai/knowledge/regulation/what-applies-today). If you need the underlying subject, follow the affected Knowledge page from the entry.
@@ -200,7 +200,7 @@ These are **watch triggers**, not promises or binding deadlines.
 
 ### Remaining two DPP standards
 
-The Commission's DPP timeline currently shows an **indicative September 2026** implementing decision for the remaining two standards. As at 20 September 2026, Decision (EU) 2026/1736 still contains six cited references in the primary evidence located. EN 18239 and EN 18246 have advanced technically, but no later OJ citation decision was located. The next material event is the publication of a new or amending OJ decision, not the calendar turning to September.
+The Commission's DPP timeline currently shows an **indicative November 2026** implementing decision for the remaining two standards. As at 3 December 2026, Decision (EU) 2026/1736 still contains six cited references in the primary evidence located. EN 18239 and EN 18246 have advanced technically, but no later OJ citation decision was located. The next material event is the publication of a new or amending OJ decision, not the indicative month passing.
 
 [Commission DPP timeline](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en)
 
@@ -210,7 +210,7 @@ The Commission currently shows an **indicative Q4 2026** point for the iron and 
 
 ### Battery access-rights implementing act
 
-The Commission DPP timeline also identifies an **indicative Q4 2026** implementing act on battery-passport access rights. Until the act is adopted, the indicative timetable is a monitoring trigger rather than the final rule.
+The Commission DPP timeline also identifies an **indicative Q1 2027** implementing act on battery-passport access rights. Until the act is adopted, the indicative timetable is a monitoring trigger rather than the final rule.
 
 ## Vehicle DCVP technical implementation
 

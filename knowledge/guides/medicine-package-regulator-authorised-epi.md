@@ -1,7 +1,7 @@
 # Can You Scan a Medicine Package to Open Regulator-Authorised ePI?
 
 Source: https://activatedigital.ai/knowledge/guides/medicine-package-regulator-authorised-epi
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Regulator-authorised electronic product information now exists in the EU, but scanning any medicine package to reach the current authorised ePI is not yet a deployed EU-wide route. See what is in place and what is still missing.
 
 ## In 60 seconds
@@ -143,7 +143,7 @@ Recheck this page if EMA or the Heads of Medicines Agencies publish a final pack
 
 While package-scan policy remains active, this boundary should be checked frequently.
 
-**Status as at 4 September 2026:** the regulator-authorised ePI rail is real; the universal consumer package-scan route is not.
+**Status as at 3 December 2026:** the regulator-authorised ePI rail is real; the universal consumer package-scan route is not.
 
 ## Keep exploring
 

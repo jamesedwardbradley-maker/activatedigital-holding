@@ -1,7 +1,7 @@
 # Smart Clothing and Connected Textiles: Textile Product, Electronics or Both?
 
 Source: https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: A connected garment can be textile, electronic, radio, battery-containing and digital at once. See which EU rules apply and what is still product-specific.
 
 ## In 60 seconds

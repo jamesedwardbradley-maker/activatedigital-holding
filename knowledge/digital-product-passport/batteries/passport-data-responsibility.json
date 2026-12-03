@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility",
  "title": "Who Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?",
- "description": "Article 77(4) puts passport accuracy on the operator placing the battery on the market. How a passport shows what is declared, estimated or not stated.",
+ "description": "Who is accountable for battery passport data, what written authorisation permits and how to show declared, estimated and unresolved values with their evidence.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": null,
+ "direct_answer": "**Short answer:** The economic operator placing the battery on the EU market is responsible for accurate, complete and up-to-date passport information under Article 77(4). Written authorisation can delegate the work while that responsibility remains with the operator. A clear provenance display identifies the issuer, evidence and status of each value. Applicability, the required method and operator approval still need separate review.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-11-07",
@@ -19,6 +19,10 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng",
+   "name": "Regulation (EU) 2023/1542, Article 77"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
    "name": "Commission FAQ on the battery passport"
   },
@@ -27,8 +31,8 @@
    "name": "Catena-X PCF Rulebook v4"
   },
   {
-   "url": "https://globalbattery.org/battery-passport-mvp-pilots",
-   "name": "GBA battery passport pilots"
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+   "name": "Version 4 data-point guidance"
   }
  ],
  "glossary_terms": [

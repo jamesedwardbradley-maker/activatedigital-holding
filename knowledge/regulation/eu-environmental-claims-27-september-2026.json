@@ -4,11 +4,11 @@
  "description": "EU environmental claims rules have applied since 27 September 2026. What you can still claim, what is now prohibited or constrained and the evidence to hold.",
  "territory": "reg",
  "category": null,
- "direct_answer": "Businesses can still make environmental claims to EU consumers after 27 September 2026. The change is that several familiar practices become expressly prohibited or more tightly controlled under the Unfair Commercial Practices Directive, as amended by Directive (EU) 2024/825.",
- "last_verified": "2026-09-01",
+ "direct_answer": "Businesses can still make environmental claims to EU consumers after 27 September 2026. The change is that several familiar practices became expressly prohibited or more tightly controlled under the Unfair Commercial Practices Directive, as amended by Directive (EU) 2024/825.",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#legislation-32024l0825",
@@ -19,12 +19,16 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng",
+   "name": "Directive (EU) 2024/825, Official Journal text"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=oj%3AL_202400825",
    "name": "National transposition measures for Directive (EU) 2024/825"
   },
   {
    "url": "https://commission.europa.eu/document/download/3c257883-bb2a-4dd9-a6dc-501d587bb34f_en?filename=faq-empowerting-consumers-gtd.pdf",
-   "name": "European Commission, Questions and Answers on Directive (EU) 2024/825, June 2026"
+   "name": "European Commission, Questions and Answers on Directive (EU) 2024/825, September 2026"
   },
   {
    "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",

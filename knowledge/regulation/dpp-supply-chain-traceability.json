@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**No EU rule says that every Digital Product Passport requires a complete, multi-tier, end-to-end supply-chain traceability system.** ESPR says DPP requirements should improve product traceability along the value chain, but the information that must appear in a passport is set by the rules that apply to the relevant product group.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-07",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781, especially Article 9 and Recital 32"
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
    "name": "European Commission, Digital Product Passport"

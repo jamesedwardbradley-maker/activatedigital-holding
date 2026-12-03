@@ -4,11 +4,11 @@
  "description": "Every term used across ActivateDigital Knowledge, defined once and linked to the canonical page that owns it.",
  "territory": "data",
  "category": null,
- "direct_answer": null,
- "last_verified": "2026-09-03",
+ "direct_answer": "Every term used across ActivateDigital Knowledge, defined once, with the canonical page that owns each one. A reference to look a term up in, not an article to read through. It is deliberately **one page, not 83 thin pages**. Definitions here are short. The linked canonical Knowledge page owns the deeper explanation, examples and edge cases. Where the law, standards or source version changes the meaning, the glossary entry should move with that source.",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -127,12 +127,20 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "EUR-Lex, Regulation (EU) 2024/1781 (ESPR)"
+  },
+  {
    "url": "https://eur-lex.europa.eu/",
    "name": "EUR-Lex, the official EU law database"
   },
   {
    "url": "https://www.iso.org/standard/84426.html",
-   "name": null
+   "name": "https://www.iso.org/standard/84426.html"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/956/",
+   "name": "https://eur-lex.europa.eu/eli/reg/2023/956/"
   },
   {
    "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/",
@@ -140,7 +148,23 @@
   },
   {
    "url": "https://www.iso.org/standard/72532.html",
-   "name": null
+   "name": "https://www.iso.org/standard/72532.html"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2008/1272/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2008/1272/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
@@ -151,12 +175,28 @@
    "name": "European Commission, Implementing and delegated acts"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "EUR-Lex, Commission Implementing Regulation (EU) 2026/1778"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1115",
+   "name": "https://eur-lex.europa.eu/eli/reg/2023/1115"
+  },
+  {
    "url": "https://echa.europa.eu/scip-database",
    "name": "ECHA, SCIP Database"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+   "name": "https://eur-lex.europa.eu/eli/dir/2024/825/oj"
+  },
+  {
    "url": "https://ref.gs1.org/standards/epcis/2.0.1/",
-   "name": null
+   "name": "https://ref.gs1.org/standards/epcis/2.0.1/"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj",
+   "name": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   },
   {
    "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
@@ -164,19 +204,23 @@
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
-   "name": null
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
   },
   {
    "url": "https://eur-lex.europa.eu/procedure/EN/2023_85",
-   "name": null
+   "name": "https://eur-lex.europa.eu/procedure/EN/2023_85"
   },
   {
    "url": "https://ref.gs1.org/standards/genspecs/",
-   "name": null
+   "name": "https://ref.gs1.org/standards/genspecs/"
   },
   {
    "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
-   "name": null
+   "name": "https://ref.gs1.org/guidelines/2d-in-retail/"
   },
   {
    "url": "https://ref.gs1.org/standards/digital-link/",
@@ -196,27 +240,59 @@
   },
   {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/642/register",
-   "name": null
+   "name": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/642/register"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2019/1020/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2019/1020/oj"
   },
   {
    "url": "https://www.iso.org/standard/84427.html",
-   "name": null
+   "name": "https://www.iso.org/standard/84427.html"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2017/745/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj",
+   "name": "EUR-Lex, Commission Implementing Decision (EU) 2026/1736"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj",
+   "name": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj"
   },
   {
    "url": "https://echa.europa.eu/safety-data-sheets",
-   "name": null
+   "name": "https://echa.europa.eu/safety-data-sheets"
   },
   {
    "url": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html",
-   "name": null
+   "name": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html"
   },
   {
    "url": "https://ref.gs1.org/standards/global-traceability/2.0.0/",
-   "name": null
+   "name": "https://ref.gs1.org/standards/global-traceability/2.0.0/"
   },
   {
    "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
    "name": "GS1, GS1 Digital Link URI Syntax 1.7.0"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2012/19/oj",
+   "name": "https://eur-lex.europa.eu/eli/dir/2012/19/oj"
   },
   {
    "url": "https://eur-lex.europa.eu/content/help/my-eurlex/my-rss-feeds.html?locale=en",

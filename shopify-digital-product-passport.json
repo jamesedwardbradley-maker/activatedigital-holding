@@ -9,13 +9,13 @@
  },
  "applicationCategory": "BusinessApplication",
  "dateModified": "2026-10-01",
- "description": "Build a Digital Product Passport (DPP) from your Shopify store. Install from the Shopify App Store or upload a CSV. We ask only what it cannot prove.",
- "headline": "Shopify Digital Product Passport",
+ "description": "Build a textile passport from your Shopify catalogue. Install the app or upload an export, review the evidence and answer the genuine gaps.",
+ "headline": "Build a textile passport from your Shopify catalogue",
  "inLanguage": "en-GB",
  "isPartOf": {
   "@id": "https://activatedigital.ai/#site"
  },
- "name": "Shopify Digital Product Passport (DPP) Tool",
+ "name": "Shopify Digital Product Passport (DPP) Software",
  "operatingSystem": "Web browser",
  "provider": {
   "@id": "https://activatedigital.ai/#org"

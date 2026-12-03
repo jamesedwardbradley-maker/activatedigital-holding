@@ -214,7 +214,7 @@ What is worth watching is narrower than the noise around it: the remaining stand
 
 Only the last of the five steps requires talking to anybody outside your business. The rest is an afternoon with your own catalogue, and it makes every later decision cheaper and several of them reversible. The identifier outlives the mark that carries it, which is why [choosing a carrier is an architecture decision rather than a printing one](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works).
 
-The outcome you are working towards is [one code, printed once, that keeps resolving](https://activatedigital.ai/#live-passport), whatever you point it at afterwards.
+The outcome you are working towards is [one code, printed once, that keeps resolving](https://activatedigital.ai/#outputs), whatever you point it at afterwards.
 
 You can [check a GTIN's length and check digit](https://activatedigital.ai/gtin-checker) in your browser before you map it to anything. Nothing is uploaded.
 

@@ -1,7 +1,7 @@
 # When Does Lifecycle Data Need to Follow the Individual Product?
 
 Source: https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See when lifecycle decisions need item-level continuity and when model, lot, part or measured condition is enough for repair, reuse or recycling.
 
 ## In 60 seconds
@@ -173,7 +173,7 @@ This answer should be revisited if:
 - repair, resale or remanufacturing standards establish repeatable cross-company history transfer;
 - scaled deployments show that item-level histories materially change decisions now handled by type, part or direct sensing;
 - new evidence shows that a currently item-level decision can reliably move to a coarser or measurement-led model.
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 ## Keep exploring
 

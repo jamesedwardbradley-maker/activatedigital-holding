@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Yes, but the barcode does not stop the sale by itself. A retail 2D barcode can support expiry stop-sale when the required product and expiry data are encoded, the scanner and software decode that data and the retailer's host or POS applies a rule that blocks or flags the sale.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

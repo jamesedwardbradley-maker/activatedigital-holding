@@ -1,7 +1,7 @@
 # DPP Data Requirements: Mandatory, Conditional and Voluntary Information
 
 Source: https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Learn how to distinguish mandatory, conditional and voluntary Digital Product Passport data without turning guidance or future policy work into a universal field checklist.
 
 ## In 60 seconds

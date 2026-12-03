@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "A **Digital Product Passport (DPP)** and an **Environmental Product Declaration (EPD)** are different information objects. An EPD is an environmental declaration built around quantified environmental information and life-cycle assessment principles under an EPD programme and ISO 14025:2026, while a DPP is a broader digital product-information mechanism whose required content depends on the applicable product rules.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-07",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -25,12 +25,20 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+   "name": "Regulation (EU) 2024/3110, Construction Products Regulation, European Union / EUR-Lex, especially Articles 75-78. Official text"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/cpr-2024-revision_en",
    "name": "CPR 2024 revision, European Commission DG GROW. Official page"
   },
   {
    "url": "https://www.iso.org/standard/87610.html",
    "name": "ISO 14025:2026, Environmental statements and programmes for products - Environmental product declarations (EPDs), ISO. Public scope and abstract used; full normative text is not reproduced. Official page"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/2024-06-28/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, European Union / EUR-Lex. Official text"
   }
  ],
  "glossary_terms": [

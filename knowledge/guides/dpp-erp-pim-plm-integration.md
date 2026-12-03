@@ -1,7 +1,7 @@
 # How to Connect a DPP to ERP, PIM and PLM Without a Second Product Master
 
 Source: https://activatedigital.ai/knowledge/guides/dpp-erp-pim-plm-integration
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: A DPP should publish governed projections from ERP, PIM, PLM and event systems, not become another master. See the runtime integration architecture.
 
 ## In 60 seconds

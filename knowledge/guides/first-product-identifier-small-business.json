@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Do not start by buying or printing a barcode. Start by asking **what is already identifying the product and who owns that identity**.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-07",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -37,6 +37,10 @@
   {
    "url": "https://www.gs1uk.org/about-us/membership/get-a-barcode",
    "name": "GS1 UK, Get a barcode"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "European Union, Regulation (EU) 2024/1781 Ecodesign for Sustainable Products Regulation"
   },
   {
    "url": "https://ref.gs1.org/standards/genspecs/",

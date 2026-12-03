@@ -1,7 +1,7 @@
 # How We Know: Sources, Status and Evidence for Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/methodology
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: How ActivateDigital distinguishes EU law, adopted future rules, official development, adjacent law and uncertainty in Digital Product Passport research.
 
 ## In 60 seconds
@@ -12,7 +12,7 @@ ActivateDigital separates **what the law requires**, **what has been adopted but
 - A Working Plan date is not a deadline. A compliance date needs an adopted legal basis and the applicable application provisions.
 - A Commission or JRC study is not binding law. The May 2026 textile DPP study is not the final textile delegated act.
 - Not established does not mean No. The evidence has not reached the threshold to state the claim with greater certainty.
-- Battery access rights: Article 77(9) set **18 August 2026**. That statutory deadline has passed and the Commission currently signals Q4 2026 delivery.
+- Battery access rights: Article 77(9) set **18 August 2026**. That statutory deadline has passed and the Commission currently signals Q1 2027 delivery.
 This page explains the **regulatory evidence method** used for the Digital Product Passport Observatory. It is separate from **product evidence**: how a business proves that a particular product contains 80% cotton, has a given test result or was made at a particular facility. For product evidence, use [Passport Evidence: How We Know, and What a Blank Means](https://activatedigital.ai/knowledge/evidence). For all categories, use [Digital Product Passport Requirements by Product Category](https://activatedigital.ai/knowledge/digital-product-passport). For how the engine decides product values, use [the product truth methodology behind the engine](https://activatedigital.ai/methodology).
 
 ## Regulatory evidence versus product evidence
@@ -269,9 +269,9 @@ The method is:
 
 Battery Regulation Article 77(9) set **18 August 2026** as the date by which the Commission should adopt the detailed legitimate-interest implementing act.
 
-The Commission's current DPP roadmap instead shows **Q4 2026**.
+The Commission's current DPP roadmap instead shows **Q1 2027**.
 
-The Observatory does not silently replace the statutory date with the roadmap date. It records that the statutory deadline has passed and that the Commission currently signals Q4 2026 delivery.
+The Observatory does not silently replace the statutory date with the roadmap date. It records that the statutory deadline has passed and that the Commission currently signals Q1 2027 delivery.
 
 ## What "Last verified" means, and when a page is rechecked
 

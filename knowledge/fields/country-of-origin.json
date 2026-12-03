@@ -10,7 +10,24 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/oj/direct-access.html",
+   "name": "Combined Nomenclature, annual amending regulation to Annex I of (EEC) 2658/87"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql",
+   "name": "Shopify Admin API product and inventory item documentation"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#traceability"
  ],

@@ -1,7 +1,7 @@
 # Does better product information sell more? What the evidence actually shows
 
 Source: https://activatedigital.ai/knowledge/guides/does-better-product-information-sell-more
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: The commercial case for structured product data rests on three numbers that circulate constantly and none of them survives being looked up. Behind them, in a category worth billions, there are two controlled experiments. Both are about radio tags, both are more than a decade old, neither is in apparel and their own finding is that the effect ranges from nothing to enormous depending on what the product is.
 
 ## In 60 seconds
@@ -188,4 +188,4 @@ Cited as a model, on the strength of its own authors' labelling of it as analysi
 - Retail operational figures from till and inventory deployments Operator reporting
 Cited for the existence and general magnitude of measured operational benefits and for the reason they exist, which is pre-existing instrumentation with a baseline.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**EPREL does not simply become the Digital Product Passport. But the EU is now explicitly designing the two systems so equivalent model data does not have to be reported twice.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -29,6 +29,10 @@
    "name": "European Commission, ESPR Working Plan 2025-2030, section 3.2 - EPREL as an example of an alternative digital system providing equivalent information"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), Article 9 - DPP content, model/batch/item granularity and exemption where another Union digital system achieves the relevant objectives"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0565",
    "name": "COM(2026) 565 - proposed once-only principle and EPREL-DPP Registry interlink"
   },
@@ -38,7 +42,11 @@
   },
   {
    "url": "https://energy-efficient-products.ec.europa.eu/suppliers_en",
-   "name": "European Commission, EPREL information for product suppliers - model registration, public/compliance systems and optional commercial name, GTIN and model picture from 20 July 2026"
+   "name": "European Commission, EPREL information for product suppliers - model registration, public/compliance systems and optional commercial name and GTIN, and model picture from 20 July 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 - DPP Registry implementation and semantic repository"
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0565",

@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "An on-product code can move information from a physically constrained pack into a digital presentation. That presentation is easier to navigate, enlarge, hear or operate with assistive technology. The code is only the route: accessibility depends on the destination, its content and the interaction design.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code#legislation-32019l0882",
@@ -29,6 +29,10 @@
   {
    "url": "https://www.w3.org/TR/WCAG22/",
    "name": "W3C, Web Content Accessibility Guidelines (WCAG) 2.2: current normative web-accessibility standard for digital presentation."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng",
+   "name": "Directive (EU) 2019/882: binding EU accessibility law within its scope. It is not used here as a universal optical-code requirement."
   },
   {
    "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC134602",

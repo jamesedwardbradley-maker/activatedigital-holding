@@ -1,7 +1,7 @@
 # Can One Product Identity Orchestrate Warranty, Repair and Returns?
 
 Source: https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Product identity can join warranty, repair, recall, parts and returns workflows, but identity is not ownership, entitlement or action authority.
 
 ## In 60 seconds
@@ -222,7 +222,7 @@ The questions this page usually raises next.
 - [CompareNext questionCan Repair History Follow a Product to Its Next Owner?Repair history can already follow a product to its next owner inside governed ecosystems such as Apple and Ford.→](https://activatedigital.ai/knowledge/guides/repair-history-across-ownership)
 - [CompareNext questionWhat Has to Be True Before an AI Agent Can Act on a Specific Product?See the stack an AI agent needs to act on a specific product: identity, governed data, trust, authorisation, a callable service and…→](https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product)
 
-## Sources as at 4 September 2026
+## Sources as at 3 December 2026
 
 Key sources used for this article include:
 
@@ -262,4 +262,4 @@ Key sources used for this article include:
 
 **Boundary:** these sources establish that product identity can join existing service and decision systems. They do not establish that identity proves ownership or entitlement, that diagnostics settle every claim, that cross-brand interoperability is solved or that persistent identity causally reduces returns fraud.
 
-**Last verified:** 4 September 2026.
+**Last verified:** 3 December 2026.

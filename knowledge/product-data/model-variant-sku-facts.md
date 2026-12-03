@@ -1,7 +1,7 @@
 # Which Product Facts Belong at Model, Variant and SKU Level?
 
 Source: https://activatedigital.ai/knowledge/product-data/model-variant-sku-facts
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Learn which product facts should live at model, variant, SKU, batch or item level, how inheritance works and how to avoid duplicated or wrongly scoped data.
 
 ## In 60 seconds
@@ -507,15 +507,15 @@ Also worth reading
 
 - GS1 GTIN Management Standard, Release 1.1, September 2023
 - GS1 General Specifications, current repository version 26.0.0
-- Schema.org `ProductGroup`, which represents a group of products varying by defined properties and allows shared properties to sit on the group
+- [Schema.org `ProductGroup`](https://schema.org/ProductGroup), which represents a group of products varying by defined properties and allows shared properties to sit on the group
 **Documented system behaviour**
 
-- Shopify Help Centre, Variants
-- Shopify Help Centre, Using SKUs to manage your inventory
+- [Shopify Help Centre, Variants](https://help.shopify.com/en/manual/products/variants)
+- [Shopify Help Centre, Using SKUs to manage your inventory](https://help.shopify.com/en/manual/products/inventory/getting-started-with-inventory/sku)
 **Related Knowledge**
 
-- Digital Product Passport Granularity: Model, Batch or Item?
-- Digital Product Passport Identifiers
+- [Digital Product Passport Granularity: Model, Batch or Item?](https://activatedigital.ai/knowledge/guides/granularity)
+- [Digital Product Passport Identifiers](https://activatedigital.ai/knowledge/fields/identifiers)
 - Is Your Product Data Ready for a DPP?
-- Passport Evidence: How We Know, and What a Blank Means
+- [Passport Evidence: How We Know, and What a Blank Means](https://activatedigital.ai/knowledge/evidence)
 The placement rules in this article are **our own recommendations**, not a universal product-data standard.

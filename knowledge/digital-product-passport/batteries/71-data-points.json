@@ -1,14 +1,14 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points",
  "title": "What Are the 71 Battery Passport Data Points, and Which Are Actually Required?",
- "description": "The Commission's August 2026 guidance breaks the Batteries Regulation into 71 rows. Which bind, which are conditional, which apply to your battery type.",
+ "description": "Which of the 71 Battery Passport guidance rows apply? Check category, legal conditions, timing, repeated information, model or item level and evidence.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": "The Commission's 71 data points are a guidance map across battery categories. They are not 71 universal mandatory fields. For a particular battery, start with its legal category, check when each underlying requirement applies, then establish the evidence owner, access rights and whether the value describes the model or the individual battery.13",
- "last_verified": "2026-09-01",
+ "direct_answer": "The Commission’s **71 guidance rows** are not 71 identical duties. For each battery, establish its category, the condition and application date behind each requirement, its evidence and whether the information describes the model or an individual battery. Guidance rows, operational field groups and nested schema leaves count different things.",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
@@ -25,24 +25,68 @@
  ],
  "primary_sources": [
   {
-   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf",
-   "name": "European Commission, Guidance Document: Digital Batteries Passport – data points by category, version 2.0, 15 August 2026."
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+   "name": "European Commission, Digital Batteries Passport: data points by category, Version 4, 19 November 2026. Cover and non-binding status; printed p. 4 change log; rows 1–71 and closing remarks. The change log compares with version 3. Earlier article editions used v2.0 of 15 August and v3.2 of 19 October 2026. Summaries are adapted."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
-   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport, 21 August 2026."
+   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport, 21 August 2026. Historical announcement and explanation of the guidance's nonbinding role."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng",
+   "name": "Regulation (EU) 2023/1542, consolidated reference dated 13 August 2026, especially Articles 3, 7, 8, 10, 13, 14, 48, 52, 77 and 78 and Annexes VI, VII and XIII. The acts published in the Official Journal are authoritative; the consolidation is a reading aid. The original article used the 31 July 2025 consolidation, retained here as historical provenance."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng/pdf",
+   "name": "Regulation (EU) 2023/1542, Annex XIII in the 31 July 2025 consolidated PDF. Historical source retained for the original point-44 comparison; use source 3 for the current legal reference."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/1561/oj",
+   "name": "Regulation (EU) 2025/1561, adopted 18 July 2025, published 30 July 2025, Article 1(a), amending the Article 48(1) due-diligence date to 18 August 2027."
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
-   "name": "European Commission, Omnibus IV digitalisation and common-specifications proposal, COM(2025) 504."
+   "name": "European Commission, COM(2025) 504: digitalisation and alignment of common specifications, 21 May 2025. Proposal retained for legislative history, not cited as adopted law."
+  },
+  {
+   "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.pdf",
+   "name": "European Parliament, P10_TA(2026)0385, first-reading position of 24 November 2026, opening resolution, Article 8 and Annex V(3). Proposed stationary-BESS instructions/safety addition and 30-month application delay. Final enactment and its calendar application date are not established by this position. The earlier Commission simplification-tracker check of 28 October 2026 recorded provisional agreement and remains legislative history."
   },
   {
    "url": "https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en",
-   "name": "European Commission, Simplification tracker, Omnibus IV status."
+   "name": "https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
-   "name": "European Commission, Digital Product Passport portal and implementation timeline. Related: Battery Digital Product Passport Requirements"
+   "name": "European Commission, Digital Product Passport portal and implementation timeline, checked 29 November 2026. Battery access act: indicative Q1 2027 milestone; passport application: 18 February 2027. A roadmap is not an adopted act."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+   "name": "European Commission, DPP resources and documentation, used to locate Version 4, 19 November 2026. Record the PDF edition as well as its download address."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "European Commission, EU Digital Product Passport FAQ for Batteries, first edition, manuscript completed September 2026; relevant questions 1.4, 2.1, 6.3, 7.1–7.3 and 8.1–8.7. Retained in the 29 November source review as official explanatory guidance. Its first public due-diligence report year conflicts with V4 row 19; neither source amends the Regulation."
+  },
+  {
+   "url": "https://thebatterypass.eu/news/now-published-data-attribute-longlist-v2-0-and-data-model-v2-0/",
+   "name": "BatteryPass-Ready, Data Attribute Longlist v2.0 and Data Model v2.0 release, 27 August 2026. Industry implementation resources."
+  },
+  {
+   "url": "https://batterypass-ready.gefeg.com/changelog",
+   "name": "GEFEG, BatteryPass-Ready test-environment changelog, 16 October 2026 release. Industry schema/profile and API test behaviour, not EU legal certification."
+  },
+  {
+   "url": "/battery-passport-software",
+   "name": "Battery Passport software"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "European Commission, Digital Product Passport for Batteries. The 19 October 2026 update, checked 28 October, is retained as historical numbering provenance. Current row descriptions use source 1, Version 4."
   }
  ],
  "glossary_terms": [

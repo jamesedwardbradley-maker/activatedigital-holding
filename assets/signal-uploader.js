@@ -687,8 +687,14 @@ async function scanPDF(file){
 async function handleFile(f){
   const name=(f.name||"").toLowerCase();const type=f.type||"";scanStatus("",null);
   if(type==="text/csv"||/\.(csv|xlsx|xls)$/.test(name)||/spreadsheet|excel/.test(type)){scanStatus("Reading your file…","busy");let grid;try{grid=await fileToGrid(f);}catch(err){scanStatus("Couldn't read that file ("+err.message+").","warn");return;}scanStatus("",null);openImporter(grid,f.name);return;}
-  if(type==="application/pdf"||name.endsWith(".pdf")){scanStatus("Reading the PDF and looking for barcodes…","busy");let codes=[];try{codes=await scanPDF(f);}catch(err){scanStatus(err.message,"warn");return;}if(!codes.length){return visionExtract(f,"application/pdf");}runList(codes.map(matchProduct));scanStatus("Found "+codes.length+" product"+(codes.length>1?"s":"")+" in the PDF.");return;}
-  if(type.startsWith("image/")||/\.(jpe?g|png|gif|webp|bmp)$/.test(name)){return visionExtract(f, type||"image/jpeg");}
+  if(type==="application/pdf"||name.endsWith(".pdf")){scanStatus("Reading the PDF and looking for barcodes…","busy");let codes=[];try{codes=await scanPDF(f);}catch(err){scanStatus(err.message,"warn");return;}if(!codes.length){offerAiRead(f,"application/pdf","No barcode was found in the PDF.","warn");return;}runList(codes.map(matchProduct));offerAiRead(f,"application/pdf","Found "+codes.length+" product"+(codes.length>1?"s":"")+" in the PDF.");return;}
+  if(type.startsWith("image/")||/\.(jpe?g|png|gif|webp|bmp)$/.test(name)){
+    
+    scanStatus("Reading the barcode from your photo…","busy");
+    let codes=[];try{codes=await scanImage(f);}catch(e){}
+    if(codes&&codes.length){runList(codes.map(matchProduct));offerAiRead(f,type||"image/jpeg","Read "+codes.length+" barcode"+(codes.length>1?"s":"")+".");}
+    else offerAiRead(f,type||"image/jpeg","No barcode was found in the photo.","warn");
+    return;}
   scanStatus("Unsupported file. Upload a CSV, Excel or PDF file. A photo of a barcode works too.","warn");
 }
 
@@ -707,23 +713,27 @@ async function visionBuild(g,ui){
   try{const r=await fetch(base+"/api/build",{method:"POST",headers:{"Content-Type":"application/json"},
     body:JSON.stringify({gtin:g,user_input:ui})});return r.ok?await r.json():null;}catch(e){return null;}
 }
+ 
+function aiReadButton(act){return '<button type="button" class="btn ai-read" data-act="'+act+'" style="margin-left:10px;font:inherit;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid var(--cobalt);background:#fff;color:var(--cobalt-dark);cursor:pointer">Read with AI</button>';}
+function aiReadPaused(r,j){return r&&r.status===429&&j&&j.error==="ai_daily_cap";}
+function offerAiRead(f,media,msg,kind){
+  scanStatus((msg?msg+" ":"")+aiReadButton("ai-read"),kind);
+  const el=document.getElementById("scanmsg");const b=el&&el.querySelector('[data-act="ai-read"]');
+  if(b)b.onclick=function(){if(b.disabled)return;b.disabled=true;visionExtract(f,media);};
+}
 async function visionExtract(f,media){
   const base=visionApi();
-  if(!base){scanStatus("Vision needs the builder online.","warn");return;}
+  if(!base){scanStatus("AI reading needs the service online.","warn");return;}
   scanStatus("Reading your label…","busy");
   let b64;try{b64=await fileB64(f);}catch(e){scanStatus("Couldn't read that file.","warn");return;}
   let res;
   try{
     const r=await fetch(base+"/api/extract",{method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({filename:f.name||"",media_type:media||f.type||"image/jpeg",content_base64:b64})});
-    if(r.status===503){ 
-      scanStatus("Reading the barcode from your photo…","busy");
-      let codes=[];try{codes=await scanImage(f);}catch(e){}
-      if(codes&&codes.length){runList(codes.map(matchProduct));scanStatus("Read "+codes.length+" barcode"+(codes.length>1?"s":"")+".");}
-      else scanStatus("Vision isn't switched on yet, and no barcode was found in the photo.","warn");
-      return;
-    }
-    if(!r.ok){scanStatus("Couldn't read that image right now.","warn");return;}
+      body:JSON.stringify({filename:f.name||"",media_type:media||f.type||"image/jpeg",content_base64:b64,read_with_ai:true})});
+    if(r.status===429){let j=null;try{j=await r.json();}catch(e){}
+      if(aiReadPaused(r,j)){scanStatus("AI reading is paused until midnight.","warn");return;}}
+    if(r.status===503){scanStatus("AI reading isn't switched on yet.","warn");return;}
+    if(!r.ok){scanStatus("Couldn't read that file with AI right now.","warn");return;}
     res=await r.json();
   }catch(e){scanStatus("Couldn't reach Vision right now.","warn");return;}
   if(!res||res.readable===false){scanStatus("That image was hard to read. Try a sharper, straight-on photo in good light.","warn");return;}
@@ -1362,14 +1372,20 @@ function uploadDoc(inp){var a=ACTIVE[0];if(!a)return;var f=inp.files&&inp.files[
   if(SERVER_API){try{(window.ADFetch||window.fetch)(SERVER_API+"/api/evidence",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({gtin:g,type:"certificate",filename:f.name,content_base64:b64})}).catch(function(){});}catch(e){}}
   if(!SERVER_API){markDoc(a,f.name);if(note)note.textContent="Filed "+f.name+".";return;}
   var media=f.type||(/\.pdf$/i.test(f.name)?"application/pdf":"image/jpeg");
-  try{(window.ADFetch||window.fetch)(SERVER_API+"/api/extract",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({filename:f.name,media_type:media,content_base64:b64,doc_type:"certificate"})})
-   .then(function(r){if(r.status===503){if(note)note.textContent="Reading isn't switched on yet, filed "+f.name+" by name.";markDoc(a,f.name);return null;}return r.ok?r.json():null;})
-   .then(function(res){if(!res)return;
-     if(res.readable===false||!res.fields||!Object.keys(res.fields).length){if(note)note.textContent="Couldn't read fields from "+f.name+", filed it by name. Add details above if needed.";markDoc(a,f.name);return;}
-     if(note)note.textContent="";evReview(res,a,f.name);
-   }).catch(function(){if(note)note.textContent="Couldn't read that document right now, filed "+f.name+" by name.";markDoc(a,f.name);});
-  }catch(e){markDoc(a,f.name);}
+  markDoc(a,f.name);
+  if(note){note.innerHTML="Filed "+esc(f.name)+". "+aiReadButton("ai-read-doc");
+   var b=note.querySelector('[data-act="ai-read-doc"]');if(b)b.onclick=function(){if(b.disabled)return;b.disabled=true;readDocWithAi(a,f.name,media,b64);};}
  };rd.readAsDataURL(f);}
+function readDocWithAi(a,fname,media,b64){var note=document.getElementById("docnote");if(note){note.className="hint";note.textContent="Reading "+fname+" with AI…";}
+ try{(window.ADFetch||window.fetch)(SERVER_API+"/api/extract",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({filename:fname,media_type:media,content_base64:b64,doc_type:"certificate",read_with_ai:true})})
+  .then(function(r){if(r.status===429)return r.json().then(function(j){if(aiReadPaused(r,j)&&note)note.textContent="AI reading is paused until midnight. "+fname+" is filed by name.";return null;},function(){return null;});
+    if(r.status===503){if(note)note.textContent="AI reading isn't switched on yet. "+fname+" is filed by name.";return null;}
+    if(!r.ok){if(note)note.textContent="Couldn't read "+fname+" with AI right now. It is filed by name.";return null;}return r.json();})
+  .then(function(res){if(!res)return;
+    if(res.readable===false||!res.fields||!Object.keys(res.fields).length){if(note)note.textContent="Couldn't read fields from "+fname+", filed it by name. Add details above if needed.";return;}
+    if(note)note.textContent="";evReview(res,a,fname);
+  }).catch(function(){if(note)note.textContent="Couldn't read "+fname+" with AI right now. It is filed by name.";});
+ }catch(e){}}
 function openComplete(){var a=ACTIVE[0];var m=memberOf(a);
  var h=pmHero("Complete details",a,{});
  h+='<div class="lead">Add the details only you hold. Each one closes a retailer requirement, lifts your readiness score and flows into the passport and the submission pack. Saved to your product record, so they persist and reload next time.</div>';
@@ -2010,12 +2026,25 @@ window.renderProducts=renderProducts;window.openProduct=openProduct;window.pmCop
       var b64 = String(rd.result || "").split(",")[1] || "";
       var media = file.type || (/\.pdf$/i.test(file.name) ? "application/pdf" : "image/jpeg");
       try { (window.ADFetch||window.fetch)(SERVER_API + "/api/evidence", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ gtin: PRODUCT_GTIN, type: "certificate", filename: file.name, content_base64: b64 }) }).catch(function () {}); } catch (e) {}
-      (window.ADFetch||window.fetch)(SERVER_API + "/api/extract", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ filename: file.name, media_type: media, content_base64: b64, doc_type: "certificate" }) })
-        .then(function (r) { if (r.status === 503) { host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">Reading is not switched on yet. The document is filed by name.</div>'; return null; } return r.ok ? r.json() : null; })
-        .then(function (res) { if (!res) { if (host.innerHTML.indexOf("filed by name") < 0) host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">Could not read that document right now.</div>'; return; } if (res.readable === false || !res.fields || !Object.keys(res.fields).length) { host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">Could not read fields from ' + esc(file.name) + '. It is filed by name.</div>'; return; } host.innerHTML = wsReviewHTML(res, file.name); })
-        .catch(function () { host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">Could not read that document right now.</div>'; });
+      host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">' + esc(file.name) + ' is filed. ' + aiReadButton("ws-ai-read") + '</div>';
+      var b = host.querySelector('[data-act="ws-ai-read"]');
+      if (b) b.onclick = function () { if (b.disabled) return; b.disabled = true; wsReadWithAi(file.name, media, b64); };
     };
     rd.readAsDataURL(file);
+  }
+  function wsReadWithAi(fname, media, b64) {
+    var host = document.getElementById("ws-evpanel"); if (!host) return;
+    var said = function (t) { host.innerHTML = '<div class="ev-done" style="color:var(--ink-faint)">' + t + '</div>'; };
+    said('<span class="ad-spinner" role="status"><span class="ad-spinner__mark" aria-hidden="true"></span><span class="ad-spinner__label">Loading</span></span> Reading ' + esc(fname) + ' with AI&hellip;');
+    (window.ADFetch||window.fetch)(SERVER_API + "/api/extract", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ filename: fname, media_type: media, content_base64: b64, doc_type: "certificate", read_with_ai: true }) })
+      .then(function (r) {
+        if (r.status === 429) return r.json().then(function (j) { if (aiReadPaused(r, j)) said("AI reading is paused until midnight. The document is filed by name."); return null; }, function () { return null; });
+        if (r.status === 503) { said("AI reading is not switched on yet. The document is filed by name."); return null; }
+        if (!r.ok) { said("Could not read that document with AI right now. It is filed by name."); return null; }
+        return r.json();
+      })
+      .then(function (res) { if (!res) return; if (res.readable === false || !res.fields || !Object.keys(res.fields).length) { said('Could not read fields from ' + esc(fname) + '. It is filed by name.'); return; } host.innerHTML = wsReviewHTML(res, fname); })
+      .catch(function () { said("Could not read that document with AI right now. It is filed by name."); });
   }
   function wsCommitEvidence() {
     var host = document.getElementById("ws-evpanel"); if (!host) return;

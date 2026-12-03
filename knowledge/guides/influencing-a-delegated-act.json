@@ -1,19 +1,46 @@
 {
  "url": "https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act",
  "title": "How to get a say before the rules for your products are written",
- "description": "The rules for your product group have not been written. Four routes exist for having a say before they are, spread across five Commission websites.",
+ "description": "Four routes can help a business contribute before an ESPR product measure is adopted. Check which route is open for the product group.",
  "territory": "impl",
  "category": null,
- "direct_answer": "The requirements for most product groups are not written yet, which is the reason so much of this site says nothing is settled. The corollary gets almost no attention: **a rule that has not been written is a rule somebody is still writing.**",
- "last_verified": "2026-08-28",
+ "direct_answer": "Many ESPR product-specific requirements remain in preparation. Preparatory studies and Forum work can contain substantive options before the formal draft is published.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec/2024/2779/oj/eng",
+   "name": "Commission Decision (EU) 2024/2779 setting up the Ecodesign Forum"
+  },
+  {
+   "url": "https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&groupID=3969",
+   "name": "Register of Commission expert groups, entry for the Ecodesign Forum, and the application form"
+  },
+  {
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14591-Sustainable-products-exemptions-to-prohibiting-the-destruction-of-unsold-apparel-and-footwear_en",
+   "name": "Have your say, exemptions to prohibiting the destruction of unsold apparel and footwear, initiative 14591"
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/642/register",
+   "name": "Preparatory studies, stakeholder registration"
+  },
+  {
+   "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts_en",
+   "name": "Implementing and delegated acts, law making process"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#espr",
+  "https://activatedigital.ai/knowledge/glossary#jrc",
   "https://activatedigital.ai/knowledge/glossary#market-surveillance"
  ],
  "watch": [],

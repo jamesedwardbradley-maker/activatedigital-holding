@@ -98,7 +98,10 @@ html.ui-v2 .btn-primary,html.ui-v2 .btn.primary,html.ui-v2 .rm-start-go,html.ui-
 html.ui-v2 .btn-primary:hover,html.ui-v2 .btn.primary:hover,html.ui-v2 .rm-start-go:hover,html.ui-v2 .rm-nb-go:hover,html.ui-v2 #wsJourney .jb-go:hover{background:var(--v2-cobalt-deep)!important;border-color:var(--v2-cobalt-deep)!important}
 html.ui-v2 .btn-primary:active,html.ui-v2 .rm-start-go:active{background:#16409a!important}
 html.ui-v2 #dvCreate2{background:var(--v2-cobalt-tonal)!important;color:var(--v2-cobalt-deep)!important;border:1px solid var(--v2-cobalt-tonal)!important}
-html.ui-v2 #side.osx-side .addp,html.ui-v2.ui-b #side.osx-side .addp{background:var(--v2-cobalt-tonal)!important;border:1px solid var(--v2-cobalt)!important;color:var(--v2-cobalt-deep)!important}
+
+html.ui-v2 #side.osx-side .addp,html.ui-v2.ui-b #side.osx-side .addp{background:var(--v2-cobalt)!important;border:1px solid var(--v2-cobalt)!important;color:#fff!important;justify-content:center!important;text-align:center!important;padding-inline:14px!important}
+html.ui-v2 #side.osx-side .addp:hover,html.ui-v2.ui-b #side.osx-side .addp:hover{background:var(--v2-cobalt-deep)!important;border-color:var(--v2-cobalt-deep)!important}
+html.ui-v2 #side.osx-side .addp.is-gated{background:var(--v2-cobalt-tonal)!important;border-color:var(--v2-cobalt-tonal)!important;color:var(--v2-cobalt-deep)!important;cursor:default}
 html.ui-v2 dialog.cs-scanner .cs-actions button:first-child,html.ui-v2.ui-b .v2-peek .v2-open{background:var(--v2-cobalt)!important;border-color:var(--v2-cobalt)!important;color:#fff!important}
 html.ui-v2 .filterbar .chipf.on{border-color:var(--v2-cobalt)!important;color:var(--v2-cobalt-deep)!important}
 

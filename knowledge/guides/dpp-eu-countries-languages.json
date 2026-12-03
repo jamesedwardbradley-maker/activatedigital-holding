@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Usually, **country and language alone are not reasons to create a new product identity or a second passport**.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -25,8 +25,20 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 7(8), 9(2)(d), 9(2)(e), 27(7), 29(4) and 30."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 Relevant here: Articles 2, 8, 11 and 12, including multilingual labels and definitions in the semantic repository."
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/consumers_en",
    "name": "European Commission, DPP for Consumers Supports the Commission's current description of DPP product information being accessible in multiple languages."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
   }
  ],
  "glossary_terms": [

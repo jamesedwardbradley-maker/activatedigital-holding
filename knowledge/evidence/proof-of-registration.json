@@ -9,8 +9,28 @@
  "verified_label": "Sources as at",
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry#legislation-32014r0910",
+   "celex": "32014R0910",
+   "name": "Regulation (EU) No 910/2014 on electronic identification and trust services, as amended",
+   "legislationDate": "2014-07-23"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910",
+   "name": "Regulation (EU) No 910/2014 on electronic identification and trust services (eIDAS)"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

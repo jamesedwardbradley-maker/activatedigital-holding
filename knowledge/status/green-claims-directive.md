@@ -1,12 +1,12 @@
 # What Actually Happened to the Green Claims Directive?
 
 Source: https://activatedigital.ai/knowledge/status/green-claims-directive
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: The Green Claims Directive proposal is still ongoing, not binding law. Separate its status from the environmental-claims rules applying from 27 September 2026.
 
 ## In 60 seconds
 
-The proposed **Green Claims Directive is not EU law as at 3 September 2026**. The authoritative EUR-Lex procedure for **2023/0085/COD, COM(2023) 166** is still marked **Ongoing**. That is the status to use, whatever political commentary, negotiating pauses or headlines may say. Separately, binding EU consumer-law changes on environmental claims already exist under **Directive (EU) 2024/825**.
+The proposed **Green Claims Directive is not EU law as at 3 December 2026**. The authoritative EUR-Lex procedure for **2023/0085/COD, COM(2023) 166** is still marked **Ongoing**. That is the status to use, whatever political commentary, negotiating pauses or headlines may say. Separately, binding EU consumer-law changes on environmental claims already exist under **Directive (EU) 2024/825**.
 
 - Directive (EU) 2024/825 is adopted. Member States had to transpose it by 27 March 2026 and apply national measures from **27 September 2026**.
 - Because 2024/825 is a directive, implementation must be checked Member State by Member State.
@@ -55,7 +55,7 @@ If the business question is “what claims can I actually make from 27 September
 
 Not according to the current EUR-Lex procedure checked for this page.
 
-As at 3 September 2026, EUR-Lex labels procedure 2023/0085/COD **Ongoing**. The legal-status page is the right source here because it records the formal procedure, not commentary on whether negotiations are politically likely to continue.
+As at 3 December 2026, EUR-Lex labels procedure 2023/0085/COD **Ongoing**. The legal-status page is the right source here because it records the formal procedure, not commentary on whether negotiations are politically likely to continue.
 
 That doesn't mean the proposal will necessarily become law in its current form. It means the accurate status today is still **proposal / ongoing**.
 

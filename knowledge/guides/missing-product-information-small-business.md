@@ -1,7 +1,7 @@
 # When Product Information Is Missing: Solve It Internally, Ask a Supplier or Use a Specialist?
 
 Source: https://activatedigital.ai/knowledge/guides/missing-product-information-small-business
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: A practical routing guide for missing product data: internal records, supplier evidence, authoritative external sources, specialist help or controlled unknown.
 
 ## In 60 seconds

@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "Do not hand off only the value. Preserve enough context to know what the value describes, how it was established, which product, model, batch or item it belongs to, who issued or holds the evidence and whether it is still current.",
- "last_verified": "2026-09-10",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-10",
- "dateModified": "2026-09-10",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736, harmonised DPP standards, European Commission, 15 July 2026."
+  },
   {
    "url": "https://csrc.nist.gov/pubs/ir/8536/final",
    "name": "NIST IR 8536, Supply Chain Traceability: Manufacturing Meta-Framework, NIST, September 2026."
@@ -32,14 +36,15 @@
   },
   {
    "url": "https://untp.unece.org/docs/specification/DigitalTraceabilityEvents/",
-   "name": "UN Transparency Protocol: Digital Traceability Events, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026."
+   "name": "UN Transparency Protocol: Digital Traceability Events, UN/CEFACT, work in progress / pre-production pilot as checked 3 December 2026."
   },
   {
    "url": "https://untp.unece.org/docs/specification/DigitalProductPassport/",
-   "name": "UN Transparency Protocol: Digital Product Passport, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026."
+   "name": "UN Transparency Protocol: Digital Product Passport, UN/CEFACT, work in progress / pre-production pilot as checked 3 December 2026."
   }
  ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "A cryptographically capable NFC tag can prove that protected key material participated in the implemented protocol. With the right verifier state, it can add useful freshness or replay-resistance signals. It can also carry or expose signed data for a verifier to check. What it still cannot prove by itself is complete physical-product authenticity, true proximity, ownership, entitlement or action authority.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -28,6 +28,10 @@
    "name": "NXP NTAG 424 DNA and its data sheet for secure-tag primitives, counters and verifier-policy limits."
   },
   {
+   "url": "https://www.nxp.com/docs/en/data-sheet/NT4H2421Gx.pdf",
+   "name": "https://www.nxp.com/docs/en/data-sheet/NT4H2421Gx.pdf"
+  },
+  {
    "url": "https://www.st.com/en/nfc/st25ta-eb.html",
    "name": "STMicroelectronics ST25TA-EB for an in-volume secure NFC implementation using on-chip ECDSA and counters."
   },
@@ -36,8 +40,16 @@
    "name": "USENIX NFCGate research and distance-bounding research for the relay boundary."
   },
   {
+   "url": "https://www.usenix.org/conference/16th-usenix-security-symposium/keep-your-enemies-close-distance-bounding-against",
+   "name": "https://www.usenix.org/conference/16th-usenix-security-symposium/keep-your-enemies-close-distance-bounding-against"
+  },
+  {
    "url": "https://carconnectivity.org/car-connectivity-consortium-publishes-digital-key-release-3-0-businesswire/",
    "name": "CCC Digital Key Release 3.0 and Apple car-key security for production architectures that combine authentication with separate proximity mechanisms."
+  },
+  {
+   "url": "https://support.apple.com/guide/security/car-key-transactions-secf6c8f1fa7/1/web/1",
+   "name": "https://support.apple.com/guide/security/car-key-transactions-secf6c8f1fa7/1/web/1"
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32016R0161",

@@ -1,7 +1,7 @@
 # EU Right to Repair Directive: What Businesses Need to Do After 31 July 2026
 
 Source: https://activatedigital.ai/knowledge/regulation/right-to-repair
-Last verified: 3 September 2026
+Last verified: 2 December 2026
 Summary: The Right to Repair transposition deadline has passed. See which products are covered, what businesses must do and why national implementation still matters.
 
 ## In 60 seconds

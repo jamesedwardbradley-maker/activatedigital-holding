@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "methodology",
  "direct_answer": "ActivateDigital separates **what the law requires**, **what has been adopted but applies later**, **what regulators are developing**, **what is required under other law** and **what current evidence does not yet establish**. That separation is necessary because DPP information changes at different speeds and because a Commission study, a Working Plan, an adopted Regulation and a vendor checklist do not have the same legal weight.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -31,12 +31,24 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR)"
+  },
+  {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
    "name": "JRC/Product Bureau, Study in support of the Digital Product Passport for textiles"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
    "name": "European Commission, Textile apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/oj",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and labelling"
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",

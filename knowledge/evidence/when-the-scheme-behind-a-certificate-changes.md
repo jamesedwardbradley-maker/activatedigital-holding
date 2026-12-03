@@ -1,14 +1,14 @@
 # The standard behind your recycled content certificate is being replaced
 
 Source: https://activatedigital.ai/knowledge/evidence/when-the-scheme-behind-a-certificate-changes
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: The standards that produce most recycled and responsible material certificates in textiles are being consolidated into one. The replacement was published in December 2025, becomes effective at the end of 2026, becomes mandatory at the end of 2027 and takes over claims and labels by mid 2029. If you hold a recycled content value that rests on one of those certificates, it has a clock on it that has nothing to do with the certificate's own expiry date.
 
 ## In 60 seconds
 
 Textile Exchange is consolidating its material standards into a single Materials Matter Standard. The standards being folded in include the Global Recycled Standard, the Recycled Claims Standard, the responsible animal fibre standards for wool, alpaca and mohair, plus the Organic Content Standard through a phased pathway. The Content Claim Standard continues separately as the chain of custody instrument.
 
-- Final standard published **12 December 2025**. Transition policy effective 1 April 2026.
+- Final standard published **12 December 2025**. Transition policy published 1 April 2026.
 - Materials Matter becomes effective **31 December 2026**, when eligible organisations can begin being audited to it.
 - Mandatory from **31 December 2027**, with audits conducted to the new standard. All claims and labels must use it from **30 June 2029**.
 - Existing certificates do not stop being valid. Certificates under the current standards continue to be issued through the transition.
@@ -18,7 +18,7 @@ The published transition runs like this.
 | Date | What happens |
 |---|---|
 | 12 December 2025 | Final standard published |
-| 1 April 2026 | Transition policy effective |
+| 1 April 2026 | Transition policy published |
 | 31 December 2026 | Materials Matter becomes effective, and eligible organisations can begin being audited to it |
 | 31 December 2027 | Becomes mandatory, with audits conducted to the new standard |
 | 30 June 2029 | All claims and labels must use the new standard |
@@ -96,10 +96,10 @@ Also worth reading
 - [Textile Exchange, Materials Matter standards transition](https://textileexchange.org/materials-matter-standards-transition/) Secondary sourceStandards organisation, primary
 Read at the scheme owner's own transition page. Used for the consolidation scope, that it brings together the responsible animal fibre standards, the Global Recycled Standard and the Recycled Claims Standard with the Organic Content Standard on a phased pathway, that the Content Claim Standard continues separately, and for the five published dates in the table. The Materials Matter Standard itself was not read, so nothing here describes its criteria.
 
-- Textile Exchange transition policy, effective 1 April 2026 Standards organisation
+- Textile Exchange transition policy, published 1 April 2026 Standards organisation
 Cited for the existence and effective date of the transition policy and for the fact that organisations holding current certifications transition through it. The policy document was not read.
 
 - Chain of custody and invalidation research across six certification schemes and two standards stacks, compiled 27 August 2026 Field research
 Used for two claims carried from our existing position: that no laboratory test at scale determines recycled from virgin origin, and that no scheme examined operates automatic invalidation propagation.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

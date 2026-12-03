@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "A Digital Product Passport can provide useful repair information when four things line up: the product is covered by a rule that requires a DPP; that rule requires information that can change the repair decision; the repairer has the right to access that information; and the record is tied to the right product, version, batch or item and is still accurate.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -31,20 +31,32 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, especially Articles 9 to 11. Official Journal / EUR-Lex"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en",
-   "name": "European Commission, Digital Product Passport for Repairers and Recyclers. Checked 3 September 2026"
+   "name": "European Commission, Digital Product Passport for Repairers and Recyclers. Checked 3 December 2026"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
-   "name": "European Commission, Digital Product Passport FAQs. Checked 3 September 2026"
+   "name": "European Commission, Digital Product Passport FAQs. Checked 3 December 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries, especially Articles 77 and 78 and Annex XIII. Consolidated text checked 3 December 2026"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
    "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport, 21 August 2026"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj/eng",
+   "name": "Directive (EU) 2024/1799 on common rules promoting the repair of goods. EUR-Lex"
+  },
+  {
    "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en",
-   "name": "European Commission, Directive on repair of goods. Checked 3 September 2026"
+   "name": "European Commission, Directive on repair of goods. Checked 3 December 2026"
   }
  ],
  "glossary_terms": [

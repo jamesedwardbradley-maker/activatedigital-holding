@@ -1,7 +1,7 @@
 # Who Can Update a Digital Product Passport After It Has Been Created?
 
 Source: https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Manufacturers, providers, repairers and recyclers do not all have the same DPP edit rights. See how product-specific permissions and EU Registry verification fit together.
 
 ## In 60 seconds
@@ -360,4 +360,4 @@ Related resources this page depends on.
 - **European Commission, DPP for Repairers and Recyclers**
 [https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en) Supports the current Commission description of the information repairers and recyclers may access, while confirming that exact information depends on product group and law.
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

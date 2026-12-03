@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "An AI agent does not prove permission to buy with one credential. A trustworthy purchase needs a chain of evidence: the merchant recognises the agent, the user's intent is captured deterministically, the exact checkout falls inside that permission, payment authority is verified, constraints remain valid and the merchant or payment network understands the trust framework.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

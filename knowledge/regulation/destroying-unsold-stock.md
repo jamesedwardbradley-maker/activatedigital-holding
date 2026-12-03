@@ -1,7 +1,7 @@
 # EU Ban on Destroying Unsold Textiles: What Applies from 19 July 2026
 
 Source: https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock
-Last verified: 3 September 2026
+Last verified: 2 December 2026
 Summary: Large enterprises can no longer destroy covered unsold apparel and footwear under ESPR. See scope, SME timing, disclosure and what to do now.
 
 ## In 60 seconds

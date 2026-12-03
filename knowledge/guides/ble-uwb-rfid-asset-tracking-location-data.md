@@ -1,14 +1,14 @@
 # Can You Track Products with BLE or UWB Without Tracking People?
 
 Source: https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: BLE, UWB and RFID create different location evidence. Learn what each observation proves, what silence means and when asset tracking becomes people tracking.
 
 ## In 60 seconds
 
 Yes. A business can track products or assets without necessarily creating a person-tracking system, but only if the architecture keeps observation, inference and person linkage separate.
 
-- W3C defines browser geolocation accuracy as a radius with a **95%** confidence level, for the hosting device rather than the product.
+- W3C defines browser geolocation accuracy as a radius with a **68%** confidence level (one standard deviation), for the hosting device rather than the product.
 - Bluetooth RSSI is not a universal exact-distance measurement. Walls, bodies, orientation and device differences change readings.
 - Bluetooth Channel Sounding arrived in Bluetooth Core 6.0. Core 6.2 and Core 6.3 added security and accuracy improvements.
 - Under GDPR, location or proximity data becomes personal data where it relates to an identified or identifiable person. A product tag gives no immunity.
@@ -23,7 +23,7 @@ A product tag does not create legal or privacy immunity. If a carried object is 
 
 Location systems fail when they store the conclusion but throw away the observation that created it.
 
-A browser geolocation call, for example, returns location associated with the hosting device. W3C also defines the accuracy value as a radius with a 95% confidence level. That is not the same as proving the exact location of the physical product being scanned.
+A browser geolocation call, for example, returns location associated with the hosting device. W3C also defines the accuracy value as a radius with a 68% confidence level (one standard deviation). That is not the same as proving the exact location of the physical product being scanned.
 
 Likewise, a BLE receiver that hears an advertisement has observed a radio transmission under particular conditions at a particular time. NIST’s work on BLE proximity estimation is a strong counterweight to overclaiming: signal strength is affected by environment, orientation, obstruction and radio conditions. Hearing a transmission does not, by itself, prove exact distance, continuous presence, ownership or human interaction.
 
@@ -163,7 +163,7 @@ The questions this page usually raises next.
 - [Evidence behind thisNext questionWhen Does Product Proximity Become a Permission?See when UWB, Bluetooth or other proximity evidence can safely inform a product action, why proximity is not permission and what…→](https://activatedigital.ai/knowledge/labs/product-proximity-permission)
 - [Related questionNext questionHow Can Product Presence Become a Business Event Without a Manual Scan?See how RFID reads and sensor measurements become governed business events through association, context, filtering and business…→](https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan)
 
-## Sources as at 4 September 2026
+## Sources as at 3 December 2026
 
 Key sources used for this article include:
 
@@ -192,4 +192,4 @@ Key sources used for this article include:
 
 **Boundary:** these sources establish what different spatial observations can support, how uncertainty enters the system and when product-location data can become person-linked. They do not establish that receiver observation equals exact position, that silence equals absence or that a technology label guarantees secure ranging.
 
-**Last verified:** 4 September 2026.
+**Last verified:** 3 December 2026.

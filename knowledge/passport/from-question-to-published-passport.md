@@ -1,7 +1,7 @@
 # From Question to Published Passport: The Five Steps, and Who Does Each One
 
 Source: https://activatedigital.ai/knowledge/passport/from-question-to-published-passport
-Last verified: 28 August 2026
+Last verified: 28 November 2026
 Summary: The five steps between deciding you need a product passport and having one that works: identifier, carrier, resolver, access and staying alive.
 
 ## In 60 seconds
@@ -10,9 +10,9 @@ Summary: The five steps between deciding you need a product passport and having 
 
 - Article 10(4) of the Ecodesign for Sustainable Products Regulation requires the backup copy when the product is placed on the market. Hosting it yourself does not satisfy it.
 - Identifiers cover products, economic operators and facilities, with product identity at model, batch or item level. The level is the hardest decision to reverse.
-- A passport's possible content is bounded to a closed list of twelve elements. The delegated act for each product group decides who sees which.
+- Annex III groups possible passport content into categories, including information required by applicable product law. The product rules determine the required data and access rights; the categories are not twelve fixed fields.
 - Hosting or backing up a passport does not move responsibility. The verified economic operator stays the controller of the data it submits.
-- For most categories no delegated act exists yet. The page puts no date on any of the five steps.
+- For textiles no delegated act has been adopted. Other product groups need their own applicable rules checked; this page puts no date on the five steps.
 They come in that order because each one rests on the one before it. An identifier with no carrier is a key in somebody's database. A carrier with no resolver is a printed square. A resolver with no access rules answers everybody the same way. A record that stops being reachable when the business holding it stops trading fails the one durability test the framework does set.
 
 None of this is a compliance schedule. Whether a passport is required for your product, and from when, is a separate question, and the dates are on [the DPP timeline](https://activatedigital.ai/knowledge/digital-product-passport/timeline).
@@ -21,9 +21,9 @@ For textile products, an incomplete starting record is not a reason to begin wit
 
 ## Step 1. Allocate an identifier
 
-The European standard on unique identifiers for digital product passports establishes identifiers for products, for economic operators and for facilities. Product identification is available at model, batch or item level.
+ESPR requires unique product, operator and facility identifiers where specified by the applicable product rules. The product-specific act determines whether the passport is at model, batch or item level; citing a standard does not settle that choice.
 
-Three identifiers, answering three different questions, belonging to three different owners. Most catalogues hold one of the three. The level you allocate at is the hardest decision to reverse, because it is printed on goods that stay in circulation.
+Three identifier types answer different questions about the product and the parties or facilities behind it. Their administration depends on the applicable rules and issuing arrangements. The level you allocate at is the hardest decision to reverse, because it is printed on goods that stay in circulation.
 
 Who does it: the operator, using an issuing scheme. What it turns on: which level the applicable product rules require, which is decided by the product-specific act rather than by the framework.
 
@@ -33,7 +33,7 @@ Owned by [the three identifiers](https://activatedigital.ai/knowledge/fields/the
 
 Six things have to still be working for a scan in five years to do anything, and the printed square is only one of them. The architecture with the best chance puts everything volatile at the far end and keeps the printed part small, stable and boring.
 
-Which identifier goes inside the mark, and what allocating one commits you to, is the step above. This step is the mark and the chain behind it, and the usual way the identifier is written into it is a [GS1 Digital Link](https://activatedigital.ai/knowledge/fields/gs1-digital-link).
+Which identifier goes inside the mark, and what allocating one commits you to, is the step above. This step is the mark and the chain behind it, and one standards-based way to encode the identifier is a [GS1 Digital Link](https://activatedigital.ai/knowledge/fields/gs1-digital-link).
 
 Who does it: the operator, usually through whoever prints the label or the packaging. What it turns on: how long the goods stay in circulation, because the mark cannot be recalled.
 
@@ -41,9 +41,9 @@ Owned by [choosing a carrier that still works](https://activatedigital.ai/knowle
 
 ## Step 3. Make the scan resolve
 
-Four things happen, in that order, every time somebody scans. A device reads the carrier. The carrier yields an address. A service matches the identifier inside that address against something it holds. It answers with a redirect to a target address that somebody chose in advance.
+A scan reads the carrier and can yield an address containing an identifier. A resolver can use that identifier and the requested link type to select a target, return a default link or provide a linkset. The response depends on the request and resolver configuration.
 
-The address the carrier yields is usually a [GS1 Digital Link](https://activatedigital.ai/knowledge/fields/gs1-digital-link), and only the last of those four steps is governed by a standard, which is a resolver standard rather than a passport standard. It says what the service must do when it is asked, what it must say when it holds nothing and what it must never do. It says very little about what sits at the target address.
+The identifier, data carrier and resolver each have relevant standards, while the applicable product rules determine the passport data, access rights and carrier conditions. The [GS1 resolver specification](https://ref.gs1.org/standards/resolver/) describes how a resolver responds to a request; it does not by itself define the passport content at the target address.
 
 Who does it: whoever runs the resolver, which may be the operator, a provider or a third party. What it turns on: who owns the domain those printed codes resolve to, which is a commercial question with a very long tail.
 
@@ -51,11 +51,11 @@ Owned by [what happens when you scan](https://activatedigital.ai/knowledge/passp
 
 ## Step 4. Decide who sees what
 
-The framework is built for differentiated access. It names a long list of actors who reach a passport according to their respective access rights, it bounds what a passport may contain to a closed list of twelve elements, and it hands the question of who gets which of them, and who may write to the record, to the delegated act covering each product group.
+The framework supports differentiated access. Article 9 requires the applicable product rules to identify the actors entitled to access particular information and the actors allowed to create or update it. Annex III groups possible content into categories rather than prescribing twelve fixed fields.
 
 The horizontal framework deliberately does not give one actor universal edit rights. Who may update a passport depends on which data is being changed, which actor is making the change and what the applicable product law allows that actor to do.
 
-Who does it: the delegated act for the product group decides the rule, and the operator implements it. What it turns on: whether an act exists for the product group yet. For most categories it does not.
+Who does it: the delegated act for the product group decides the rule, and the operator implements it. What it turns on: whether an act exists for the product group yet. For textiles none has been adopted; other product groups may already have applicable DPP rules under their own Union law.
 
 Owned by [who sees what](https://activatedigital.ai/knowledge/passport/who-sees-what) and [who can update a DPP](https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp).
 
@@ -63,9 +63,9 @@ Owned by [who sees what](https://activatedigital.ai/knowledge/passport/who-sees-
 
 The framework requires a passport to stay available for at least the expected lifetime of the product, and the requirement is written to hold after insolvency, liquidation or cessation of activity. Somebody drafting that sentence expected passports to outlive the businesses that made them.
 
-It supplies exactly one mechanism for it. Article 10(4) of the Ecodesign for Sustainable Products Regulation requires the economic operator, when placing the product on the market, to make available a backup copy of the passport through a digital product passport service provider. That is not optional and it is not satisfied by hosting it yourself.
+Article 10(4) of the Ecodesign for Sustainable Products Regulation requires the economic operator, when placing the product on the market, to make available a backup copy through a digital product passport service provider. Article 11 separately sets technical and continued-availability duties. Hosting the primary copy yourself does not replace the independent backup.
 
-Who does it: an independent third-party service provider, authorised by the operator. What it turns on: the contract, because almost everything that decides whether the copy is usable later is contractual rather than statutory.
+Who does it: an independent third-party service provider, authorised by the operator. What it turns on: the contract, because the legal duties need a workable arrangement for access, recovery and continuity in the provider contract.
 
 Owned by [when the link dies](https://activatedigital.ai/knowledge/passport/when-the-link-dies).
 
@@ -95,7 +95,7 @@ Every item on this short list is answerable in a sentence by a provider that has
 
 ## What this page does not do
 
-It does not say a passport is required for your product. That depends on the product-specific act, and where one does not exist there is no passport duty to plan around yet.
+It does not say a passport is required for your product. That depends on the product-specific act, and where no applicable product-specific act or other Union law imposes one, this page does not create a duty.
 
 It does not put a date on any of the five steps. Dates belong to instruments and they are kept on [the DPP timeline](https://activatedigital.ai/knowledge/digital-product-passport/timeline).
 

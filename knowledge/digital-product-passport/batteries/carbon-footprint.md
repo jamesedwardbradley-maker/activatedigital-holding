@@ -2,146 +2,114 @@
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint
 Last verified: 7 November 2026
-Summary: **Short answer:** Not in the declared row. The carbon footprint on an EU battery passport is a declared value under Article 7 of Regulation (EU) 2023/1542, calculated from the maker's own production data under a Commission method that is still a draft. No maker we have checked has published one. None is legally due yet for any category. What you can do is show an indicative estimate beside the blank, clearly labelled as yours, built from chemistry, capacity, factory country and warranty, with a range. This guide explains the law, the unit trap that catches almost everyone and the method we use.
+Summary: **Short answer:** Not in the Article 7 declaration row. An indicative estimate, a supplier-issued voluntary footprint and a statutory carbon footprint declaration are different evidence objects. A statutory declaration must meet the applicable method, evidence and verification requirements for that battery model and manufacturing plant. A maker's name or permission to publish does not establish that. Check the battery category and Article 7 timing, then use the documents you already hold to identify what can be published and what still needs evidence.
 
-- The declared carbon footprint is per kWh of total energy delivered over the service life, not per kWh of capacity.
-- Industrial batteries: due the later of **18 February 2026** and 18 months after both Commission acts take effect. No method act is drafted.
-- An indicative estimate is shown in its own block with a range; no performance class is derived from it.
+- Check both the unit and the system boundary: capacity-based study results and service-based footprints are not interchangeable.
+- Article 7 has separate declaration, performance-class and maximum-footprint clocks, with category-specific dates and secondary-act conditions.
+- Distinguish an indicative estimate, a voluntary supplier study and an applicable statutory declaration before publishing a value.
 
 ## What does the Regulation ask for?
 
-Article 7(1) requires "a carbon footprint declaration" for "each battery model per manufacturing plant" containing, among other things, "the carbon footprint of the battery, calculated as kg of carbon dioxide equivalent per one kWh of the total energy provided by the battery over its expected service life", the same figure "differentiated according to life cycle stage" and "a web link giving access to a public version of the study supporting the carbon footprint values" ([Regulation (EU) 2023/1542, Article 7](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng)). It applies to electric vehicle batteries, rechargeable industrial batteries over 2 kWh and light means of transport batteries. Not to SLI or portable batteries.
+Article 7(1) requires "a carbon footprint declaration" for "each battery model per manufacturing plant" containing, among other things, "the carbon footprint of the battery, calculated as kg of carbon dioxide equivalent per one kWh of the total energy provided by the battery over its expected service life", the same figure "differentiated according to life cycle stage" and "a web link giving access to a public version of the study supporting the carbon footprint values" ([Regulation (EU) 2023/1542, Article 7 and Annex II](https://eur-lex.europa.eu/eli/reg/2023/1542/oj)). It applies to electric vehicle batteries, rechargeable industrial batteries over 2 kWh and light means of transport batteries. Not to SLI or portable batteries.
 
 Annex II sets the method. The functional unit is "one kWh (kilowatt-hour) of the total energy provided by the battery system over the battery's service life". The four stages are raw material acquisition and pre-processing, main product production, distribution, then end of life and recycling. The use phase is excluded. Point 5 is the one that decides whether an estimate can ever be a declaration: "all activity data related to the battery's anode, cathode, electrolyte, separator and cell-casing shall refer to a specific battery model produced in a specific production plant. Accordingly, no default activity data shall be used."
 
-Annex XIII point 1(c) puts "the carbon footprint information referred to in Article 7(1) and (2)" in the public part of the passport. Article 7(2) adds a performance class from A to E on a label; Article 7(3) adds a maximum threshold later still.
+Annex XIII point 1(c) puts the carbon footprint information referred to in Article 7(1) and (2) in the public part of the passport. Article 7(2) establishes performance classes and labelling, with the details set by the relevant measures. Article 7(3) adds maximum carbon footprint thresholds on separate category-specific clocks. The Regulation does not itself establish a fixed five-class A-to-E scheme.
 
 ## When is it due?
 
-Each Article 7 date is the later of a fixed date and a lag after both the delegated act (the method) and the implementing act (the format) enter into force.
+The table gives **statutory base dates and offsets**, not confirmed application dates. For a declaration or performance-class duty, use the latest of the base date and each required [delegated act](https://activatedigital.ai/knowledge/glossary#delegated-act) or [implementing act](https://activatedigital.ai/knowledge/glossary#implementing-act) entry-into-force date plus its offset. Maximum-footprint thresholds instead depend on the relevant threshold delegated act. The battery passport start date does not replace these Article 7 rules.
 
-| Category | Declaration (Art 7(1)) | Performance class (Art 7(2)) | Status of the acts on 6 November 2026 |
+| Category | Declaration: base date; act offset | Performance class: base date; act offset | Maximum footprint: base date; act offset |
 |---|---|---|---|
-| Electric vehicle batteries | 18 Feb 2025 or 12 months after both acts | 18 Aug 2026 or 18 months after | Method: draft published 30 April 2024, feedback closed 28 May 2024, not adopted ([Have your say 13877](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13877-Carbon-footprint-methodology-for-electric-vehicle-batteries_en)). Format: draft, not adopted. Classes: no draft |
-| Industrial batteries over 2 kWh (home and commercial storage included) | 18 Feb 2026 or 18 months after both acts | 18 Aug 2027 or 18 months after | Method: no draft act published ([Have your say 14313](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14313-Carbon-footprint-methodology-for-industrial-batteries_en)). JRC technical rules exist |
-| Light means of transport batteries | 18 Aug 2028 or 18 months after both acts | 18 Feb 2030 or 18 months after | JRC first draft rules of 23 June 2025; no act |
-| Industrial batteries with external storage | 18 Aug 2030 or 18 months after | 18 Feb 2032 or 18 months after | Nothing published |
+| Electric vehicle batteries | 18 February 2025; 12 months | 18 August 2026; 18 months | 18 February 2028; 18 months |
+| Rechargeable industrial batteries above 2 kWh, except those with exclusively external storage | 18 February 2026; 18 months | 18 August 2027; 18 months | 18 February 2029; 18 months |
+| Light means of transport batteries | 18 August 2028; 18 months | 18 February 2030; 18 months | 18 August 2031; 18 months |
+| Rechargeable industrial batteries above 2 kWh with external storage | 18 August 2030; 18 months | 18 February 2032; 18 months | 18 August 2033; 18 months |
 
-The arithmetic is plain. For an industrial battery, the declaration cannot be due before 18 months after an act that has not been drafted. The Commission guidance of 19 October 2026 marks data points 17 and 18 "Not to be filled/displayed as of February 2027- format still to be specified in the upcoming implementing act" ([Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)).
+For declarations, the required acts set the calculation and verification method and declaration format. For performance classes, they set the classes and the label/declaration format. For maximum footprints, the dependency is the threshold delegated act. Check all relevant entry-into-force dates before calculating an application date. Assess any applicable Article 7(5) exception separately.
+
+The Commission's process records for the methods: [EV carbon footprint methodology initiative (process record)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13877-Carbon-footprint-methodology-for-electric-vehicle-batteries_en) and [Industrial carbon footprint methodology initiative (process record)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14313-Carbon-footprint-methodology-for-industrial-batteries_en).
+
+The Commission's [Version 4 battery passport data-point guidance, 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf) says rows 17 and 18 are not to be filled or displayed as of 18 February 2027 while the format awaits the relevant implementing act. This is non-binding guidance. The Regulation and applicable secondary acts control the duty; a technical report or guidance date is not an operator deadline.
 
 ## The unit trap: per kWh of what?
 
-Every published battery life cycle study you will find reports kilograms of CO2 equivalent per kilowatt hour of capacity. Values for lithium iron phosphate cells sit roughly between 35 and 115 kg CO2e per kWh across the literature. The most cited recent European figures sit in the 50 to 80 band.
+A study expressed in kg CO2e per kWh of battery capacity answers a different question from a footprint per unit of service. For example, the [Minviro study for Transport & Environment](https://uploads.transportenvironment.org/production/files/2022_07_LCA_research_by_Minviro.pdf) uses a battery-pack capacity denominator within a cradle-to-gate boundary. Check the study boundary as well as the unit before comparing figures.
 
-The passport does not use that unit. It divides the whole footprint by the energy the battery delivers over its service life. The JRC's draft rules for industrial batteries set that energy as capacity multiplied by 365 full cycles a year multiplied by the warranty in years, with a five year fallback where no warranty applies ([JRC draft rules for industrial batteries, June 2024](https://eplca.jrc.ec.europa.eu/permalink/battery/CFB_CarbonFootprintRules_IND_June%202024.pdf)). For light means of transport batteries the draft uses 30 cycles a year ([JRC draft rules for LMT batteries, June 2025](https://eplca.jrc.ec.europa.eu/permalink/battery/CFB-LMT_CarbonFootprinBatteries_1st%20Draft.pdf)). The draft EV act uses 60 cycles a year for cars and asks for the result "with a resolution of 0,001 kg CO2-equivalent/kWh" ([draft delegated act, April 2024](https://ec.europa.eu/info/law/better-regulation/api/download/090166e50be27856)).
+Annex II expresses the functional unit in terms of energy provided over the battery's service life. The [JRC industrial-battery calculation rules, April 2025](https://publications.jrc.ec.europa.eu/repository/handle/JRC141282) distinguish repetitive energy supply from on-demand service. That technical proposal expresses repetitive-supply footprints as kg CO2e per lifetime kWh and on-demand footprints as kg CO2e/(kW·min·year). The report covers rechargeable industrial batteries above 2 kWh with exclusively internal storage. Initial usable energy must not be silently replaced with nominal rated capacity.
 
-So a 10 kWh home battery with a 10 year warranty divides its footprint by 36,500 kWh. A footprint of 74 kg CO2e per kWh of capacity becomes about 0.02 kg CO2e per kWh delivered. Both numbers are correct. Only one of them is what the passport asks for. A passport that prints 74 under the Article 7 label is wrong by a factor of several thousand.
+The [JRC LMT-battery calculation rules, November 2026](https://publications.jrc.ec.europa.eu/repository/handle/JRC146122) provide a separate technical basis for that category. Check the application-specific functional unit and service-life assumptions in the relevant method. These JRC reports are technical research, not adopted Article 7 acts. A fixed 365-cycle assumption is not a universal industrial-battery rule.
 
-## How we build an indicative estimate
+For a method based on energy throughput: **kg CO2e per lifetime kWh = assessed life-cycle footprint ÷ lifetime energy delivered**. This relationship only changes the denominator within a consistently scoped assessment. It does not validate the footprint or make a voluntary study statutory. Establish the service-life inputs under the relevant method before using the result.
 
-We call the method CF-1. It runs from data a passport already holds and from public factors with licences that allow commercial use. It produces an ActivateDigital estimate with a range, never a declaration.
+## Evidence an assessment needs
 
-**Inputs from the battery record:** chemistry, capacity in kWh, mass, cell factory country, pack factory country, warranty years and declared cycles where the datasheet gives them, plus the battery category, which picks the lifetime rule.
-
-**Inputs held once, versioned:**
-
-- A chemistry benchmark per kWh of capacity with a low and high, from published studies. For lithium iron phosphate we use a central 65 kg CO2e per kWh with a 50 to 80 range, anchored on a 2025 primary data study that found 50.0 kg CO2e per kWh including recycling ([Jasper et al. 2025, EES Sustainability, CC BY](https://pubs.rsc.org/en/content/articlehtml/2025/ya/d5ya00057b)), a 2024 cell level comparison in the 59 to 70 band and a 2022 pack level figure of 77.9 on the EU grid ([Minviro for Transport and Environment, 2022](https://transportenvironment.org/uploads/files/2022_07_LCA_research_by_Minviro.pdf)). High nickel chemistries use a central 80 with a 55 to 110 range, drawn from European gigafactory modelling that found "from 46.5 to 126.5 kg CO2 eq." depending on chemistry and grid ([Kolahchian Tabrizi et al. 2024, Energy, CC BY](https://re.public.polimi.it/retrieve/f7922227-5925-4b3f-9cad-4f577aeae834/Kolahchian-Bonalumi-Lozza_EU-gigaf_2024.pdf)).
-- Cell manufacturing energy of 30 kWh of electricity per kWh of cell, range 20 to 65, from the Fraunhofer finding that "it takes 20 to 40 kilowatt-hours of energy to produce a battery cell with a storage capacity of one kilowatt-hour" ([Fraunhofer FFB on Degen et al. 2023](https://www.ffb.fraunhofer.de/en/press/nature_study_energy_consumption_of_battery_cell_factories.html)), plus 10 kWh of gas.
-- Grid intensity by country from Ember's yearly electricity data, released under CC BY 4.0: in 2024, China 559, Germany 340, South Korea 410, Poland 608 and the EU 212 grams CO2e per kWh ([Ember yearly electricity data](https://ember-energy.org/data/yearly-electricity-data/)).
-- A natural gas factor of 0.183 and a container ship factor of 0.0161 kg CO2e per tonne kilometre from the UK Government's 2025 conversion factors, under the Open Government Licence ([DESNZ conversion factors 2025](https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025)).
-**The calculation:**
-
-- Grid adjustment = cell electricity × (factory country grid − the 0.25 kg CO2e per kWh reference grid the benchmarks imply).
-- Per kWh of capacity = benchmark + grid adjustment, split into the four Annex II stages: main production is electricity and gas; distribution is pack mass × distance × the freight factor; end of life is the study's recycling adder; raw materials is the remainder.
-- Absolute footprint = per kWh of capacity × capacity.
-- Lifetime energy = capacity × cycles a year under the draft rule for the category × warranty years. Per lifetime kWh = absolute ÷ lifetime energy.
-- Repeat at the low and high ends of the benchmark and the electricity figure to get the range.
-
-## A worked example: 10 kWh LFP home battery made in China
-
-Inputs: LFP, 10 kWh, 91 kg, cells and pack made in China, 10 year warranty, 6,000 cycles on the datasheet, 20,000 km by sea.
-
-| Step | Result |
-|---|---|
-| Grid adjustment | 30 × (0.559 − 0.25) = +9.3 kg CO2e per kWh (range +6 to +20) |
-| Per kWh of capacity | 65 + 9.3 = 74 kg CO2e per kWh (range 56 to 100) |
-| Stage split per kWh | Raw materials about 56, main production about 19, distribution about 3, end of life about 0.5 |
-| Absolute | About 780 kg CO2e for the battery |
-| Lifetime energy, draft industrial rule | 10 × 365 × 10 = 36,500 kWh |
-| Per lifetime kWh | 0.021 kg CO2e per kWh (range 0.015 to 0.028) |
-| Same, using the 6,000 declared cycles instead | 0.013 kg CO2e per kWh |
-
-Two things to notice. The capacity based number carries about a 30 % uncertainty from the benchmark spread alone. The lifetime based number moves by 40 % depending on which lifetime rule applies, which is why the estimate block always names the rule it used. For a light means of transport battery the two draft routes differ by a factor of eight, so for those we show both or neither.
+A defensible assessment needs model and plant data, documented production inputs, a defined life-cycle boundary, traceable factors and service-life evidence appropriate to the application. It must explain the method, allocation choices and limitations before a result can be assessed. A chemistry label, factory country or published average does not establish those inputs for one battery model and plant.
 
 ## How the estimate is shown and how it is not
 
-The declared row reads "Not yet required (Article 7). Not declared by manufacturer." A separate block, headed as an ActivateDigital estimate, carries the central value with its range in both units, the method version, the inputs used, the factor sources and the date. No performance class letter is ever derived from it, because the classes do not exist yet. When the maker declares, the estimate block is replaced, not merged.
+Label the evidence at the point of use. An **indicative estimate** needs its purpose, inputs, assumptions and method stated. A **supplier-issued voluntary footprint** needs the issuer, model/plant scope, method and edition identified. A **statutory Article 7 declaration** must meet the applicable requirements. Keep these labels distinct and do not derive a statutory performance class from an indicative estimate. An unresolved applicable declaration remains an evidence gap, even when its reason is recorded.
 
-This mirrors what the calculation rulebooks themselves require of secondary data. The draft delegated act asks for a data quality rating on the declared value and for every secondary dataset to be reported in the study. The Global Battery Alliance rulebook says a proxy should be documented and "ideally overestimates the GHG impact" ([GBA Greenhouse Gas Rulebook v2.1](https://www.globalbattery.org/media/publications/gba-rulebook-v1rev22-c.pdf)). The Catena-X rulebook says "When using secondary data, a conservative estimate shall be applied" and that proxy data "shall be documented and made transparent" ([Catena-X PCF Rulebook v4](https://catenax-ev.github.io/assets/files/CX-NFR-PCF-Rulebook_v.4.0-760ee9e1d078f76317dc8e91f785d183.pdf)). None of the passport data models, including DIN DKE SPEC 99100, has a flag for "estimated", which is exactly why the estimate needs its own block rather than a footnote on the declared value.
+The [GBA Greenhouse Gas Rulebook v2.1](https://www.globalbattery.org/media/publications/gba-rulebook-v1rev22-c.pdf) and [Catena-X PCF Rulebook v4](https://catenax-ev.github.io/assets/files/CX-NFR-PCF-Rulebook_v.4.0-760ee9e1d078f76317dc8e91f785d183.pdf) are voluntary frameworks. They can support a footprint described under the named framework, but their use alone does not establish the applicable Article 7 declaration. Keep the source study and method metadata with the value so a reviewer can assess its scope. Do not infer evidence status from a number or from the issuer's name.
 
 ## What a maker has to give us to replace the estimate
 
-The carbon footprint declaration for the model and plant with the seven items in Article 7(1), the public version of the study with its data quality rating, the EU declaration of conformity number, the split across the four Annex II stages, the lifetime energy calculation (capacity, cycles a year, warranty or declared cycles) and written confirmation under Article 77(4) that we may publish it. Until the Commission acts exist, a study under the JRC draft rules, the GBA rulebook or the batteries PEFCR can be shown as declared by the maker under that rulebook. It still goes in the declared row with the rulebook named, because it is the maker's number, not ours.
+Ask for the documents that establish the value for the relevant model and manufacturing plant:
+
+- The supporting study, its date, method and edition, with the model and plant clearly identified.
+- The life-cycle boundary, stage results and supporting production data, including how secondary datasets and allocation choices were used.
+- The functional unit and service-life calculation, with evidence for the inputs required by that method.
+- For an Article 7 declaration, the required declaration information, public study link, EU declaration of conformity identification and relevant calculation/verification evidence.
+- The responsible operator's review and approval, with the authority to publish or act on its behalf recorded separately.
+A voluntary supplier study should be labelled under the framework it actually uses. Keep it distinct from the statutory declaration unless its applicability, method and evidence have been established. Receiving the maker's value and receiving permission to publish are not substitutes for that review.
+
+See [who approves and publishes a battery carbon claim](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility) before moving the reviewed value into a public passport.
 
 No code? [Request access](https://activatedigital.ai/about#contact)
 
 ## What would change this page
 
-- Adoption of the delegated act on the carbon footprint method for EV batteries or the first draft for industrial batteries.
-- Adoption of the implementing act on the declaration format, which fixes the unit and resolution on the passport.
-- Adoption of the delegated act on performance classes, which would let a letter be shown.
-- Publication of the final JRC rules for industrial batteries in a form that changes the 365 cycle lifetime rule.
+- Publication or entry into force of the relevant carbon footprint calculation and verification measures for the battery category.
+- Publication or entry into force of the relevant declaration-format or class-label measures, including their application conditions.
+- Publication or entry into force of the relevant performance-class or maximum-footprint measures.
+- A revised technical report or corrected model/plant study that changes the method, functional unit or evidence used. A technical publication alone does not establish a legal application date.
 
 ## Frequently asked questions
 
 ### What unit is the battery passport carbon footprint in?
 
-Kilograms of CO2 equivalent per kilowatt hour of the total energy the battery delivers over its service life, under Annex II of the Regulation. Not per kilowatt hour of capacity, which is what almost every published study reports.
+Annex II uses kilograms of CO2 equivalent per kWh of energy provided over the battery's service life. A result per kWh of capacity is a different measure. Also check the applicable method and battery service: the JRC industrial technical proposal distinguishes repetitive energy supply from on-demand service. A technical proposal does not itself amend the legal requirement.
 
 ### Is a 10 kWh home battery an industrial battery?
 
-Yes. The Regulation defines a stationary battery energy storage system as an industrial battery with internal storage, so the industrial dates and the industrial lifetime rule apply.
-
-### Can we use a green electricity contract to lower the estimate?
-
-No. The draft delegated act does not allow contractual instruments in the method, so the country grid mix applies regardless of certificates or power purchase agreements.
+Yes. A stationary battery energy storage system is an industrial battery under the Regulation. For a rechargeable 10 kWh home-storage battery, check the relevant industrial Article 7 timing and the method for its application. Do not assume that one fixed cycle or lifetime rule applies to every industrial battery.
 
 ### Can an estimate ever become the declared value?
 
-No. A declared value needs the maker's own production data for the main production stage, under Annex II point 5. An estimate is replaced by a declaration; it is not upgraded into one.
-
-### Why does the estimate carry a range?
-
-Because its inputs are published averages. Showing a single number would overstate what public data can tell you about one battery from one plant.
-
-No code? [Request access](https://activatedigital.ai/about#contact)
+An indicative estimate based on generic inputs does not become an Article 7 declaration by relabelling it. The declaration needs the applicable model/plant production data, method and supporting evidence. A voluntary maker study must also be reviewed against those requirements; the maker's name alone is insufficient.
 
 ## Get a free passport check
 
-Bring one battery model and the documents you already hold. We'll show what an indicative carbon footprint looks like for it, in both units and what the maker would need to send to declare one. [Request a free passport check](https://activatedigital.ai/about#contact).
+Bring one battery model and the documents you already hold. We'll review what they establish about the footprint, its method and its model/plant scope, then identify the evidence needed for the relevant declaration. [Request a free passport check](https://activatedigital.ai/about#contact).
 
 ## Keep exploring
 
 The questions this page usually raises next.
 
-- [CompareNext questionWhat Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?Carbon footprint, recycled content, renewable content and who declared what are blank on every real battery passport.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet)
-- [CompareNext questionIs Recycled Content Required on a Battery Passport in 2027?Recycled cobalt, lithium, nickel and lead shares are not due before August 2028 and cannot be estimated.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content)
-- [CompareNext questionWho Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?Article 77(4) puts passport accuracy on the operator placing the battery on the market.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility)
+- [CompareNext questionWhat Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?Separate future, inapplicable and unresolved battery passport requirements.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet)
+- [CompareNext questionIs Recycled Content Required on a Battery Passport in 2027?Check Article 8 recycled-content timing by battery category, separate minimum-share duties and the model, year and plant evidence…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content)
+- [CompareNext questionWho Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?Who is accountable for battery passport data, what written authorisation permits and how to show declared, estimated and unresolved…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility)
+- [CompareNext questionWhat Is Renewable Content in a Battery Passport and What Do You Show?Renewable content is mandatory for covered battery passports.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content)
 
 ## Primary sources
 
-- [Regulation (EU) 2023/1542, Article 7](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng) EU law
-- [Have your say 13877](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13877-Carbon-footprint-methodology-for-electric-vehicle-batteries_en)
-- [Have your say 14313](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14313-Carbon-footprint-methodology-for-industrial-batteries_en)
-- [Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
-- [JRC draft rules for industrial batteries, June 2024](https://eplca.jrc.ec.europa.eu/permalink/battery/CFB_CarbonFootprintRules_IND_June%202024.pdf)
-- [JRC draft rules for LMT batteries, June 2025](https://eplca.jrc.ec.europa.eu/permalink/battery/CFB-LMT_CarbonFootprinBatteries_1st%20Draft.pdf)
-- [draft delegated act, April 2024](https://ec.europa.eu/info/law/better-regulation/api/download/090166e50be27856)
-- [Jasper et al. 2025, EES Sustainability, CC BY](https://pubs.rsc.org/en/content/articlehtml/2025/ya/d5ya00057b)
-- [Minviro for Transport and Environment, 2022](https://transportenvironment.org/uploads/files/2022_07_LCA_research_by_Minviro.pdf)
-- [Kolahchian Tabrizi et al. 2024, Energy, CC BY](https://re.public.polimi.it/retrieve/f7922227-5925-4b3f-9cad-4f577aeae834/Kolahchian-Bonalumi-Lozza_EU-gigaf_2024.pdf)
-- [Fraunhofer FFB on Degen et al. 2023](https://www.ffb.fraunhofer.de/en/press/nature_study_energy_consumption_of_battery_cell_factories.html)
-- [Ember yearly electricity data](https://ember-energy.org/data/yearly-electricity-data/)
-- [DESNZ conversion factors 2025](https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025)
+- [Regulation (EU) 2023/1542, Article 7 and Annex II](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) EU law
+- [EV carbon footprint methodology initiative (process record)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13877-Carbon-footprint-methodology-for-electric-vehicle-batteries_en)
+- [Industrial carbon footprint methodology initiative (process record)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14313-Carbon-footprint-methodology-for-industrial-batteries_en)
+- [Version 4 battery passport data-point guidance, 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
+- [Minviro study for Transport & Environment](https://uploads.transportenvironment.org/production/files/2022_07_LCA_research_by_Minviro.pdf)
+- [JRC industrial-battery calculation rules, April 2025](https://publications.jrc.ec.europa.eu/repository/handle/JRC141282)
+- [JRC LMT-battery calculation rules, November 2026](https://publications.jrc.ec.europa.eu/repository/handle/JRC146122)
 - [GBA Greenhouse Gas Rulebook v2.1](https://www.globalbattery.org/media/publications/gba-rulebook-v1rev22-c.pdf)
 - [Catena-X PCF Rulebook v4](https://catenax-ev.github.io/assets/files/CX-NFR-PCF-Rulebook_v.4.0-760ee9e1d078f76317dc8e91f785d183.pdf)

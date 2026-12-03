@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "No, not as a general rule. A Digital Product Passport can move some product information into a governed digital record. It does not create a general right to remove labels, safety information, instructions or CE marking from the physical product. The rule that requires the information still decides where it has to appear.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -17,7 +17,16 @@
    "legislationDate": "2024-06-13"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 7, 9, 16, 27, 29, 30, 32, 45 and 46 and Annex III."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/ce-marking_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/goods/ce-marking_en"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

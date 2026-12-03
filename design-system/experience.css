@@ -1,0 +1,40 @@
+
+:root {
+  --ad-font: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ad-mono: "JetBrains Mono", Mono, ui-monospace, Menlo, Consolas, monospace;
+  --ad-ink: #18212e;
+  --ad-muted: #596779;
+  --ad-subtle: #637187;
+  --ad-blue: #245ad5;
+  --ad-blue-hover: #1947b4;
+  --ad-blue-wash: #edf2fe;
+  --ad-teal: #216d65;
+  --ad-teal-wash: #eaf5f2;
+  --ad-violet: #6951a6;
+  --ad-violet-wash: #f1edfa;
+  --ad-amber: #885c19;
+  --ad-amber-wash: #fbf2e3;
+  --ad-danger: #ad3b3b;
+  --ad-page: #f5f7fb;
+  --ad-surface: #ffffff;
+  --ad-rail: #eef2f8;
+  --ad-line: #dfe5ee;
+  --ad-line-strong: #c7d1df;
+  --ad-text-meta: 12px;
+  --ad-text-caption: 13px;
+  --ad-text-small: 14px;
+  --ad-text-body: 16px;
+  --ad-text-card: 18px;
+  --ad-text-page: 32px;
+  --ad-text-section: clamp(32px, 3.4vw, 44px);
+  --ad-leading: 1.6;
+  --ad-leading-title: 1.15;
+  --ad-heading-weight: 600;
+  --ad-radius-control: 8px;
+  --ad-radius-card: 14px;
+  --ad-gap: 24px;
+  --ad-shadow: 0 2px 6px #18212e04, 0 12px 28px -24px #18212e35;
+  --ad-focus: 0 0 0 3px #245ad525;
+}
+
+@media(max-width:700px){:root{--ad-text-page:28px}}

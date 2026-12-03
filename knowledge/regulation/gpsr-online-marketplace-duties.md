@@ -1,7 +1,7 @@
 # What Must a Marketplace Do Under the GPSR, and What Stays With the Seller?
 
 Source: https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties
-Last verified: 12 September 2026
+Last verified: 3 December 2026
 Summary: Article 22 attaches to the platform and Article 19 attaches to your offer. What the marketplace must be able to do, and what its terms cannot transfer.
 
 ## In 60 seconds
@@ -76,7 +76,7 @@ three working-day periods;
 - the Safety Gate Portal or Safety Business Gateway changes what a platform has to register
 or report.
 
-**Last verified 12 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

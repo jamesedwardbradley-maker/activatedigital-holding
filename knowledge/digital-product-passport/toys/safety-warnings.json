@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "toys",
  "direct_answer": "**No. Toy safety warnings are not universally mandatory fields in the Toy Digital Product Passport. Regulation (EU) 2025/2509 draws a line between what the passport must carry and what stays on the product itself.**",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
- "dateModified": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
@@ -17,7 +17,12 @@
    "legislationDate": "2025-11-26"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys, especially Articles 6, 7, 19, 24, 25, 27, 49 and 59; Annex III; Annex V; Annex VI."
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",

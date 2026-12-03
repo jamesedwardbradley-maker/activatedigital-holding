@@ -1,7 +1,7 @@
 # GPSR to Digital Product Passport: How Much of Your Safety Work Carries Across?
 
 Source: https://activatedigital.ai/knowledge/regulation/gpsr-work-towards-a-passport
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: Some of it, and less than you would hope. What you assembled about your company carries across almost completely. What you assembled about your products carries across at the identity layer and then stops, and three of the attributes that look like they transfer are the ones that fail quietly. This page says which is which, because nobody else does.
 
 ## In 60 seconds
@@ -117,4 +117,4 @@ The load bearing source for which attributes carry and which do not. Used for th
 - Search demand evidence on the two subjects, compiled 27 August 2026 Field research
 Cited for one point only, which is that the two subjects are disconnected in every result page checked, including the platform's own help page and the government guidance. Demand throughout that research is qualitative and no volume figure exists, so none appears here.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

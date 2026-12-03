@@ -5,12 +5,17 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "Textile Exchange is consolidating its material standards into a single Materials Matter Standard. The standards being folded in include the Global Recycled Standard, the Recycled Claims Standard, the responsible animal fibre standards for wool, alpaca and mohair, plus the Organic Content Standard through a phased pathway. The Content Claim Standard continues separately as the chain of custody instrument.",
- "last_verified": "2026-08-30",
+ "last_verified": "2026-12-02",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-30",
- "dateModified": "2026-08-30",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-12-02",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://textileexchange.org/materials-matter-standards-transition/",
+   "name": "Textile Exchange, Materials Matter standards transition"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act"
  ],

@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content",
  "title": "Is Recycled Content Required on a Battery Passport in 2027?",
- "description": "Recycled cobalt, lithium, nickel and lead shares are not due before August 2028 and cannot be estimated. What Article 8 asks and what to show now.",
+ "description": "Check Article 8 recycled-content timing by battery category, separate minimum-share duties and the model, year and plant evidence to request from suppliers.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": null,
+ "direct_answer": "**Short answer:** No. The Commission’s non-binding Version 4 guidance leaves recycled-content rows 20 to 23 out of the February 2027 display. Article 8 documentation starts later: for EV and SLI batteries and industrial batteries above 2 kWh except those with exclusively external storage, the date is the later of 18 August 2028 and 24 months after the methodology delegated act enters into force, subject to the material conditions below. LMT batteries have a separate 18 August 2033 date. SLI is an Article 8 category, not an Article 77 passport category. Prepare records for the battery model, year and manufacturing plant. Chemistry can guide the evidence request; it cannot establish a recycled share or prove an element absent.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-11-07",
@@ -19,44 +19,29 @@
  ],
  "primary_sources": [
   {
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14858-Methodology-for-calculation-and-verification-of-recycled-content-in-batteries_en",
-   "name": "Have your say 14858"
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542, Article 8"
   },
   {
-   "url": "https://ec.europa.eu/info/law/better-regulation/api/download/090166e531e722e9",
-   "name": "draft delegated act and annex, August 2026"
+   "url": "https://technical-barriers-trade.ec.europa.eu/en/notification/comment/eu%201233%20-%20eu%20reply%20to%20china%20tbt%2017-11-2026-en-2b1287bde1847d2c8c3dc83407105385.pdf",
+   "name": "The Commission’s November reply on the draft"
   },
   {
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-eu-study-sets-out-battery-recycling-tracking-rules",
-   "name": "S&P Global on the JRC recycled content study"
+   "url": "https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf",
+   "name": "The notified recycled-content draft annex (EU/1233)"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
-   "name": "Commission guidance, data points by category"
+   "name": "Commission battery data-point guidance, Version 4 of 19 November 2026"
   },
   {
-   "url": "https://www.cobaltinstitute.org/wp-content/uploads/2025/01/Responsible_Secondary_Cobalt.pdf",
-   "name": "Cobalt Institute, January 2025"
-  },
-  {
-   "url": "https://www.mdpi.com/2313-4321/10/4/122",
-   "name": "Kresse et al. 2025, Recycling"
-  },
-  {
-   "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
-   "name": "IEA, Recycling of Critical Minerals"
-  },
-  {
-   "url": "https://www.eurobat.org/wp-content/uploads/2022/03/Circular_Economy_v3.pdf",
-   "name": "EUROBAT"
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146717",
+   "name": "The JRC recycled-content methodology study"
   }
  ],
  "glossary_terms": [
-  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
-  "https://activatedigital.ai/knowledge/glossary#jrc",
-  "https://activatedigital.ai/knowledge/glossary#qr-code",
   "https://activatedigital.ai/knowledge/glossary#traceability"
  ],
  "watch": [],

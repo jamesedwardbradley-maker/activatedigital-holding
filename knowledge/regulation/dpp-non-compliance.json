@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**There is no single universal “EU DPP fine”.** Where an applicable Digital Product Passport requirement is breached, the exposure depends on the underlying product rule, national enforcement and the type of non-compliance. ESPR requires Member States to set effective, proportionate and dissuasive penalties and says they must at least be able to impose fines and time-limited exclusion from public procurement procedures.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-07",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -17,7 +17,16 @@
    "legislationDate": "2024-06-13"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/2024-06-28/eng",
+   "name": "Regulation (EU) 2024/1781, Articles 74 and 76"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/corrigendum/2024-08-07/oj/eng",
+   "name": "Corrigendum of 7 August 2024"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

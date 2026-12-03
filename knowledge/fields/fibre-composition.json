@@ -1,16 +1,33 @@
 {
  "url": "https://activatedigital.ai/knowledge/fields/fibre-composition",
  "title": "Fibre composition: the four rules and two tolerances that decide it",
- "description": "Fibre composition is percentages over fibre mass, not product mass, and they need not total 100. The four rules that bind the field and the evidence for it.",
+ "description": "Fibre composition uses fibre mass and legal names. Keep incomplete input unchanged, then establish the component-aware declaration for publication.",
  "territory": "dpp",
  "category": null,
- "direct_answer": "A fibre composition is a set of percentages over the fibre mass of the product. Two things follow from that sentence and both are routinely lost: the denominator is fibre mass rather than product mass, and the percentages are not forced to add to 100.",
- "last_verified": "2026-08-28",
+ "direct_answer": "A fibre composition states the applicable fibres and percentages on the required fibre-mass basis. Component exclusions and special descriptions have conditions; an incomplete input record is not automatically a lawful label.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
  "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/inaccurate-clothing-labels-systemic-issue-eu-testing-finds-2026-06-18_en",
+   "name": "Inaccurate clothing labels: a systemic issue, EU testing finds"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://ecobalyse.beta.gouv.fr/",
+   "name": "Ecobalyse, the French government textile environmental calculator"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#economic-operator"

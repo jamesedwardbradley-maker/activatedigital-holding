@@ -1,7 +1,7 @@
 # Can a 2D Barcode Stop an Expired Product at Checkout?
 
 Source: https://activatedigital.ai/knowledge/guides/2d-barcode-expired-product-checkout
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Yes, if expiry data is encoded, decoded and acted on by the POS. See the stop-sale chain and why Ambition 2027 alone does not require expiry processing.
 
 ## In 60 seconds
@@ -140,7 +140,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-Sources checked as at **4 September 2026**.
+Sources checked as at **3 December 2026**.
 
 - [GS1, 2D Barcodes at Retail Point-of-Sale Implementation Guideline, release 1.1: used for the supported additional data and use cases including expiry stop-sale, recall and markdown. A standard does not prove deployment prevalence.](https://ref.gs1.org/guidelines/2d-in-retail/) Standards body
 - [Woolworths Australia and GS1, 2D barcode case study: case evidence for expiry-aware checkout alerts in a named large retailer. It does not isolate causal ROI.](https://asset.gs1.org/insights-events/case-studies/woolworths-australia-seeing-multiple-benefits-2d-barcodes)

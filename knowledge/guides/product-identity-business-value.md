@@ -1,7 +1,7 @@
 # Before the Passport: What Is Product Identity Actually Worth?
 
 Source: https://activatedigital.ai/knowledge/guides/product-identity-business-value
-Last verified: 17 September 2026
+Last verified: 3 December 2026
 Summary: The passport may be the trigger. Product identity is the infrastructure. What connected identity removes, prevents and makes reusable, and where the evidence stops.
 
 ## In 60 seconds
@@ -97,7 +97,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-Sources checked as at **17 September 2026**.
+Sources checked as at **3 December 2026**.
 
 - [GS1, How the Global Data Synchronisation Network is helping hospitals improve patient care: the Geisinger pilot figures. One healthcare pilot; the result combines GDSN, process and GTIN assignment.](https://www.gs1.org/services/gdsn/articles/case-study-how-gs1-global-data-synchronisation-network-helping-hospitals-improve-patient-care)
 - [GS1 UK, eMAG: managing marketplace growth with trusted data: the duplicate and conflicting GTIN figures. One marketplace case, not prevalence.](https://www.gs1uk.org/insights/news/eMAG-marketplace-managing-growth-with-trusted-data)

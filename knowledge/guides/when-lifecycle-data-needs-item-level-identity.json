@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Lifecycle data needs to follow an individual product when the next decision depends on **that exact unit's history, condition, status or accumulated use**. If the decision can be made from product type, lot, part number or a fresh measurement at the point of action, item-level continuity may add little.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-05",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
@@ -31,12 +31,24 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2018/858/2021-09-26/eng",
+   "name": "Regulation (EU) 2018/858 on motor-vehicle approval and repair information, consolidated 26 September 2021. Used for VIN-linked repair and maintenance information."
+  },
+  {
    "url": "https://devicecheck.gsma.com/rtlapp/faqs/",
    "name": "GSMA Device Check FAQs. Used for serial-identifier lost/stolen status checks. The signal does not establish ownership or authenticity."
   },
   {
    "url": "https://devicecheck.gsma.com/rtlapp/termsOfUse",
    "name": "GSMA Device Check Terms of Use. Used for the limits on the timeliness and completeness of device-status data."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries, Article 14. Used for covered-battery state-of-health and lifetime data available since 18 August 2024."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2012/19/2024-04-08/eng",
+   "name": "Directive 2012/19/EU on waste electrical and electronic equipment, Article 15. Used for the product-type reuse and treatment information model."
   },
   {
    "url": "https://www.ivl.se/english/ivl/press/press-releases/2021-05-06-textile-waste-becomes-unique-recycling-products.html",

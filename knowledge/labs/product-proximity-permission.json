@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "**Proximity is evidence, not permission.** A phone, key, tool or product can be close enough for software to measure. That does not mean the nearby person or device is allowed to do anything. The useful architecture separates authentication, ranging, context and operation-specific authorisation before an action is permitted.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -45,7 +45,7 @@
   },
   {
    "url": "https://csa-iot.org/csa_product/aqara-smart-lock-u400/",
-   "name": "Aqara Smart Lock U400 Aliro certified product, Connectivity Standards Alliance"
+   "name": "Aqara Smart Lock U400 Matter certified product, Connectivity Standards Alliance"
   },
   {
    "url": "https://www.bluetooth.com/specifications/specs/core-specification-6-3/",

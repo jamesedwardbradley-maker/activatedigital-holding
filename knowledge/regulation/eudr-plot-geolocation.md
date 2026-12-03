@@ -1,7 +1,7 @@
 # How Precise Does an EUDR Plot Geolocation Have to Be?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-plot-geolocation
-Last verified: 12 September 2026
+Last verified: 3 December 2026
 Summary: At least six decimal digits of latitude and longitude, a point up to four hectares and a polygon above it. Article 2(28) sets the threshold, not guidance.
 
 ## In 60 seconds
@@ -80,7 +80,7 @@ six-decimal-digit precision or the cattle carve-out;
 - the Commission publishes binding technical specifications for submitting geolocation that
 add a requirement the definition does not contain.
 
-**Last verified 12 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

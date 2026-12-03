@@ -1,7 +1,7 @@
 # Can a Digital Product Passport Replace Labels, Manuals or CE Marking?
 
 Source: https://activatedigital.ai/knowledge/guides/can-dpp-replace-labels-manuals-ce-marking
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A Digital Product Passport does not automatically replace physical labels, safety instructions or CE marking. See what can move digital and what still has to remain.
 
 ## In 60 seconds
@@ -268,4 +268,4 @@ The questions this page usually raises next.
 - **European Commission, CE marking**
 [https://single-market-economy.ec.europa.eu/single-market/goods/ce-marking_en](https://single-market-economy.ec.europa.eu/single-market/goods/ce-marking_en) Used only as supporting Commission guidance. The legal rule above is primary.
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

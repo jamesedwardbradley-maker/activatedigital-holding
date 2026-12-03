@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "aluminium",
  "direct_answer": "Aluminium does **not** have a final product-specific EU Digital Product Passport field list today.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -25,6 +25,10 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), especially Articles 9-13 and Annex III."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final."
   },
@@ -39,6 +43,10 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
    "name": "European Commission, DPP for Economic Operators."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/956/",
+   "name": "Regulation (EU) 2023/956 establishing CBAM, consolidated version."
   },
   {
    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",

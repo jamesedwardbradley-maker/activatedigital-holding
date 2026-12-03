@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "The UN Transparency Protocol, or UNTP, is a UN/CEFACT-governed interoperability protocol. It is designed to let supply-chain systems publish, discover and verify structured credentials using open web standards. It defines patterns for digital product passports, facility records, traceability events, conformity credentials and identity information, while leaving organisations free to choose their own software and hosting.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

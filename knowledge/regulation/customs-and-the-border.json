@@ -1,14 +1,14 @@
 {
  "url": "https://activatedigital.ai/knowledge/regulation/customs-and-the-border",
  "title": "What Happens to a Digital Product Passport at the EU Border",
- "description": "ESPR Article 15 writes a customs check on the passport into law, then makes the automated half wait for an interconnection that does not exist.",
+ "description": "ESPR Article 15 conditions the registration-identifier duty on Registry operation and automated customs verification on a separate interconnection.",
  "territory": "reg",
  "category": null,
  "direct_answer": "The relevant provision is Article 15 of the [Ecodesign for Sustainable Products Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024R1781-20240628), headed \"Customs controls relating to the digital product passport\". It has two operative limbs and each carries its own commencement.",
- "last_verified": "2026-08-28",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
  "primary_sources": [],
  "glossary_terms": [

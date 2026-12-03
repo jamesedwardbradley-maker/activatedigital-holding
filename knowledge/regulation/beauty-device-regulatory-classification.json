@@ -85,12 +85,60 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2009/1223",
+   "name": "Regulation (EC) 1223/2009 on cosmetic products, EU; In force; current consolidated framework. Cosmetic product definition as substance/mixture; responsible person/PIF/safety/notification/labelling framework."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
+   "name": "Regulation (EU) 2017/745 on medical devices (MDR), EU; In force. Medical-device definition/intended purpose and Annex XVI non-medical product groups."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2346",
+   "name": "Commission Implementing Regulation (EU) 2022/2346, EU; In force. Common specifications for Annex XVI groups, including high-intensity electromagnetic radiation products for specified skin treatments."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng",
+   "name": "Directive 2014/53/EU (Radio Equipment Directive), EU; In force. Radio-equipment definition and safety/EMC/spectrum essential requirements."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0030",
+   "name": "Directive 2014/30/EU (EMC), EU; In force. EMC route for relevant non-radio equipment."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0035",
+   "name": "Directive 2014/35/EU (Low Voltage Directive), EU; In force. Voltage-limited electrical safety scope for applicable products."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0065-20250101",
    "name": "Directive 2011/65/EU (RoHS) consolidated, EU; In force. EEE definition and hazardous-substance restrictions."
   },
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32012L0019",
+   "name": "Directive 2012/19/EU (WEEE), EU; In force. EEE/end-of-life producer obligations."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng",
+   "name": "Regulation (EU) 2023/1542 on batteries and waste batteries, EU; In force; Article 11 applies 18 February 2027. Portable battery definition; removability/replaceability information; battery-passport scope."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+   "name": "Regulation (EU) 2023/988 (GPSR), EU; Applicable. General product-safety and distance-sale information within scope/interactions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "name": "Regulation (EU) 2024/2847 (Cyber Resilience Act), EU; In force; staged application. Products with digital elements; technical/cybersecurity data; Article 14 from 11 September 2026, general application 11 December 2027."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj",
+   "name": "Regulation (EU) 655/2013 common criteria for cosmetic claims, EU; In force. Cosmetic claims evidence/criteria."
+  },
+  {
    "url": "https://health.ec.europa.eu/latest-updates/mdcg-2023-5-guidance-qualification-and-classification-annex-xvi-products-guide-manufacturers-and-2023-12-14_en",
    "name": "MDCG 2023-5 Annex XVI qualification/classification guidance, MDCG / European Commission; Current guidance page. Supports careful qualification/classification of Annex XVI products."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), EU; In force. DPP framework; product requirements depend on delegated/sector measures."
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",

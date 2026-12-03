@@ -9,8 +9,36 @@
  "verified_label": "Sources as at",
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02008L0098-20240218",
+   "name": "Directive 2008/98/EC on waste, Article 9(1)(i)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+   "name": "REACH Regulation (EC) No 1907/2006, Articles 3(33) and 33"
+  },
+  {
+   "url": "https://echa.europa.eu/candidate-list-table",
+   "name": "ECHA Candidate List of substances of very high concern"
+  },
+  {
+   "url": "https://echa.europa.eu/scip-database",
+   "name": "ECHA SCIP database public interface"
+  },
+  {
+   "url": "https://afirm-group.com/AFIRM_RSL_EN",
+   "name": "Published rules of the main textile chemical schemes (AFIRM RSL 2026, OEKO-TEX STANDARD 100, ZDHC MRSL 3.1)"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#echa",
   "https://activatedigital.ai/knowledge/glossary#gs1",

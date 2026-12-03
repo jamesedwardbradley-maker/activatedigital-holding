@@ -1,7 +1,7 @@
 # DPP Claims Audit: What Is Actually Established?
 
 Source: https://activatedigital.ai/knowledge/status/dpp-claims-audit
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Recurring Digital Product Passport claims checked against current EU primary sources, with the canonical Knowledge page for each full answer.
 
 ## In 60 seconds
@@ -33,7 +33,7 @@ The labels on this page are **claim-audit verdicts**, not our legal lifecycle/st
 
 ## Every product in the EU needs a DPP from 2027.
 
-**Status:** `TOO_BROAD` **Last checked:** 3 September 2026
+**Status:** `TOO_BROAD` **Last checked:** 3 December 2026
 
 There is no general ESPR rule that every EU product needs a DPP from one universal 2027 date. The Commission says DPPs are introduced product by product through the applicable rules. Working Plan years are planning signals, not one cross-market compliance deadline.
 
@@ -43,7 +43,7 @@ There is no general ESPR rule that every EU product needs a DPP from one univers
 
 ## ESPR itself already requires a DPP for every product it covers.
 
-**Status:** `TOO_BROAD` **Last checked:** 3 September 2026
+**Status:** `TOO_BROAD` **Last checked:** 3 December 2026
 
 ESPR creates the framework, but the Commission FAQ says there is no general ESPR obligation for a product to have a DPP. Whether a product needs one, what it contains and when it applies depend on the applicable product-specific rules or other legislation.
 
@@ -53,7 +53,7 @@ ESPR creates the framework, but the Commission FAQ says there is no general ESPR
 
 ## The EU DPP Registry stores the full Digital Product Passport or complete product dataset.
 
-**Status:** `TOO_BROAD` **Last checked:** 3 September 2026
+**Status:** `TOO_BROAD` **Last checked:** 3 December 2026
 
 The Registry is a secure EU index/database for identifiers, registration data and high-level metadata. The Commission describes the DPP architecture as decentralised: detailed passport information is held by the economic operator or a DPP service provider under the applicable rules.
 
@@ -63,7 +63,7 @@ The Registry is a secure EU index/database for identifiers, registration data an
 
 ## GS1 Digital Link is mandatory EU DPP law.
 
-**Status:** `NOT_ESTABLISHED` **Last checked:** 3 September 2026
+**Status:** `NOT_ESTABLISHED` **Last checked:** 3 December 2026
 
 GS1 Digital Link is a relevant industry standard and implementation option, but current primary EU DPP sources do not establish it as one universal mandatory technology for every DPP. Product rules, harmonised standards and implementation choices need to be read separately.
 
@@ -73,7 +73,7 @@ GS1 Digital Link is a relevant industry standard and implementation option, but 
 
 ## An ESPR Digital Product Passport always has to use a QR code.
 
-**Status:** `PRODUCT_SPECIFIC` **Last checked:** 3 September 2026
+**Status:** `PRODUCT_SPECIFIC` **Last checked:** 3 December 2026
 
 The Commission says the data carrier will be specified for each product group. QR codes and NFC are among the options considered. A QR code can be a strong practical choice without being the universal carrier rule for every future DPP.
 
@@ -83,7 +83,7 @@ The Commission says the data carrier will be specified for each product group. Q
 
 ## ESPR sets a generic 10 mm minimum DPP QR-code size, plus one generic contrast and error-correction rule, across product groups.
 
-**Status:** `NOT_ESTABLISHED` **Last checked:** 3 September 2026
+**Status:** `NOT_ESTABLISHED` **Last checked:** 3 December 2026
 
 Current primary ESPR and Commission guidance do not establish one generic cross-product 10 mm DPP QR-size rule. Data-carrier requirements are set through the applicable product rules and technical standards. Treat vendor layout rules as implementation guidance unless the applicable legal or standards source supports them.
 
@@ -93,7 +93,7 @@ Current primary ESPR and Commission guidance do not establish one generic cross-
 
 ## A Working Plan or planned adoption year is the legally binding compliance deadline.
 
-**Status:** `TOO_BROAD` **Last checked:** 3 September 2026
+**Status:** `TOO_BROAD` **Last checked:** 3 December 2026
 
 The Commission labels its DPP timeline indicative. A planned adoption period is a monitoring signal. The binding compliance/application position comes from the adopted applicable act and the dates written into it.
 
@@ -103,9 +103,9 @@ The Commission labels its DPP timeline indicative. A planned adoption period is 
 
 ## All eight DPP standards are already cited in the Official Journal.
 
-**Status:** `NOT_ESTABLISHED` **Last checked:** 3 September 2026
+**Status:** `NOT_ESTABLISHED` **Last checked:** 3 December 2026
 
-As at 3 September 2026, Commission Implementing Decision (EU) 2026/1736 cites six DPP harmonised-standard references: EN 18216, 18219, 18220, 18221, 18222 and 18223. The Commission timeline shows the remaining two as an indicative September 2026 watch item. Standards-body publication is not the same state as OJ citation.
+As at 3 December 2026, Commission Implementing Decision (EU) 2026/1736 cites six DPP harmonised-standard references: EN 18216, 18219, 18220, 18221, 18222 and 18223. The Commission timeline now shows an implementing decision on the remaining two as an indicative November 2026 item. Standards-body publication is not the same state as OJ citation.
 
 **Why it matters:** OJ citation affects the legal standards status. Teams should not collapse “published by CEN-CENELEC” into “cited in the OJ”.
 
@@ -113,7 +113,7 @@ As at 3 September 2026, Commission Implementing Decision (EU) 2026/1736 cites si
 
 ## A final mandatory textile DPP field list has already been adopted.
 
-**Status:** `NOT_ESTABLISHED` **Last checked:** 3 September 2026
+**Status:** `NOT_ESTABLISHED` **Last checked:** 3 December 2026
 
 A final textile-specific DPP field list has not yet been adopted. The Commission textile/apparel page says the textile-specific DPP requirements will be defined through a future delegated act and currently shows an indicative Q4 2027 adoption point. Readiness models can still be useful, but they are not the final statutory textile field list.
 

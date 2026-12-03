@@ -1,7 +1,7 @@
 # Who Pays for a Connected Product? The Economics of Identity and Data
 
 Source: https://activatedigital.ai/knowledge/guides/connected-product-business-models-who-pays
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Connected products create costs and benefits across different actors. Use payer-beneficiary alignment to choose subscriptions, usage, service or shared-cost models.
 
 ## In 60 seconds
@@ -12,7 +12,7 @@ Price a connected-product system around the actor that captures observable value
 - ESPR Article 11 requires free-of-charge and easy access to DPP data according to access rights. Hosting, integration and SLA are not thereby free.
 - Request-serving is cheap: Cloudflare prices 100 million requests a month at **$45.40** under its stated assumptions. That excludes integration, governance and SLA.
 - Amazon Transparency publishes $0.05 per code for the first 1 million, falling to $0.01 above 10 million. Anti-counterfeit pricing, not DPP compliance pricing.
-- Minespider publishes annual Digital Battery Passport packages of €11,900, €19,700 and €34,500. DPP-Tool's monthly tiers run from €29 to €399 Enterprise.
+- Minespider publishes annual Digital Battery Passport packages of €4,900, €19,700 and €34,500. DPP-Tool's monthly tiers run from a free tier for up to 5 products to €399 Enterprise, excluding VAT.
 The cheapest layer of a connected product is often not the layer that determines whether the business model works. Resolution and request-serving can be cheap. Integration, physical capture, secure provisioning, support, governance and measurement can dominate the operating model.
 
 So the useful question is not simply "what does a connected product cost?" It is **which actor benefits from each layer, who controls the decision to use it and whether the value created can be observed well enough to support the commercial model.**
@@ -65,6 +65,8 @@ The provider's legal role and data-use boundary are owned by [who is allowed to 
 
 A funding model works best when the party that benefits can also influence the workflow and measure the result. The actor who benefits may not control the process: a brand can fund a tag, for example, while a downstream retailer controls whether readers are deployed in stores. When those split, the commercial model usually needs cost-sharing, minimum commitments or a simpler subscription structure. If the outcome cannot be measured against a valid denominator and counterfactual, it cannot safely support gain-share pricing.
 
+Before proposing gain-share or a fixed fee, [test the business case for a second-life battery](https://activatedigital.ai/knowledge/batteries/second-life-business-case) with a named payer for assessment, integration, ongoing service risk and final treatment.
+
 ## Business-model choices: upfront, subscription, usage, service and shared cost
 
 Different layers support different commercial models.
@@ -79,7 +81,7 @@ Risk: the supplier is paid for implementation even if ongoing adoption is poor. 
 
 Best fit: recurring software, hosting, governance tools, identity management and support where the service is continuously available.
 
-Public market examples show this model is already common. Minespider publishes annual Digital Battery Passport packages of €11,900, €19,700 and €34,500, with optional services and SLAs separate. DPP-Tool publishes monthly tiers from €29 for 100 products through €399 Enterprise, with different API, analytics, SLA and export features. PicoNext uses subscription packages with Enterprise pricing on contact. These are **vendor-specific offers with different inclusions**, not a market price series. ([Minespider pricing](https://www.minespider.com/platform), [DPP-Tool pricing](https://dpp-tool.com/en/pricing/), [PicoNext pricing](https://piconext.com/en-US/pricing/))
+Public market examples show this model is already common. Minespider publishes annual Digital Battery Passport packages of €4,900, €19,700 and €34,500, with optional services and SLAs separate. DPP-Tool publishes monthly tiers from a free tier for up to 5 products and €7 for up to 100 products through €399 Enterprise, excluding VAT, with different API, analytics, SLA and export features. PicoNext uses subscription packages with Enterprise pricing on contact. These are **vendor-specific offers with different inclusions**, not a market price series. ([Minespider pricing](https://www.minespider.com/platform), [DPP-Tool pricing](https://dpp-tool.com/en/pricing/), [PicoNext pricing](https://piconext.com/en-US/pricing/))
 
 ### Usage or unit pricing
 

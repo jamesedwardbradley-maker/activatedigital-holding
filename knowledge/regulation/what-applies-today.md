@@ -1,12 +1,12 @@
 # EU Product Regulation Action Radar: What Applies Now and What to Do
 
 Source: https://activatedigital.ai/knowledge/regulation/what-applies-today
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: Sources rechecked to 20 September 2026.
 
 ## In 60 seconds
 
-As at 20 September 2026, the most immediate cross-regulation actions span six regimes. They are the live ESPR ban on destroying unsold apparel and footwear for large enterprises, PPWR now applying while major labelling specifications remain dependent on implementing measures, Cyber Resilience Act Article 14 reporting now live for manufacturers of in-scope products with digital elements, national implementation of the Right to Repair Directive, environmental-claims rules applying from 27 September 2026 and EUDR preparation for 30 December 2026 using Annex I as amended by Regulation (EU) 2026/2102.
+As at 3 December 2026, the most immediate cross-regulation actions span six regimes. They are the live ESPR ban on destroying unsold apparel and footwear for large enterprises, PPWR now applying while major labelling specifications remain dependent on implementing measures, Cyber Resilience Act Article 14 reporting now live for manufacturers of in-scope products with digital elements, national implementation of the Right to Repair Directive, environmental-claims rules applying from 27 September 2026 and EUDR preparation for 30 December 2026 using Annex I as amended by Regulation (EU) 2026/2102.
 
 - The ESPR ban on destroying unsold apparel and footwear applies from **19 July 2026** for large enterprises. The prohibition is size-sensitive.
 - EUDR applies from 30 Dec 2026 for relevant operators and traders and from 30 Jun 2027 for natural persons and micro and small enterprises.

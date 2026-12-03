@@ -1,7 +1,7 @@
 # Can a Product Tell Software Which Parts and Services It Needs?
 
 Source: https://activatedigital.ai/knowledge/guides/product-parts-services-resolver
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Product identity can already resolve compatible parts and services in bounded systems. The missing cross-brand layer is a permissioned product-to-action contract.
 
 ## In 60 seconds
@@ -175,7 +175,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [eBay Developers: Compatible parts API support, accessed 4 September 2026. Used for structured vehicle and part compatibility in supported categories and markets.](https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/compatible-parts-api-support.html)
 - [eBay Developers: Browse API compatibility, accessed 4 September 2026. Used for machine-operable compatibility status against vehicle attributes.](https://www.edp.ebay.com/api-docs/buy/static/api-browse.html)

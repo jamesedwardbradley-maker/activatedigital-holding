@@ -1,7 +1,7 @@
 # Does Packaging Need a DPP? PPWR QR Codes and the Single-Carrier Rule
 
 Source: https://activatedigital.ai/knowledge/regulation/packaging-ppwr
-Last verified: 3 September 2026
+Last verified: 2 December 2026
 Summary: PPWR is not a packaging DPP. Understand Article 12 QR/data-carrier rules, phased dates and when one carrier must serve product and packaging.
 
 ## In 60 seconds

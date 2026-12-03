@@ -1,7 +1,7 @@
 # Product Identity: Where Do I Start, and What Does It Unlock?
 
 Source: https://activatedigital.ai/knowledge/product-identity
-Last verified: 16 September 2026
+Last verified: 3 December 2026
 Summary: One product. One stable identity. Many useful jobs. See how to identify a product, govern its facts, connect systems and reuse the result in a Digital Product Passport.
 
 ## In 60 seconds

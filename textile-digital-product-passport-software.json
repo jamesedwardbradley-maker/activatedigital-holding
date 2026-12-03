@@ -9,8 +9,8 @@
  },
  "applicationCategory": "BusinessApplication",
  "dateModified": "2026-10-01",
- "description": "Upload the textile data you already have. Our engine builds your Digital Product Passport across 22 governed attributes and asks only for what it can't prove.",
- "headline": "Textile Digital Product Passport software",
+ "description": "Build a textile passport from your existing product data. Connect Shopify or files, review the evidence and publish once required checks are met.",
+ "headline": "Build a textile passport from the product data you already have",
  "inLanguage": "en-GB",
  "isPartOf": {
   "@id": "https://activatedigital.ai/#site"

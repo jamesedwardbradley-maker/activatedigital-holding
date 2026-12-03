@@ -168,7 +168,7 @@ body .wsh-t .adb i{color:#2366e9}
 :root,html.m-neutral{font-family:var(--ad-font);--blue:var(--ad-blue);--blue-d:var(--ad-blue-hover);--blue-wash:var(--ad-blue-wash);--muted:var(--ad-muted);--line:var(--ad-line);--m-ink:var(--ad-ink);--m-ink-2:var(--ad-muted);--m-page:var(--ad-page);--gap:24px;--m-elev:var(--ad-shadow)}
 body{font-family:var(--ad-font);color:var(--ad-ink);font-size:14px;line-height:1.6}
 body.embedded .wsh-t{font-size:var(--ad-text-page);font-weight:600;letter-spacing:-.03em}
-body.embedded .wsh-d{font-size:14px;line-height:1.6;margin-top:10px}
+body.embedded .wsh-d{font-size:14px;line-height:1.5;margin-top:10px}
 body.embedded .wsh{margin-bottom:28px}
 body .wsh-t .adb i{color:var(--ad-blue)}
 body h2{font-size:18px;font-weight:600;letter-spacing:-.025em}body h3{font-size:16px;font-weight:600}

@@ -1,7 +1,7 @@
 # Does the GPSR Require a GTIN, and What Counts as Identifying a Product?
 
 Source: https://activatedigital.ai/knowledge/regulation/gpsr-product-identifiers
-Last verified: 12 September 2026
+Last verified: 3 December 2026
 Summary: No. Article 9 asks for a type, batch or serial number or another element allowing identification. It names no scheme. A retailer asking is not the law.
 
 ## In 60 seconds
@@ -86,7 +86,7 @@ identified" covers;
 - a sectoral instrument imposes a specific identification scheme for a product group, which
 would sit on top of this rather than replace it.
 
-**Last verified 12 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

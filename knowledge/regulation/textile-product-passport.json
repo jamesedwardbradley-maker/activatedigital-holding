@@ -10,7 +10,44 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://environment.ec.europa.eu/document/download/5f7ff5e2-ebe9-4bd4-a139-db881bd6398f_en?filename=FAQ-UPDATE-4th-Iteration_clean.pdf",
+   "name": "Commission working plan COM(2025) 187 final, 16 April 2025"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/gtin-management/",
+   "name": "GS1 GTIN management standard"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link URI Syntax standard, release 1.7.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1 conformant resolver standard, at the reference site"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission: Textile apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission: Digital Product Passport programme and timeline"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": "GS1 General Specifications, release 26.0"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

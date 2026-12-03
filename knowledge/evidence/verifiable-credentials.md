@@ -1,7 +1,7 @@
 # What Does a Verifiable Credential Actually Prove?
 
 Source: https://activatedigital.ai/knowledge/evidence/verifiable-credentials
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: Can a machine verify a product certificate? What verifiable credentials and Digital Conformity Credentials prove, and what they do not.
 
 ## In 60 seconds
@@ -54,7 +54,7 @@ A credential normally involves three conceptual roles:
 - a **verifier** checks the credential for a purpose.
 The verification process can test whether the proof is valid according to the chosen cryptographic suite or envelope. W3C has also published supporting standards for JOSE/COSE securing mechanisms and Bitstring Status List credential status. The related [Verifiable Credential Data Integrity 1.0](https://www.w3.org/TR/vc-data-integrity/) Recommendation of 15 May 2025 defines a cryptographic proof model that can make compatible credential data tamper-evident and allow authorship or authenticity checks.
 
-Version discipline matters too. W3C's [VC Data Model publication family](https://www.w3.org/TR/vc-data-model/all/) shows v2.1 as a Working Draft dated 16 August 2026, while v2.0 remains the Recommendation. Pin the normative version and profile you support rather than treating "VC" as one timeless specification.
+Version discipline matters too. W3C's [VC Data Model publication family](https://www.w3.org/TR/vc-data-model/all/) shows v2.1 as a Working Draft dated 29 November 2026, while v2.0 remains the Recommendation. Pin the normative version and profile you support rather than treating "VC" as one timeless specification.
 
 Those standards make the digital object more reliable to process. They do not tell the verifier that the issuer's business process was good, that an audit happened competently or that a product met a legal requirement.
 
@@ -172,7 +172,7 @@ Neither pattern decides who has a legal right to see EU DPP data. The law and ap
 | UNTP DCC, DIA and Identity Resolver profiles | **Emerging**: concrete specification, still within a work-in-progress UNTP release line |
 | UNTP graph validation | **Possible / draft**: useful design guidance, not a finished conformance regime |
 | W3C Verifiable Credential Data Integrity 1.0 | **Now**: published Recommendation, 15 May 2025 |
-| W3C VC Data Model v2.1 | **Working Draft** dated 16 August 2026; v2.0 remains the Recommendation |
+| W3C VC Data Model v2.1 | **Working Draft** dated 29 November 2026; v2.0 remains the Recommendation |
 | Product-specific credential profiles and explicit acceptance by regulators or certification schemes | **Emerging** |
 | Wider use by software agents, once product binding and trusted-issuer semantics are standardised and interoperable | **Possible** |
 | “Valid credential means true claim, compliant product or authentic physical object” | **Not supported** |

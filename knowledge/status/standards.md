@@ -224,10 +224,10 @@ Legal citation status can be verified from the Official Journal while detailed t
 
 The questions this page usually raises next.
 
-- [CompareNext questionTextile DPP Timeline and Regulatory StatusA maintained view of what is in force, adopted, expected or not yet set for textile Digital Product Passports, with primary sources…→](https://activatedigital.ai/knowledge/status/textile-passport)
+- [CompareNext questionTextile Digital Product Passport statusTextile DPP status checked 29 November 2026: Q4 2027 is indicative adoption, not a compliance deadline.→](https://activatedigital.ai/knowledge/status/textile-passport)
 - [Another angleNext questionEU Vehicle Passport (DCVP): What Changes for Cars and Vans from 2032?What the EU Digital Circularity Vehicle Passport requires from 2032, which cars and vans are in scope, what data it contains and…→](https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport)
 - [Related questionNext questionWho Can See What in a Digital Product PassportA Digital Product Passport (DPP) is built for differentiated access, but every access decision waits on a product act not yet…→](https://activatedigital.ai/knowledge/passport/who-sees-what)
-- [Related questionNext questionSigned Passport Data and What a Signature Does Not ProveA DPP data authentication standard is at formal vote. What signed product passport data establishes, and why the carrier standard…→](https://activatedigital.ai/knowledge/passport/signing-the-record)
+- [Related questionNext questionSigned Passport Data and What a Signature Does Not ProveA DPP data authentication standard is now published. What signed product passport data establishes, and why the carrier standard…→](https://activatedigital.ai/knowledge/passport/signing-the-record)
 
 ## Related
 

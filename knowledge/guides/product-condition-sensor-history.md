@@ -1,7 +1,7 @@
 # What Changes When a Product Can Report Its Condition?
 
 Source: https://activatedigital.ai/knowledge/guides/product-condition-sensor-history
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Persistent item identity plus sensor history can turn product condition into a decision input for quality, warranty, routing and service, if the evidence is trustworthy.
 
 ## In 60 seconds
@@ -92,6 +92,8 @@ The decision model still needs evidence of performance. A predictive-maintenance
 Condition history can give a resale or refurbishment workflow more evidence about an individual item.
 
 That can help route the product to inspection, repair, resale or disposal. It does **not** mean adding condition history automatically increases price. The commercial effect depends on whether buyers trust the measurements, whether the history is sufficiently complete and how the market uses the information.
+
+For used batteries, [what a used-battery health figure can establish](https://activatedigital.ai/knowledge/batteries/used-battery-health-evidence) depends on pack identity, the stated reference, assessment method, date and intervening service events rather than a headline percentage alone.
 
 The existing guide on [digital product identity and resale](https://activatedigital.ai/knowledge/guides/digital-product-identity-resale) owns the broader resale question. [Repair history across ownership](https://activatedigital.ai/knowledge/guides/repair-history-across-ownership) owns the separate problem of persistent service records.
 
@@ -186,7 +188,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [GS1: EPCIS 2.0.1. Used for identified event history, sensor elements and event-context capability.](https://ref.gs1.org/standards/epcis/2.0.1/)
 - [GS1: EPCIS and CBV overview, accessed 4 September 2026. Used for the wider visibility model covering product status, location, movement and sensor data.](https://www.gs1.org/standards/epcis)

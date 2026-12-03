@@ -1,0 +1,37 @@
+{
+ "url": "https://activatedigital.ai/knowledge/batteries/lifecycle-business-decisions",
+ "title": "Is Your Battery Finished, or Just in the Wrong Job?",
+ "description": "Five business questions to compare continued use, repair, resale, second life and recycling, with the evidence each battery decision needs.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "The next step depends on the battery's present condition, the job it needs to do, available repair routes, total costs and the evidence needed for a responsible decision. Another use might make sense. Further assessment or recycling might be better. A passport or service record helps you decide; it does not qualify a battery for use on its own. Imagine two batteries of the same model leaving a fleet. One has a documented service history and could remain in its vehicle. The other has a recent test but a disputed module replacement. **These are hypothetical batteries**, not measured outcomes. The sensible next request could be completely different, even before either has a resale price.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
+ "datePublished": null,
+ "dateModified": "2026-11-29",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.renaultgroup.com/en/magazine/sustainable-development/the-circular-economy-of-electric-vehicle-batteries/",
+   "name": "Renault's battery repair account"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R1542-20260813",
+   "name": "EU Batteries Regulation Article 77(7)"
+  },
+  {
+   "url": "https://thebatterypass.eu/assets/images/value-assessment/pdf/2024_BatteryPassport_Value_Assessment_ExecutiveSummary.pdf",
+   "name": "Battery Pass value assessment"
+  }
+ ],
+ "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#economic-operator"
+ ],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/batteries/lifecycle-business-decisions",
+  "markdown": "https://activatedigital.ai/knowledge/batteries/lifecycle-business-decisions.md",
+  "json": "https://activatedigital.ai/knowledge/batteries/lifecycle-business-decisions.json"
+ }
+}

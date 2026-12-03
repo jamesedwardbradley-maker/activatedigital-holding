@@ -1,7 +1,7 @@
 # Who Must Be Your EU Responsible Person Under the GPSR?
 
 Source: https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person
-Last verified: 12 September 2026
+Last verified: 3 December 2026
 Summary: Your EU responsible person must be an EU-based manufacturer, importer, authorised representative or fulfilment service provider. Who counts and their duties.
 
 ## In 60 seconds
@@ -91,7 +91,7 @@ purposes of Article 4(2)(d).
 
 The Radar shows [which EU product rules apply now and which start later](https://activatedigital.ai/knowledge/regulation/what-applies-today).
 
-**Last verified 12 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

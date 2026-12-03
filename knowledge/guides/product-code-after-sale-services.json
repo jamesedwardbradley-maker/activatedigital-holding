@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "A product code can keep working after checkout. It can recognise the product and route someone to the right care information, manual, support path, registration journey or other product-specific service. Where an account is actually needed, sign-in or registration can be introduced as a separate step.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -24,7 +24,7 @@
    "name": "AEG Customer Support: first-party deployment evidence for product-level documents, warranty information and support routing."
   },
   {
-   "url": "https://www.lg.com/uk/support/minho-page/product-registration/",
+   "url": "https://www.lg.com/uk/support/product-support/product-registration/",
    "name": "LG UK Product Registration: first-party deployment evidence separating product recognition from account-bound registration."
   },
   {

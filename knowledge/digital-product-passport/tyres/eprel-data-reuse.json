@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "tyres",
  "direct_answer": "Tyre suppliers already manage a large part of the product identity and performance data for the EU tyre label and EPREL. That data is worth reusing as a future DPP readiness layer.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -29,8 +29,16 @@
    "name": "European Commission, Digital Product Passport. Current implementation timeline, including Q3-Q4 2027 indicative sector-specific delegated acts for textiles, aluminium and tyres."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2020/740/oj",
+   "name": "Regulation (EU) 2020/740 on the labelling of tyres with respect to fuel efficiency and other parameters. Especially Articles 4-5 and Annexes II, III and VII."
+  },
+  {
    "url": "https://eprel.ec.europa.eu/screen/product/tyres",
    "name": "EPREL Public website, tyres. Current public product records demonstrate the live structured publication of tyre classification, performance, supplier data, labels and product information sheets."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation (ESPR). Especially Article 9 and Annex III."
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",

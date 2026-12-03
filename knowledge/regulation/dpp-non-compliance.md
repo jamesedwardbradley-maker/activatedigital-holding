@@ -1,7 +1,7 @@
 # What Happens If You Do Not Comply with a Digital Product Passport Requirement?
 
 Source: https://activatedigital.ai/knowledge/regulation/dpp-non-compliance
-Last verified: 7 September 2026
+Last verified: 2 December 2026
 Summary: There is no single EU DPP fine. See how ESPR Article 74 penalties, market surveillance, consumer redress and product-specific rules actually work.
 
 ## In 60 seconds

@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "An AI shopping agent needs enough structured information to identify the exact purchasable product or variant and understand what it is. It also has to connect that to the seller and know the current commercial state the task needs. That commonly means stable product identity and descriptive facts plus live or frequently refreshed data such as price, availability and market-specific offer conditions.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

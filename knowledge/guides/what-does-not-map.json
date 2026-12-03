@@ -9,8 +9,48 @@
  "verified_label": "Sources as at",
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://support.google.com/merchants/answer/7052112",
+   "name": "Google Merchant Center product data specification"
+  },
+  {
+   "url": "https://shopify.github.io/product-taxonomy/",
+   "name": "Shopify Standard Product Taxonomy, apparel categories and their attributes"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql",
+   "name": "Shopify Admin API product and inventory item documentation"
+  },
+  {
+   "url": "https://shopify.dev/docs/apps/build/custom-data",
+   "name": "Shopify developer documentation on custom data, metaobjects and storage limits"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng",
+   "name": "General Product Safety Regulation (EU) 2023/988"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/oj/direct-access.html",
+   "name": "Combined Nomenclature, annual amending regulation to Annex I of (EEC) 2658/87"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#economic-operator"
  ],

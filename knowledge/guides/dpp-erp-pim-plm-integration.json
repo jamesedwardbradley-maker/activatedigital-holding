@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Connect a DPP to ERP, PIM, PLM and event systems as a **publication and resolution layer**, not as a replacement master. Define [source-of-record authority](https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact) first, then move changes through the transport that fits each data class: API, batch, webhook, change data capture, event stream or a virtual view.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

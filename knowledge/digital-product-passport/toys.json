@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "toys",
  "direct_answer": "Regulation (EU) 2025/2509 creates an adopted Digital Product Passport for toys. The Regulation applies from **[1 August 2030](https://activatedigital.ai/knowledge/digital-product-passport/timeline)**, while a group of implementation and governance provisions, including the Commission's DPP technical powers, apply from **1 January 2026**.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys, especially Articles 2, 19-23, 49, 59 and Annexes V-VI"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), horizontal DPP system and Registry architecture"
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "European Commission, DPP Registry now live, 20 July 2026"

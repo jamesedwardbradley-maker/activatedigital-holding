@@ -1,22 +1,77 @@
 {
  "url": "https://activatedigital.ai/knowledge/guides/what-to-do-now",
- "title": "What to do now, and what to refuse to do now",
- "description": "No textile passport duty exists yet and no draft act has been published. How to sequence preparation by what can be undone, and the four decisions that cannot.",
+ "title": "How to Prepare for a Digital Product Passport",
+ "description": "Prepare one product for a Digital Product Passport: confirm its market and your role, reuse existing records and resolve evidence gaps before wider investment.",
  "territory": "impl",
  "category": null,
- "direct_answer": "There is no date by which a textile Digital Product Passport must exist, no adopted act that says what one would carry and no draft act published for consultation. So preparation cannot be sequenced against a deadline.",
- "last_verified": "2026-08-28",
- "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
- "legislation": [],
- "primary_sources": [],
+ "direct_answer": "Start with one representative product and six steps: identify its markets, confirm your role, reuse existing records, organise facts already governed today, log unresolved questions and ask suppliers for the missing evidence. The result is a usable product record and a clear next action. Textiles provide the worked example here; the approach also helps other product businesses prepare.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-29",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#legislation-32024l0825",
+   "celex": "32024L0825",
+   "name": "Directive (EU) 2024/825",
+   "legislationDate": "2024-02-28"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/smart-clothing-connected-textiles#legislation-32011r1007",
+   "celex": "32011R1007",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and labelling - current textile-product information framework where its scope is met.",
+   "legislationDate": "2011-09-27"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission, Textile apparel: Digital Product Passport: scope, indicative timetable and preparation."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng",
+   "name": "European Union, Regulation (EU) 2024/1781: the ESPR framework. This guide leaves the exact application provisions and detailed procedural requirements to the applicable measure and specialist guidance."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/2018-02-15/eng",
+   "name": "European Union, Regulation (EU) No 1007/2011, consolidated 15 February 2018: textile fibre names, composition and labelling. This guide uses the general distinction from DPP preparation, not a new interpretation of testing or tolerance rules."
+  },
+  {
+   "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+   "name": "European Commission, Ban on destruction of unsold clothes and shoes enters application: the headline timing and enterprise-size scope. Detailed derogation and disclosure mechanics are outside this short preparation guide."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+   "name": "European Union, Directive (EU) 2024/825: relevant environmental-claim and sustainability-label provisions and Article 4 application arrangements."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L1892",
+   "name": "European Union, Directive (EU) 2025/1892: the textile EPR framework and implementation timetable. Existing national obligations need their own check, including the French ministry's textile guidance and Dutch inspectorate's textile EPR guidance."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/produits-textiles-tlc",
+   "name": "https://www.ecologie.gouv.fr/politiques-publiques/produits-textiles-tlc"
+  },
+  {
+   "url": "https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile",
+   "name": "https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#espr",
-  "https://activatedigital.ai/knowledge/glossary#item-level-identity"
+  "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#item-level-identity",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
  ],
  "watch": [],
  "decisions": [],

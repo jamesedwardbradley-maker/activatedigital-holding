@@ -1,7 +1,7 @@
 # How a DPP Requirement Moves from EU Planning to an Applicable Product Rule
 
 Source: https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Understand when an EU Digital Product Passport requirement becomes applicable: Working Plan, delegated act, adoption, entry into force and application date.
 
 ## In 60 seconds

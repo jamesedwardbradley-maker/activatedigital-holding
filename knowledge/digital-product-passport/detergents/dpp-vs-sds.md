@@ -1,7 +1,7 @@
 # Does a Detergent Digital Product Passport Replace a Safety Data Sheet?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: No. Learn how the EU Detergent DPP differs from a REACH Safety Data Sheet, when an SDS is required and how the Annex VI exception works.
 
 ## In 60 seconds

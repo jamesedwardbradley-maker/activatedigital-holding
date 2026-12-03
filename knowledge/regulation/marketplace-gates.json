@@ -1,16 +1,46 @@
 {
  "url": "https://activatedigital.ai/knowledge/regulation/marketplace-gates",
  "title": "Why a listing gets refused: what the law requires, and what the platform adds",
- "description": "A refused listing has two possible causes and they are fixed in different places. What a distance offer must show by law, and what the platform adds.",
+ "description": "A refused listing needs its exact source checked: GPSR distance-offer information, other product law and platform policy can each be relevant.",
  "territory": "reg",
  "category": null,
  "direct_answer": "If a listing is blocked, start with the block itself rather than guessing at the law. Record five things before deciding what the requirement means: what is blocked, who imposed it, what source supports it, whether any claimed legal basis has been verified separately, and what happens next.",
- "last_verified": "2026-08-28",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
- "legislation": [],
- "primary_sources": [],
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng",
+   "name": "General Product Safety Regulation (EU) 2023/988"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/inaccurate-clothing-labels-systemic-issue-eu-testing-finds-2026-06-18_en",
+   "name": "Commission joint enforcement campaign on textile labelling, 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng",
+   "name": "Toy Safety Regulation (EU) 2025/2509"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

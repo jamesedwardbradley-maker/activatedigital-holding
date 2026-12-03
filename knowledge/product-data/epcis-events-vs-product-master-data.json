@@ -5,15 +5,15 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Product master data describes what a product, variant, batch or item **is**. EPCIS event data describes **what happened to identified objects**, in a business context, over time. A governed product record can tell you the declared facts about an object without giving you an operational history of where it moved, what business step occurred or what transformation was observed.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-05",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
    "url": "https://ref.gs1.org/standards/epcis/2.0.1/",
-   "name": "GS1 EPCIS Standard 2.0.1, July 2025. Used for the current event model, event classes and standard capability. It does not establish adoption prevalence or data truthfulness."
+   "name": "GS1 EPCIS Standard 2.0.1, standard release 2.0 ratified June 2022. Used for the current event model, event classes and standard capability. It does not establish adoption prevalence or data truthfulness."
   },
   {
    "url": "https://ref.gs1.org/standards/global-traceability/2.0.0/",

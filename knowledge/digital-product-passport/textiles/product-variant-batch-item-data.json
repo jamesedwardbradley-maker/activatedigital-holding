@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "textiles",
  "direct_answer": "Textile brands should structure product data now, but they should not hard-code a final Digital Product Passport level that EU law has not yet set.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -21,6 +21,10 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
    "name": "European Commission, Textile apparel and the Digital Product Passport. Current sector implementation page. Indicative Q4 2027 delegated-act timing and warning that timelines may evolve."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation (ESPR). Especially Recital 33, Articles 9-11 and Annex III. Article 9 requires product-specific delegated acts to specify model, batch or item level and the applicable definitions."
   },
   {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",

@@ -1,18 +1,18 @@
 # Who Can See What in a Digital Product Passport, and Who Decides Access
 
 Source: https://activatedigital.ai/knowledge/passport/who-sees-what
-Last verified: 28 August 2026
-Summary: The framework is built for differentiated access. It names a long list of actors who are to reach a passport according to their respective access rights, it bounds what a passport may contain to a closed list of twelve elements, and it hands the question of who gets which of them, and who may write to the record, to the [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides) covering each product group. No such act has been adopted for textiles. The European standard written to answer that question is one of two, out of eight, whose reference the Commission has not published. So the answer today is that whatever a business publishes is an access decision it has taken, whether or not it noticed taking one.
+Last verified: 29 November 2026
+Summary: The framework is built for differentiated access. It names a long list of actors who are to reach a passport according to their respective access rights, it bounds what a passport may contain to a closed list of twelve elements, and it hands the question of who gets which of them, and who may write to the record, to the [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides) covering each product group. No such act has been adopted for textiles. EN 18239:2026 has been nationally published, but its reference is not in the Commission’s six-standard OJ citation decision. So the answer today is that whatever a business publishes is an access decision it has taken, whether or not it noticed taking one.
 
 ## In 60 seconds
 
 The framework is built for differentiated access, and it hands the question of who gets which data, and who may write to the record, to the delegated act covering each product group. No such act has been adopted for textiles.
 
-- Annex III bounds passport content to twelve listed elements. Unique facility identifiers and other operators' identifiers are among them.
+- Annex III groups possible passport content into broad categories, including information required by applicable Union law. The applicable product rules specify required data and access rights; the twelve categories are not a guarantee that a particular technical detail can never be required.
 - Article 14 requires a publicly accessible Commission portal where stakeholders search and compare passport data within their access rights.
 - Commercially sensitive and trade secret appear nowhere in the instrument. The protective language people quote comes from the recitals.
-- Battery Article 77(9) required its access implementing act by **18 August 2026**. It was not identified as adopted as at 1 September 2026. The roadmap places it in Q4 2026, indicative.
-- EN 18239 on access rights was at stage 50.60 from 16 July 2026 and is not treated as OJEU-cited.
+- Battery Article 77(9) required its access implementing act by **18 August 2026**. A Commission draft dated 19 October 2026 was notified to the WTO on 26 October, with comments open to 25 December. It is not adopted law.
+- EN 18239:2026 appears in a November 2026 national standards publication list. Publication of a standard is different from citation in the Official Journal. The Commission harmonised-standards page checked on 29 November listed Decision (EU) 2026/1736 for six other DPP standards, so this page does not claim an OJ citation for EN 18239.
 What the framework itself says is spread across five provisions, and the protective language people quote about confidential business information comes from the recitals rather than from the enacting terms.
 
 ## What the framework establishes, provision by provision
@@ -29,9 +29,9 @@ Five provisions do the work.
 
 **Article 14, on the web portal.** The Commission is to set up and manage a publicly accessible portal allowing stakeholders to search for and compare data included in passports, designed to guarantee that they can search and compare in a manner consistent with their respective access rights specified in the delegated acts.
 
-**Annex III, on what a passport may contain.** The delegated act specifies what data are to or can be included in a passport from among twelve listed elements. The list is the outer edge of the whole subject: information required under the framework's information requirements or by other Union law applying to the product group; the [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers) at the level the act indicates; the Global Trade Identification Number or equivalent; relevant commodity codes such as a TARIC code; compliance documentation such as the [declaration of conformity](https://activatedigital.ai/knowledge/evidence/documents), technical documentation or conformity certificates; user manuals, instructions, warnings or safety information required by other Union law; information related to the manufacturer including its unique operator identifier; unique operator identifiers other than the manufacturer's; unique facility identifiers; importer information including its EORI number; the responsible economic operator established in the Union; and the reference of the service provider hosting the back-up copy.
+**Annex III, on what a passport may contain.** The delegated act specifies what data are to or can be included in a passport from among twelve listed elements. The Annex III list names the categories from which a product act selects passport content, including broad categories that refer to requirements set elsewhere: information required under the framework's information requirements or by other Union law applying to the product group; the [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers) at the level the act indicates; the Global Trade Identification Number or equivalent; relevant commodity codes such as a TARIC code; compliance documentation such as the [declaration of conformity](https://activatedigital.ai/knowledge/evidence/documents), technical documentation or conformity certificates; user manuals, instructions, warnings or safety information required by other Union law; information related to the manufacturer including its unique operator identifier; unique operator identifiers other than the manufacturer's; unique facility identifiers; importer information including its EORI number; the responsible economic operator established in the Union; and the reference of the service provider hosting the back-up copy.
 
-That list has a shape. Eleven of the twelve are identity, documentation or instruction. The one that carries substantive product claims is the first, and it is a pointer to requirements set elsewhere rather than a list of its own.
+The list includes identity, documentation, instructions and information required by product law. It does not itself settle whether any particular technical detail will be required or public.
 
 ### The carrier, the data and the access right are three separate questions
 
@@ -45,7 +45,7 @@ The **access right** is a third thing again, and it is the one nobody has set fo
 
 So a scannable code does not mean an open record. It means an open front door to a building whose rooms have not been allocated yet.
 
-The article numbers are cited here because the consolidated text of the framework was read directly at the Official Journal on 28 August 2026, with the article headings visible, and the numbering was then checked against a Commission implementing decision which states that passports conforming to cited harmonised standards are presumed to conform with the requirements set out in Articles 10 and 11. A direct read of the enacting terms plus an adopted Union act agreeing with it is as good a warrant as this subject offers.
+Articles 9–14 and Annex III were checked against the Official Journal text on 29 November 2026. Commission Decision (EU) 2026/1736 cites six DPP harmonised standards; its presumption of conformity applies only to the corresponding requirements and to the extent covered by those cited standards.
 
 ## The confidentiality provisions that are not there
 
@@ -57,19 +57,19 @@ Both sentences are genuine and neither is an operative provision. A recital expl
 
 The registry is the other place people look, and it is not there either. The implementing regulation establishing the digital product passport registry was searched for confidential, confidentiality, commercially sensitive, business confidentiality, trade secret, sensitive information and a reference to the trade secrets directive. Trade secret returns none. Commercially sensitive returns none. Business confidentiality returns none. The trade secrets directive is not referenced. Confidentiality appears twice and both are information security rather than commercial protection: a requirement that delegated access be carried out in a way that ensures the security, integrity and confidentiality of registry data, and a requirement that log measures ensure the immutability and confidentiality of the logs. What registration does commit an operator to is on [registering a passport](https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry).
 
-For a business worried about publishing something commercially sensitive, the framework gives you no right you can exercise over the contents of a passport. It gives you a Commission that must take confidentiality into consideration when it writes the act, a ground on which the Commission may exempt a substance from disclosure, and a recital saying the design should allow differentiated access. What protects a value is that the act covering your products does not require it to be published, and for textiles no act exists to require or not require anything.
+For a business worried about publishing something commercially sensitive, the framework provides differentiated access but no standalone right to suppress a field that applicable product law requires. It gives you a Commission that must take confidentiality into consideration when it writes the act, a ground on which the Commission may exempt a substance from disclosure, and a recital saying the design should allow differentiated access. What protects a value depends on the applicable act and its field-specific access rights, together with other applicable law. No textile passport act has yet set those rights.
 
-Two things narrow the worry, and both come from Annex III. The first is that the passport's possible content is a closed list rather than an open field, so the question is never whether a delegated act could demand anything at all. The second is that the commercially sensitive things businesses name when asked, which are formulations, unit costs, supplier terms and process detail, are not on that list. What is on it, at points (h) and (i), is the identity of operators other than the manufacturer and the identity of facilities. That is the pressure point, and it is dealt with below.
+Annex III groups possible passport content into categories, including information required by applicable product law. Those categories do not guarantee that commercially sensitive technical information will never be required. Read the product-specific requirements and access rules together, including how operator and facility identities are handled.
 
 ## The standard controls the mechanism, not the final audience list
 
-The emerging access-rights standard does not turn the horizontal DPP framework into a finished textile access matrix.
+The published access-rights standard does not turn the horizontal DPP framework into a finished textile access matrix.
 
 Under ESPR, the product-specific rules still decide which actors can access which data for a product group. EN 18239 sits one layer below that decision. Its published scope covers access-rights management, information-system security, data protection, business confidentiality and the transfer of responsibility between actors. It also recognises that public DPP data may be available without access restriction.
 
 That makes EN 18239 the machinery for enforcing a policy, not the source of every future policy. A product act can say that a field is public, regulator-only or available to a defined economic actor. The horizontal standard can then support how that decision is implemented consistently.
 
-The official project record placed EN 18239 at **stage 50.60 from 16 July 2026**. It is not treated here as OJEU-cited. An EN project status is therefore not used as evidence that a particular access model already carries a presumption of conformity under ESPR.
+EN 18239:2026 appears in a November 2026 national standards publication list. This page does not treat national publication as an Official Journal citation or as proof that a particular access model carries a presumption of conformity under ESPR.
 
 For the changing standards position, use the [DPP standards status owner](https://activatedigital.ai/knowledge/status/standards). For who may change data as distinct from who may read it, see [who can update a DPP](https://activatedigital.ai/knowledge/guides/who-can-update-a-dpp).
 
@@ -89,9 +89,9 @@ Article 14 changes the commercial calculation and it is almost never mentioned.
 
 The picture most people hold of a passport is one shopper, one garment, one scan. The framework also requires the Commission to set up and manage a publicly accessible portal through which stakeholders search for and compare data included in passports. Comparison across producers is the stated purpose, not a side effect.
 
-Two limits before the consequence. The portal is a framework provision rather than a running service, and no textile data can reach it until a textile act exists. And the same provision requires the portal to be designed so that stakeholders search and compare consistently with their respective access rights, which means it is not a bulk download of everything to everybody. What a party can compare is what that party could see anyway.
+Two limits before the consequence. The portal is a framework provision rather than a running service, and no textile data can reach it until a textile act exists. And the same provision requires the portal to be designed so that stakeholders search and compare consistently with their respective access rights, which means it is not a grant of access to every field. A party may compare only the data within its applicable rights; the portal design and download terms still need to be set.
 
-The consequence still holds. A field a textile act eventually marks public will not be published once per garment to whoever happens to be holding it. It will be published into a searchable, comparable set alongside the same field from every other brand in scope. A value that is unremarkable on a swing tag can be a different object entirely in a column next to four hundred competitors.
+The consequence still holds. A field a textile act eventually makes publicly searchable may be available for comparison with corresponding fields of other products through the Commission portal. The act and portal design will determine the exact comparison scope. A value that is unremarkable on a swing tag can be a different object entirely in a column next to four hundred competitors.
 
 That is not an argument against publishing. It is an argument for knowing, before a field is designed, whether the value is one you would be comfortable seeing sorted. And it is why the access question is a commercial question rather than a technical one.
 
@@ -130,9 +130,9 @@ An industry position is evidence of what part of an industry is asking for. It i
 
 Two of those asks are already in tension with the framework as enacted.
 
-**Facility identifiers.** Annex III lists unique operator identifiers other than the manufacturer's at point (h) and unique facility identifiers at point (i), so both are already inside the set a textile act may draw on. Article 12 goes further. Where either identifier is not yet available, the operator that creates or updates the passport is to request one on behalf of the relevant actor, after first seeking confirmation from that actor that none exists, and is to pass the issued identifier back to them. That is an obligation to obtain identity, pointed at exactly the layer the position paper wants kept optional. Whether an obtained identifier is then published is a different question and the delegated act will answer it. But the obligation to obtain sits in the enacting terms and the discretion to withhold does not.
+**Facility identifiers.** Annex III lists unique operator identifiers other than the manufacturer's at point (h) and unique facility identifiers at point (i), so both are already inside the set a textile act may draw on. Article 12 goes further. Where either identifier is not yet available, the operator that creates or updates the passport is to request one on behalf of the relevant actor, after first seeking confirmation from that actor that none exists, and is to pass the issued identifier back to them. Where the applicable passport requires those identifiers, Article 12 provides a process to obtain them if absent. Whether the identifier is required for a textile passport, stored in the Registry or visible to a particular audience is governed by the applicable product and access rules.
 
-**Automated extraction.** Article 14's portal exists so that stakeholders can search and compare. A field a delegated act marks public is a field designed to be compared in bulk, by anybody the access rights admit. Protection against automated extraction of public fields and a comparison portal are not obviously compatible objectives, and only one of them is in the enacted text. The ask is coherent for restricted fields, which is where it should be pointed.
+**Automated extraction.** Article 14's portal exists so that stakeholders can search and compare. Article 14 permits search and comparison within access rights. It does not itself grant unrestricted bulk download or resolve the limits on automated extraction; those depend on portal design and the applicable act.
 
 None of that makes the asks unreasonable. It makes them asks about the delegated act, which is the only instrument that can grant them, and it means a business planning on the assumption that they will be granted is planning on a hope.
 
@@ -140,19 +140,19 @@ None of that makes the asks unreasonable. It makes them asks about the delegated
 
 Batteries are years ahead of textiles and are routinely offered as the worked example of how access tiering will look.
 
-The battery regulation does contain a tiered structure, with different parts of the passport available to different audiences. We could not reach those provisions or the annex behind them at their own text on any route, so this page states that the structure exists and reproduces none of it. A secondary account of the tier mapping was obtained and is not published here, because a Commission document appears to cut against it and publishing a mapping that a Commission document contradicts would be the worst outcome available.
+The battery regulation establishes differentiated access, but this page does not reproduce a complete tier-to-field mapping without checking the relevant annex and current implementing rules together. A summary from another publisher is not a substitute for that primary-source check.
 
-What we did reach, at the Commission's own presentation for that sector of May 2026, is the shape of what is still missing. An implementing act is to specify which persons are to be considered persons with a legitimate interest, to which of the listed information they are to have access, and to what extent they can download, share, publish and re-use that information. As at the date of that presentation the act had not been adopted: a working document had been circulated to the battery expert group in April 2026, a draft was to be published for consultation in the following months, and the Commission's own scheduling placed the act in the last quarter of 2026.
+The October 2026 [Commission-notified draft](https://technical-barriers-trade.ec.europa.eu/en/notification/41130) now shows the proposed next layer, but its text expressly says it has not been adopted or endorsed. Article 77(9) requires an implementing act to specify the actors with a legitimate interest, their information access and permitted download, sharing, publication and re-use. The October draft proposes access for specified repair, remanufacturing, repurposing, treatment, recycling, training and purchaser actors, with purpose and reuse limits. These are draft proposals until an adopted act is published.
 
-Whether a party who may see a value may also republish it is a different question from whether they may see it, and in the one sector far enough ahead to have faced it, it is being answered by a further instrument rather than by the regulation.
+Whether a party who may see a value may also republish it is a different question from whether they may see it, and in the one sector far enough ahead to have faced it, the October draft proposes the answer in a further instrument; that proposal has no binding effect yet.
 
-So the lesson from batteries is not a template to copy. It is that a tiered structure in a regulation leaves the operationally decisive questions to an instrument that comes later, and those questions are the ones a business needs answered.
+So the lesson from batteries is not a template to copy. It is that a tiered structure in a regulation leaves the operationally decisive questions to a further instrument that is currently only a draft, and those questions are the ones a business needs answered.
 
-The same shape is visible in the textile preparatory work. The study on passport content contains a section on access rights, including an assessment of access rights levels, and a section on data governance covering roles and responsibilities, acquisition and update, storage, integrity and verification. We established that both sections exist and where they sit, and could not read either. So even the proposal stage of the textile answer is written down somewhere and is not available to read.
+The May 2026 JRC textile passport study includes proposed access groups and data-governance options in sections 9.1 and 9.2. Those proposals have been read, but they are not adopted textile access rules; the applicable product act must make that choice.
 
 ## What to keep out, and how to decide the rest
 
-Five rules survive with no act at all. They are not compliance requirements, because there is nothing to comply with. They are the decisions a business is taking whether or not it takes them deliberately.
+The following five preparation choices do not prescribe a future textile access matrix. Existing product and data-protection duties still apply; the textile passport allocation remains to be set.
 
 **Keep personal data out of the record entirely.** Not behind consent, not behind a tier. The record outlives the arrangement that authorised it, and no tier you set today follows the garment through four owners.
 
@@ -162,19 +162,19 @@ Five rules survive with no act at all. They are not compliance requirements, bec
 
 **Ask what each audience can act on rather than what is easy to expose.** A recycler asking for end-of-life handling and receiving a marketing page has been given something worse than nothing. What a request reaches, and what a conformant resolver is and is not required to do when it holds nothing, is on [what happens when you scan](https://activatedigital.ai/knowledge/passport/what-happens-when-you-scan).
 
-**Write down the access decision you took and why.** Where the law supplies no procedure, the record is the procedure. When an act arrives and names actors and tiers, a business that can say what it published to whom, and on what reasoning, is doing an afternoon's mapping. A business that cannot is doing an audit.
+**Write down the access decision you took and why.** Where the law supplies no procedure, the record is the procedure. When a textile act names actors and permissions, a recorded decision history will make the required mapping and correction easier to assess.
 
-One thing this page will not do is give you a tiering model. There is no authority behind one, the standard that would supply the vocabulary is behind a purchase and is unread here, and a model invented for the purpose would be exactly the thing this site exists to correct in other people. What can be said is which questions a tiering will have to answer, and those are the five above.
+This page does not give a textile tiering model. EN 18239:2026 has been nationally published, but its full paid text was not independently reviewed here and its reference is not among the six in Commission Decision (EU) 2026/1736. The product act must supply the textile actor and field allocation; the five questions above guide preparation, not a legal access matrix.
 
 ## Role-based variants are not cryptographic selective disclosure
 
-UNTP describes **variant-based disclosure**, where different complete credential variants can be routed to different roles or audiences.
+The UNTP [pre-production variant-based disclosure design pattern](https://untp.unece.org/docs/design-patterns/VariantBasedDisclosure/) describes **variant-based disclosure**, where different complete credential variants can be routed to different roles or audiences.
 
 That is not the same as cryptographic selective disclosure, where a holder can reveal selected claims from one credential while withholding the rest using specialised cryptographic techniques such as SD-JWT or BBS+-style approaches.
 
 UNTP explicitly treats those as different patterns. Its variant approach is an emerging interoperability design, not a statement of EU statutory access rights and not a mandate to use cryptographic selective disclosure.
 
-“Only this role can see this data” can be achieved at several layers: by choosing a different document variant, by authorising access to a service, by encrypting data or by using selective-disclosure cryptography. The law defines the access right. The implementation decides how to enforce it within the permitted technical framework.
+A different document variant limits the claims in that signed document but does not itself prevent retrieval; authorisation or encryption must enforce restricted access. Other systems may use cryptographic selective disclosure. The law defines the access right. The implementation decides how to enforce it within the permitted technical framework.
 
 For the wider protocol, see [what UNTP is and how it works](https://activatedigital.ai/knowledge/product-data/untp).
 
@@ -184,9 +184,9 @@ A textile act naming actors and access levels, at which point most of this page 
 
 The reference of the access rights standard being published in the Official Journal, which would give the subject its first document carrying a presumption of conformity.
 
-The implementing acts on digital credentials, which Article 11 empowers the Commission to adopt and which would be the first description anybody has of how an access right is actually asserted at a resolver.
+Any implementing act on digital credentials under Article 11, which would specify procedures to issue and verify credentials for actors with access rights.
 
-An implementing act in any sector defining who counts as a person with a legitimate interest and what they may do with what they see, which would be the first worked answer anybody has to the question this page is about.
+Adoption or revision of the October 2026 battery access draft, which proposes a sector-specific worked answer to legitimate-interest access and reuse.
 
 ## Who Can See What in a Digital Product Passport?
 
@@ -251,7 +251,7 @@ The purposes linked to legitimate interest include repair, remanufacturing, seco
 
 Article 77(9) required an implementing act by **[18 August 2026](https://activatedigital.ai/knowledge/digital-product-passport/timeline)** specifying who qualifies as a person with a legitimate interest and the extent to which relevant data may be accessed, downloaded, shared, published or reused.
 
-As at 1 September 2026, the current primary-source verification did not identify that act as adopted. The Commission's implementation roadmap still places the Battery access-rights implementing act in **Q4 2026** and labels its timeline indicative.
+A [Commission draft notified on 26 October 2026](https://technical-barriers-trade.ec.europa.eu/en/notification/41130) proposes legitimate-interest actors and reuse conditions; its comment period ends 25 December 2026. The draft explicitly says it has not been adopted or endorsed.
 
 This does **not** make the Battery access architecture unknown. The Regulation already establishes the access classes and data territories. It means a layer of detailed legitimate-interest implementation is still pending.
 
@@ -351,7 +351,7 @@ The Battery Regulation connects it to activities including:
 - second-life operations
 - recycling
 - defined purchaser/energy-market purposes.
-Exactly who qualifies, which information they can access and what they may do with it were the subject of the Article 77(9) implementing act that remained pending at the 1 September 2026 verification point. So “legitimate interest” should not be turned into a self-declared universal permission group in software without following the final implementing rules.
+The October 2026 draft implementing act proposes who qualifies, which information each group may access and what they may do with it. It remains a draft as at this review. So “legitimate interest” should not be turned into a self-declared universal permission group in software without following the final implementing rules.
 
 ## Can competitors see sensitive DPP data?
 

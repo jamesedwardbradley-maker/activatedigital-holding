@@ -25,16 +25,40 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng",
+   "name": "Binding law: Regulation (EU) 2023/1542, consolidated text dated 13 August 2026. Articles 7, 8, 14, 77 and 78; Annex VI Part A, Annex VII and Annex XIII. Legal clauses take precedence over guidance and test profiles."
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
-   "name": "European Commission, Digital Product Passport for Batteries"
+   "name": "Commission index: Digital Product Passport for Batteries, checked 28 October 2026. Records the 19 October guidance update."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf",
-   "name": "European Commission, Digital Batteries Passport - data point by category, version 2.0"
+   "name": "Official nonbinding guidance: Digital Batteries Passport: data points by category, v3.2, 19 October 2026. Cover and relevant tables checked against the downloaded PDF. Use this edition alongside the applicable law for current field decisions."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
-   "name": "European Commission, Guidance to support preparations for the Digital Batteries Passport"
+   "name": "Historical context: Commission guidance launch announcement, 21 August 2026. Retained as source history, not as the current field map."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Binding Registry framework: Commission Implementing Regulation (EU) 2026/1778, especially Article 8 and recital 16 on registration checks and substantive compliance."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "Official nonbinding clarification: Commission Battery Passport FAQ, first edition, manuscript completed September 2026, checked 28 October 2026. Sections 2, 6 and 8. The dynamic-data discussion above is an editorial paraphrase, not the legal text."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "Official operational description: The DPP Registry, checked 28 October 2026. Indexing and decentralised hosting."
+  },
+  {
+   "url": "https://batterypass-ready.gefeg.com/changelog",
+   "name": "Industry technical testing: BatteryPass-Ready changelog, 16 October 2026, schema v2.0.1 and profile/API testing. This is a non-government technical source."
+  },
+  {
+   "url": "/battery-passport-software",
+   "name": "ActivateDigital Battery Passport software"
   }
  ],
  "glossary_terms": [

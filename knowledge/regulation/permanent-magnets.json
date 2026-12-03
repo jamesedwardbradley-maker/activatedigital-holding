@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "The Critical Raw Materials Act already creates a future **product label and data-[carrier](https://activatedigital.ai/knowledge/passport/from-question-to-published-passport) architecture for permanent magnets**, but the implementation clock cannot safely be converted into a calendar date yet. Article 28 of Regulation (EU) 2024/1252 says the label and carrier duties start **two years after the relevant implementing act enters into force**.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/permanent-magnets#legislation-32024r1252",
@@ -17,7 +17,20 @@
    "legislationDate": "2024-04-11"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+   "name": "Regulation (EU) 2024/1252 - Critical Raw Materials Act"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/corrigendum/2024-06-03/oj/eng",
+   "name": "Corrigendum 2024/90330 of 3 June 2024"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1252",
+   "name": "Current consolidated Regulation (EU) 2024/1252"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#crma",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

@@ -1,7 +1,7 @@
 # Construction Products Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/construction-products
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What the EU Construction Products Regulation already establishes for Digital Product Passports, what still needs implementing and what manufacturers should prepare now.
 
 ## In 60 seconds

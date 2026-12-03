@@ -40,20 +40,28 @@
     if(!post)return go('');
     return fetch('/textiles/session',{credentials:'same-origin'}).then(function(r){return r.json();}).then(function(h){return go(h.csrf);},function(){return go('');});
   }
-  function googleConnect(popup){
+  function googleConnect(popup,onCheck){
      
     return gcall('/start',true,{popup:'1'}).then(function(r){
       if(!(r&&r.authorize_url&&/^https:\/\//.test(r.authorize_url)))throw {kind:'failed'};
-      popup.location.href=r.authorize_url;
       return new Promise(function(ok,no){
-        var done=false,t0=Date.now();
-        function fin(good){if(done)return;done=true;window.removeEventListener('message',onMsg);clearInterval(iv);try{popup.close();}catch(e){}good?ok():no({kind:'failed'});}
-        function onMsg(e){if(e.origin!==location.origin||!e.data)return;if(e.data.type==='drive-auth')fin(e.data.drive==='connected');}
-        window.addEventListener('message',onMsg);
+        var done=false,checking=null;
+        function fin(good){if(done)return;done=true;window.removeEventListener('message',onMsg);if(onCheck)onCheck(null);try{popup.close();}catch(e){}good?ok():no({kind:'failed'});}
+        function onMsg(e){if(e.origin!==location.origin||e.source!==popup||!e.data)return;if(e.data.type==='drive-auth')fin(e.data.drive==='connected');}
          
-        var iv=setInterval(function(){
-          gcall('',false).then(function(s){if(s&&s.connected)fin(true);else if(popup.closed||Date.now()-t0>180000)fin(false);},function(){});
-        },1500);
+        function check(){
+          if(done)return Promise.resolve();
+          if(checking)return checking;
+          checking=gcall('',false).then(function(s){
+            if(done)return;
+            if(!s||s.__status!==200||s.available===false)throw {kind:'failed'};
+            if(s.connected)fin(true);else if(popup.closed)fin(false);
+          }).then(function(){checking=null;},function(e){checking=null;throw e;});
+          return checking;
+        }
+        window.addEventListener('message',onMsg);
+        if(onCheck)onCheck(check);
+        try{popup.location.href=r.authorize_url;}catch(e){fin(false);}
       });
     });
   }
@@ -75,10 +83,10 @@
         return Object.assign({},f.evidence,{source:'google_drive',source_name:d.name||f.evidence.filename,source_link:d.url||''});});
     });
   }
-  function fromGoogle(popup,accept){
+  function fromGoogle(popup,accept,onCheck){
     return gcall('',false).then(function(s){
       if(s.__status===401||!s.available)throw {kind:'failed'};
-      return s.connected?null:googleConnect(popup);
+      return s.connected?null:googleConnect(popup,onCheck);
     }).then(function(){try{popup&&!popup.closed&&popup.close();}catch(e){}return googlePick(accept.mimes);})
       .then(function(docs){return docs.length?googleImport(docs):[];});
   }
@@ -186,23 +194,30 @@
     var accept=opts.accept||{};
     var row=document.createElement('div');row.className='cloud-attach';row.setAttribute('data-cloud-attach','');
     row.innerHTML='<button type="button" class="btn btn-ghost btn-sm" data-cloud-source="google">'+W.drive+'</button> <button type="button" class="btn btn-ghost btn-sm" data-cloud-source="microsoft">'+W.ms+'</button> <span class="cloud-attach-said" aria-live="polite"></span>';
-    var said=row.querySelector('.cloud-attach-said');
+    var said=row.querySelector('.cloud-attach-said'),googleCheck=null;
     function say(t){said.textContent=t||'';if(t){said.appendChild(document.createTextNode(' '));var a=document.createElement('a');a.href=CFG.connectionsUrl;a.textContent='Connections';said.appendChild(a);} if(opts.onMessage)opts.onMessage(t||'');}
     row.addEventListener('click',function(ev){
       var b=ev.target.closest&&ev.target.closest('[data-cloud-source]');if(!b||b.disabled)return;
       var src=b.getAttribute('data-cloud-source');
+      if(src==='google'&&googleCheck){
+        var check=googleCheck;b.disabled=true;say('');
+        check().then(function(){if(googleCheck===check)b.disabled=false;},function(){
+          if(googleCheck===check){b.disabled=false;say(W.failed);}
+        });
+        return;
+      }
        
       var popup=window.open('about:blank','cloud_docs_'+src,'width=520,height=680');
       if(!popup){say(W.blocked);return;}
       try{popup.document.title='Connecting';}catch(e){}
       b.disabled=true;say('');
-      (src==='google'?fromGoogle(popup,accept):fromMicrosoft(popup,accept)).then(function(files){
+      (src==='google'?fromGoogle(popup,accept,function(check){googleCheck=check;b.disabled=!check;}):fromMicrosoft(popup,accept)).then(function(files){
         files.forEach(function(f){if(opts.onFile)opts.onFile(f);});
       },function(e){
         var k=(e&&e.kind)||'failed';
         if(k==='cancel')return;
         say(k==='blocked'?W.blocked:k==='approve'?W.approve:W.failed);
-      }).then(function(){b.disabled=false;try{popup.closed||popup.close();}catch(e){}});
+      }).then(function(){if(src==='google')googleCheck=null;b.disabled=false;try{popup.closed||popup.close();}catch(e){}});
     });
     msal().catch(function(){});
     box.appendChild(row);return row;

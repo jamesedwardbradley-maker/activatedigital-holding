@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "**Publishing a passport takes five steps: allocate an identifier, put it on a carrier, make the carrier resolve, decide who sees what and keep the record alive for the expected lifetime of the product. The operator stays responsible for all five, and a backup copy has to be held through an independent third-party DPP service provider.**",
- "last_verified": "2026-08-28",
+ "last_verified": "2026-11-28",
  "verified_label": "Last verified",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-11",
+ "dateModified": "2026-11-28",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
@@ -21,10 +21,15 @@
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
    "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778"
   }
  ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
+  "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",

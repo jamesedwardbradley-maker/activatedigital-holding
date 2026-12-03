@@ -1,7 +1,7 @@
 # Iron and Steel Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/iron-steel
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Iron and steel DPP status, Q4 2026 delegated-act timing, candidate data, CBAM overlap and what manufacturers can safely prepare now.
 
 ## In 60 seconds
@@ -112,7 +112,7 @@ CBAM means some steel businesses already need sound carbon, origin and installat
 
 A separate trade-law rule now gives mill test certificates a current evidential role for certain steel imports. This is **not** the future ESPR Steel DPP rule.
 
-From **1 October 2026**, the importer of products listed in Annex I to Regulation (EU) 2026/1384 is to provide a Mill Test Certificate containing the **country of melt and pour** and **heat number** under Commission Implementing Regulation (EU) 2026/1963, with listed complementary documents and a temporary standalone route as the fallbacks. The Regulation is in force and was checked on **10 September 2026** ([the full evidence route and its dates](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour#the-current-eu-melt-and-pour-evidence-route)).
+Since **1 October 2026**, the importer of products listed in Annex I to Regulation (EU) 2026/1384 must provide a Mill Test Certificate containing the **country of melt and pour** and **heat number** under Commission Implementing Regulation (EU) 2026/1963, with listed complementary documents and a temporary standalone route as the fallbacks. The Regulation is in force and was checked on **10 September 2026** ([the full evidence route and its dates](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour#the-current-eu-melt-and-pour-evidence-route)).
 
 Keep the semantics separate. Country of melt and pour is not automatically customs country of origin, finishing or rolling country, producer headquarters or production facility. The dedicated comparison is [country of origin versus melt and pour](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/country-of-origin-vs-melt-and-pour).
 

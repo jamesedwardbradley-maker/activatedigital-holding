@@ -97,7 +97,7 @@ Which fields a shop can already answer, and where each of them is held, is cover
 
 ActivateDigital can [keep the value and the purchase order it came from together](https://activatedigital.ai/textile-digital-product-passport-software) on the textile record.
 
-Whichever question you are answering, the record has to [carry the value and the document it came from together](https://activatedigital.ai/#how), because the two questions take their answers from different documents.
+Whichever question you are answering, the record has to [carry the value and the document it came from together](https://activatedigital.ai/#how-it-works), because the two questions take their answers from different documents.
 
 ## Which channels ask for origin, and what that tells you
 

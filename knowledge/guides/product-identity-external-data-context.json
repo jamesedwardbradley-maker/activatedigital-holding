@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "A stable product identity does not need to contain every fact that could ever matter. It can act as a **join key**: software identifies the product, fetches the outside context needed for the decision, applies an explicit rule or model and then takes a bounded action.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

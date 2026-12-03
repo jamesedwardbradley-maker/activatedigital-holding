@@ -182,7 +182,7 @@ The questions this page usually raises next.
 - [Another angleNext questionDPP Service Providers: What the Law Actually RequiresThe DPP framework makes you keep a product passport backup with a service provider and limits what it may do with your data, unless…→](https://activatedigital.ai/knowledge/passport/service-providers)
 - [Another angleNext questionProduct Passport Vendor Lock-In: What to AskNobody sells a guide to leaving a Digital Product Passport (DPP) provider.→](https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you)
 - [CompareNext questionWhat a Textile Passport Programme CostsWhat preparing textile passports costs in effort rather than in licence fees, what the published estimates actually say, and why…→](https://activatedigital.ai/knowledge/guides/cost)
-- [CompareNext questionHow to Build a Textile Digital Product Passport From Just a Handful of InputsActivateDigital builds the passport. You confirm the few facts only you can know.→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
+- [CompareNext questionHow to build a textile passport from the data you already haveBuild a textile passport from existing data. See the workflow, reported internal test and evidence gaps, then start with Shopify…→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
 
 ## Sources and scope
 

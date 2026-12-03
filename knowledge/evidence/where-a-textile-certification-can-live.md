@@ -1,19 +1,19 @@
 # Where a textile certification can actually live in machine-readable form
 
 Source: https://activatedigital.ai/knowledge/evidence/where-a-textile-certification-can-live
-Last verified: 30 August 2026
-Summary: You hold a certificate. You want a system to be able to find it, read it and tell it apart from a logo on a product page. The commerce feed that would be the obvious home accepts exactly four certification authorities and not one of them covers textiles. There is one route that does fit, it has been available since March 2026, and we found nobody using it.
+Last verified: 2 December 2026
+Summary: You hold a certificate. You want a system to be able to find it, read it and tell it apart from a logo on a product page. The commerce feed that would be the obvious home accepts exactly five certification authorities and not one of them covers textiles. There is one route that does fit, it has been available since March 2026, and we found nobody using it.
 
 ## In 60 seconds
 
 Two places will accept a structured certification today, and they are not equivalent.
 
-- Google Merchant Center's certification authority list is closed at four entries: EPREL, the French and German vehicle carbon dioxide registries and Energy Star. No textile scheme fits.
+- Google Merchant Center's certification authority list is closed at five entries: EPREL, the UK energy information regulation, the French and German vehicle carbon dioxide registries and Energy Star. No textile scheme fits.
 - schema.org release 30.0, **19 March 2026**, added a general credential class and worked examples for EU product passports.
 - Markup does not populate a commerce feed, verify a certificate or put it in a passport.
 - No primary source from any AI shopping surface states that verified or regulatory-grade attributes are consumed or preferred.
 - GOTS, GRS and OEKO-TEX certify an input, a process or a facility rather than the finished article.
-**Google Merchant Center carries a certification attribute** with sub-attributes for the authority, the name, the code and the value. Its authority list is closed and holds four entries: [EPREL](https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse), the French and German vehicle carbon dioxide registries, and Energy Star. A textile scheme cannot be expressed in it. Not because it is unsupported yet, but because the field does not accept an authority outside that list.
+**Google Merchant Center carries a certification attribute** with sub-attributes for the authority, the name, the code and the value. Its authority list is closed and holds five entries: [EPREL](https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse), the UK energy information regulation, the French and German vehicle carbon dioxide registries, and Energy Star. A textile scheme cannot be expressed in it. Not because it is unsupported yet, but because the field does not accept an authority outside that list.
 
 **schema.org carries a certification type** with properties for the certifying body, an identifier, a status, a publication date and an expiry. It also gained, in release 30.0 of March 2026, a general credential class and a set of worked examples for EU product passports aligned to international trade codes, with equivalence annotations to the main product identification vocabulary.
 
@@ -101,8 +101,8 @@ Also worth reading
 
 ## Sources
 
-- Google Merchant Center certification attribute, re-verified at source 28 August 2026 Specification
-Cited for its sub-attributes and for the closed authority list, including the count and the categories of the four entries. Carried here as an absence claim for textiles.
+- Google Merchant Center certification attribute, re-verified at source 2 December 2026 Specification
+Cited for its sub-attributes and for the closed authority list, including the count and the categories of the five entries. Carried here as an absence claim for textiles.
 
 - schema.org release 30.0, 19 March 2026 Specification
 Cited for the certification type and its properties, for the general credential class added in that release, and for the release's addition of EU product passport examples aligned to international trade codes with equivalence annotations to the main product identification vocabulary. Read at the release notes and the type definitions. Whether anything consumes any of it is not established and is stated as such.
@@ -113,4 +113,4 @@ Cited for one statement: that no special structured data is required to appear i
 - Cross-system attribute alignment research across seven product data systems, compiled 27 August 2026 Field research
 Used for the finding that the commerce feed certification attribute and the open web certification property are both modelled around the same energy registry, that this is the tightest cross-system alignment found in that study, and that it does not reach textiles.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

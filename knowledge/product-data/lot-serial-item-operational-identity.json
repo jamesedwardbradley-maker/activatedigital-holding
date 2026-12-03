@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Choose the **lowest identity granularity that still lets the operation take the required action and support the evidence it needs**. A lot or batch is enough when every affected unit can be treated together. Item-level identity becomes useful when the action depends on the history, condition, custody or status of one exact unit.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

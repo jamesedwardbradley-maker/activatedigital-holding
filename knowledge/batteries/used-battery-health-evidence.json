@@ -1,0 +1,43 @@
+{
+ "url": "https://activatedigital.ai/knowledge/batteries/used-battery-health-evidence",
+ "title": "90% Battery Health. But 90% of What?",
+ "description": "Read a used-battery health score with five checks on identity, reference, method, date and history, then decide what evidence to request before buying.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "Imagine a used-EV listing advertising **“90% battery health”**. That 90% is hypothetical. It is not a market norm, a buying pass mark or a reason to accept a battery without further questions. A battery-health percentage compares a stated measure with a stated reference. Its usefulness depends on the represented battery, baseline, method, date and relevant history. The figure alone does not establish safety, remaining life, suitability for another use or warranty cover. For a buyer or fleet receiver, ask whether the report describes this battery and answers your decision.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
+ "datePublished": null,
+ "dateModified": "2026-11-29",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R1542-20260813",
+   "name": "Battery Regulation, Articles 14 and 77 and Annexes VII and XIII"
+  },
+  {
+   "url": "https://www.dekra.com/en/battery-test-for-electric-cars/",
+   "name": "DEKRA’s published test description"
+  },
+  {
+   "url": "https://www.manheim.co.uk/campaigns/batteryhealth",
+   "name": "Manheim’s battery-health terms"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "Commission’s non-binding battery FAQ"
+  },
+  {
+   "url": "https://www.osti.gov/pages/servlets/purl/2584011",
+   "name": "research on pulse testing and battery health"
+  }
+ ],
+ "glossary_terms": [],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/batteries/used-battery-health-evidence",
+  "markdown": "https://activatedigital.ai/knowledge/batteries/used-battery-health-evidence.md",
+  "json": "https://activatedigital.ai/knowledge/batteries/used-battery-health-evidence.json"
+ }
+}

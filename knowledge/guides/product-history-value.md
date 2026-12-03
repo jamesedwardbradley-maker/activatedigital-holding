@@ -1,7 +1,7 @@
 # Can a Product’s History Change What It Is Worth?
 
 Source: https://activatedigital.ai/knowledge/guides/product-history-value
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See when item identity, lifecycle history and current market data can produce an item-specific value, and why a DPP does not guarantee resale uplift.
 
 ## In 60 seconds
@@ -193,7 +193,7 @@ Public first-party material does not establish a universal causal return from hi
 
 If a business wants to test whether a history-rich product record changes realised price, conversion, loss rate or remarketing speed, that becomes a measurement problem. [Use the existing business-outcome testing framework rather than treating deployment as proof of ROI](https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes).
 
-## Maturity as at 4 September 2026
+## Maturity as at 3 December 2026
 
 - **NOW:** VIN-linked history plus market data can produce item-specific vehicle valuations that are used in consumer, lending and remarketing workflows.
 - **EMERGING:** richer item histories in additional durable-product categories and product systems that expose service, condition or use history across ownership changes.
@@ -218,7 +218,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [CARFAX, History-Based Value. Used for VIN-specific valuation and the history factors CARFAX says it incorporates. The source is first-party platform evidence, not an independent validation of model accuracy.](https://www.carfax.com/value/)
 - [CARFAX Support, What is CARFAX Value and how is it calculated?. Used for CARFAX's stated VIN-specific inputs and its explicit warning that it does not have the complete history of every vehicle.](https://support.carfax.com/article/what-is-carfax-value-and-how-is-it-calculated2)

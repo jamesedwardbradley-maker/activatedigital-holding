@@ -1,7 +1,7 @@
 # When a Product Changes, Do You Overwrite the Fact, Version the Record or Create a New Product?
 
 Source: https://activatedigital.ai/knowledge/product-data/overwrite-version-or-new-product
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: A decision guide for product-data changes: when to correct, version, create a batch, new variant or SKU, assign new identity or update evidence only.
 
 ## In 60 seconds
@@ -420,7 +420,7 @@ This does not mean exposing the whole audit log publicly.
 
 It means preserving enough internal history to know what was true and why.
 
-A change history is only useful if the record is [versioned, attributed and dated under an identity that never moves](https://activatedigital.ai/#after), so the code on the pack keeps resolving to the current answer.
+A change history is only useful if the record is [versioned, attributed and dated under an identity that never moves](https://activatedigital.ai/#outputs), so the code on the pack keeps resolving to the current answer.
 
 ## Common mistakes
 
@@ -569,3 +569,15 @@ The questions this page usually raises next.
 - When a Test Contradicts a Supplier Declaration
 - Is Your Product Data Ready for a DPP?
 Except where a cited standard or regulation applies, the decision guide is **our own recommendation**.
+
+- [GS1 GTIN Management Standard, Rule 2: Declared formulation or functionality](https://www.gs1.org/1/gtinrules/en/rule/263/declared-formulation-or-functionality) GS1 standard
+Read 3 December 2026: a formulation or functionality change needs a new GTIN only when it affects legally required declared information and the brand owner expects consumers or partners to distinguish it; both conditions must be met.
+
+- [GS1 GTIN Management Standard, Minimum requirements](https://www.gs1.org/1/gtinrules/en/minimum-requirements) GS1 standard
+Read 3 December 2026: regulations in a market can be more stringent and shall be adhered to.
+
+- [PACT Technical Specifications for PCF Data Exchange, version 3.0.3](https://docs.carbon-transparency.org/tr/data-exchange-protocol/latest/) Industry specification
+Read 3 December 2026: a changed PCF can list earlier versions in precedingPfIds.
+
+- [W3C PROV Overview](https://www.w3.org/TR/prov-overview/) W3C Working Group Note
+Read 3 December 2026: the PROV family of documents for recording provenance, a W3C Note of 30 April 2013.

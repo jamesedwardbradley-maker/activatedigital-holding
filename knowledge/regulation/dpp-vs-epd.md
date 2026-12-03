@@ -1,7 +1,7 @@
 # Digital Product Passport vs EPD: What Is the Difference?
 
 Source: https://activatedigital.ai/knowledge/regulation/dpp-vs-epd
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Compare a Digital Product Passport with an EPD: purpose, legal basis, data scope, verification, construction links and when EPD data can be reused.
 
 ## In 60 seconds

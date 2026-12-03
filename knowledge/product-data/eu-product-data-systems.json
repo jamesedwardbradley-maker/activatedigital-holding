@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "**There is no single EU product database that makes the others disappear.** The same physical product can legitimately appear in a DPP, SCIP, EPREL, an EUDR due-diligence statement, an EPR producer register, customs records, technical documentation and other systems because those records answer different legal and operational questions.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
@@ -73,12 +73,36 @@
    "name": "EUR-Lex, Procedure 2026/0169/COD"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+   "name": "Regulation (EU) 2023/988, GPSR Article 25, Safety Gate"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1115",
+   "name": "Regulation (EU) 2023/1115, EUDR Annex II and Information System provisions"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj",
+   "name": "Directive (EU) 2025/1892, Article 22b, textile producer registers"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+   "name": "Regulation (EU) 2025/40, PPWR Article 12"
+  },
+  {
    "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
    "name": "European Commission Taxation and Customs Union, Combined Nomenclature"
   },
   {
    "url": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/preparing-technical-documentation/index_en.htm",
    "name": "Your Europe, Preparing technical documentation, last checked 12 July 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778, DPP Registry and semantic repository"
   }
  ],
  "glossary_terms": [

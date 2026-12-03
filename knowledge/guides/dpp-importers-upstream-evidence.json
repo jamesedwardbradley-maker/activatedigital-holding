@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "If you are the EU importer of a product that is actually covered by an applicable DPP rule, you need enough upstream information and evidence to verify that the manufacturer has done the work the law requires before you place the product on the market.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -25,20 +25,28 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, especially Articles 9, 10, 27, 28, 29, 31 and 36. Official Journal / EUR-Lex"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
-   "name": "European Commission, Digital Product Passport: Economic operators. Checked 3 September 2026"
+   "name": "European Commission, Digital Product Passport: Economic operators. Checked 3 December 2026"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
-   "name": "European Commission, Digital Product Passport FAQs. Checked 3 September 2026"
+   "name": "European Commission, Digital Product Passport FAQs. Checked 3 December 2026"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
-   "name": "European Commission, Digital Product Passport Registry. Checked 3 September 2026"
+   "name": "European Commission, Digital Product Passport Registry. Checked 3 December 2026"
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
    "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the DPP Registry. EUR-Lex"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/2026-05-29/eng",
+   "name": "Regulation (EU) 2023/988, General Product Safety Regulation, including Article 22 for online marketplace providers. Consolidated text checked 3 December 2026"
   }
  ],
  "glossary_terms": [

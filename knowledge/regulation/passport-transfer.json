@@ -5,14 +5,22 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "Article 6a of [Commission Implementing Regulation (EU) 2026/1778](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601778) says it in one sentence: Registered digital product passports may be transferred to another verified economic operator or, where applicable, to a verified value chain actor that takes over the obligations from the previous actor in relation to those digital product passports from the date indicated for the transfer.",
- "last_verified": "2026-08-28",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  }
+ ],
  "glossary_terms": [
-  "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#implementing-act"
  ],

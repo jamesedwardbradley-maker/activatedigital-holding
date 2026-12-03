@@ -1,7 +1,7 @@
 # EUDR: Dates, Geolocation Data and What Product Teams Actually Need
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: EUDR is already in force, with the main application point for the first cohort on 30 December 2026.
 
 ## In 60 seconds

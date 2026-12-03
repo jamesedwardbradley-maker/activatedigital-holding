@@ -1,7 +1,7 @@
 # The code proves the record. It does not prove the product.
 
 Source: https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: A passport establishes that a record exists, that it is reachable and that somebody registered it. It does not establish that the object in your hand is the one the record is about, and it does not say who owns that object. Identity, authentication and ownership are three different problems with three different mechanisms behind them, and a passport supplies the first one only.
 
 ## In 60 seconds
@@ -10,7 +10,7 @@ A [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrie
 
 - A scan performs identification and data retrieval. It performs neither authentication nor verification.
 - Signing passport data proves the record has not been altered. It says nothing about the object holding the carrier.
-- A targeted retrieval of the framework's passport provisions and recitals returned no counterfeiting or authentication provisions. That is an absence in our reading, not proof.
+- A targeted retrieval of the framework's passport provisions and recitals returned no counterfeiting provision and no provision for authenticating the physical object. Article 11(g) requires data authentication, which is a different thing. That is an absence in our reading, not proof.
 - EN 18246 is aimed at the integrity, authenticity and reliability of DPP data. Secure elements and cryptographic features for unique product identifiers are outside its scope.
 - No instrument read records a holder. Rules on what happens to a passport at resale come from vendor and consultant guidance, not binding text.
 Photograph a legitimate code, reprint it on a thousand counterfeits, and every one of them resolves to a genuine, correctly registered passport. The record is authentic. The garment is not. The attack needs no technical skill and nothing in the framework provisions we read patches it.
@@ -50,11 +50,11 @@ The sentence to hold on to is short. **This code resolves to this record** is a 
 
 Two things follow from the reprint attack and the second one is the uncomfortable half.
 
-The first is ordinary. Signing passport data proves the record has not been altered. It says nothing about the object holding the carrier, because the signature is over the data and the carrier is a printed square that anybody with a camera can reproduce. That signing is now the subject of a European standard at formal vote, and what the standards work does and does not change about this argument is on [signing the record](https://activatedigital.ai/knowledge/passport/signing-the-record).
+The first is ordinary. Signing passport data proves the record has not been altered. It says nothing about the object holding the carrier, because the signature is over the data and the carrier is a printed square that anybody with a camera can reproduce. That signing is now the subject of the published European standard EN 18246, and what the standards work does and does not change about this argument is on [signing the record](https://activatedigital.ai/knowledge/passport/signing-the-record).
 
 The second is that a clone which resolves to a genuine passport is **more** persuasive than a clone that resolves to nothing. Discoverability has been solved. Trust has not. A registry that makes identifiers findable is doing exactly what a counterfeiter needs, and the better the register works the more convincing the copy becomes to somebody who treats resolution as verification.
 
-A targeted retrieval of the framework's passport provisions and recitals returned no counterfeiting or authentication provisions at all. That is an absence in our reading rather than a proof that no provision exists anywhere in the instrument, and it is recorded as such. What it does mean is that anybody describing anti-counterfeiting as a passport capability should be asked which provision they are relying on.
+A targeted retrieval of the framework's passport provisions and recitals returned no counterfeiting provision and no provision for authenticating the physical object. Article 11(g) requires data authentication, reliability and integrity, which concerns the record, not the object. That is an absence in our reading rather than a proof that no provision exists anywhere in the instrument, and it is recorded as such. What it does mean is that anybody describing anti-counterfeiting as a passport capability should be asked which provision they are relying on.
 
 ## The industry's own products settle the argument
 
@@ -104,7 +104,7 @@ Where that gap matters commercially, ActivateDigital can [protect an individual 
 
 ## What the new data-authentication standard still does not bind
 
-The emerging European DPP data-authentication standard, EN 18246, is aimed at the integrity, authenticity and reliability of data exchanged through Digital Product Passport systems. That can reduce the risk of altered or fraudulent digital records.
+The European DPP data-authentication standard, EN 18246, published in September 2026, is aimed at the integrity, authenticity and reliability of data exchanged through Digital Product Passport systems. That can reduce the risk of altered or fraudulent digital records.
 
 Its published project scope also draws a hard boundary around the physical object. Secure elements associated with data carriers and cryptographic security features for unique product identifiers are outside the standard's scope.
 
@@ -126,7 +126,7 @@ It carries no cost for an authenticating carrier. Passive tag inlay prices circu
 
 ## What would change this page
 
-An authentication provision located in the framework or in a [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides), which would move the absence recorded above from our reading into the instrument itself.
+A physical-object authentication provision located in the framework or in a [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides), which would move the absence recorded above from our reading into the instrument itself.
 
 Independent test data on whether any carrier type survives normal domestic laundering and alteration in apparel. That single study would settle the load bearing question underneath this whole territory.
 
@@ -160,7 +160,7 @@ Also worth reading
 ## Sources
 
 - [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawCELEX 02024R1781-20240628In forceIn force
-Read for the passport, carrier and identifier provisions and for the provision on availability of information to different actors. Used here for two claims and no others: that the framework connects a carrier to an identifier without binding the record to a physical object, and that access is provided for by actor category rather than by holder. A targeted retrieval for a counterfeiting or authentication provision returned nothing, and that is recorded as an absence in our reading rather than as a finding about the whole instrument.
+Read for the passport, carrier and identifier provisions and for the provision on availability of information to different actors. Used here for two claims and no others: that the framework connects a carrier to an identifier without binding the record to a physical object, and that access is provided for by actor category rather than by holder. A targeted retrieval for a counterfeiting or physical-object authentication provision returned nothing (Article 11(g) covers data authentication only), and that is recorded as an absence in our reading rather than as a finding about the whole instrument.
 
 - Vendor product documentation from three anti-counterfeiting operators, checked 27 August 2026 Vendor material
 Cited for product architecture only, that each sells a physical or covert security feature in addition to an identifier, and for one vendor's own stated reason for doing so. No efficacy claim from any of them is carried here.
@@ -171,4 +171,4 @@ Used for the migration in stated purpose across the 2022 to 2026 entries. Indivi
 - Carrier durability material for consumer apparel Not established
 Searched and not found. The absence is stated in the body rather than filled.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

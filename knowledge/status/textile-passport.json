@@ -1,22 +1,98 @@
 {
  "url": "https://activatedigital.ai/knowledge/status/textile-passport",
  "title": "Textile Digital Product Passport status",
- "description": "A maintained view of what is in force, adopted, expected or not yet set for textile Digital Product Passports, with primary sources and verification dates.",
+ "description": "Textile DPP status checked 29 November 2026: Q4 2027 is indicative adoption, not a compliance deadline. Check current duties and prepare product data.",
  "territory": "dpp",
  "category": null,
- "direct_answer": "There is no date by which a textile Digital Product Passport must exist. A textile passport requirement is at the first of the five stages below (signalled) and nowhere near the fourth (applies from).",
- "last_verified": "2026-10-18",
- "verified_label": "Sources as at",
+ "direct_answer": "As at 29 November 2026, no final textile Digital Product Passport act or application date has been established. The European Commission indicates **Q4 2027 for adoption** of the textile measure. That is a planning milestone, not a compliance deadline. Current clothing duties, including unsold-stock rules, environmental-claims controls and national producer responsibility, have their own product, business and market scope.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
  "datePublished": "2026-09-01",
- "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "dateModified": "2026-11-29",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock#legislation-32026r0002",
+   "celex": "32026R0002",
+   "name": "Commission Implementing Regulation (EU) 2026/2",
+   "legislationDate": "2026-02-09"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#legislation-32024l0825",
+   "celex": "32024L0825",
+   "name": "Directive (EU) 2024/825",
+   "legislationDate": "2024-02-28"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission, Textile apparel: Digital Product Passport. Scope, timetable and preparation sections. Supports indicative Q4 2027 adoption and the absence of a final textile dataset or application date. It is policy guidance, not an adopted textile measure."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng",
+   "name": "Regulation (EU) 2024/1781 and the Commission’s DPP FAQs. Framework scope and selected explanatory questions. Application follows the eventual textile measure and its transition provisions; this page does not derive a deadline from the planning timetable."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en"
+  },
+  {
+   "url": "https://environment.ec.europa.eu/document/download/5f7ff5e2-ebe9-4bd4-a139-db881bd6398f_en?filename=FAQ-UPDATE-4th-Iteration_clean.pdf",
+   "name": "European Commission, COM(2025) 187 final, Ecodesign and Energy Labelling Working Plan 2025–2030. Textiles/apparel in section 2.2.1 and footwear in section 2.2.3. Selected sections reviewed. Its dates are indicative planning milestones."
+  },
+  {
+   "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+   "name": "European Commission, Ban on destruction of unsold clothes and shoes enters into application, 17 July 2026. Relevant sections support the headline application date and enterprise-size scope. The derogation act and disclosure-format act remain separate references. Their complete operative details were not verified in this review and are not reproduced here."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2026/296/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg_del/2026/296/oj/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg_impl/2026/2/oj/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+   "name": "Directive (EU) 2024/825. Article 1 definitions, Article 4 and the Annex amendments, particularly points 2a and 4a. The relevant provisions were reviewed for the two distinct label and generic-claim tests. Check national implementation in the relevant market. National implementation in all Member States was not audited."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L1892",
+   "name": "Directive (EU) 2025/1892. Article 2 and the inserted textile provisions in the Waste Framework Directive, including Articles 22a–22d and 41. Relevant sections support the EU milestones and qualified micro-enterprise timing. This is not a country-by-country registration or fee assessment."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/produits-textiles-tlc",
+   "name": "French ministry, Produits textiles (TLC), updated 31 August 2026; Dutch inspectorate, Extended producer responsibility for textiles. National guidance reviewed for the existing schemes and their own product scope. Individual eligibility and fees were not calculated."
+  },
+  {
+   "url": "https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile",
+   "name": "https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1786196187596&uri=OJ%3AL_202601778",
+   "name": "Implementing Regulation (EU) 2026/1778. Relevant Articles 7–12, particularly Article 9(4) and Article 10. Supports the distinction between registration, generated proof availability and conditional retention. No provider’s live submission or production registration was tested."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026D1736",
+   "name": "Implementing Decision (EU) 2026/1736. Articles 1–2 and the Annex cite EN 18216, EN 18219, EN 18220, EN 18221, EN 18222 and EN 18223:2026. The standards’ full purchased texts were not reviewed; the claim here concerns the published references and covered requirements."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "European Commission, Digital Product Passport programme and timeline. Relevant programme sections distinguish the reported Registry operational milestone from planned work on the remaining standards. Programme announcements are not adoption evidence."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/affichage-environnemental-vetements",
+   "name": "French ministry, Affichage environnemental sur les vêtements, updated 27 March 2026. The business guidance describes the clothing environmental display scheme as regulated but voluntary for brands. This check is limited to that status distinction; it does not validate a calculation or the eligibility of a particular product."
+  }
+ ],
  "glossary_terms": [
-  "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
-  "https://activatedigital.ai/knowledge/glossary#espr",
-  "https://activatedigital.ai/knowledge/glossary#implementing-act",
-  "https://activatedigital.ai/knowledge/glossary#presumption-of-conformity",
   "https://activatedigital.ai/knowledge/glossary#proof-of-registration"
  ],
  "watch": [],

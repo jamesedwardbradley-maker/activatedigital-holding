@@ -68,18 +68,16 @@ function reportBlocks(blocks,note){
 function articleBlocks(blocks,id){
   const box=el('section','ph-article');box.id=id||'article';
   for(const b of blocks){
-    if(b.t==='title')box.append(el('h1',null,b.x));
-    else if(b.t==='h')box.append(el('h2',null,b.x));
-    else if(b.t==='h3')box.append(el('h3',null,b.x));
+    if(['title','h','h3','h4','h5','h6'].includes(b.t)){const h=el(b.t==='title'?'h1':b.t==='h'?'h2':b.t,null,b.x);if(b.id)h.id=b.id;if(b.part)h.dataset.reportPart=b.part;box.append(h);}
     else if(b.t==='p')box.append(para(b.x));
     else if(b.t==='hr')box.append(el('hr'));
-    else if(b.t==='image'){const f=el('figure','textile-report-visual'),im=el('img');im.src=b.src;im.alt=b.alt;im.width=b.width;im.height=b.height;im.loading='lazy';im.decoding='async';f.append(im);box.append(f);}
+    else if(b.t==='image'){const f=el('figure','textile-report-visual'),im=el('img');im.src=b.file?fileUrl(b.file):b.src;im.alt=b.alt;im.width=b.width;im.height=b.height;im.loading='lazy';im.decoding='async';f.append(im);if(b.caption){const c=el('figcaption');inline(c,b.caption);f.append(c);}box.append(f);}
     else if(b.t==='box'){const d=el('div','ph-whatbox');d.append(el('strong',null,b.title));const l=el('ul');for(const it of b.items){const li=el('li');inline(li,it);l.append(li);}d.append(l);box.append(d);}
     else if(b.t==='cards'){box.append(el('h3','ph-cardhead',b.title));const g=el('div','ph-pcards');for(const it of b.items){const d=el('div','ph-pcard');d.append(el('strong',null,it.title),para(it.text));if(it.href){const a=link('Open',it.href,/^https?:/.test(it.href));a.className='ph-btn ph-sm';d.append(a);}else d.append(el('span','ph-soon','Link added once live'));g.append(d);}box.append(g);}
     else if(b.t==='quote'){const q=el('div','ph-quote');q.append(para(b.x));box.append(q);}
     else if(b.t==='nums'){const g=el('div','ph-nums');for(const x of b.items){const d=el('div');d.append(el('strong',null,x.value),el('span',null,x.label));g.append(d);}box.append(g);}
     else if(b.t==='ul'||b.t==='ol'){const l=el(b.t);for(const it of b.items){const li=el('li');inline(li,it);l.append(li);}box.append(l);}
-    else if(b.t==='table'){const w=el('div','ph-tw'),t=el('table'),h=el('thead'),hr=el('tr');for(const c of b.head)hr.append(el('th',null,c));h.append(hr);const tb=el('tbody');for(const r of b.rows){const tr=el('tr');for(const c of r){const td=el('td');inline(td,c);tr.append(td);}tb.append(tr);}t.append(h,tb);w.append(t);w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',blocks.find(x=>x.t==='title').x);box.append(w);}
+    else if(b.t==='table'){const w=el('div','ph-tw'),t=el('table'),h=el('thead'),hr=el('tr');for(const c of b.head){const th=el('th');th.scope='col';inline(th,c);hr.append(th);}h.append(hr);const tb=el('tbody');for(const r of b.rows){const tr=el('tr');for(const c of r){const td=el('td');inline(td,c);tr.append(td);}tb.append(tr);}t.append(h,tb);w.append(t);w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',blocks.find(x=>x.t==='title').x);box.append(w);}
   }
   return box;
 }
@@ -198,17 +196,18 @@ const sections={
 };
 function render(m,base){
   const pick=(m.articles||[]).find(a=>a.key===new URLSearchParams(location.search).get('article'));
-  document.title=m.title+' | ActivateDigital';
+  document.title=(pick?.title||m.title)+' | ActivateDigital';
   const tools=$('tools');tools.replaceChildren();
-  const lead=el('div');lead.append(el('strong',null,m.pageTitle),el('span',null,m.dateLine));
+  const lead=el('div');lead.append(el('strong',null,pick?.title||m.pageTitle),el('span',null,pick?.date||m.dateLine));
   const acts=el('div','reader-actions');
-  const pdf=el('a','download','Download PDF ↓');pdf.href=fileUrl(m.reports[0].pdf.file);pdf.setAttribute('download',m.reports[0].pdf.file.split('/').pop());
+  const pdfFile=pick?pick.pdf:m.reports[0]?.pdf;
+  const pdf=pdfFile?el('a','download','Download PDF ↓'):null;if(pdf){pdf.href=fileUrl(pdfFile.file);pdf.setAttribute('download',pdfFile.file.split('/').pop());}
   const menu=el('details','presentation-menu');menu.append(el('summary',null,'Reports and downloads ▾'));
-  const md=el('div');for(const r of m.reports)md.append(link(r.label+' ↓',fileUrl(r.pdf.file)));md.append(link('All downloads ↓','#downloads'));menu.append(md);
-  if(!pick)acts.append(pdf);acts.append(menu);tools.append(lead,acts);tools.hidden=false;
+  const md=el('div');for(const r of m.reports)md.append(link(r.label+' ↓',fileUrl(r.pdf.file)));md.append(link('All downloads ↓',pick?'/partners/textiles/library':'#downloads'));menu.append(md);
+  if(pdf)acts.append(pdf);acts.append(menu);tools.append(lead,acts);tools.hidden=false;
   const doc=$('document');doc.replaceChildren();
   const bodyEl=el('div','paper-body');
-  if(pick)bodyEl.append(articleBlocks(pick.blocks,pick.key));
+  if(pick){const a=articleBlocks(pick.blocks,pick.key);if(pick.research)a.classList.add('ph-research');bodyEl.append(a);}
   for(const s of pick?[]:m.doc){
     if(s.t==='reportPages'){const pages=el('section','technical-pages');pages.id='report';m.reportPages.forEach((blocks,i)=>{const sheet=reportBlocks(blocks);sheet.classList.add('document-sheet','technical-page');const n=(briefPages||2)+i+1;sheet.dataset.page=String(n);if(sheet.classList.contains('research-page'))sheet.prepend(el('p','research-running','Textile readiness: research report'));else if(i===0){const logo=el('img','sheet-logo');logo.src='/assets/activatedigital-lockup.svg';logo.alt='ActivateDigital';sheet.prepend(logo);}sheet.append(para('ActivateDigital · activatedigital.ai · '+n,'sheet-footer'));pages.append(sheet);});bodyEl.append(pages);}
     else bodyEl.append(s.t==='report'?reportBlocks(m.report,s.note):sections[s.t](s));
@@ -225,7 +224,7 @@ function render(m,base){
    brief.pages.forEach((p,i)=>{const li=el('li');const a=link(p.nav,'#bp-'+p.id);a.prepend(el('span',null,String(i+1)));li.append(a);ol.append(li);});
    for(const [l,h] of [['Research report','#report'],['Downloads','#downloads']]){const li=el('li');const a=link(l,h);a.prepend(el('span',null,'·'));li.append(a);ol.append(li);}
    nav.append(ol);fc.insertBefore(nav,fc.lastChild);}
-  if(pick){fc.replaceChildren(el('strong',null,'In this report'));const nav=el('nav','tb-nav'),ol=el('ol');bodyEl.querySelectorAll('h2').forEach((h,i)=>{h.id='textile-report-section-'+(i+1);const li=el('li');li.append(link(h.textContent,'#'+h.id));ol.append(li);});nav.append(ol);fc.append(nav);fc.prepend(menu);}
+  if(pick){fc.replaceChildren(el('strong',null,'In this report'));const nav=el('nav','tb-nav'),ol=el('ol');bodyEl.querySelectorAll('h2').forEach((h,i)=>{if(!h.id)h.id='textile-report-section-'+(i+1);const li=el('li');li.append(link(h.textContent,'#'+h.id));ol.append(li);});nav.append(ol);if(pick.research){const contents=el('details','research-contents');contents.open=matchMedia('(min-width:901px)').matches;contents.append(el('summary',null,'Contents'),nav);fc.append(contents);}else fc.append(nav);fc.prepend(menu);}
   fc.append(subscribeButton());
   const kh=link('Textiles Knowledge Hub','https://activatedigital.ai/knowledge/category/textiles');kh.className='ph-btn';fc.append(tipped(kh,'See our latest articles and knowledge on textiles.'));fl.append(fc);
   const dls=$('downloads');dls.replaceChildren();

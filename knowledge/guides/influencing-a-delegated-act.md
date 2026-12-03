@@ -1,32 +1,32 @@
 # How to get a say before the rules for your products are written
 
 Source: https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act
-Last verified: 28 August 2026
-Summary: Four routes exist. One is a standing committee you can apply to join today. One is a scientific study you can register with for your product group. One is a group you cannot join at all and have to reach through your own government. And one is a short window on the finished draft, where sixty nine organisations filed on the last textile-adjacent act and every submission was published under its author's name.
+Last verified: 28 November 2026
+Summary: Four routes exist: apply for an Ecodesign Forum seat, participate in an open product-group study, approach the Member States expert group through a national authority, and comment on a published draft. Eligibility, access and publication rules differ by route; a 2025 unsold-apparel feedback window is a historical example.
 
 ## In 60 seconds
 
-The requirements for most product groups are not written yet, which is the reason so much of this site says nothing is settled. The corollary gets almost no attention: **a rule that has not been written is a rule somebody is still writing.**
+Many ESPR product-specific requirements remain in preparation. Preparatory studies and Forum work can contain substantive options before the formal draft is published.
 
 - Before adopting a delegated act the Commission must take into account the views of the Ecodesign Forum and the Member States expert group, and carry out an impact assessment.
 - The Ecodesign Forum, set up by Decision C(2024) 7356 of 24 October 2024, is a continuously open call. Terms run for five years and renew automatically.
 - The Member States expert group cannot be joined. A business reaches it only through its own national authority.
-- On the unsold apparel and footwear draft, feedback ran from 30 June 2025 to 11 August 2025. **Sixty nine** submissions came in, each published under its contributor's name.
+- For the historical 2025 unsold-apparel draft, feedback ran from 30 June to 11 August and the initiative page recorded 69 submissions. Check the portal’s current privacy and publication terms before submitting.
 - The Commission is required to take views into account, which is not the same as being required to act on them.
 The framework requires the Commission to take into account the views of the Ecodesign Forum and of the Member States expert group, and to carry out an impact assessment, before adopting a delegated act. Around that statutory requirement sit four practical routes with real procedures and real addresses.
 
-They are documented on five different Commission websites. We could not find one page, at the Commission or anywhere else, that assembles them. That is what this page is.
+The routes are documented in the ESPR, the Forum register, the JRC Product Bureau and the Commission feedback portal. Each has separate eligibility and publication rules.
 
 The four routes for having a say before a delegated act is adopted, who each one is open to and what it produces.
 
 | Route | Who it is open to | What it gets you | When |
 |---|---|---|---|
-| The Ecodesign Forum | Applications open continuously, to organisations and to individuals | A seat where draft requirements and working plans are discussed, and published submissions | Any time |
-| The preparatory study | Anybody who registers for a product group | Access to the study platform for that group, and a route to file a proposal that is published | While the study for your group runs |
+| The Ecodesign Forum | The published Forum call accepts applications from eligible organisations and individuals; selection is not automatic | Selected members may discuss working plans and requirements; relevant submissions are normally published subject to legal exceptions | Any time |
+| The preparatory study | Stakeholders who apply while registration is open and receive scientific approval | Access and participation according to that study’s process; publication of a contribution must be checked separately | While the study for your group runs |
 | The Member States expert group | **Nobody, directly.** It is composed of Member State experts | Reached only through your own national authority | While the act is being prepared |
-| Feedback on the draft act | Anybody | A published, attributed submission on the actual text | A short window once the draft appears |
+| Feedback on the draft act | Anybody | A submission on the published draft, subject to the portal’s current publication and privacy terms | A short window once the draft appears |
 
-Only the last of those shows you the actual text. Only the first three let you say anything before it exists.
+The formal portal shows the draft act itself. Earlier Forum and JRC material can already contain detailed proposed requirements; a preparatory document is not an adopted rule.
 
 ## The Forum, which is open now
 
@@ -36,11 +36,11 @@ The detail is not in the framework. The framework gives the Forum four lines. Ev
 
 Three things from that entry to know before applying.
 
-**It is a continuously open call.** The application form is live and headed as such, which we confirmed at the form itself in August 2026. There is no deadline to miss. A first call carried a closing date in December 2024 and the standing arrangement replaced it.
+**It is a continuously open call.** The application form is live and headed as such, which we confirmed at the form itself in August 2026. The call is listed as continuously open in the Commission register. Confirm the current call conditions and selection criteria before applying.
 
 **Membership has a shape.** The decision caps membership and spreads it deliberately across Member State authorities, industry, small and craft enterprises, trade unions, retailers, consumer and environmental organisations and researchers. Terms run for five years and renew automatically unless the Commission decides otherwise. So a seat is a long commitment rather than a one off submission.
 
-**What you file is published.** The transparency provisions require agendas, minutes and participants' submissions to be made available on the register. That is a feature rather than a risk if you have thought about what you are filing, and a risk if you have not.
+**Publication rules matter.** Decision (EU) 2024/2779 normally makes agendas, minutes and participants' submissions available on the expert-group register, subject to the stated public- and private-interest exceptions. Personal-name publication has separate consent and privacy terms.
 
 The application is a twelve page form covering classification, selection criteria, professional contact details, supporting documents and data protection. It is not a mailing list sign up. The Forum's first meeting, in February 2025, ran with close to 130 members and covered the draft working plan priorities including textiles, furniture, steel, aluminium and tyres.
 
@@ -50,7 +50,7 @@ Before an act is drafted, the Commission's research service runs a preparatory s
 
 Registration has two stages. You complete a registration form and select the specific product group. After scientific approval you get access to the study platform using an EU Login account, requesting either a new account or a match to an existing one. The published instructions are explicit that an EU Login account has to exist first and that the account type has to be requested correctly or the registration cannot proceed.
 
-What the pages do not say is what registration gets you: whether it is a mailing list, meeting access, draft documents or a right to comment, and what the rules are on publishing your name and your comments. That is a gap in the Commission's own documentation rather than in our reading of it, and [how we type a question in that state](https://activatedigital.ai/knowledge/evidence) is set out separately.
+The Product Bureau registration page describes scientific approval, EU Login and access to BATIS for a selected group. It does not promise that every applicant may publish a proposal or attend every meeting. Read the platform privacy statement and ask the study team how a proposed contribution will be used or published; see [how we describe a gap](https://activatedigital.ai/knowledge/evidence).
 
 What is visible is the output. Stakeholder meeting presentations are published, and so are named industry submissions. One published submission to the iron and steel study proposes what the digital product passport for that group should contain. Whatever happens to that proposal, it is on the record, under its author's name, inside the study that feeds the act. That is the proof this route is real.
 
@@ -58,7 +58,7 @@ What is visible is the output. Stakeholder meeting presentations are published, 
 
 The Member States expert group is a subgroup of the Forum composed of experts designated by Member States. It contributes to preparing ecodesign requirements, assessing self-regulation measures, exchanging information on compliance and setting priorities on unsold consumer products.
 
-A business cannot apply to it. The route in is your own national authority, which is a slower and more political path than the other three and is also the one most likely to be neglected. Our advice is to test it first if you already sit inside a strong national trade association, because the association is likely to hold the contact and the standing that make the approach land. That is practical advice rather than a measured finding. We found no published assessment comparing the effectiveness of the four routes, and it gets the least attention of the four in published guidance.
+A business cannot apply directly to the Member States expert group. It can put evidence to its national authority or a relevant trade association and ask whether it will be raised there. This route does not guarantee that the group will adopt the proposal.
 
 ## The window on the draft
 
@@ -70,10 +70,10 @@ The draft delegated act on exemptions to the prohibition on destroying unsold ap
 
 - **The feedback period ran from 30 June 2025 to 11 August 2025**, midnight Brussels time. That is roughly six weeks, longer than the four week norm, which is worth knowing before planning around four.
 - **Sixty nine pieces of feedback were received.**
-- Each is published with the contributor's name and category. The three most recent visible on the page were a university, a national public authority and a business association.
-- The draft was a fourteen page document. The adopted act, in February 2026, ran to thirteen pages.
+- Each is published with the contributor's name and category. The published feedback list showed organisations in several categories when checked in August 2026.
+- The draft and adopted texts are separate documents; compare the final act with the submitted proposal rather than using page count as evidence of influence.
 - The initiative page links the Ecodesign Forum's own register entry, which is the two routes joining up on the Commission's own page.
-Sixty nine is small enough that a considered submission from a business that actually makes the goods is unlikely to be lost in a crowd, and that is the argument for filing one.
+The historical count shows the size of that consultation only. A submission should explain the product evidence and the proposed change; the count says nothing about its chance of influencing the act.
 
 ## What this is not
 
@@ -87,12 +87,12 @@ Three cautions, because a page like this can read as an invitation to overinvest
 
 ## What to do now
 
-- **Decide whether your product group's study has started.** If it has, registering is the cheapest thing on this page and the earliest point of entry.
-- **Decide whether a Forum seat is worth five years.** The term renews automatically. It is a standing commitment, not a submission, and for most businesses a trade association seat serves them better than their own.
+- **Check whether your product group’s study is open.** Follow that group’s actual stakeholder-registration process and eligibility criteria.
+- **Decide whether a Forum seat is worth five years.** The decision provides a five-year term with renewal conditions. Compare direct membership with submitting evidence through a selected trade association.
 - **Find out who covers this at your national authority.** It is the only route a business has to the Member States expert group, and identifying the right person is usually a single email.
-- **Set a watch on the feedback portal for your product group.** The window is weeks, not months, and the draft is the only artefact in this process that shows you actual text.
+- Check the feedback portal for the formal draft and its closing date. Also read the preparatory study documents and stakeholder material: they can contain detailed proposals before the formal feedback stage. The JRC textile document list now includes contributions published on 19 November 2026.
 - **Work out your position before you need it.** The questions an act has to answer are already knowable, and the two that decide who may read and who may write your product data are set out at [what a delegated act will actually decide about your products](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides). What you would be arguing about, attribute by attribute, is [the set we track](https://activatedigital.ai/knowledge/fields). A business that has not formed a view will not form one in six weeks.
-- **Write for the record.** What you file through the Forum and through the feedback portal is published under your name and will be readable long after the act is adopted. The study route's publication rules are the gap noted above, so ask before you assume either way.
+- **Write for the record.** Forum submissions are normally published subject to the legal exceptions; draft-feedback and study routes have their own privacy and publication terms. Check the terms for the actual route before sending confidential or personal material.
 
 ## Keep exploring
 
@@ -109,17 +109,17 @@ Also worth reading
 - [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawRelevant provisions reviewed
 Article 4, for the duty to take the Forum's and the expert group's views into account and to carry out an impact assessment, and Articles 19 and 20 for what each body is and what it contributes.
 
-- [Commission Decision setting up the group of experts on ecodesign for sustainable products and energy labelling, the Ecodesign Forum](https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&groupID=3969) European CommissionReviewed in full
-Read in a browser in August 2026, because the register is a script driven application that returns nothing to ordinary retrieval. The creating decision, the mission, the tasks including assisting in the preparation of delegated acts, the publication date and the last update.
+- [Commission Decision (EU) 2024/2779 setting up the Ecodesign Forum](https://eur-lex.europa.eu/eli/dec/2024/2779/oj/eng) European CommissionReviewed in full
+The adopted Decision was checked directly: it creates the Forum, defines membership and term conditions, and normally publishes agendas, minutes and participant submissions with public/private-interest exceptions.
 
 - [Register of Commission expert groups, entry for the Ecodesign Forum, and the application form](https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&groupID=3969) European CommissionReviewed in full
-Read in a browser in August 2026. That the call is headed as continuously open, and the twelve page structure of the application.
+The Commission calls register currently lists the Ecodesign Forum application as continuously open. The register and application form control eligibility, selection and personal-data publication; an application does not guarantee a seat.
 
-- [Have your say, exemptions to prohibiting the destruction of unsold apparel and footwear, initiative 14591](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14591-Sustainable-products-exemptions-to-prohibiting-the-destruction-of-unsold-apparel-and-footwear_en) Official studyReviewed in full
-Read in a browser in August 2026. The feedback period, the count of sixty nine, that feedback is published with contributor name and category, the draft and adopted document lengths, and the link to the Forum's register entry.
+- [Have your say, exemptions to prohibiting the destruction of unsold apparel and footwear, initiative 14591](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14591-Sustainable-products-exemptions-to-prohibiting-the-destruction-of-unsold-apparel-and-footwear_en) Commission consultationHistorical example
+The 2025 initiative is a historical example of a draft-feedback window and its 69 submissions, recorded on the initiative page in August 2026. Its publication choices do not define the privacy terms for every other consultation; verify the live portal before filing.
 
 - [Preparatory studies, stakeholder registration](https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/642/register) Official studyReviewed in full
-The four week feedback norm, its exceptions, and the explanatory memorandum recording how feedback was used.
+This iron-and-steel Product Bureau example describes scientific approval, EU Login, BATIS access and a privacy statement. Other product groups may have different open-registration status. It is not the formal draft-act feedback period.
 
 - [Implementing and delegated acts, law making process](https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts_en) European CommissionRelevant provisions reviewed
-The two stage registration, the EU Login and platform account requirement, and the published condition that the account type must be requested correctly. Also used for one absence: the page does not state what registration gets you.
+Commission law-making guidance describes a normal four-week public-feedback period for a published draft delegated act, subject to exceptions. The adopted act’s explanatory memorandum describes how feedback was considered.

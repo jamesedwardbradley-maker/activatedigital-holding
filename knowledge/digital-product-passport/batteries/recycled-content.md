@@ -2,71 +2,68 @@
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content
 Last verified: 7 November 2026
-Summary: **Short answer:** No. The recycled content shares for cobalt, lithium, nickel and lead sit in the public part of the battery passport under Annex XIII point 1(e) of Regulation (EU) 2023/1542, but they only have to be documented from the later of 18 August 2028 and 24 months after a Commission delegated act that is still a draft. The Commission's own guidance marks the four rows "Not to be filled/displayed as of February 2027". Unlike the carbon footprint, these shares cannot be estimated at all: the draft act defines each one as a documented mass balance at the maker's plant. What chemistry can tell you is which metals are not in the battery in the first place.
+Summary: **Short answer:** No. The Commission’s non-binding Version 4 guidance leaves recycled-content rows 20 to 23 out of the February 2027 display. Article 8 documentation starts later: for EV and SLI batteries and industrial batteries above 2 kWh except those with exclusively external storage, the date is the later of 18 August 2028 and 24 months after the methodology delegated act enters into force, subject to the material conditions below. LMT batteries have a separate 18 August 2033 date. SLI is an Article 8 category, not an Article 77 passport category. Prepare records for the battery model, year and manufacturing plant. Chemistry can guide the evidence request; it cannot establish a recycled share or prove an element absent.
 
-- Documentation is due the later of **18 August 2028** and 24 months after the Article 8 delegated act enters into force.
-- The draft act of 12 August 2026 defines the share as a plant level mass balance based exclusively on documentation. It is not adopted.
-- LFP batteries have no cobalt or nickel in their active material, so those rows say so.
+- For the initial Article 8 categories, documentation is due on the later of **18 August 2028** and 24 months after the methodology delegated act enters into force. LMT documentation has a separate 18 August 2033 date.
+- The EU/1233 text is a proposed methodology for documented accounting and traceability. Establish adoption and entry into force before calculating the documentation date.
+- Use the chemistry label to direct the request for controlled composition records. It does not establish a documented recycled share or verify that an element is absent.
 
 ## What the Regulation asks for
 
-Article 8(1) says that from "18 August 2028 or 24 months after the date of entry into force of the delegated act ..., whichever is the latest", covered batteries "shall be accompanied by documentation containing information about the percentage share of cobalt, lithium or nickel that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste, and the percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant" ([Regulation (EU) 2023/1542, Article 8](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng)).
+Article 8(1) says that from "18 August 2028 or 24 months after the date of entry into force of the delegated act ..., whichever is the latest", covered batteries "shall be accompanied by documentation containing information about the percentage share of cobalt, lithium or nickel that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste, and the percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant" ([Regulation (EU) 2023/1542, Article 8](https://eur-lex.europa.eu/eli/reg/2023/1542/oj)).
 
-It applies to industrial batteries over 2 kWh with internal storage, electric vehicle batteries and SLI batteries that "contain cobalt, lead, lithium or nickel in active materials". Light means of transport batteries join on 18 August 2033. The passport row, Annex XIII point 1(e), is "recycled content information as contained in the documentation referred to in Article 8(1)". SLI batteries have no passport but must give the same information through their QR code under Article 13(6)(c).
+Article 8 initially covers industrial batteries above 2 kWh, except those with exclusively external storage, together with EV and SLI batteries, subject to its condition that they contain cobalt, lead, lithium or nickel in active materials. LMT batteries have a separate documentation date of 18 August 2033. Annex XIII point 1(e) links passport disclosure to the Article 8(1) documentation. SLI batteries are outside Article 77 passport scope; Article 13(6)(c) provides a separate QR-code route for their applicable recycled-content information.
 
-Minimum shares follow later: from 18 August 2031, 16 % cobalt, 85 % lead, 6 % lithium and 6 % nickel; from 18 August 2036, 26 % cobalt, 85 % lead, 12 % lithium and 15 % nickel.
+Minimum shares are separate duties. For the initial covered industrial, EV and SLI categories, Article 8(2) specifies 16% cobalt, 85% lead, 6% lithium and 6% nickel from 18 August 2031. Article 8(3) specifies 26% cobalt, 85% lead, 12% lithium and 15% nickel from 18 August 2036 and includes LMT batteries. The category and material conditions still apply; the documentation later-of rule does not automatically move these statutory minimum-share dates.
 
 Two definitions matter. "Battery manufacturing waste" means material "rejected during the battery manufacturing process, which cannot be re-used as an integral part in the same process and need to be recycled" (Article 3(1)(51)), so pre-consumer scrap that leaves the process counts, run-around scrap that goes straight back in does not. And the share is of the element in the active materials (for cobalt, lithium and nickel) or in the whole battery (for lead), not of the battery's mass.
 
 ## Where the delegated act stands
 
-The Commission was to adopt the act "by 18 August 2026". A draft was published for feedback on 12 August 2026 and feedback closed on 9 September 2026 with 70 responses; it is in inter-service consultation and not adopted ([Have your say 14858](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14858-Methodology-for-calculation-and-verification-of-recycled-content-in-batteries_en)). Because the obligation runs 24 months after the act takes effect, every month of delay now moves the documentation date past 18 August 2028.
+The proposal was notified as EU/1233 on 14 August 2026, with TBT comments closing on 13 October. [The Commission’s November reply on the draft](https://technical-barriers-trade.ec.europa.eu/en/notification/comment/eu%201233%20-%20eu%20reply%20to%20china%20tbt%2017-11-2026-en-2b1287bde1847d2c8c3dc83407105385.pdf), dated 17 November, acknowledges errors in the draft recital’s statutory dates and says they will be corrected. The reply does not amend Article 8. At the 29 November 2026 source review, the checked text was a proposal; an adopted methodology and its entry into force had not been verified. Use the statutory later-of rule rather than a projected application date.
 
-The draft sets the method as "plant-level mass balance with volume reconciliation and credit allocation", with a traceability system "based exclusively on documentation" and a temporary "correction factor of 1,3" for lithium, nickel and cobalt recovered through recycling in the EU, "not for lead" ([draft delegated act and annex, August 2026](https://ec.europa.eu/info/law/better-regulation/api/download/090166e531e722e9)). It is built on a JRC study of July 2026 which, as reported, found no reliable and reproducible technical method for measuring recycled metal content directly, so compliance rests on chain of custody records ([S&P Global on the JRC recycled content study](https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-eu-study-sets-out-battery-recycling-tracking-rules)).
+[The notified recycled-content draft annex (EU/1233)](https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf) proposes documentary accounting: material-flow records, mass balance and traceability. For the declared share, request records for the model, year and manufacturing plant and assess them against the method that applies.
 
-Data points 20 to 23 of the Commission guidance carry the words "Not to be filled/displayed as of February 2027- to be applied as envisaged by Article 8" ([Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)).
+[Commission battery data-point guidance, Version 4 of 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf), marks rows 20 to 23 as not to be filled or displayed as of 18 February 2027 and ties them to Article 8. Rows 20 to 22 concern cobalt, lithium and nickel in active materials; row 23 concerns lead in the battery. This non-binding guidance does not amend the legislation.
 
-## Why this field cannot be estimated
+Background to the method: [The JRC recycled-content methodology study](https://publications.jrc.ec.europa.eu/repository/handle/JRC146717).
 
-A carbon footprint is a physical quantity that a model can approximate from public averages, with a range. A recycled content share is a documented quantity: the recycled mass of the element that entered this plant's production of this model in this year, divided by the total mass of that element. No public dataset describes that. What the public datasets describe is the market:
+## Why a declared recycled share needs records
 
-| Metal | Market context (not a battery's value) | Source |
-|---|---|---|
-| Cobalt | "recycled (e.g. secondary) cobalt currently represents around 5% of global supply" | [Cobalt Institute, January 2025](https://www.cobaltinstitute.org/wp-content/uploads/2025/01/Responsible_Secondary_Cobalt.pdf) |
-| Lithium | "The median contribution of lithium recycling to total battery production is expected to be 0.7%" in 2025 | [Kresse et al. 2025, Recycling](https://www.mdpi.com/2313-4321/10/4/122) |
-| Nickel | Recycled nickel met 31 % of all nickel demand in 2023, mostly stainless steel scrap rather than battery grade | [IEA, Recycling of Critical Minerals](https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary) |
-| Lead | "The average lead battery made in the EU today contains more than 80% recycled materials" | [EUROBAT](https://www.eurobat.org/wp-content/uploads/2022/03/Circular_Economy_v3.pdf) |
-
-Putting any of those numbers in the passport row would misstate a legal quantity. We show them, if at all, in a separately labelled context note.
+A recycled-content share is a documented quantity for a battery model, year and manufacturing plant. It compares the recovered mass of the relevant element with the total mass of that element in the defined material scope: active materials for cobalt, lithium and nickel, and the whole battery for lead. An industry average describes a wider market; it does not establish the share for this battery. A carbon estimate is a different evidence object and does not establish either a recycled share or an applicable statutory carbon declaration.
 
 ## What chemistry does tell you
 
-The field only applies to metals "present in active materials". A lithium iron phosphate battery has no cobalt and no nickel in its cathode, so for those two rows the honest entry is "not present in active material", which is a fact about the chemistry, not an estimate. Lithium is present, so that row is "not declared by manufacturer" until the maker documents it. Lead applies to lead acid batteries and to nothing else in practice.
+Use the chemistry name to decide which controlled composition records to request. Before recording an element as absent or not applicable, have the responsible manufacturer confirm the relevant composition for the model and material scope. A label such as LFP cannot verify every part of a battery’s composition or provide the recycled-material numerator.
 
-| Chemistry on the passport | Cobalt | Lithium | Nickel | Lead |
-|---|---|---|---|---|
-| LFP (lithium iron phosphate) | Not present in active material | Applies, not declared | Not present in active material | Not present |
-| NMC, NCA (nickel based) | Applies, not declared | Applies, not declared | Applies, not declared | Not present |
-| Lead acid | Not present | Not present | Not present | Applies, not declared |
-| Sodium ion | Depends on the cathode; usually not present | Not present | Depends on the cathode | Not present |
+Screening questions for the evidence request. This table does not populate passport values.
 
-Capacity and chemistry also let a passport estimate how much of each metal the battery contains, which is the denominator of the share. That is useful for the maker's own calculation. It never supplies the numerator.
+| Chemistry cue | Relevant elements to check | Controlled evidence to request | Declaration owner |
+|---|---|---|---|
+| LFP | Lithium; evidence for any cobalt or nickel absence conclusion | Model-specific active-material composition and formulation revision, followed by the relevant model, year and plant accounting records | The responsible manufacturer, with material-supplier records supporting the conclusion |
+| NMC or NCA | Cobalt, lithium and nickel | Controlled active-material composition and recovered and total masses for each relevant element | The responsible manufacturer and its material suppliers |
+| Lead acid | Lead; assess any other relevant Article 8 elements from composition evidence | Whole-battery lead records and the relevant waste-origin, recovered-mass and total-mass records | The responsible manufacturer and its lead suppliers |
+| Sodium ion, hybrid or other formulation | Check each relevant Article 8 element against the actual formulation | Controlled composition for the complete relevant material scope; do not copy an absence decision from another chemistry | The responsible manufacturer, using the appropriate supplier records |
+
+Capacity and estimated elemental mass can help frame an information request. They do not supply the documented denominator or recovered-material numerator for an Article 8 share. Use controlled records for the model, year and manufacturing plant.
 
 ## What the passport should show today
 
-The row reads "Not yet required (Article 8(1); draft delegated act of 12 August 2026, not adopted). Not declared by manufacturer." Where the chemistry rules a metal out, that row reads "Not present in active material". For light means of transport batteries, the row adds that the obligation applies from 18 August 2033. There is no estimate block for this field.
+For preparation, record two separate facts: whether Article 8 documentation is due for this category and whether the supplier has provided the evidence. Version 4 guidance says rows 20 to 23 should not be filled or displayed at the February 2027 passport launch. Keep unresolved shares in the evidence plan and track the relevant date, including 18 August 2033 for LMT documentation. Record an element as absent only where controlled composition evidence supports that conclusion. Once an applicable duty is due, explaining missing data does not fulfil it.
 
 ## What a maker has to send to declare a share
 
-Per model, per year, per plant: the recycled and total mass of cobalt, lithium and nickel in the active materials and of lead in the battery, split into pre-consumer and post-consumer waste, with the chain of custody documents or third party certificate behind the mass balance. Once the act is adopted, the documentation in the format it sets. A supplier letter saying cells "contain recycled material" with no masses is not a declaration and leaves the row as not declared.
+Per model, per year and per manufacturing plant, request the recovered and total masses of cobalt, lithium and nickel in the active materials and of lead in the whole battery. Ask for records identifying the relevant waste origins, supplier and chain-of-custody documentation, the calculation method and the supporting verification evidence. Keep the responsible maker and the evidence version identifiable. The draft proposes documentary accounting and traceability arrangements; the applicable adopted act will determine the required method and documentation format. A supplier letter saying only that cells “contain recycled material” does not establish a quantified share. Review any supplied value and its scope before accepting it for publication.
 
 Our [71 data points guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points) places these rows in the Commission's numbering. [Where battery passport data comes from](https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins) covers the evidence objects a maker already holds.
+
+Before publication, review [who is responsible for the declared recycled share](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility): a maker-issued value still needs checks of applicability, evidence and approval.
 
 No code? [Request access](https://activatedigital.ai/about#contact)
 
 ## What would change this page
 
-- Adoption and publication of the delegated act under Article 8(1), which starts the 24 month clock and fixes the documentation format.
+- Entry into force of the adopted Article 8(1) methodology act, which starts the 24-month part of the documentation clock and establishes the required method and format.
 - A change to the Article 8 dates or targets through the review the Commission must complete by 31 December 2028.
 - A manufacturer documenting recycled content shares for a battery model we hold a passport for.
 
@@ -74,15 +71,15 @@ No code? [Request access](https://activatedigital.ai/about#contact)
 
 ### Do the recycled content rows have to be filled on 18 February 2027?
 
-No. The Commission guidance marks data points 20 to 23 as not to be filled or displayed as of February 2027. The obligation under Article 8(1) starts on the later of 18 August 2028 and 24 months after the delegated act enters into force.
+No. Version 4 guidance marks rows 20 to 23 as not to be filled or displayed as of 18 February 2027. For the initial Article 8 categories, documentation starts on the later of 18 August 2028 and 24 months after the methodology delegated act enters into force. LMT documentation has a separate 18 August 2033 date. Category and material conditions still apply; SLI documentation belongs to a separate QR-code disclosure route, not an Article 77 passport.
 
 ### Can we use an industry average for recycled cobalt?
 
-No. The share is defined per model, per year and per plant from documented mass balance. A market average describes the market, not the battery. It should appear only as a labelled context note if at all.
+No. Article 8 requires information for the battery model, year and manufacturing plant. The proposed methodology uses documented accounting and traceability. A market average describes a wider population and cannot establish that battery-specific share.
 
 ### Does an LFP battery need recycled cobalt and nickel shares?
 
-No. Article 8 applies to metals present in active materials. LFP cathodes contain neither. Those rows can say so. The lithium row still applies.
+An LFP label is a screening cue, not a complete composition declaration. Obtain controlled evidence for the model’s active materials before recording cobalt or nickel as absent or deciding a row is not applicable. Where an element is relevant, its recycled share still needs the appropriate model, year and plant records.
 
 ### What counts as recycled content under the Regulation?
 
@@ -90,30 +87,24 @@ Cobalt, lithium or nickel in the active materials recovered from battery manufac
 
 ### Is there a test that measures recycled content?
 
-No. The JRC study behind the draft act found no reliable physical method, which is why the draft relies on documentation and mass balance.
-
-No code? [Request access](https://activatedigital.ai/about#contact)
+For this declaration, request the supplier and accounting records for the model, year and plant. The proposed method relies on documented material flows and traceability. If you have analytical evidence, check exactly what it establishes and use it alongside those records.
 
 ## Get a free passport check
 
-Bring one battery model and its chemistry. We'll show which recycled content rows apply to it, what each should say today and what to ask the maker for. [Request a free passport check](https://activatedigital.ai/about#contact).
+Bring one battery model, its chemistry and the controlled composition or supplier records you already hold. We will review which recycled-content questions those documents answer, where applicability needs confirmation and what evidence to request next. [Request a free passport check](https://activatedigital.ai/about#contact).
 
 ## Keep exploring
 
 The questions this page usually raises next.
 
-- [CompareNext questionWhat Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?Carbon footprint, recycled content, renewable content and who declared what are blank on every real battery passport.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet)
-- [CompareNext questionWhat Is Renewable Content in a Battery Passport and What Do You Show?Renewable content is due on the battery passport from 18 February 2027 with no definition behind it.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content)
-- [CompareNext questionCan You Estimate a Battery's Carbon Footprint for the EU Battery Passport?The passport carbon footprint is per kWh of lifetime energy, not capacity. No maker has declared one.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint)
+- [CompareNext questionWhat Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?Separate future, inapplicable and unresolved battery passport requirements.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet)
+- [CompareNext questionWhat Is Renewable Content in a Battery Passport and What Do You Show?Renewable content is mandatory for covered battery passports.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content)
+- [CompareNext questionCan You Estimate a Battery's Carbon Footprint for the EU Battery Passport?Understand battery carbon declarations, voluntary studies and estimates: the documents, units and category-specific timing needed…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint)
 
 ## Primary sources
 
-- [Regulation (EU) 2023/1542, Article 8](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng) EU law
-- [Have your say 14858](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14858-Methodology-for-calculation-and-verification-of-recycled-content-in-batteries_en)
-- [draft delegated act and annex, August 2026](https://ec.europa.eu/info/law/better-regulation/api/download/090166e531e722e9)
-- [S&P Global on the JRC recycled content study](https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-eu-study-sets-out-battery-recycling-tracking-rules)
-- [Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
-- [Cobalt Institute, January 2025](https://www.cobaltinstitute.org/wp-content/uploads/2025/01/Responsible_Secondary_Cobalt.pdf)
-- [Kresse et al. 2025, Recycling](https://www.mdpi.com/2313-4321/10/4/122)
-- [IEA, Recycling of Critical Minerals](https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary)
-- [EUROBAT](https://www.eurobat.org/wp-content/uploads/2022/03/Circular_Economy_v3.pdf)
+- [Regulation (EU) 2023/1542, Article 8](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) EU law
+- [The Commission’s November reply on the draft](https://technical-barriers-trade.ec.europa.eu/en/notification/comment/eu%201233%20-%20eu%20reply%20to%20china%20tbt%2017-11-2026-en-2b1287bde1847d2c8c3dc83407105385.pdf)
+- [The notified recycled-content draft annex (EU/1233)](https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf)
+- [Commission battery data-point guidance, Version 4 of 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
+- [The JRC recycled-content methodology study](https://publications.jrc.ec.europa.eu/repository/handle/JRC146717)

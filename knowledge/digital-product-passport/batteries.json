@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries",
  "title": "Battery Digital Product Passport Requirements",
- "description": "LMT, industrial over 2 kWh and electric-vehicle batteries, placed on the EU market or put into service. What the passport holds, and who may read which part.",
+ "description": "Each EV and LMT battery, and each industrial battery above 2 kWh, needs a passport from 18 February 2027 when placed on the EU market or put into service.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": "From **18 February 2027**, Article 77 of Regulation (EU) 2023/1542 requires an electronic Battery Passport for each **LMT battery**, each **industrial battery with a capacity greater than 2 kWh** and each **electric-vehicle battery** placed on the EU market or put into service. 1",
+ "direct_answer": "From **18 February 2027**, each LMT battery, each EV battery and each industrial battery with a capacity **greater than 2 kWh** placed on the EU market or put into service requires an electronic Battery Passport. The economic operator placing it on the market is responsible for accurate, complete and up-to-date passport information. Establish the responsible operator for the actual supply or putting-into-service arrangement.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
@@ -25,8 +25,16 @@
  ],
  "primary_sources": [
   {
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1542-20250731",
-   "name": "Regulation (EU) 2023/1542 on batteries and waste batteries, especially Articles 13, 77 and 78, Annex VI and Annex XIII. Consolidated text current to 31 July 2025 with later corrigenda listed by EUR-Lex: Original ELI"
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng",
+   "name": "Regulation (EU) 2023/1542 on batteries and waste batteries, especially Articles 13, 77 and 78, Annex VI and Annex XIII. Consolidated reference dated 13 August 2026; Official Journal acts are authoritative. The 31 July 2025 consolidation was used in the original page."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), horizontal DPP system and Registry architecture"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en",
@@ -34,15 +42,27 @@
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
-   "name": "European Commission, Digital Product Passport implementation timeline, including indicative Q4 2026 Battery access-rights implementing act"
+   "name": "European Commission, Digital Product Passport implementation timeline, checked 29 November 2026. Battery access implementing act: Q1 2027, indicative. The milestone is not adoption evidence."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "European Commission, DPP Registry now live, 20 July 2026"
   },
   {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+   "name": "European Commission, Digital Batteries Passport: data points by category, Version 4, 19 November 2026. Non-binding guidance; cover, change log, category table and closing notes."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+   "name": "resources catalogue"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "Battery Passport FAQ"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
-   "name": "European Commission, Digital Product Passport for Batteries, current implementation overview"
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"
   }
  ],
  "glossary_terms": [

@@ -5,19 +5,29 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "For a product that is legally required to have a Digital Product Passport, the DPP cannot be treated as something the customer only discovers after delivery.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
    "celex": "32024R1781",
    "name": "Regulation (EU) 2024/1781, ESPR",
    "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 9(2)(e), 10(3), 11, 29, 30 and 35."
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
    "name": "European Commission, Textile Apparel and the Digital Product Passport Supports the Commission's current statement that the future textile DPP will be accessible at online points of sale and through a product data carrier, subject to the final delegated act."
@@ -25,6 +35,10 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
    "name": "European Commission, Digital Product Passport for Economic Operators Supports the current Commission business guidance that online marketplaces need to make DPPs accessible for products placed on the EU market through distance selling."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988"
   }
  ],
  "glossary_terms": [

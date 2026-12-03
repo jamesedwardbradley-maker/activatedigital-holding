@@ -10,7 +10,20 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://thebatterypass.eu/",
+   "name": "Battery Pass Consortium data model"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

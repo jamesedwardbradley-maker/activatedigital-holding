@@ -1,7 +1,7 @@
 # GS1 Application Identifiers in a DPP: GTIN, Batch, Serial, Expiry, Variant
 
 Source: https://activatedigital.ai/knowledge/fields/gs1-application-identifiers-dpp
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Understand GS1 Application Identifiers for GTIN, batch, serial and expiry in a Digital Product Passport architecture. Separate GS1 encoding semantics from DPP legal requirements and granularity.
 
 ## In 60 seconds
@@ -217,7 +217,7 @@ For the retail transition, use [Ambition 2027](https://activatedigital.ai/knowle
 
 ## What is established, and what is not
 
-| Claim | Status at 3 September 2026 |
+| Claim | Status at 3 December 2026 |
 |---|---|
 | AI `01` identifies GTIN | **GS1 standard** |
 | AI `10` identifies lot/batch | **GS1 standard** |
@@ -237,7 +237,7 @@ Recheck if:
 - GS1 Digital Link URI Syntax changes beyond 1.7.0 in a way that changes key/qualifier/attribute treatment;
 - a product-specific EU act explicitly selects GS1 identifiers or particular encoded data;
 - EN 18219 is amended or the full licensed text is acquired and supports more granular claims than its public scope.
-**Last verified 3 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

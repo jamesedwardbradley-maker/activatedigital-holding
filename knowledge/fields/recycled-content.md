@@ -146,7 +146,7 @@ Where the evidence has to come from
 
 Nothing about recycled content can be read off the product, inferred from the fibre or reconstructed later. It exists only if somebody upstream wrote it down at the time, which makes this one of the fields where asking early is the whole method. How far up the chain that reaches, and where it is reasonable to stop asking, is on [how far back the evidence has to go](https://activatedigital.ai/knowledge/guides/how-far-back).
 
-Recycled content [sits alongside composition in the textile readiness set](https://activatedigital.ai/#proof-textiles), and it is the attribute most often claimed without the transaction certificate that would carry it.
+Recycled content [sits alongside composition in the textile readiness set](https://activatedigital.ai/#coverage), and it is the attribute most often claimed without the transaction certificate that would carry it.
 
 ActivateDigital [keeps a recycled-content claim with its chain of custody](https://activatedigital.ai/textile-digital-product-passport-software), so the percentage and the evidence for it never travel separately.
 

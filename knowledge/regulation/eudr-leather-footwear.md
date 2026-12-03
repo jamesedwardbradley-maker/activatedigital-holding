@@ -1,7 +1,7 @@
 # Is Leather or Footwear in EUDR Scope After the 2026 Annex I Amendment?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-leather-footwear
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: A finished leather shoe is not brought into EUDR scope merely because it contains cattle leather.
 
 ## In 60 seconds

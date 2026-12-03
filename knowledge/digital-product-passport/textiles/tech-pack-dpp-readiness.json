@@ -25,6 +25,10 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025–2030"
   },
@@ -35,6 +39,10 @@
   {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
    "name": "JRC: Study on DPP content for textile apparel products under ESPR, 13 May 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/oj/eng",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and fibre composition"
   },
   {
    "url": "https://eur-lex.europa.eu/eli/reg/2013/952/eng",

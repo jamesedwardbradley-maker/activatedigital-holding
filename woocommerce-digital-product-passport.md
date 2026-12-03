@@ -39,7 +39,7 @@ WooCommerce is a shop, not a product master. So we treat what it holds as eviden
 
 **Put it to work.** The passport may be all you need. The same identity can also carry protection (https://activatedigital.ai/activate-track) and measurement (https://activatedigital.ai/activate-measure), both in beta, if you choose them.
 
-See also: The whole journey on the homepage (https://activatedigital.ai/#how)
+See also: The whole journey on the homepage (https://activatedigital.ai/#how-it-works)
 See also: How we build a passport from a handful of inputs (https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
 See also: What a GS1 Digital Link is (https://activatedigital.ai/knowledge/fields/gs1-digital-link)
 

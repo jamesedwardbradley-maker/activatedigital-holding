@@ -1,7 +1,7 @@
 # What Is the UN Transparency Protocol (UNTP), and How Does It Work?
 
 Source: https://activatedigital.ai/knowledge/product-data/untp
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: What UNTP is, how its product, conformity, traceability and identity credentials work, and why the protocol remains emerging as of September 2026.
 
 ## In 60 seconds

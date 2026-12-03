@@ -10,7 +10,28 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0187",
+   "name": "Commission working plan COM(2025) 187"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0296",
+   "name": "Commission Delegated Regulation (EU) 2026/296 setting out derogations from the prohibition of destruction of unsold consumer products"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "Digital product passport, frequently asked questions"
+  },
+  {
+   "url": "https://green-forum.ec.europa.eu/implementing-ecodesign-sustainable-products-regulation_en",
+   "name": "Implementing the Ecodesign for Sustainable Products Regulation"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

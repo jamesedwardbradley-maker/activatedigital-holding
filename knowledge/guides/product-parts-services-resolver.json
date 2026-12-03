@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Yes. In bounded product ecosystems, software can already use a product identity or configuration to resolve **which parts fit**. It can also resolve **which services apply and what the next machine-readable step is**. eBay's vehicle-parts compatibility APIs are a clear current example: software can compare a candidate part with structured vehicle attributes and return compatibility information.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

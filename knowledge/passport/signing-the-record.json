@@ -1,14 +1,14 @@
 {
  "url": "https://activatedigital.ai/knowledge/passport/signing-the-record",
  "title": "Signing passport data, and the gap a signature does not close",
- "description": "A DPP data authentication standard is at formal vote. What signed product passport data establishes, and why the carrier standard excludes cryptography.",
+ "description": "A DPP data authentication standard is now published. What signed product passport data establishes, and why the carrier standard excludes cryptography.",
  "territory": "dpp",
  "category": null,
  "direct_answer": "A signature proves things about a **record**. It proves nothing about an **object**.",
- "last_verified": "2026-08-30",
+ "last_verified": "2026-12-02",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-30",
- "dateModified": "2026-08-30",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-12-02",
  "legislation": [],
  "primary_sources": [],
  "glossary_terms": [

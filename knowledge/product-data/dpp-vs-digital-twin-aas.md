@@ -1,7 +1,7 @@
 # Digital Product Passport vs Digital Twin vs Asset Administration Shell (AAS)
 
 Source: https://activatedigital.ai/knowledge/product-data/dpp-vs-digital-twin-aas
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: Compare a Digital Product Passport, digital twin and Asset Administration Shell, including IDTA’s AAS-to-DPP pathway and when a simpler DPP is enough.
 
 ## In 60 seconds

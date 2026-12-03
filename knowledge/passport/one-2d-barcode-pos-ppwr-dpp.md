@@ -1,7 +1,7 @@
 # Can One 2D Barcode Handle Checkout, Packaging Information and a Passport?
 
 Source: https://activatedigital.ai/knowledge/passport/one-2d-barcode-pos-ppwr-dpp
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: One 2D barcode can sometimes support checkout, packaging information and a Digital Product Passport. See the legal, identity, scanner and routing conditions that have to line up.
 
 ## In 60 seconds
@@ -206,7 +206,7 @@ The square can be shared while the data stays governed.
 
 ## What is established, and what is not
 
-| Claim | Status at 3 September 2026 |
+| Claim | Status at 3 December 2026 |
 |---|---|
 | PPWR contains a single-data-carrier rule where packaged-product information is also required via a carrier | **Required by adopted EU law in the stated circumstances** |
 | Detergents Regulation contains single-carrier and single-DPP rules across overlapping Union law | **Required by adopted EU law in the stated circumstances** |
@@ -225,7 +225,7 @@ Recheck if:
 - GS1 changes its retail transition conditions;
 - a product regime fixes an incompatible granularity or carrier rule;
 - EN 18219 or EN 18220 is amended in a way that changes the implementation route.
-**Last verified 3 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

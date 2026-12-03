@@ -1,6 +1,6 @@
  
 (()=>{
-const HUBS={tex:{slug:'textile-readiness',salt:'adhub-2ebc1b219af58fc33a0ce2e6d6c55f15',render:'/assets/partner-shell/ph-render-textile.js?v=9541b336',key:'textile'},
+const HUBS={tex:{slug:'textile-readiness',salt:'adhub-2ebc1b219af58fc33a0ce2e6d6c55f15',render:'/assets/partner-shell/ph-render-textile.js?v=b38cf3d4',key:'textile'},
             bat:{slug:'battery-feasibility',salt:'adhub-5e0b3a91c7d2f648',render:'/assets/partner-shell/ph-render-battery.js?v=9b87a78c',key:'battery'}};
 const STORE='ph-hub-access';
 const I={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',reports:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/>',review:'<path d="M4 5h16v11H8l-4 4z"/>',regulation:'<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/>',standards:'<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9v6M11 9v6M14 9v6M17 9v6"/>',examples:'<rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><path d="M14 14h2v2h-2zM18 18h2v2h-2z"/>',evidence:'<path d="M5 20V10M10 20V5M15 20v-7M20 20v-11"/>',library:'<path d="M4 4h5v16H4zM10 4h5v16h-5zM16 5l4 1-3 14-4-1"/>'};
@@ -92,7 +92,7 @@ async function libraryHtml(c){const k=C[c];let m;
   try{m=await manifest(c);}catch(e){return `<div class="mid"><h1>${k.name} File Library</h1>${card('Not available','Please try again.')}</div>`;}
   const base=baseOf(c),seen=new Set();
   const take=items=>items.filter(f=>{if(!f?.file||seen.has(f.file))return false;seen.add(f.file);return true;}).map(f=>({...f,href:base+f.file}));
-  const reports=take((m.reports||[]).flatMap(r=>[r.pdf,r.docx]));
+  const reports=take([...(m.reports||[]).flatMap(r=>[r.pdf,r.docx]),...(m.articles||[]).filter(a=>a.listed!==false).flatMap(a=>[a.pdf])]);
   const bundle=take([m.bundle]);const files=take(m.files||[]);
   return window.PartnerDesign.library(designContext(c),[
     ['Complete bundle','The collection in one download.',bundle],
@@ -117,7 +117,7 @@ async function reportView(c,r){
   try{const m=await manifest(c);await loadScript(HUBS[c].render);
     window.PHR[HUBS[c].key].setBase(baseOf(c));window.PHR[HUBS[c].key].render(m);
     main.querySelectorAll('a[href^="mailto:"]').forEach(a=>{a.href='/about#contact';a.setAttribute('data-contact','Partner Hub');if(/@/.test(a.textContent))a.textContent='Contact us';});
-    const headings=main.querySelectorAll('h1');headings.forEach((h,i)=>{if(i){const title=document.createElement('h2');title.innerHTML=h.innerHTML;title.className=h.className;h.replaceWith(title);}});window.PartnerDesign.report(designContext(c),m);
+    const headings=main.querySelectorAll('h1');headings.forEach((h,i)=>{if(i){const title=document.createElement('h2');title.innerHTML=h.innerHTML;title.className=h.className;title.id=h.id;h.replaceWith(title);}});window.PartnerDesign.report(designContext(c),m);
     if(battery)main.querySelector('.rv').insertAdjacentHTML('afterbegin',JSON.parse($('partner-content').textContent).bat.lifecycle_examples);}
   catch(e){const p=$('hub-error');if(p){p.textContent='Could not load the report. Please try again.';p.hidden=false;}}
 }
@@ -137,6 +137,28 @@ async function render(){
   else html=section(state.cat,state.page);
   main.innerHTML=html;window.scrollTo(0,0);
 }
+
+
+
+const ZIPJS='/assets/partner-shell/hub-zip.js?v=085cc3eb';
+function bundleOf(a){const at=new URL(a.getAttribute('href'),location.href).pathname;
+  for(const h of Object.keys(manifests)){const m=manifests[h];if(m&&m.bundle&&m.bundle.file&&access&&access[h]&&at===baseOf(h)+m.bundle.file)return {h,m};}
+  return null;}
+async function zipAll(a,h,m){
+  if(a.getAttribute('aria-busy')==='true')return;
+  a.setAttribute('aria-busy','true');
+  const old=a.parentNode&&a.parentNode.querySelector('.ph-zip-msg');if(old)old.remove();
+  try{await loadScript(ZIPJS);
+    const r=await window.HubZip.collect(fetch.bind(window),baseOf(h),window.HubZip.files(m));
+    const url=URL.createObjectURL(new Blob([window.HubZip.zip(r.entries)],{type:'application/zip'}));
+    const t=document.createElement('a');t.href=url;t.download=m.bundle.file;document.body.appendChild(t);t.click();t.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),60000);}
+  catch(e){const p=document.createElement('p');p.className='ph-msg ph-zip-msg';p.setAttribute('role','alert');
+    p.textContent=e&&e.name==='TooBig'?e.message:'The ZIP could not be made. Please try again, or download the files one at a time.';
+    a.insertAdjacentElement('afterend',p);}
+  finally{a.removeAttribute('aria-busy');}}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+  const hit=bundleOf(a);if(!hit)return;e.preventDefault();e.stopPropagation();zipAll(a,hit.h,hit.m);},true);
 
 document.addEventListener('click',e=>{
   const so=e.target.closest('[data-signout]');if(so){e.preventDefault();signOut();return;}

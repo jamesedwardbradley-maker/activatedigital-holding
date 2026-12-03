@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "A fixed RFID reader, sensor, gateway or connected device can generate an observation automatically. That does **not** make every read or measurement a business event.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://ref.gs1.org/standards/epcis/2.0.1/",
-   "name": "GS1 EPCIS Standard 2.0.1, July 2025. Used for EPCIS event and sensor semantics and the boundary between business-oriented event data and raw sensing. A standard does not establish adoption or event truth."
+   "name": "GS1 EPCIS Standard 2.0.1, standard release 2.0 ratified June 2022. Used for EPCIS event and sensor semantics and the boundary between business-oriented event data and raw sensing. A standard does not establish adoption or event truth."
   },
   {
    "url": "https://ref.gs1.org/guidelines/epcis-cbv/",

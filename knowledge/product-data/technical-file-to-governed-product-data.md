@@ -1,7 +1,7 @@
 # Your Technical File Holds Compliance Evidence. Which Parts Should Become Governed Product Data?
 
 Source: https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Decide which technical-file facts should stay as evidence and which should become governed product data, with scope, provenance and reuse controls.
 
 ## In 60 seconds
@@ -169,7 +169,7 @@ The document can be authentic and the reuse can still be wrong.
 
 ## The extracted fact should retain provenance
 
-**[STANDARD]** W3C PROV provides a formal, domain-independent model for describing the entities, activities and agents involved in producing data. Its value here is conceptual: provenance helps users understand origins, transformations and responsibility. It does not require ActivateDigital's exact field set and it is not a product-compliance rule.2
+**[STANDARD]** W3C PROV provides a formal, domain-independent model for describing the entities, activities and agents involved in producing data. Its value here is conceptual: provenance helps users understand origins, transformations and responsibility. It does not require ActivateDigital's exact field set and it is not a product-compliance rule.
 
 **[RECOMMENDATION]** For important governed product facts, useful provenance may include:
 
@@ -337,7 +337,7 @@ Sometimes it is **UNKNOWN until better evidence exists**.
 
 Both are better than creating a polished field with an unreliable meaning.
 
-The test is always [what a document can legitimately establish](https://activatedigital.ai/#how), not what it happens to mention, which is why an extracted fact without a scope is worth less than no fact at all.
+The test is always [what a document can legitimately establish](https://activatedigital.ai/#how-it-works), not what it happens to mention, which is why an extracted fact without a scope is worth less than no fact at all.
 
 ## Common mistakes
 

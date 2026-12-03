@@ -13,12 +13,9 @@ Start with the evidence you already hold. A datasheet may state rated capacity, 
 - The responsible owner accepts the value before it becomes a governed passport fact. Operator identity, declarations and private manufacturing evidence require authorised input.
 Battery Passport data comes from multiple evidence families, not one database. Map each fact to its origin, evidence, governed record and update path. Battery Passport facts originate in manufacturer documents, controlled product records, supplier evidence, laboratory testing, operator declarations and, once the battery is used, BMS and service records. The useful work is to connect that existing evidence to the right battery, establish what it supports and put each accepted value under a named owner's control.
 
-- Capture the source and its supporting passage or record, then extract a candidate value. Retain the identity, units, method, date and scope.
-- Check applicability and conflicts. A calculation needs its inputs and method; an estimate needs its assumptions.
-- The responsible owner accepts the value before it becomes a governed passport fact. Operator identity, declarations and private manufacturing evidence require authorised input.
 - Test the resulting data against the relevant schema and permission rules. A valid JSON file alone does not establish legal compliance.
 - Maintain individual-battery facts as the battery changes. A starting specification is not an observed in-service state of health.
-The responsible economic operator must ensure that passport information is accurate, complete and current. It can authorise another operator in writing to act on its behalf. 1
+The responsible economic operator must ensure that passport information is accurate, complete and current. It can authorise another operator in writing to act on its behalf.
 
 The working chain is:
 
@@ -26,7 +23,7 @@ The working chain is:
 
 A supplier declaration can support a composition fact without becoming the approved value. A laboratory can create a test result without owning the product master. A PLM or PIM can govern an approved value without being where the fact originated. A passport service can publish the value without becoming its evidence authority.
 
-The Commission's preparation guidance is now **version 3.2, dated 19 October 2026**. It organises 71 data points and distinguishes category and timing conditions. It expressly does not add legal requirements or provide an authoritative interpretation of the law. Do not turn its rows into 71 universal duties due on 18 February 2027. 2 3
+The Commission's preparation guidance is **Version 4, dated 19 November 2026**. It organises 71 data points with category and timing conditions. It does not add legal requirements or provide an authoritative interpretation of the law. Its rows are not 71 universal duties due on 18 February 2027.
 
 If you first need to confirm scope, use [Battery Digital Product Passport requirements](https://activatedigital.ai/knowledge/digital-product-passport/batteries). For the fields and conditions relevant to a particular battery, use [the 71 Battery Passport data points and their applicability](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points). This page answers the next question: where does an applicable fact come from and how does it become reliable enough to use?
 
@@ -66,7 +63,7 @@ These are not ten mutually exclusive steps. A value can be extracted and conflic
 
 ## The main source families behind Battery Passport data
 
-The passport draws on several evidence families. No single database or enterprise application legitimately originates all of them. The systems below are operational examples, not storage products prescribed by EU law. Article 14 is a specific case where the Regulation does name the BMS. 1
+The passport draws on several evidence families. No single database or enterprise application legitimately originates all of them. The systems below are operational examples, not storage products prescribed by EU law. Article 14 is a specific case where the Regulation does name the BMS.
 
 | Source family | Typical Battery Passport facts | Primary origin and supporting evidence | Typical governed record |
 |---|---|---|---|
@@ -79,7 +76,9 @@ The passport draws on several evidence families. No single database or enterpris
 | Article 14 BMS data | Specified health and expected-lifetime parameters for covered categories | BMS output with the correct parameter meaning and battery identity | BMS and governed lifecycle data store |
 | Lifecycle and use records | Battery status, cycles, negative events, operating conditions and state of charge | Timestamped service, event or telemetry records for the individual battery | Lifecycle, service, vehicle, device or cloud data store |
 
-An externally published datasheet can be a useful acquisition route. A controlled internal catalogue may contain the same value with better revision control. A confidential supplier pack may establish a fact that neither public source contains. Treat these as different evidence routes, with an owner and an approval decision for each. Our [BatteryPass-Ready v2.0 test on public maker data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) compares what public documents offer with the records a maker holds.
+Where V4 represents information through linked documents, retain the exact document, its version and corresponding integrity information. This includes the public declaration of conformity in row 43, the separately restricted parts, dismantling and safety documents in rows 47–49 and compliance test-report results in row 50. Keep each document’s audience separate from its evidence role: an integrity value does not establish truth, legal sufficiency or permission to read.
+
+An externally published datasheet can be a useful acquisition route. A controlled internal catalogue may contain the same value with better revision control. A confidential supplier pack may establish a fact that neither public source contains. Treat these as different evidence routes, with an owner and an approval decision for each. Our [historical BatteryPass-Ready v2.0 test on public maker data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) compares what public documents offer with the records a maker holds.
 
 ## Identity and manufacturing facts start with assignment or production, not inference
 
@@ -89,11 +88,11 @@ A model identifier should come from the controlled identity for that model. A se
 
 A manufacturer's registered address is not evidence of the factory that made the battery. The date printed on a PDF is not the manufacture date. A similar SKU is not the represented battery. A newly generated identifier is not a substitute for one already assigned.
 
-Preserve the source's precision. If the evidence establishes only a manufacturing month and year, do not invent a day to satisfy an export format. Resolve the representation with the applicable schema owner while retaining the true source value. Annex VI Part A distinguishes manufacturer information, manufacturing location and manufacturing month/year. 1
+Preserve the source's precision. If the evidence establishes only a manufacturing month and year, do not invent a day to satisfy an export format. Resolve the representation with the applicable schema owner while retaining the true source value. Annex VI Part A distinguishes manufacturer information, manufacturing location and manufacturing month/year.
 
 ### What the responsible operator normally supplies
 
-The economic operator's identity and authority are business facts to establish through the appropriate records. They should not be predicted from a brand name or inferred from a product image. Registry verification and permission to update the hosted passport are also separate matters. 1 5
+The economic operator's identity and authority are business facts to establish through the appropriate records. They should not be predicted from a brand name or inferred from a product image. Registry verification and permission to update the hosted passport are also separate matters.
 
 | Needed input | Practical request | Owner to involve |
 |---|---|---|
@@ -112,7 +111,7 @@ Composition data often starts upstream. Engineering teams may hold a BOM or mate
 
 A supplier assertion needs to be checked before it becomes a governed fact. Confirm the material, component, model or production state it covers. Check its semantic scope, units or concentration, effective date and issuing actor. A declaration for the right chemistry family can still concern a different formulation, concentration range, component or revision.
 
-Keep the source wording alongside the normalised value where interpretation matters. “LFP” can establish a stated chemistry description; it does not by itself establish the detailed composition of the cathode, anode and electrolyte required in Annex XIII point 2(a). 1
+Keep the source wording alongside the normalised value where interpretation matters. “LFP” can establish a stated chemistry description; it does not by itself establish the detailed composition of the cathode, anode and electrolyte required in Annex XIII point 2(a).
 
 A useful request names the fact, the represented battery and the smallest document that would establish it. [Getting evidence out of suppliers](https://activatedigital.ai/knowledge/evidence/supplier-evidence) explains the request and response record. For turning technical documentation into controlled values, see [technical file to governed product data](https://activatedigital.ai/knowledge/product-data/technical-file-to-governed-product-data).
 
@@ -129,7 +128,7 @@ Performance and durability information comes from controlled testing, measuremen
 - Which governed passport value does the result support?
 A specification-sheet number is not interchangeable with a measured result simply because both use the same unit. “Rated capacity”, “capacity measured on this sample” and “remaining capacity of this used battery” are distinct assertions.
 
-The same discipline applies to regulated calculations. A mathematically plausible formula is not automatically a permitted regulatory method. Where legislation controls a sustainability calculation, retain the method, scoped inputs, calculation output and any required verification together. Article 7 and Article 8 have their own conditions and application dates; collecting evidence does not make every associated passport field immediately due. 1 3
+The same discipline applies to regulated calculations. A mathematically plausible formula is not automatically a permitted regulatory method. Where legislation controls a sustainability calculation, retain the method, scoped inputs, calculation output and any required verification together. Article 7 and Article 8 have their own conditions and application dates; collecting evidence does not make every associated passport field immediately due.
 
 For the wider document-evidence model, see [documents as product-data evidence](https://activatedigital.ai/knowledge/evidence/documents).
 
@@ -137,25 +136,25 @@ For the wider document-evidence model, see [documents as product-data evidence](
 
 Specified health and expected-lifetime parameters do. The Battery Passport as a whole does not.
 
-Article 14(1) requires up-to-date data for the Annex VII parameters in the BMS of stationary battery energy storage systems, LMT batteries and EV batteries from 18 August 2024. For EV batteries, the Annex VII health parameter is **state of certified energy, or SOCE**. The parameter set for stationary storage and LMT batteries is different. That duty must not be extended to every industrial battery by assumption. 1
+Article 14(1) requires up-to-date data for the Annex VII parameters in the BMS of stationary battery energy storage systems, LMT batteries and EV batteries from 18 August 2024. For EV batteries, the Annex VII health parameter is **state of certified energy, or SOCE**. The parameter set for stationary storage and LMT batteries is different. That duty must not be extended to every industrial battery by assumption.
 
 Identity, manufacturer information, composition, supplier evidence, conformity records, regulated calculations and baseline test evidence do not become BMS facts merely because the battery has a BMS.
 
-Cycles, negative events, operating conditions and state of charge may be collected through a BMS, vehicle, device or service architecture. Annex XIII point 4(d) does not prescribe one universal telemetry platform. Each record still needs the individual battery's identity, a defined parameter, a timestamp and provenance. 1
+Cycles, negative events, operating conditions and state of charge may be collected through a BMS, vehicle, device or service architecture. Annex XIII point 4(d) does not prescribe one universal telemetry platform. Each record still needs the individual battery's identity, a defined parameter, a timestamp and provenance.
 
 ### Starting values and observations during use
 
-Annex XIII distinguishes performance and durability values at market placement and status changes, health information under Article 14, battery status and data generated through use. A new battery therefore needs the applicable starting information; it does not need a fictional service history. 1
+Annex XIII distinguishes performance and durability values at market placement and status changes, health information under Article 14, battery status and data generated through use. A new battery therefore needs the applicable starting information; it does not need a fictional service history.
 
-The Commission FAQ clarifies that use-generated fields may initially be empty, while status and applicable performance/durability values are needed. It associates health information with BMS-equipped batteries and gives no equivalent blanket exemption for point 4(d) use data. Its update guidance calls for relevant dynamic information at status changes or when such changes are considered, with more frequent updates where needed, feasible and proportionate. It does not prescribe continuous connectivity or a universal weekly interval. 6
+The Commission FAQ clarifies that use-generated fields may initially be empty, while status and applicable performance/durability values are needed. It associates health information with BMS-equipped batteries and gives no equivalent blanket exemption for point 4(d) use data. Its update guidance calls for relevant dynamic information at status changes or when such changes are considered, with more frequent updates where needed, feasible and proportionate. It does not prescribe continuous connectivity or a universal weekly interval.
 
 Define the actual process: which device or service visit supplies the observation, who checks its identity and meaning, who is authorised to accept it and which event updates the passport. Never fill an unobserved health field with “100%” merely because the battery is new.
 
-The October guidance contains category-specific conditions for individual-battery fields. Use the field-applicability guide linked above for the detailed mapping; retain the underlying legal clause and source version in your own record. 3
+The V4 guidance retains category-specific conditions for individual-battery fields. Use the field-applicability guide linked above for the detailed mapping; retain the underlying legal clause and source version in your own record.
 
 ## Model information and individual-battery information cannot be mixed
 
-A Battery Passport combines information that can be stable at model level with information that belongs to one battery and changes through use. That structure comes directly from Article 77(2) and Annex XIII. 1
+A Battery Passport combines information that can be stable at model level with information that belongs to one battery and changes through use. That structure comes directly from Article 77(2) and Annex XIII.
 
 Model or baseline information can include manufacturer identity, approved specifications, model-level composition, conformity documentation and baseline test values where their scope supports reuse. Individual information can include current performance, health, status, cycle history, negative events, operating conditions and state of charge.
 
@@ -165,7 +164,7 @@ For every changing value, retain the item identity, effective time, baseline ref
 
 ## ERP, PLM, PIM, QMS and LIMS are mappings, not legal answers
 
-EU battery law generally defines the information, responsibility and evidence semantics. It does not usually tell a company to store a particular field in ERP, PLM, PIM, QMS or LIMS. 1
+EU battery law generally defines the information, responsibility and evidence semantics. It does not usually tell a company to store a particular field in ERP, PLM, PIM, QMS or LIMS.
 
 Those systems can still be the right operational home for an approved value.
 
@@ -181,9 +180,9 @@ If you are designing the enterprise architecture behind that answer, use [which 
 
 ## The DPP Registry is not the source of the battery fact
 
-The DPP architecture is decentralised. The operator responsible under Article 77, or an operator authorised to act on its behalf, stores the passport data. The Registry provides identifiers, registration information and the indexing layer; it does not centrally host every detailed passport fact. 1 5 7
+The DPP architecture is decentralised. The operator responsible under Article 77, or an operator authorised to act on its behalf, stores the passport data. The Registry provides identifiers, registration information and the indexing layer; it does not centrally host every detailed passport fact.
 
-The Registry matters for identity, registration and discovery. It is not the origin of chemistry, capacity tests, health observations or supplier evidence. A registration response cannot establish whether a source document describes the correct battery. Regulation (EU) 2026/1778 itself distinguishes automated registration checks from substantive compliance verification. 5
+The Registry matters for identity, registration and discovery. It is not the origin of chemistry, capacity tests, health observations or supplier evidence. A registration response cannot establish whether a source document describes the correct battery. Regulation (EU) 2026/1778 itself distinguishes automated registration checks from substantive compliance verification.
 
 For the architecture, see [what the EU DPP Registry stores and where passport data lives](https://activatedigital.ai/knowledge/regulation/where-passport-data-lives). For the separate question of who may read or update the governed value, use [Battery Passport access rights](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights).
 
@@ -221,15 +220,15 @@ For example: “Please provide the released capacity test report for model X, re
 
 Log what was requested, from whom, when and what would close the gap. A supplier's silence does not prove zero content, non-applicability or the absence of an internal record.
 
-For the four public rows no manufacturer publishes yet, the smallest useful object is set out per field in [what goes in a battery passport when the manufacturer hasn’t published the data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet).
+When public manufacturer information leaves a field unanswered, use [what goes in a battery passport when the manufacturer hasn't published the data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet) to identify the next useful evidence request.
 
 ## What to do when two sources disagree
 
 There is no safe universal rule that says “ERP wins”, “the latest file wins” or “the supplier certificate wins”. Check apparent conflicts in this order:
 
 - Are both records about the same battery, model, variant, batch or item?
-- Do they mean the same thing?
-- Are they at the same level of detail?
+- [**Commission index:** Digital Product Passport for Batteries. Category and preparation guidance, including the V4 update dated 19 November 2026. Research check: 29 November 2026.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en)
+- [**Official nonbinding guidance:** Digital Batteries Passport: data points by category, Version 4, 19 November 2026. Cover, change log and relevant rows, including 43 and 47–50. Use this edition alongside the applicable law. Research check: 29 November 2026.](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf)
 - Are units, conditions and methods comparable?
 - Which record was effective for the relevant date or lifecycle state?
 - Which actor had authority to establish or approve the value?
@@ -248,11 +247,11 @@ If it cannot, keep the affected value **CHECK/UNKNOWN** and obtain the missing e
 
 The three numbers do not yet establish a contradiction. They describe different assertions. If the report's test conditions should establish the same rated value and expose a material discrepancy, that becomes an engineering issue to resolve rather than a reason to select the most convenient number.
 
-Multiplying the stated ratings gives **51.2 V × 100 Ah ÷ 1,000 = 5.12 kWh**. That is a reproducible engineering estimate from rated inputs. Label it `RULE_DERIVED`, with the formula and assumptions. It does not establish measured usable energy, remaining energy or a legally accepted calculation for another field. Nor does dividing 83 by 100 establish every category's legally required health parameter: EV SOCE, for example, has its own meaning. 1
+Multiplying the stated ratings gives **51.2 V × 100 Ah ÷ 1,000 = 5.12 kWh**. That is a reproducible engineering estimate from rated inputs. Label it `RULE_DERIVED`, with the formula and assumptions. It does not establish measured usable energy, remaining energy or a legally accepted calculation for another field. Nor does dividing 83 by 100 establish every category's legally required health parameter: EV SOCE, for example, has its own meaning.
 
 Once the relevant owners accept the supported facts, the governed record can retain the model rating, the sample test and the individual observation separately. The export can then be tested without losing why each value exists.
 
-ActivateDigital's battery workflow starts from product identity and existing documents, so useful evidence can be reused and the remaining questions directed to their owners. [See Battery Passport software](https://activatedigital.ai/battery-passport-software) to assess the current beta workflow with your own evidence. The software's current offer is distinct from approval of your facts or proof that a live passport meets every obligation. 9
+ActivateDigital's battery workflow starts from product identity and existing documents, so useful evidence can be reused and the remaining questions directed to their owners. [See Battery Passport software](https://activatedigital.ai/battery-passport-software) to assess the current beta workflow with your own evidence. The software's current offer is distinct from approval of your facts or proof that a live passport meets every obligation.
 
 ## A practical Battery Passport data-origin workflow
 
@@ -262,10 +261,10 @@ Start with one representative battery and make each handoff reviewable.
 - **Acquire the best available evidence.** Reuse public manufacturer documents and controlled internal records. Request private evidence only where it adds something necessary.
 - **Extract candidates with provenance.** Retain the original value and passage. Normalise units carefully. Record calculations separately from direct assertions.
 - **Resolve differences.** Check meaning, scope, method, dates and authority. Leave unresolved candidates visibly unresolved.
-- **Obtain the relevant approvals.** Assign the technical or business owner for each fact and the responsible operator for the passport. Record written delegation where another operator acts on its behalf. 1
+- **Obtain the relevant approvals.** Assign the technical or business owner for each fact and the responsible operator for the passport. Record written delegation where another operator acts on its behalf. See [who approves the battery passport and may act on the operator’s behalf](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility).
 - **Maintain the governed record.** Store the accepted value with its evidence, approval, access class, effective version and update trigger.
-- **Test the intended representation and service.** Record schema/profile version, input and result. Test permissions and lifecycle behaviour separately. A local structural check, an external API/profile test and EU Registry registration answer different questions. 5 8
-- **Check readiness for lawful publication and continued use.** Confirm applicable content, accuracy, identity, permitted access and the operating arrangements for updates. Publish the appropriate view and retain change history. 1
+- **Test the intended representation and service.** Record schema/profile version, input and result. Test permissions and lifecycle behaviour separately. A local structural check, an external API/profile test and EU Registry registration answer different questions.
+- **Check readiness for lawful publication and continued use.** Confirm applicable content, accuracy, identity, permitted access and the operating arrangements for updates. Publish the appropriate view and retain change history.
 A rejected JSON export may reveal a missing required property, an incorrect type or a profile mismatch. It does not by itself show that extraction failed. Equally, a structurally valid export does not demonstrate source truth, legal completeness, live authorisation or successful production registration.
 
 This is where the commercial value becomes practical: less duplicate entry, clearer supplier requests and a known owner for the unresolved work. Reuse what the evidence supports, then ask for the specific private declaration or in-service input that only the responsible actor can provide.
@@ -274,7 +273,7 @@ For implementation sequencing, use [Battery Passport 2027 readiness](https://act
 
 ## What would change this page
 
-This page was checked on **28 October 2026**, using the Commission's v3.2 guidance dated 19 October 2026. Its source and ownership model should be reviewed when:
+This page reflects the Commission's **V4 guidance dated 19 November 2026**, with a research review on **29 November 2026**. Review the source and ownership model when:
 
 - The Batteries Regulation or Annex XIII changes the required information or its model/individual scope.
 - Article 14 or Annex VII changes the specified BMS parameters.
@@ -282,15 +281,16 @@ This page was checked on **28 October 2026**, using the Commission's v3.2 guidan
 - New official technical rules prescribe a source or update mechanism that is currently an operational choice.
 - The Article 77(9) instrument changes restricted-access implementation. Access entitlement must remain separate from evidence authority.
 - New guidance or a revised technical profile changes the assumptions used in an export or test.
-The August guidance and its launch announcement remain historical references. Current field decisions should use the checked October edition alongside the applicable law. 3 4
+The August guidance launch remains historical context. Current field decisions should use V4 alongside the applicable law, keeping the source version with each mapping.
 
 ## Keep exploring
 
 The questions this page usually raises next.
 
-- [Next questionHow Do You Prepare a Battery Passport for February 2027 While Rules Move?A dated September 2026 guide to Battery Passport readiness for 18 February 2027: what is fixed, what can be tested now and what…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness)
+- [Next questionHow Do You Prepare a Battery Passport for February 2027 While Rules Move?Prepare for February 2027: establish scope, identity and evidence, then test access, lifecycle and Registry workflows with clear…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness)
 - [Next questionWhich System Should Own Each Product Fact?Learn how to choose the authoritative source for each product fact, separate system of record from evidence and resolve conflicts…→](https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact)
 - [Next questionWhat Does EN 18060:2025 Change for the EU Battery Passport?What EN 18060:2025 changed on 16 September 2026 for EV battery conformity evidence, and what it did not change for the EU Battery…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025)
+- [Next questionWhich Battery Passport Data Is Public, Restricted or Limited to Legitimate-Interest Users?Battery Passport access has three broad statutory routes across four Annex XIII information parts.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights)
 - [Related readingWhat Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet)
 
 ## Sources

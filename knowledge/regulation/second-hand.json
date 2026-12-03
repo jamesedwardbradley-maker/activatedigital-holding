@@ -1,17 +1,29 @@
 {
  "url": "https://activatedigital.ai/knowledge/regulation/second-hand",
- "title": "Second-hand garments and the passport: why stock already on the market will never carry one",
+ "title": "Second-hand garments and product passports: check first entry and product changes",
  "description": "A garment already on the market will not acquire a product passport. Why second-hand goods are not exempt as a class, and where the carve-out is written.",
  "territory": "reg",
  "category": null,
- "direct_answer": "A garment already on the market will not acquire a passport. Not because second-hand goods are exempt as a class, but because the condition attaches to an act that has already happened to that garment and cannot happen to it again.",
- "last_verified": "2026-08-28",
+ "direct_answer": "An unchanged garment already placed on the Union market before a new product-specific passport duty applies may fall outside that later placing-on-the-market condition. Used imports and substantially changed products need their own assessment under the applicable rule and date.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52022XC0629%2804%29",
+   "name": "European Commission, Blue Guide on EU product rules (2022)"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
+  "https://activatedigital.ai/knowledge/glossary#economic-operator",
+  "https://activatedigital.ai/knowledge/glossary#espr",
   "https://activatedigital.ai/knowledge/glossary#placing-on-the-market"
  ],
  "watch": [],

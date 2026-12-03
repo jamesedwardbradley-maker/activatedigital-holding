@@ -10,7 +10,20 @@
  "datePublished": "2026-08-28",
  "dateModified": "2026-08-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://thebatterypass.eu/",
+   "name": "Battery Pass Consortium data model"
+  },
+  {
+   "url": "https://echa.europa.eu/candidate-list-table",
+   "name": "ECHA Candidate List of substances of very high concern"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/oj/direct-access.html",
+   "name": "Combined Nomenclature, annual amending regulation to Annex I of (EEC) 2658/87"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#market-surveillance",
   "https://activatedigital.ai/knowledge/glossary#reach"

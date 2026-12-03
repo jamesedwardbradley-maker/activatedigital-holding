@@ -1,7 +1,7 @@
 # Choosing a carrier that still works in five years
 
 Source: https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: If you put a mark on a product today, what has to still be true in five years for a scan to do anything useful? Not one thing. Six, and the printed square is only the first. Ink, geometry and the number inside are fixed the moment the label is made and cannot be revised once goods are in circulation, so the question is which decisions to take now and which to deliberately leave changeable.
 
 ## In 60 seconds

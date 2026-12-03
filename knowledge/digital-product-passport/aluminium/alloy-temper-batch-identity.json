@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "aluminium",
  "direct_answer": "**Specification truth and delivered-material truth are separate assertions.** An aluminium alloy designation, temper, product form or specification and delivered batch identity are different layers of truth. Keeping them separate prevents a nominal specification value from being published as if it were measured for the material that actually arrived.",
- "last_verified": "2026-09-10",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-10",
- "dateModified": "2026-09-10",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

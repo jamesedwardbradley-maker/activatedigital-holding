@@ -172,7 +172,7 @@ There is a third, reported to us rather than established by us. The account reco
 
 The last column is where the value sits. Silence with an author and a timestamp is a record: it says who asked, when, under which limb and what came back, which was nothing. A blank field is not a record, and [what to write when nobody answers](https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know) is a question with a published answer rather than a matter of taste.
 
-Where the supplier has not answered yet, the useful output is [an open question on the record rather than a gap in a spreadsheet](https://activatedigital.ai/#how), dated and attributable, which is the log this section is describing.
+Where the supplier has not answered yet, the useful output is [an open question on the record rather than a gap in a spreadsheet](https://activatedigital.ai/#how-it-works), dated and attributable, which is the log this section is describing.
 
 Before sending another questionnaire, [let ActivateDigital establish what your existing records already answer](https://activatedigital.ai/knowledge/guides/the-data-you-already-have), then ask the supplier for the particular fact or evidence item still needed.
 

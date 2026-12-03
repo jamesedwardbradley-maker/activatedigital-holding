@@ -1,7 +1,7 @@
 # Are Tyres and Rubber Parts in EUDR Scope After the 2026 Annex I Amendment?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-tyres-rubber
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: Some natural-rubber products remain in EUDR Annex I, but the 2026 amendment narrowed and clarified the rubber scope.
 
 ## In 60 seconds

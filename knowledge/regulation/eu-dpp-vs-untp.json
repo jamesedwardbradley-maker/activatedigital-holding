@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "An **EU Digital Product Passport** is a legal construct. Its obligations come from EU legislation and the product-specific rules made under it. Those rules determine which products need a passport, which data must be present, the required granularity, who can access what and when the obligation applies.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, EUR-Lex"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778, EUR-Lex"
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "Digital Product Passport Registry now live, European Commission"

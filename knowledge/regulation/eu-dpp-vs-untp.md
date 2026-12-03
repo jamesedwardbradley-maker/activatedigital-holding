@@ -1,7 +1,7 @@
 # EU DPP vs UNTP DPP: What Is the Difference and Can They Work Together?
 
 Source: https://activatedigital.ai/knowledge/regulation/eu-dpp-vs-untp
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: Compare the EU Digital Product Passport with UNTP DPP, including law, registry, identity, data hosting and where UNTP can support EU implementation.
 
 ## In 60 seconds

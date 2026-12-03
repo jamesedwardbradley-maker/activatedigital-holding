@@ -5,12 +5,58 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "A product appearing in an EU Working Plan does **not** by itself mean that a Digital Product Passport is mandatory for that product. Under the ESPR route, the Working Plan identifies products for further work. The product-specific delegated act is the instrument that decides whether the product needs a DPP and, if it does, the key rules for that passport.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
- "legislation": [],
- "primary_sources": [],
+ "dateModified": "2026-12-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en"
+  },
+  {
+   "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts_en",
+   "name": "https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts_en"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2025:187:FIN",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2025:187:FIN"
+  },
+  {
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC145830",
+   "name": "https://publications.jrc.ec.europa.eu/repository/handle/JRC145830"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

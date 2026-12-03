@@ -2,104 +2,104 @@
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet
 Last verified: 7 November 2026
-Summary: **Short answer:** Four public rows of the EU battery passport are blank on every real battery we have checked: the carbon footprint, the recycled content shares, the renewable content share and any statement of who stands behind the data. Three of the four are not legally due yet, so a blank is the lawful state as long as the passport says why. One, renewable content, is due on 18 February 2027 with no definition behind it. An estimate can sit beside a blank, clearly marked as ours, but it can never sit in the manufacturer's row. This page is the start of that journey; the four guides below take each field in turn.
+Summary: **Short answer:** Record which requirement applies, what evidence is missing and who will obtain it. A reasoned gap is transparent, but it does not fulfil an applicable mandatory field. Carbon footprint and recycled content have separate conditional dates. Renewable content is required when the covered passport becomes mandatory; silence is not zero. Row-level provenance is useful voluntary practice. Use the four guides below to request the specific document needed and review it before publication.
 
-- Carbon footprint and recycled content rows are marked **not to be filled or displayed as of February 2027** in the Commission guidance of 19 October 2026.
-- Renewable content is due on **18 February 2027** with the passport and has no definition behind it.
-- An estimate can sit beside a blank, labelled as ours. It can never sit in the manufacturer's row.
+- Check the field’s legal scope and timing separately from whether the evidence is available.
+- Renewable content is mandatory for covered passports from 18 February 2027. Missing evidence remains unresolved; silence is not zero.
+- Keep the source, method and approval visible. A declaration still needs review before the value is used.
 
-## Why are these four rows empty on real batteries?
+## Why battery passport evidence can be missing
 
-We looked at the public documents behind 27 industrial and home storage batteries from makers including BYD, Pylontech, Victron, Huawei, Sungrow and TQ. Not one published a carbon footprint declaration, a recycled content share or a renewable content share in the form the Regulation asks for. That is not negligence. It is the state of the law.
+In the original article, published on 7 November 2026, ActivateDigital reported reviewing public documents for 27 industrial and home storage batteries, including BYD, Pylontech, Victron, Huawei, Sungrow and TQ. It reported finding no carbon footprint declaration, recycled content share or renewable content share in the form it was seeking. This is a bounded historical observation. The complete model and source-document list is not available here for independent reproduction; the finding does not describe every manufacturer.
 
-Regulation (EU) 2023/1542 makes the passport mandatory from 18 February 2027 under [Article 77](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng), but the sustainability rows inside it hang off other articles with their own clocks. The carbon footprint declaration under Article 7 and the recycled content documentation under Article 8 each wait for a Commission act that has not been adopted. The Commission's own data point guidance, version 3.2 of 19 October 2026, marks the carbon footprint rows and the four recycled content rows "Not to be filled/displayed as of February 2027" ([Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)). Its FAQ says the same in plain words: "Carbon footprint, recycled content and due diligence information will not yet be required" ([Commission FAQ on the battery passport](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en)).
+[Article 77 of Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) requires a passport from 18 February 2027 for each EV battery, LMT battery and industrial battery above 2 kWh placed on the market or put into service. The [Commission’s Version 4 data-point guidance, dated 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf), treats the carbon and recycled-content rows as not required for display at that starting point. Their underlying Article 7 and Article 8 duties have separate scope and application triggers. The guidance explains implementation; it does not amend the law.
 
-Renewable content is the odd one out. Annex XIII point 1(f) lists "the share of renewable content" among the public data. The guidance marks it mandatory for every category. Nothing in the Regulation or any act says what counts as renewable or how to work it out.
+Renewable content is different: Annex XIII point 1(f) requires the share, and Version 4 retains it as mandatory for the covered categories. The checked guidance does not settle every definition or denominator question. That method uncertainty does not postpone the requirement.
 
-The fourth row is one we added. Nothing in the Regulation is called a "passport statement", but Article 77(4) puts the accuracy of the whole passport on the economic operator placing the battery on the market. A reader deserves to know which rows that operator has actually declared.
+A row-level statement of who supplied, calculated or approved a value is a separate provenance practice. It helps readers understand the evidence. It does not add a fourth deferred environmental duty or replace the responsible operator’s obligation to keep passport information accurate, complete and current.
 
-## The four fields at a glance
+## Four evidence questions at a glance
 
-Status words follow the legend we use on [the EU product rules action radar](https://activatedigital.ai/knowledge/regulation/what-applies-today). Sources checked on 6 November 2026.
+First record the legal state: not yet required, not applicable or required. Then record the evidence state and owner. If a required value lacks acceptable evidence, it is **required but unresolved**. Voluntary disclosure is a separate choice. These distinctions complement the [EU product rules action radar](https://activatedigital.ai/knowledge/regulation/what-applies-today); they are not an exhaustive data-origin model.
 
-| Field | Legal state today | When it is due | Can it be estimated? | What a passport should show now | Guide |
-|---|---|---|---|---|---|
-| Carbon footprint, total and per life cycle stage | **FUTURE DUTY, DELEGATED MEASURE PENDING** | Later of the fixed date (industrial 18 Feb 2026, EV 18 Feb 2025, LMT 18 Aug 2028) or 18 months (12 for EV) after both the method act and the format act take effect. Neither is adopted | Yes, as a separate ActivateDigital estimate with a range. Never in the declared row | "Not yet required. Not declared by manufacturer", plus the estimate block if one exists | [Can you estimate a battery's carbon footprint?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint) |
-| Recycled content: cobalt, lithium, nickel, lead | **FUTURE DUTY, DELEGATED MEASURE PENDING** | Later of 18 Aug 2028 or 24 months after the Article 8 act takes effect. Draft published 12 Aug 2026, not adopted. LMT from 18 Aug 2033 | No. The draft act defines it as a documented mass balance at the maker's plant. Chemistry can say which metals are absent | "Not yet required. Not declared by manufacturer", with "not present in active material" where the chemistry rules a metal out | [Is recycled content required in 2027?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content) |
-| Renewable content share | **ADOPTED - APPLIES LATER** | 18 Feb 2027, with the passport itself | Partly. No definition exists. A bill of materials assessment can be stated as ours | "Not declared by manufacturer", or a labelled assessment where we hold the bill of materials | [What is renewable content?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content) |
-| Who declared what | **NOT ESTABLISHED** as a field | With the passport, as our own practice | Not applicable. It is a statement, not a value | A provenance block: declared by the operator, estimated by us or not stated, per row | [Who is responsible for passport data?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility) |
+| Question | Legal applicability | Evidence position | Owner and next action | Guide |
+|---|---|---|---|---|
+| Carbon footprint | Article 7 has category-specific, conditional dates. V4 does not require the carbon rows for display at the February 2027 passport start. | An indicative estimate, a voluntary supplier study and a statutory declaration are different evidence objects. | Ask the footprint lead or manufacturer for the scoped study, method, model and plant details and applicable verification. | [Can you estimate a battery's carbon footprint?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint) |
+| Recycled content | Article 8 has its own scope and dates. A documented category or material exclusion can make a field not applicable; missing evidence cannot. | A chemistry label or market average does not establish a recycled share. V4 defers these rows at the February 2027 start. | Ask procurement or the manufacturer for model, year and plant records, with the correct material denominator and supporting accounting. | [Is recycled content required in 2027?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content) |
+| Renewable content | Required for covered passports from 18 February 2027. Without acceptable evidence, record required but unresolved. | Neither silence nor a material name establishes a share or zero. | Ask engineering and the supplier for a scoped material breakdown, feedstock evidence and the basis of any proposed share or zero; obtain owner review. | [What is renewable content?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content) |
+| Who supplied or approved the value | Voluntary row-level provenance display. Statutory responsibility for the passport still applies. | Keep source, method, evidence status and approval separate. | Name the evidence owner and responsible operator. Record what has been accepted, what remains unresolved and the next action. | [Who is responsible for passport data?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility) |
 
 ## The journey through the four guides
 
 Read them in this order if you own a battery passport. Or jump to the one that matches the row you are looking at.
 
-- **Carbon footprint.** The only field with a calculation. Learn why the passport unit is per kilowatt hour of lifetime energy, not per kilowatt hour of capacity, why that turns a 74 kg figure into 0.02 and how an indicative estimate can be built from chemistry, capacity, factory country and warranty without pretending to be a declaration.
-- **Recycled content.** The field that cannot be estimated. The share is a chain of custody figure per model, per year, per plant. What chemistry does tell you. What a maker has to send to turn a blank into a declared share.
-- **Renewable content.** The field that is due first and defined least. What the Regulation says (one example about lignin), what the guidance says (mandatory) and how to avoid writing 0 % into a row the maker never answered.
-- **Who is responsible.** The field we invented so the other three can be honest. How a passport row carries one of three states. Why an estimate must never look like the maker's number.
+- **Carbon footprint.** Check the study’s units, boundary and category, then identify the evidence needed for the appropriate declaration.
+- **Recycled content.** Request the documented share for the model, year and plant, using the correct element denominator.
+- **Renewable content.** Establish evidence for the proposed share or zero and record any unresolved method question for review.
+- **Who is responsible.** Identify the evidence owner, the responsible operator and the approval needed before a value is used.
 
 ## Three rules that hold across all four
 
-**A blank with a reason is compliant. A blank with no reason looks like a failure.** The Commission expects these rows to be empty in February 2027. The passport should say so in words, with the article and the date that will change it.
+**A reasoned gap is transparent, but it does not fulfil an applicable mandatory field.** Record the legal basis for a deferral or exclusion. For an unresolved requirement, name the evidence owner, next request and review date.
 
-**An estimate is ours, not theirs.** Annex II point 5 says company specific data must be used for the main production stage of the carbon footprint and "no default activity data shall be used". A number built from public averages can never satisfy that, so it lives in its own block, with its method, inputs, date and range, under a heading that says it is an ActivateDigital estimate. The manufacturer's row stays "Not declared".
+**Keep different evidence objects distinct.** An illustrative estimate, a supplier-issued voluntary footprint and an applicable statutory declaration have different purposes. Retain the issuer, scope and method; review the evidence against the intended use before accepting a value.
 
-**A market average is not a battery's value.** Secondary cobalt is around 5 % of global supply and recycled lithium under 1 % of battery production. Those are facts about the market. The passport row asks for this model from this plant in this year. Context can sit in a note. It cannot sit in the row.
+**A market average is not a battery’s value.** Supply statistics can give context, but they do not establish the documented recycled share for this model, year and plant.
 
 ## What this means for a business placing batteries on the EU market
 
-If you import or brand batteries, you are usually the economic operator under Article 77(4), so the passport is yours to get right even when the cell maker is on the other side of the world. The practical sequence is short. Confirm the battery category, because the dates differ for industrial, EV and light means of transport batteries. Check the chemistry, because it settles which recycled content metals apply at all. Ask the maker for the four things listed in each guide. Record the answer, including "we have not calculated this yet", which is itself a fact worth holding. Then let the passport say which rows are declared, which are estimated and which are not stated.
+Identify the economic operator responsible under Article 77(4) for the actual market-placement arrangement; a brand name alone does not settle that question. Confirm the battery category and the field’s legal scope. Use chemistry to screen the request, then controlled composition and the applicable method to decide the material question. Ask the named owner for the smallest useful evidence object. Keep the response, even if it confirms that no study has yet been completed, and record what is still needed before approval. Do not infer zero, invent measurements or manufacture use history to fill a gap.
 
-Our [71 data points guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points) shows where these rows sit in the Commission's numbering (rows 17, 18 and 20 to 24). [Where battery passport data comes from](https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins) covers the evidence behind every other row.
+The [71 data points guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points) locates the environmental rows and their applicability. [Where battery passport data comes from](https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins) explains how to choose the supporting document and its owner, retain provenance and review a candidate value.
+
+To put that evidence to work, [assess the source-governed battery software workflow](https://activatedigital.ai/battery-passport-software). Start with one model and the documents you already hold to review the current beta scope and the remaining evidence work.
 
 No code? [Request access](https://activatedigital.ai/about#contact)
 
 ## What would change this page
 
-- Adoption and publication of the delegated act on the carbon footprint method for electric vehicle batteries (draft of April 2024) or for industrial batteries (no draft yet). Adoption of the implementing act on the declaration format.
-- Adoption of the delegated act on recycled content calculation and verification (draft of 12 August 2026, feedback closed 9 September 2026).
-- A Commission definition or method for renewable content. A revised edition of the data points guidance.
-- A manufacturer publishing a carbon footprint declaration, a recycled content share or a renewable content share for a battery we hold a passport for.
+- Publication or entry into force of the relevant carbon-footprint method, declaration format, performance-class or threshold measures. Check the category-specific triggers in the carbon guide.
+- Adoption and entry into force of the Article 8 recycled-content methodology and documentation measure. A draft or a reply about it does not amend the statutory dates.
+- Further official clarification of renewable-content definitions, denominator or method, or an updated data-point guidance edition.
+- New model-specific evidence from a manufacturer or supplier that changes a recorded gap or supports a reviewed value.
 
 ## Frequently asked questions
 
 ### Is an empty carbon footprint row a compliance failure in February 2027?
 
-No. The Commission guidance marks the carbon footprint declaration and label "Not to be filled/displayed as of February 2027" because the format is still to be set by an implementing act. The Article 7 dates run from the later of a fixed date and a lag after that act. The row should say it is not yet required rather than sit silently blank.
+An empty carbon row alone does not show a failure at the February 2027 passport start: Version 4 guidance treats the declaration and label as not yet required for display then. Apply Article 7’s separate category-specific triggers. This does not excuse another mandatory field that is unresolved.
 
 ### Can we put an estimated carbon footprint on the passport?
 
-Only as a separate, labelled estimate. The declared value under Article 7 must come from a study that uses the maker's own production data, with a public link to that study. A benchmark figure can be shown as an ActivateDigital estimate with its method and range, never as the manufacturer's declaration.
+An estimate may be presented only with its purpose and limitations clear, separately from a statutory declaration. A supplier’s voluntary study also needs its method and scope reviewed. Neither becomes an Article 7 declaration simply because the manufacturer supplied it.
 
-### Why can't recycled content be estimated the way carbon can?
+### What evidence supports a recycled-content share?
 
-Because the draft delegated act defines the share as a plant level mass balance "based exclusively on documentation". There is no physical test and no public average that describes a specific model from a specific plant. The only honest states are declared or not declared.
+The [checked draft methodology](https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf) proposes documentary accounting for the relevant model, year and plant. Request the calculation and supporting records. A chemistry label, market average or material test alone does not establish that documented recycled share.
 
 ### Renewable content is mandatory from February 2027. What do we write?
 
-"Not declared by manufacturer" unless the maker has declared a share or you hold a bill of materials that lets you state one as your own assessment. Writing 0 % because the maker said nothing is the error to avoid.
+Request evidence for the share, its scope, denominator and method. If acceptable evidence is missing, record required but unresolved, name the owner and pursue the missing information. That explanation does not fulfil the field. Do not infer zero from silence or accept a maker’s declaration without review.
 
 ### Who is responsible for these rows being right?
 
-The economic operator placing the battery on the market, under Article 77(4). It can authorise someone else to publish the passport, but the Commission FAQ is clear that this does not transfer the legal responsibility.
-
-No code? [Request access](https://activatedigital.ai/about#contact)
+Article 77(4) places responsibility for accurate, complete and current information on the economic operator placing the battery on the market. Another operator may act under written authorisation, but that does not transfer the underlying responsibility. Establish the actual responsible entity for the arrangement.
 
 ## Get a free passport check
 
-Bring one battery model and the documents you already hold. We'll show which of these four rows can be declared, which can only be estimated and what to ask the maker for. [Request a free passport check](https://activatedigital.ai/about#contact).
+Bring one battery model and the documents you already hold. We’ll help identify usable evidence, unresolved requirements and the next request to the right owner. [Request a free passport check](https://activatedigital.ai/about#contact).
 
 ## Keep exploring
 
 The questions this page usually raises next.
 
-- [CompareNext questionCan You Estimate a Battery's Carbon Footprint for the EU Battery Passport?The passport carbon footprint is per kWh of lifetime energy, not capacity. No maker has declared one.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint)
-- [CompareNext questionIs Recycled Content Required on a Battery Passport in 2027?Recycled cobalt, lithium, nickel and lead shares are not due before August 2028 and cannot be estimated.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content)
-- [CompareNext questionWhat Is Renewable Content in a Battery Passport and What Do You Show?Renewable content is due on the battery passport from 18 February 2027 with no definition behind it.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content)
-- [CompareNext questionWho Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?Article 77(4) puts passport accuracy on the operator placing the battery on the market.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility)
+- [CompareNext questionCan You Estimate a Battery's Carbon Footprint for the EU Battery Passport?Understand battery carbon declarations, voluntary studies and estimates: the documents, units and category-specific timing needed…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint)
+- [CompareNext questionIs Recycled Content Required on a Battery Passport in 2027?Check Article 8 recycled-content timing by battery category, separate minimum-share duties and the model, year and plant evidence…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/recycled-content)
+- [CompareNext questionWhat Is Renewable Content in a Battery Passport and What Do You Show?Renewable content is mandatory for covered battery passports.→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/renewable-content)
+- [CompareNext questionWho Is Responsible for the Data in a Battery Passport and How Do You Show Where It Came From?Who is accountable for battery passport data, what written authorisation permits and how to show declared, estimated and unresolved…→](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility)
 
 ## Primary sources
 
-- [Article 77](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng) EU law
-- [Commission guidance, data points by category](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
-- [Commission FAQ on the battery passport](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en)
+- [Article 77 of Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) EU law
+- [Commission’s Version 4 data-point guidance, dated 19 November 2026](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf)
+- [checked draft methodology](https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf)

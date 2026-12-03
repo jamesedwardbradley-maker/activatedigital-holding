@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "An Environmental Product Declaration, a Product Carbon Footprint, CBAM embedded emissions and an installation or facility emissions figure are different evidence objects. Each can be valid and still be the wrong evidence for another field.",
- "last_verified": "2026-09-10",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-10",
- "dateModified": "2026-09-10",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam#legislation-32025r2546",
@@ -37,8 +37,28 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2547/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2547 on calculation of CBAM embedded emissions, European Union, 10 December 2025."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2546/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2546 on verification of declared embedded emissions, European Union, 10 December 2025."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2025/2551/oj/eng",
+   "name": "Commission Delegated Regulation (EU) 2025/2551 on CBAM verifier accreditation and oversight, European Union, 20 November 2025."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2621/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2621 on CBAM default values, read with Commission Implementing Regulation (EU) 2026/1740."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1740/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg_impl/2026/1740/oj/eng"
+  },
+  {
    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
-   "name": "European Commission CBAM legislation and guidance, current source index checked 10 September 2026."
+   "name": "European Commission CBAM legislation and guidance, current source index checked 3 December 2026."
   },
   {
    "url": "https://www.environdec.com/library/epd18717",

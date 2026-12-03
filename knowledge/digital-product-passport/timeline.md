@@ -1,7 +1,7 @@
 # Digital Product Passport Timeline: What Applies When?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/timeline
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Understand the EU Digital Product Passport timeline by category. Separate fixed application dates from planned delegated acts, studies, Registry milestones and standards.
 
 ## In 60 seconds
@@ -12,7 +12,7 @@ There is **no single EU Digital Product Passport deadline**. Different laws and 
 - Detergents generally apply from 23 September 2029 and toys from 1 August 2030. Both are adopted model-level regimes.
 - Q4 2027 is the Commission's indicative timing for adoption of the textile delegated act. It is not a textile compliance deadline.
 - Iron and steel delegated act: Q4 2026, indicative. The EU DPP Registry became operational on 20 July 2026.
-- Article 77(9) set 18 August 2026 for battery access rules. As at 1 September 2026 the act had not been identified as adopted. The roadmap shows Q4 2026.
+- Article 77(9) set 18 August 2026 for battery access rules. As at 2 December 2026 the act had not been identified as adopted. The roadmap now shows Q1 2027.
 Batteries, detergents and toys have a date on which a passport duty itself starts: batteries on 18 February 2027, detergents on 23 September 2029 and toys on 1 August 2030. The Construction Products Regulation, Regulation (EU) 2024/3110, is adopted and has its own passport, with a delegated act still needed to set it running. Every other date here is an entry into force, an application date for something other than a passport, a milestone or an indicative date that can move.
 
 A date may mean that a law was adopted, entered into force, starts to apply, that a Digital Product Passport becomes mandatory, or only that the European Commission currently plans to adopt a future measure. Those dates are not interchangeable, so read each one by asking:
@@ -57,10 +57,10 @@ Two adjacent digital-carrier rules matter while a category DPP is still pending:
 | **13 May 2026** | Textiles & apparel | JRC supporting study on textile DPP published | Preparatory work | Strong evidence of possible design directions, not final textile DPP law. |
 | **15 July 2026** | DPP system | Commission Implementing Decision (EU) 2026/1736 referenced six harmonised DPP standards | Standards milestone | Six standards supporting DPP interoperability are formally referenced. |
 | **20 July 2026** | DPP system | EU DPP Registry became operational | Registry milestone | Economic operators can use the Registry infrastructure. It does not create one universal product deadline. |
-| **18 August 2026** | Batteries | Statutory date in Article 77(9) for detailed legitimate-interest access rules | Legal implementation deadline | The parent Battery Regulation set this deadline. As at 1 September 2026, the detailed implementing act had not been identified as adopted; the Commission roadmap still shows Q4 2026. |
-| **September 2026** | DPP system | Commission roadmap indicates decision on the remaining two DPP standards | Indicative implementation milestone | Current official plan. As at 1 September 2026, no new decision had been identified at our latest check. |
+| **18 August 2026** | Batteries | Statutory date in Article 77(9) for detailed legitimate-interest access rules | Legal implementation deadline | The parent Battery Regulation set this deadline. As at 2 December 2026, the detailed implementing act had not been identified as adopted; the Commission roadmap now shows Q1 2027. |
+| **November 2026** | DPP system | Commission roadmap indicates decision on the remaining two DPP standards | Indicative implementation milestone | Current official plan. The roadmap now shows November 2026. As at 2 December 2026, no new decision had been identified in EUR-Lex. |
 | **Q4 2026** | [Iron & steel](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel) | Commission plans ESPR delegated act | Indicative delegated-act date | Expected product-specific regulatory decision, not an application deadline. |
-| **Q4 2026** | Batteries | Commission roadmap indicates Battery access-rights implementing act | Indicative implementing-act date | Detailed legitimate-interest access implementation remains a live update trigger. |
+| **Q1 2027** | Batteries | Commission roadmap indicates Battery access-rights implementing act | Indicative implementing-act date | The roadmap has since moved this act to Q1 2027. Detailed legitimate-interest access implementation remains a live update trigger. |
 | **18 February 2027** | Batteries | Battery Passport becomes mandatory for covered LMT, EV and industrial batteries above 2 kWh | **DPP application date** | A legally fixed passport date for the covered battery categories. |
 | **Q2 2027** | [Construction products](https://activatedigital.ai/knowledge/digital-product-passport/construction-products) | Commission roadmap indicates construction DPP delegated act | Indicative delegated-act date | Operational DPP-system rules are expected. Application depends on the adopted act and the Regulation's transition mechanism. |
 | **Q2–Q3 2027** | DPP system | Commission roadmap indicates service-provider delegated action | Indicative horizontal implementation | Rules for DPP service providers remain an implementation dependency. |
@@ -123,7 +123,7 @@ The covered groups are:
 - electric-vehicle batteries.
 It's a legally fixed passport application date, not an indicative planning date.
 
-The Battery regime still has implementation work around it: Article 77(9) required detailed rules for people with a legitimate interest. The statutory date for that implementing act was 18 August 2026. The Commission's current implementation roadmap instead places the access-rights implementing act in **Q4 2026**. That delay should be shown, not hidden by rewriting one date into the other.
+The Battery regime still has implementation work around it: Article 77(9) required detailed rules for people with a legitimate interest. The statutory date for that implementing act was 18 August 2026. The Commission's current implementation roadmap instead places the access-rights implementing act in **Q1 2027**. That delay should be shown, not hidden by rewriting one date into the other.
 
 See [Who Can See What in a Digital Product Passport?](https://activatedigital.ai/knowledge/passport/who-sees-what) for the access architecture.
 
@@ -224,9 +224,9 @@ Commission Implementing Decision (EU) 2026/1736 referenced six harmonised DPP st
 - data storage, archiving and persistence
 - APIs for passport lifecycle management and searchability
 - system interoperability.
-The Commission's current roadmap indicates an implementing decision on the **remaining two standards in September 2026**.
+The Commission's current roadmap indicates an implementing decision on the **remaining two standards in November 2026**.
 
-As at the last verification on 1 September 2026, this remained an upcoming current-month event rather than an adopted additional decision identified in the evidence pass.
+As at 2 December 2026, no such additional decision had been identified in EUR-Lex; Decision (EU) 2026/1736 remains the only one.
 
 For what is adopted, indicative or not yet established on each standard, see [the DPP status pages](https://activatedigital.ai/knowledge/status).
 
@@ -236,8 +236,8 @@ The highest-value triggers aren't every consultation date but events capable of 
 
 ### Near-term
 
-- remaining DPP standards decision, currently indicated for September 2026
-- Battery access-rights implementing act, currently indicated for Q4 2026
+- remaining DPP standards decision, currently indicated for November 2026 and not identified as adopted at 2 December 2026
+- Battery access-rights implementing act, currently indicated for Q1 2027
 - iron and steel delegated act, currently indicated for Q4 2026.
 
 ### 2027

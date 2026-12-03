@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/carbon-footprint",
  "title": "Can You Estimate a Battery's Carbon Footprint for the EU Battery Passport?",
- "description": "The passport carbon footprint is per kWh of lifetime energy, not capacity. No maker has declared one. When it is due, how an estimate is built and shown.",
+ "description": "Understand battery carbon declarations, voluntary studies and estimates: the documents, units and category-specific timing needed before you publish.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": null,
+ "direct_answer": "**Short answer:** Not in the Article 7 declaration row. An indicative estimate, a supplier-issued voluntary footprint and a statutory carbon footprint declaration are different evidence objects. A statutory declaration must meet the applicable method, evidence and verification requirements for that battery model and manufacturing plant. A maker's name or permission to publish does not establish that. Check the battery category and Article 7 timing, then use the documents you already hold to identify what can be published and what still needs evidence.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-11-07",
@@ -19,52 +19,32 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542, Article 7 and Annex II"
+  },
+  {
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13877-Carbon-footprint-methodology-for-electric-vehicle-batteries_en",
-   "name": "Have your say 13877"
+   "name": "EV carbon footprint methodology initiative (process record)"
   },
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14313-Carbon-footprint-methodology-for-industrial-batteries_en",
-   "name": "Have your say 14313"
+   "name": "Industrial carbon footprint methodology initiative (process record)"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
-   "name": "Commission guidance, data points by category"
+   "name": "Version 4 battery passport data-point guidance, 19 November 2026"
   },
   {
-   "url": "https://eplca.jrc.ec.europa.eu/permalink/battery/CFB_CarbonFootprintRules_IND_June%202024.pdf",
-   "name": "JRC draft rules for industrial batteries, June 2024"
+   "url": "https://uploads.transportenvironment.org/production/files/2022_07_LCA_research_by_Minviro.pdf",
+   "name": "Minviro study for Transport & Environment"
   },
   {
-   "url": "https://eplca.jrc.ec.europa.eu/permalink/battery/CFB-LMT_CarbonFootprinBatteries_1st%20Draft.pdf",
-   "name": "JRC draft rules for LMT batteries, June 2025"
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC141282",
+   "name": "JRC industrial-battery calculation rules, April 2025"
   },
   {
-   "url": "https://ec.europa.eu/info/law/better-regulation/api/download/090166e50be27856",
-   "name": "draft delegated act, April 2024"
-  },
-  {
-   "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ya/d5ya00057b",
-   "name": "Jasper et al. 2025, EES Sustainability, CC BY"
-  },
-  {
-   "url": "https://transportenvironment.org/uploads/files/2022_07_LCA_research_by_Minviro.pdf",
-   "name": "Minviro for Transport and Environment, 2022"
-  },
-  {
-   "url": "https://re.public.polimi.it/retrieve/f7922227-5925-4b3f-9cad-4f577aeae834/Kolahchian-Bonalumi-Lozza_EU-gigaf_2024.pdf",
-   "name": "Kolahchian Tabrizi et al. 2024, Energy, CC BY"
-  },
-  {
-   "url": "https://www.ffb.fraunhofer.de/en/press/nature_study_energy_consumption_of_battery_cell_factories.html",
-   "name": "Fraunhofer FFB on Degen et al. 2023"
-  },
-  {
-   "url": "https://ember-energy.org/data/yearly-electricity-data/",
-   "name": "Ember yearly electricity data"
-  },
-  {
-   "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
-   "name": "DESNZ conversion factors 2025"
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146122",
+   "name": "JRC LMT-battery calculation rules, November 2026"
   },
   {
    "url": "https://www.globalbattery.org/media/publications/gba-rulebook-v1rev22-c.pdf",
@@ -78,7 +58,6 @@
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
-  "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#implementing-act",
   "https://activatedigital.ai/knowledge/glossary#jrc"
  ],

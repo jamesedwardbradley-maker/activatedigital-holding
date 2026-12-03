@@ -1,7 +1,7 @@
 # Which System Should Own Each Product Fact?
 
 Source: https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Learn how to choose the authoritative source for each product fact, separate system of record from evidence and resolve conflicts between ERP, PIM and suppliers.
 
 ## In 60 seconds
@@ -372,7 +372,7 @@ A useful minimum data contract might include:
 - publication destinations.
 This is an ActivateDigital governance recommendation, not a universal standard.
 
-Whatever the authority matrix says, the layer has to [hold identity separately from the content under it](https://activatedigital.ai/#after), or every ownership decision has to be made again the next time a value changes.
+Whatever the authority matrix says, the layer has to [hold identity separately from the content under it](https://activatedigital.ai/#outputs), or every ownership decision has to be made again the next time a value changes.
 
 ## PIM, ERP, PLM, DAM and compliance systems: useful boundaries
 
@@ -536,18 +536,18 @@ Also worth reading
 
 **Standards / authoritative references**
 
-- W3C PROV Overview and PROV Primer: provenance, entities, activities, agents, derivation and versioning
-- GS1 EPCIS: distinction between master data and visibility event data and the use of event information for product movement/status
-- GS1 standards for identifiers and traceability
+- [W3C PROV Overview](https://www.w3.org/TR/prov-overview/) and [PROV Primer](https://www.w3.org/TR/prov-primer/): provenance, entities, activities, agents, derivation and versioning
+- [GS1 EPCIS](https://www.gs1.org/standards/epcis): distinction between master data and visibility event data and the use of event information for product movement/status
+- [GS1 standards for identifiers and traceability](https://www.gs1.org/standards/id-keys/gtin)
 **Documented system behaviour**
 
-- Shopify Help Centre: variants, SKUs, barcodes and variant-level attributes
+- [Shopify Help Centre: variants, SKUs, barcodes and variant-level attributes](https://help.shopify.com/en/manual/products/variants)
 **Existing ActivateDigital Knowledge**
 
-- Passport Evidence: How We Know, and What a Blank Means
-- When a Test Contradicts a Supplier Declaration
-- What You May Publish When You Do Not Know
-- Which Product Attributes Are Worth Fixing Once
+- [Passport Evidence: How We Know, and What a Blank Means](https://activatedigital.ai/knowledge/evidence)
+- [When a Test Contradicts a Supplier Declaration](https://activatedigital.ai/knowledge/evidence/conflicting-values)
+- [What You May Publish When You Do Not Know](https://activatedigital.ai/knowledge/evidence/stating-what-you-do-not-know)
+- [Which Product Attributes Are Worth Fixing Once](https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once)
 - Is Your Product Data Ready for a DPP?
 The system ownership model in this article is an **ActivateDigital governance recommendation and synthesis**. It is not a mandated PIM/ERP architecture.
 

@@ -6,28 +6,17 @@ Summary: Which batteries need an EU Battery Passport from [18 February 2027](htt
 
 ## In 60 seconds
 
-From **18 February 2027**, Article 77 of Regulation (EU) 2023/1542 requires an electronic Battery Passport for each **LMT battery**, each **industrial battery with a capacity greater than 2 kWh** and each **electric-vehicle battery** placed on the EU market or put into service. 1
+From **18 February 2027**, each LMT battery, each EV battery and each industrial battery with a capacity **greater than 2 kWh** placed on the EU market or put into service requires an electronic Battery Passport. The economic operator placing it on the market is responsible for accurate, complete and up-to-date passport information. Establish the responsible operator for the actual supply or putting-into-service arrangement.
 
 - Classify the finished battery first. The **greater-than-2-kWh threshold applies to the industrial category**, not to the LMT or EV categories.
-- The operator placing the battery on the market is responsible for accurate, complete and up-to-date passport information. It may authorise another operator in writing to act on its behalf. 1
-- The passport combines model information with information about the individual battery, including data from its use. 1
-- Classify the finished battery first. The **greater-than-2-kWh threshold applies to the industrial category**, not to the LMT or EV categories.
-- The operator placing the battery on the market is responsible for accurate, complete and up-to-date passport information. It may authorise another operator in writing to act on its behalf. 1
-- The passport combines model information with information about the individual battery, including data from its use. 1
-- Annex XIII has four information parts with different access arrangements. A required value is not necessarily public. 1
-- The passport start date does not make all 71 guidance data points mandatory for every battery. Category, condition and the underlying obligation's application date still matter. 6
-**Go deeper**
-
-- **Next question:** [Which of the 71 battery data points are actually required?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points)
-- [Who can see Battery Passport data?](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights)
-- [Is this passport model, batch, product-type or item level?](https://activatedigital.ai/knowledge/guides/granularity)
-**Status checked 28 October 2026:** the Commission published a draft Article 77(9) restricted-access act on **19 October 2026**, with feedback until **16 November 2026**. It is **not adopted**. The FAQ retains earlier prospective language and Q4 adoption remains indicative. Neither the missed adoption deadline nor the consultation changes the adopted 18 February 2027 passport date. [Commission consultation and draft](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en). 1 4
-
+- The passport combines model information with information about the individual battery, including data from its use.
+- Annex XIII has four information parts with different access arrangements. A required value is not necessarily public.
+- The passport start date does not make all 71 guidance data points mandatory for every battery. Category, condition and the underlying obligation's application date still matter.
 The combination of model facts, individual-battery history and controlled access makes this a detailed battery-specific regime. Other product categories have their own rules: see [Digital Product Passport Requirements by Product Category](https://activatedigital.ai/knowledge/digital-product-passport).
 
 ## Which batteries need a Battery Passport?
 
-Article 77 requires passports from **18 February 2027** for LMT batteries, industrial batteries **greater than 2 kWh**, and EV batteries placed on the EU market or put into service. The Batteries Regulation covers a wider range of batteries than this passport obligation. 1
+Article 77 requires passports from **18 February 2027** for LMT batteries, industrial batteries **greater than 2 kWh**, and EV batteries placed on the EU market or put into service. The Batteries Regulation covers a wider range of batteries than this passport obligation.
 
 | Finished battery's legal category | Article 77 passport position from 18 February 2027 |
 |---|---|
@@ -37,7 +26,7 @@ Article 77 requires passports from **18 February 2027** for LMT batteries, indus
 | Industrial battery of exactly 2 kWh or less | Outside the Article 77(1) industrial passport threshold. Other applicable battery duties still need checking. |
 | Portable or SLI battery | Not included in Article 77(1)'s passport categories merely because it is a battery. Other applicable battery duties still need checking. |
 
-The table assumes the battery falls within the Regulation's scope and has been classified using its legal definitions. A commercial label, serial number or QR code does not decide the category. 1
+The table assumes the battery falls within the Regulation's scope and has been classified using its legal definitions. A commercial label, serial number or QR code does not decide the category.
 
 ### Scope in practical terms
 
@@ -50,7 +39,7 @@ Work through these questions before building the passport workflow:
 - Which category-specific and underlying information obligations apply at that date?
 The [Commission's Battery Passport FAQ, section 3](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) explains why the finished-battery assessment matters. Independently functioning batteries are assessed separately. Packs that depend on a common BMS or other common components and together form one working battery need a system-level assessment. Do not add together unrelated batteries solely to cross the threshold, or assume that each component is a finished battery. The FAQ is implementation guidance; the Regulation remains the legal authority.
 
-**Who is responsible?** Article 77(4) places responsibility for accurate, complete and up-to-date passport information on the economic operator placing the battery on the market. Another operator can carry out work under written authorisation. The Commission's FAQ, section 2, explains that this does not transfer ultimate responsibility and addresses who completes and places the finished battery on the market, including cases of putting it into service without market placement. Establish the actual transaction and operator role; a change of owner alone is not a statutory passport-responsibility transfer. 1
+**Who is responsible?** Article 77(4) places responsibility for accurate, complete and up-to-date passport information on the economic operator placing the battery on the market. Another operator can carry out work under written authorisation. The Commission's FAQ, section 2, explains that this does not transfer ultimate responsibility and addresses who completes and places the finished battery on the market, including cases of putting it into service without market placement. Establish the actual transaction and operator role; a change of owner alone is not a statutory passport-responsibility transfer.
 
 ## When does the Battery Passport apply?
 
@@ -58,14 +47,14 @@ The key dates are different legal events, not one generic “DPP deadline”.
 
 | Milestone | Date | What it means |
 |---|---|---|
-| Batteries Regulation adopted | 12 July 2023 | Adoption of Regulation (EU) 2023/1542. 1 |
-| Regulation published | 28 July 2023 | Publication in the Official Journal. 1 |
-| Battery access-rules statutory adoption deadline | 18 August 2026 | Article 77(9) required adoption of the detailed legitimate-interest access rules by this date. A passed deadline is not evidence of adoption. 1 |
-| Commission guidance update announced | 21 August 2026 | The Commission announced preparation guidance organised by battery category. This announcement remains a historical source, not the current document version. 3 |
-| Latest guidance edition checked for this update | 19 October 2026 | Version 3.2 of the Commission's data-points-by-category guidance. It supports implementation and adds no legal obligations. 6 |
-| Battery Passport applies | 18 February 2027 | Covered LMT, industrial greater than 2 kWh and EV batteries placed on the EU market or put into service require a passport. 1 |
+| Batteries Regulation adopted | 12 July 2023 | Adoption of Regulation (EU) 2023/1542. |
+| Regulation published | 28 July 2023 | Publication in the Official Journal. |
+| Battery access-rules statutory adoption deadline | 18 August 2026 | Article 77(9) required adoption of the detailed legitimate-interest access rules by this date. A passed deadline is not evidence of adoption. |
+| Commission guidance update announced | 21 August 2026 | The Commission announced preparation guidance organised by battery category. This announcement remains a historical source, not the current document version. |
+| Current guidance edition in this review | 19 November 2026 | Version 4 of the Commission’s data-points-by-category guidance. This is an edition date, not a new legal application date. |
+| Battery Passport applies | 18 February 2027 | Covered LMT, industrial greater than 2 kWh and EV batteries placed on the EU market or put into service require a passport. |
 
-**As checked on 28 October 2026**, the [Commission consultation draft](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en) was published on **19 October**, with feedback until **16 November 2026**. It is **not adopted**. The FAQ retains older prospective language; Q4 adoption remains indicative. The 18 February 2027 passport date remains fixed in law. 4
+The access-rule adoption timetable is separate from the passport duty. See the current indicative access roadmap; Article 77’s passport date remains **18 February 2027**.
 
 Individual information requirements can have category conditions, later application dates or dependencies on secondary measures. Check those separately from the passport's start date.
 
@@ -73,7 +62,7 @@ For the rest of EU product law, see [which EU product rules apply now and which 
 
 ## What information does the Battery Passport contain?
 
-Article 77 and Annex XIII create a hybrid information model. Some information is about the model. Some is specific to an individual battery and can change during the battery's life. 1
+Article 77 and Annex XIII create a hybrid information model. Some information is about the model. Some is specific to an individual battery and can change during the battery's life.
 
 The table below groups the legal requirements into useful information territories. It is not a substitute for the Regulation and should not be read as saying every listed data point is populated in exactly the same way for every covered battery on day one.
 
@@ -101,13 +90,13 @@ So there are two separate questions:
 
 - Is this information territory part of the Battery Passport legal architecture?
 - Is this exact value legally required to be populated for this battery category at this point in time?
-The Commission's August 2026 announcement introduced a preparation aid. 3 The current edition checked here is **version 3.2, dated 19 October 2026**, which distinguishes mandatory, optional, conditional and not-to-be-filled/displayed information for February 2027. 6
+The Commission’s **Version 4 guidance, dated 19 November 2026**, organises 71 rows by battery category and identifies conditions, optional information, later requirements and repeated information. It does not amend the Regulation. Use [the 71-data-point applicability guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points) to map the rows without treating them as 71 identical duties.
 
-The [guidance document](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf) is nonbinding. Its introduction expressly limits its role: it does not add to legal obligations and is not an authoritative interpretation of the law. Its rows, a software model's fields and an industry test schema's required properties are different measures.
+A guidance row, an operational field group and a nested software-schema property count different things. Keep the legal requirement, guidance edition and implementation profile attached to the mapping.
 
-ActivateDigital uses [32 fields in its operational battery model](https://activatedigital.ai/#proof-batteries). That is a product-model count, not a statutory total or a statement that every field applies to every battery. The useful result is a governed record showing which applicable values your evidence supports and what still needs confirmation.
+ActivateDigital describes [32 operational groups in its battery model](https://activatedigital.ai/home/batteries#coverage). That product-model count is separate from the 71 guidance rows. A useful record shows which applicable values the evidence supports and what still needs confirmation.
 
-Read the [BatteryPass-Ready v2.0 schema test on public maker data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) for the latest results from our resolver.
+The [BatteryPass-Ready schema test on public maker data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) reports a dated study with its own profiles and denominators.
 
 ## Which identifiers and QR code does a Battery Passport carry?
 
@@ -134,12 +123,12 @@ Article 77 says the passport contains:
 
 - information relating to the battery model;
 - information specific to the individual battery;
-- including information resulting from the use of that battery. 1
+- including information resulting from the use of that battery.
 That makes the Battery Passport a hybrid model + individual/lifecycle architecture.
 
 This distinction is more important than calling the passport simply “item-level”. A battery producer needs a data model that can separate stable model truth from changing individual-battery data.
 
-There is also lifecycle continuity. For an in-scope battery that has undergone **preparation for re-use, preparation for repurposing, repurposing or remanufacturing**, Article 77(7) requires a new passport linked to the original passport or passports and transfers responsibility to the operator placing the resulting battery on the market or putting it into service. Simple re-use is not itself one of those four triggers. Article 77(8) says the passport ceases to exist after the battery has been recycled. 1
+There is also lifecycle continuity. For an in-scope battery that has undergone **preparation for re-use, preparation for repurposing, repurposing or remanufacturing**, Article 77(7) requires a new passport linked to the original passport or passports and transfers responsibility to the operator placing the resulting battery on the market or putting it into service. Simple re-use is not itself one of those four triggers. Article 77(8) says the passport ceases to exist after the battery has been recycled.
 
 For the wider comparison, see [Model, Batch or Item Level for a Textile Passport](https://activatedigital.ai/knowledge/guides/granularity). For the operational question of when history must follow one physical battery, see [when lifecycle data needs item-level identity](https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity).
 
@@ -155,11 +144,11 @@ Article 77 provides three broad access routes across the four parts of Annex XII
 
 ### General public
 
-Annex XIII Part 1 covers the model information made accessible to the general public. This includes a wide range of identity, technical, sustainability, performance and end-of-life information where applicable. 1
+Annex XIII Part 1 covers the model information made accessible to the general public. This includes a wide range of identity, technical, sustainability, performance and end-of-life information where applicable.
 
 ### Notified bodies, market surveillance authorities and the Commission
 
-Article 77(2)(b) provides these actors with access in accordance with **Annex XIII Parts 2 and 3**. Part 2 includes restricted model information; Part 3 contains results of test reports proving compliance. This is not a blanket statement that every passport value is available through this access route. 1
+Article 77(2)(b) provides these actors with access in accordance with **Annex XIII Parts 2 and 3**. Part 2 includes restricted model information; Part 3 contains results of test reports proving compliance. This is not a blanket statement that every passport value is available through this access route.
 
 ### Persons with a legitimate interest
 
@@ -174,16 +163,16 @@ Article 77(2)(c) provides a legitimate-interest route for Annex XIII Parts 2 and
 - battery status;
 - charging/discharging cycles;
 - negative events;
-- operating conditions and state-of-charge information. 1
+- operating conditions and state-of-charge information.
 Article 77 links legitimate-interest access to purposes such as repair, remanufacturing, second-life operations and recycling, or certain purchaser/energy-market purposes.
 
 ### The unresolved access-rights point
 
-Article 77(9) required the Commission to adopt implementing rules by **18 August 2026** specifying which persons qualify as persons with a legitimate interest, what information they can access and the extent to which they may download, share, publish and re-use it. 1
+Article 77(9) required the Commission to adopt implementing rules by **18 August 2026** specifying which persons qualify as persons with a legitimate interest, what information they can access and the extent to which they may download, share, publish and re-use it.
 
-**As checked on 28 October 2026**, the Commission's [Commission consultation and draft (19 October 2026)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en) has been available since **19 October 2026**, and feedback closes **16 November 2026**. The draft is **not adopted**; the Commission FAQ still gives the earlier prospective account. Q4 2026 adoption remains an indicative timetable. 4
+**Roadmap checked 29 November 2026:** the [Commission’s indicative implementation timetable](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) places the access implementing act in **Q1 2027**. This is a planning milestone, not evidence of a final adopted act or a change to the **18 February 2027** passport date.
 
-The law therefore establishes the access architecture, while detailed legitimate-interest entitlement and use rules remain pending. A software role or test-profile permission does not itself establish a legal right of access.
+The adopted law establishes the access framework. Detailed legitimate-interest entitlements must be checked against the applicable implementing rules. A software role or test-profile permission does not itself establish a legal right of access. The [battery access-rights guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights) explains the decisions to record.
 
 See [Who Can See What in a Digital Product Passport](https://activatedigital.ai/knowledge/passport/who-sees-what) for the cross-category access question.
 
@@ -201,9 +190,9 @@ See [EU DPP Registry: Where Passport Data Actually Lives](https://activatedigita
 
 ## What the Registry can and cannot do for a Battery Passport today
 
-The EU DPP Registry is operational, and a separate test environment is available for rehearsing its workflows. The Registry records registration information and metadata; the complete Battery Passport remains with the responsible operator or its authorised provider. Registration and passport creation are separate tasks. 5 6
+The EU DPP Registry is operational, and a separate test environment is available for rehearsing its workflows. The Registry records registration information and metadata; the complete Battery Passport remains with the responsible operator or its authorised provider. Registration and passport creation are separate tasks.
 
-The **7 October 2026** check recorded User Guide v1.03's restriction on successful Battery DPP registration while battery semantic content was being defined. Treat that as a dated observation. Check the [current Commission Registry guidance](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en) before relying on today's registration or validation functions; publication of a newer guide alone does not demonstrate a successful battery registration.
+The **7 October 2026** check recorded User Guide v1.03’s restriction on successful Battery DPP registration while battery semantic content was being defined. That remains a dated observation. The [Commission documentation catalogue](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en) now includes Registry resources dated **30 October 2026**, including the [API Integration Guide for Economic Operators v1.0](https://single-market-economy.ec.europa.eu/document/download/9bce584d-fd9c-453f-862c-55670d2757b7_en?filename=DPP+Registry+%E2%80%93+API+Integration+Guide+for+Economic+Operators.pdf). Use them to plan integration; documentation availability does not demonstrate a successful battery registration.
 
 Use the [Registry test environment](https://activatedigital.ai/knowledge/regulation/registry-test-environment) to plan a controlled rehearsal and [how to register a DPP in the EU Registry](https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry) for the production-registration process. The [DPP Registry & Operational Infrastructure](https://activatedigital.ai/knowledge/regulation/where-passport-data-lives#operational-state) snapshot holds the separately maintained operational detail. A test result or registration receipt does not, by itself, establish the battery's legal conformity.
 
@@ -228,6 +217,8 @@ Examples include:
 
 **Confirm legal battery category and capacity.** Build the scope decision before the passport workflow.
 
+**Identify the accountable operator.** Confirm [who must create, approve and maintain the battery passport](https://activatedigital.ai/knowledge/digital-product-passport/batteries/passport-data-responsibility) for this supply arrangement before allocating the work.
+
 **Separate model data from individual-battery data.** The legal architecture requires both.
 
 **Create stable battery identity.** Plan for the unique identifier and its relationship to the mandatory QR carrier.
@@ -250,29 +241,29 @@ Examples include:
 
 ### IMPLEMENTATION DETAIL STILL PENDING
 
-The most material open point at 7 November 2026 is the detailed implementing act for legitimate-interest access rights.
+Use the implementation status table below to track access rules, guidance editions, technical documentation and standards separately.
 
-That is an implementation dependency, not a reason to treat the whole Battery Passport as uncertain. Scope, the 18 February 2027 application date, the hybrid model/individual architecture and the Annex XIII information classes are already in adopted law.
+These dependencies do not prevent preparation of identity, evidence, access governance and lifecycle updates against the adopted scope and passport date. The [readiness guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness) sets out the sequence and the evidence to retain.
 
 ActivateDigital does this part as a [governed Battery Passport record built from the documents you already hold](https://activatedigital.ai/battery-passport-software), and says which of the mandatory fields your evidence currently covers.
 
-## Implementation status as of 28 October 2026
+## Implementation status reviewed 29 November 2026
 
-The legal Battery Passport start date has not moved: **18 February 2027** remains the controlling date for the covered battery categories. 1
+The legal Battery Passport start date has not moved: **18 February 2027** remains the controlling date for the covered battery categories.
 
 Use the implementation sources for their separate jobs:
 
-| Source or development | Position checked 28 October 2026 | What it means for preparation |
+| Source or development | Position in the 29 November 2026 review | What to do |
 |---|---|---|
-| EU DPP Registry | Operational since 20 July 2026; Implementing Regulation (EU) 2026/1778 establishes its arrangements. 5 | Prepare operator ownership, identifiers and registration workflows. Confirm current battery validation functions against current operational guidance. |
-| Horizontal DPP standards | Decision (EU) 2026/1736 cites six horizontal DPP standards. | These support the common technical system; they do not replace battery-specific information obligations. |
-| EN 18060:2025 | Decision (EU) 2026/2048 published its reference on 16 September 2026. | This is a separate EV performance/durability evidence route, with presumption of conformity limited to requirements actually covered. |
-| Commission battery guidance | Version 3.2, dated 19 October 2026. 6 | Use the dated category guidance to organise preparation, while keeping the Regulation as the legal authority. |
-| BatteryPass-Ready test schemas | The 16 October 2026 changelog identifies schema version 2.0.1. | Record the selected profile and version when testing. An independent test result is not EU legal certification. |
-| Restricted-access rules | The [Article 77(9) draft](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en) was published on 19 October 2026, with feedback until 16 November; it is not adopted. Q4 adoption remains indicative. 4 | Keep detailed entitlement and information-use policy configurable. |
-| Remaining two horizontal DPP standards | The current Commission roadmap lists a decision in November 2026, indicatively. 4 | A roadmap date does not establish that a citation has been adopted or published. |
+| Article 77 passport duty | 18 February 2027 for the covered categories and market/service event. | Confirm scope, individual identity and the responsible operator. |
+| Commission battery guidance | Version 4, 19 November 2026; non-binding. | Map category, conditions and timing using the [field-applicability guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points). |
+| Restricted-access rules | The current access note records the indicative roadmap. A milestone is not an adopted instrument. | Record the legal access basis and keep detailed entitlement policy reviewable. |
+| EU DPP Registry documentation | The official catalogue includes API and related technical resources dated 30 October 2026. | Plan integration and retain evidence of the actual request, task and business result. Publication of a guide is not a successful registration. |
+| Horizontal DPP standards | Decision (EU) 2026/1736 cites six standards under ESPR. BSI records BS EN 18239:2026 and BS EN 18246:2026 as published on 30 September 2026; the checked Commission OJ list still lists Decision 2026/1736. | Distinguish national publication from OJ citation and its legal scope. Do not infer battery Annex XIII conformity from either. |
+| EN 18060:2025 | The separate EV performance and durability evidence route is covered in the [EN 18060 guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/en-18060-2025). | Keep any presumption of conformity within the requirements actually covered. |
+| BatteryPass-Ready test profile | The retained 16 October 2026 changelog identifies schema v2.0.1. | Record the selected profile and version. Technical acceptance is not EU legal certification. |
 
-Sources for the separate standards and test layers: [horizontal DPP Decision 2026/1736](https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj), [EV battery Decision 2026/2048](https://eur-lex.europa.eu/eli/dec_impl/2026/2048/oj) and the [BatteryPass-Ready changelog](https://batterypass-ready.gefeg.com/changelog). The [Commission Battery Passport FAQ](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) provides the dated implementation context.
+Source roles remain separate: [Decision 2026/1736](https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng) and the [Commission OJ list](https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/digital-product-passport-dpp_en) establish the checked citation position; the BSI catalogue records publication of [BS EN 18239:2026](https://knowledge.bsigroup.com/products/digital-product-passport-access-rights-management-information-system-security-and-business-confidentiality) and [BS EN 18246:2026](https://knowledge.bsigroup.com/products/digital-product-passport-data-authentication-reliability-and-integrity). The [Registry catalogue](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en) and [BatteryPass-Ready changelog](https://batterypass-ready.gefeg.com/changelog) are technical documentation. The table uses public publication and citation evidence; it does not assess compliance with the full standards.
 
 Build identity, governed data, evidence provenance, lifecycle handling and Registry integration against the settled requirements. Keep unresolved access policy and version-sensitive validation configurable.
 
@@ -302,12 +293,7 @@ For the vehicle-level rule, see [EU Digital Circularity Vehicle Passport (DCVP):
 
 ## Open questions and implementation pending
 
-**As checked on 28 October 2026:**
-
-- The Article 77(9) restricted-access act is a [draft published on 19 October 2026](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en), with feedback until **16 November**; it is **not adopted**. Its statutory adoption deadline was 18 August 2026; Q4 adoption is indicative. 1 4
-- The Commission's current battery preparation guidance is version 3.2, dated 19 October 2026. Its category and data-point explanations can evolve; guidance does not amend the Regulation. 6
-- Some information referenced by Annex XIII depends on category-specific conditions, staged substantive obligations and secondary measures. The passport date alone does not make every value due. 1
-- Registry features, remaining standards and service-provider implementation can affect technical delivery. Check the relevant official version and selected test profile before relying on an operational result. They do not change Article 77's basic scope by themselves.
+Track the specific change that could affect your implementation: an adopted access act, a revised field mapping or an applicable underlying obligation. Use the current status table and [readiness guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness) to review that change.
 
 ## Direct questions
 
@@ -333,13 +319,13 @@ Carbon-footprint information is part of the Battery Passport architecture where 
 
 ### What are the 71 Battery Passport data points?
 
-The Commission's 21 August 2026 guidance organises 71 data points across covered battery categories. It is implementation guidance, not a new legal field list created independently of the Batteries Regulation.
+The Commission’s **Version 4 guidance, dated 19 November 2026**, organises 71 rows across covered battery categories. It is non-binding guidance, not 71 independent duties for every battery. Use the [applicability guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points) to decide which information is due.
 
 ## How we know
 
-The scope, passport-responsibility and implementation-status updates on this page were checked on **28 October 2026** against Article 77, Article 78 and Annex XIII, the [13 August 2026 consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1542-20260813), and current Commission sources. The 19 October guidance was checked inside the document: its cover identifies **version 3.2**. Guidance and implementation roadmaps are labelled separately from adopted law.
+This editorial revision uses the source review completed on **29 November 2026**. The legal scope and responsibility references are Article 77, Article 78 and Annex XIII, read with the [13 August 2026 consolidation](https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng) and applicable amending acts. The guidance edition is **Version 4, 19 November 2026**. Roadmaps and technical documentation are identified separately from law.
 
-The dated September and 7 October observations retained on this page describe earlier checks; they are not new claims that every operational feature was retested on 28 October. The full specialist source list remains below, including the original legislation and historical August guidance announcement.
+The original publication and earlier September, 7 October and 28 October checks remain part of the page’s history. The retained 7 October Registry limitation is not a fresh operational test. This update does not report an authenticated registration or a new product test.
 
 ## Keep exploring
 
@@ -356,12 +342,12 @@ The questions this page usually raises next.
 
 ## Primary and official sources
 
-- [**Regulation (EU) 2023/1542 on batteries and waste batteries**, especially Articles 13, 77 and 78, Annex VI and Annex XIII. Consolidated text current to 31 July 2025 with later corrigenda listed by EUR-Lex: Original ELI](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1542-20250731) EU law
+- [**Regulation (EU) 2023/1542 on batteries and waste batteries**, especially Articles 13, 77 and 78, Annex VI and Annex XIII. Consolidated reference dated 13 August 2026; Official Journal acts are authoritative. The 31 July 2025 consolidation was used in the original page.](https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng) EU law
 [https://eur-lex.europa.eu/eli/reg/2023/1542/oj](https://eur-lex.europa.eu/eli/reg/2023/1542/oj)
 
 - [**Regulation (EU) 2024/1781 (ESPR)**, horizontal DPP system and Registry architecture](https://eur-lex.europa.eu/eli/reg/2024/1781/oj) EU law
 - [**European Commission, Guidance to support preparations for the Digital Batteries Passport**, 21 August 2026. The Commission states that the 71-data-point guidance does not introduce additional legal requirements and is not an authoritative interpretation](https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en) European Commission
-- [**European Commission, Digital Product Passport implementation timeline**, including indicative Q4 2026 Battery access-rights implementing act](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) European Commission
+- [**European Commission, Digital Product Passport implementation timeline**, checked 29 November 2026. Battery access implementing act: Q1 2027, indicative. The milestone is not adoption evidence.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) European Commission
 - [**European Commission, DPP Registry now live**, 20 July 2026](https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en) European Commission
-- [**European Commission, Digital Product Passport for Batteries**, current implementation overview](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en) European Commission
+- [**European Commission, Digital Batteries Passport: data points by category**, Version 4, 19 November 2026. Non-binding guidance; cover, change log, category table and closing notes.](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en) Find the current edition through the [resources catalogue](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en). The [Battery Passport FAQ](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) is separate explanatory guidance. European Commission
 [https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en)

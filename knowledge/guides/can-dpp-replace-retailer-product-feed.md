@@ -1,7 +1,7 @@
 # Can a Digital Product Passport Replace a Retailer Product Feed?
 
 Source: https://activatedigital.ai/knowledge/guides/can-dpp-replace-retailer-product-feed
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: No. Governed DPP-style data can supply reusable product facts, but retailer feeds still need channel-specific price, availability, content and fulfilment state.
 
 ## In 60 seconds
@@ -141,7 +141,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-Sources checked as at **4 September 2026**.
+Sources checked as at **3 December 2026**.
 
 - [Google Merchant Center, Product data specification: used for current requirements around price, availability and product identifiers. It does not establish DPP-specific integration.](https://support.google.com/merchants/answer/7052112?hl=en-GB)
 - [Pinterest Business, Get started with retail catalogues: used for required catalogue content and offer fields plus accepted structured attributes. It does not represent every marketplace.](https://help.pinterest.com/en/business/article/before-you-get-started-with-catalogs)

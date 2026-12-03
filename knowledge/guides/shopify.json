@@ -10,7 +10,32 @@
  "datePublished": "2026-08-28",
  "dateModified": "2026-10-06",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql/latest/objects/ProductVariant",
+   "name": "ProductVariant"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql/latest/objects/InventoryItem",
+   "name": "InventoryItem"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+   "name": "product CSV"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/inventory/setup/inventory-csv",
+   "name": "inventory CSV"
+  },
+  {
+   "url": "https://shopify.dev/docs/apps/build/custom-data",
+   "name": "custom data"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "European Commission's textile DPP page"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

@@ -1,7 +1,7 @@
 # Ambition 2027: What Retail's 2D Barcode Transition Means for Passports
 
 Source: https://activatedigital.ai/knowledge/passport/ambition-2027-2d-barcodes
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Ambition 2027 is a retail industry target, not an EU DPP deadline. Understand dual marking, POS readiness and how QR Code, Data Matrix and GS1 DataMatrix fit DPP planning.
 
 ## In 60 seconds
@@ -214,7 +214,7 @@ So design the one-code architecture as an end state with explicit transition con
 
 ## What is established, and what is not
 
-| Claim | Status at 3 September 2026 |
+| Claim | Status at 3 December 2026 |
 |---|---|
 | Ambition 2027 is an industry goal | **Established** |
 | The initial goal is POS capability to read/process GTIN from linear and 2D by end-2027 | **Established in GS1 guidance** |
@@ -232,7 +232,7 @@ Recheck if:
 - GS1 changes the 90% transition condition or recognised POS 2D options;
 - a major product-specific EU measure fixes a carrier approach that materially changes the retail/DPP overlap;
 - your key retailers publish binding supplier migration requirements that are more specific than the global GS1 guidance.
-**Last verified 3 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

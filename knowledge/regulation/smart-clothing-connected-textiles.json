@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**Smart clothing can be both a textile product and an electronic or connected product for different EU rules.** The retail description does not force the product into one legal box.",
- "last_verified": "2026-09-20",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-20",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -73,8 +73,52 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/oj/eng",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781 - Ecodesign for Sustainable Products Regulation. EU law"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
    "name": "European Commission - Textile and apparel Digital Product Passport - current indicative Q4 2027 delegated-act timing. European Commission"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng",
+   "name": "Directive 2014/53/EU - Radio Equipment Directive. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2022/30/2023-10-27/eng",
+   "name": "Commission Delegated Regulation (EU) 2022/30, consolidated and Regulation (EU) 2023/2444 - cybersecurity-related RED requirements and 1 August 2025 application date. Delegated act <"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2023/2444/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg_del/2023/2444/oj/eng>"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "name": "Regulation (EU) 2024/2847 - Cyber Resilience Act - Article 14 from 11 September 2026; general application from 11 December 2027. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2392 - classifications including qualifying health-monitoring smart clothing/sports apparel and child wearables. Implementing act"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2012/19/2024-04-08/eng",
+   "name": "Directive 2012/19/EU - WEEE, consolidated. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2011/65/2026-07-01/eng",
+   "name": "Directive 2011/65/EU - RoHS, current consolidated text. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng",
+   "name": "Regulation (EU) 2023/1542 - Batteries and waste batteries. EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng",
+   "name": "Regulation (EU) 2017/745 - Medical Device Regulation."
   }
  ],
  "glossary_terms": [

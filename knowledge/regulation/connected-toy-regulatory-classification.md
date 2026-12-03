@@ -1,7 +1,7 @@
 # Connected Toys: Toy, Radio Product, Cyber Product or Several at Once?
 
 Source: https://activatedigital.ai/knowledge/regulation/connected-toy-regulatory-classification
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A connected toy can sit under toy safety, radio and cybersecurity rules at once. See what the 2030 Toy DPP does and what it does not replace.
 
 ## In 60 seconds

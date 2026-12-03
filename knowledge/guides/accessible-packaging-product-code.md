@@ -1,7 +1,7 @@
 # How Can an On-Product Code Make Packaging Information More Accessible?
 
 Source: https://activatedigital.ai/knowledge/guides/accessible-packaging-product-code
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See how an on-product code can route to accessible digital information while keeping routing, presentation, language and packaging-law duties separate.
 
 ## In 60 seconds
@@ -141,7 +141,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-Sources checked as at **4 September 2026**.
+Sources checked as at **3 December 2026**.
 
 - [GS1-Conformant Resolver Standard, release 1.2.1: used for multiple typed links, optional language/media metadata and the constraint that `context` is not a universal required value space.](https://ref.gs1.org/standards/resolver/) Standards body
 - [Kellanova, Pringles x NaviLens accessibility update: first-party evidence of a scaled NaviLens accessibility deployment across Kellanova products in Europe.](https://newsroom.kellanova.com/2025-9-3-pringles-navilens-tomorrowland)

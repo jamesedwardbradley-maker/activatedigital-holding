@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "No. The EU Digital Product Passport Registry does not make Digital Product Passport software, hosting or product-data work unnecessary.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -29,8 +29,20 @@
    "name": "European Commission, The DPP Registry"
   },
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026 Relevant here: Articles 8, 9, 11, 12 and 19."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 10, 11 and 13."
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
    "name": "European Commission, DPP Registry User Guide for Economic Operators, v1.03, last published 16 September 2026"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
   }
  ],
  "glossary_terms": [

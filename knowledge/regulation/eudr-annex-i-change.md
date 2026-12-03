@@ -1,7 +1,7 @@
 # What Changed in EUDR Annex I, and Which Version Applies Now?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-annex-i-change
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: Use EUDR Annex I as amended by Commission Delegated Regulation (EU) 2026/2102 for current classification work.
 
 ## In 60 seconds
@@ -21,7 +21,7 @@ Some newly added Annex entries are expressly deferred until **30 December 2027**
 
 For classification checked on 20 September 2026:
 
-**Scope source:** EUDR Annex I as amended by Commission Delegated Regulation (EU) 2026/2102 **Effective from:** 18 September 2026 **Classification checked:** 20 September 2026
+**Scope source:** EUDR Annex I as amended by Commission Delegated Regulation (EU) 2026/2102 **Effective from:** 18 September 2026 **Classification checked:** 3 December 2026
 
 Use the [EUDR scope owner](https://activatedigital.ai/knowledge/regulation/eudr-scope) for live CN-code classification. This page covers the **change story and version history**, not every product classification.
 

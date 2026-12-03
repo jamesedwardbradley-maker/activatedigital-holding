@@ -1,7 +1,7 @@
 # How to Map Product IDs Across ERP, PIM, Ecommerce and a DPP
 
 Source: https://activatedigital.ai/knowledge/guides/product-id-mapping-gtin-sku-erp-pim-dpp
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: GTIN, SKU, ERP material IDs, PIM IDs, lots and serials are not synonyms. Build a typed crosswalk that preserves scope, granularity and cardinality.
 
 ## In 60 seconds

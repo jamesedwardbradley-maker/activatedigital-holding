@@ -1,7 +1,7 @@
 # What Changes When Product Identity Becomes a Join Key for External Data?
 
 Source: https://activatedigital.ai/knowledge/guides/product-identity-external-data-context
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See how stable product identity can join weather, recall, retailer, market and rule data to make contextual decisions without turning the passport into a giant database.
 
 ## In 60 seconds
@@ -174,7 +174,7 @@ It is:
 
 That shift is small in software terms, but important in product architecture. It turns persistent identity from a pointer to static information into a controlled way of assembling the context needed to decide what should happen next.
 
-## Maturity as at 4 September 2026
+## Maturity as at 3 December 2026
 
 - **NOW:** product identifiers can resolve to machine-readable resources and can be used as join keys into external APIs, databases and decision services.
 - **NOW, bounded:** vehicles, retail, traceability and other vertical systems already combine identity, history or external context to produce operational decisions.

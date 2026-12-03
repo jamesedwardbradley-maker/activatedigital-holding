@@ -1,7 +1,7 @@
 # Product Data Across EU Systems: What Can Be Reused and What Must Stay Separate
 
 Source: https://activatedigital.ai/knowledge/product-data/eu-product-data-systems
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A practical matrix for reusing product data across DPP, SCIP, EPREL, EUDR, EPR, PPWR, customs, Safety Gate and technical documentation.
 
 ## In 60 seconds

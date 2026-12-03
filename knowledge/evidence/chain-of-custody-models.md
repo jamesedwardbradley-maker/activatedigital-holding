@@ -1,7 +1,7 @@
 # Identity Preserved to Book-and-Claim: What Each Chain of Custody Proves
 
 Source: https://activatedigital.ai/knowledge/evidence/chain-of-custody-models
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Compare identity-preserved, segregated, mass-balance and book-and-claim chain-of-custody models, including what each can and cannot prove about a product claim.
 
 ## In 60 seconds

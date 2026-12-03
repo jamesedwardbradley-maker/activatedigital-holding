@@ -5,19 +5,40 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Do not choose one system to be the source of truth for every product fact.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://www.w3.org/TR/prov-overview/",
+   "name": "W3C PROV Overview"
+  },
+  {
+   "url": "https://www.w3.org/TR/prov-primer/",
+   "name": "PROV Primer"
+  },
+  {
+   "url": "https://www.gs1.org/standards/epcis",
+   "name": "GS1 EPCIS"
+  },
+  {
+   "url": "https://www.gs1.org/standards/id-keys/gtin",
+   "name": "GS1 standards for identifiers and traceability"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/variants",
+   "name": "Shopify Help Centre: variants, SKUs, barcodes and variant-level attributes"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
-  "https://activatedigital.ai/knowledge/glossary#epcis",
   "https://activatedigital.ai/knowledge/glossary#epr",
   "https://activatedigital.ai/knowledge/glossary#eprel",
   "https://activatedigital.ai/knowledge/glossary#erp",
   "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
   "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
   "https://activatedigital.ai/knowledge/glossary#pim",
   "https://activatedigital.ai/knowledge/glossary#scip",

@@ -1,0 +1,47 @@
+{
+ "url": "https://activatedigital.ai/knowledge/batteries/second-life-business-case",
+ "title": "Second-Life Batteries: When Does the Business Case Work?",
+ "description": "Compare second-life batteries with new storage and other options, including assessment, integration, service, usable output and end-of-life costs.",
+ "territory": "dpp",
+ "category": null,
+ "direct_answer": "A cheap used battery can be the start of a good second-life project, but it is not the business case. The decision depends on the service the finished system must deliver, the usable output, assessment and integration costs, who carries service and finance risk and what happens at the end. Compare the whole proposal with new equipment, or with continued first use where you already own the asset. Some projects work; a low pack price alone cannot tell you which. Consider a **hypothetical** offer of retired EV packs for a storage site. The seller's price looks compelling beside a new battery quote. Neither figure includes the same delivered service yet. Until the buyer knows what the packs can do, the site needs and who fixes a failure, the comparison is incomplete.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
+ "datePublished": null,
+ "dateModified": "2026-11-29",
+ "legislation": [],
+ "primary_sources": [
+  {
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/",
+   "name": "IEA analysis of used-battery pathways"
+  },
+  {
+   "url": "https://circulareconomy.europa.eu/platform/sites/default/files/2026-05/Overcoming%20challenges%20for%20second-life%20applications%20for%20battery%20packs.pdf",
+   "name": "CEPS research on second-life barriers"
+  },
+  {
+   "url": "https://www.zenobe.com/case-studies/second-life-battery-for-national-express-in-coventry",
+   "name": "Zenobē's Coventry project account"
+  },
+  {
+   "url": "https://www.b2uco.com/newsroom/b2u-begins-commercial-operations-of-its-second-repurposed-battery-storage-project-in-texas",
+   "name": "B2U's 9 September 2026 commissioning announcement"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R1542-20260813",
+   "name": "EU Batteries Regulation Article 77(7)"
+  },
+  {
+   "url": "https://www.gov.uk/guidance/waste-batteries-appropriate-measures-for-permitted-facilities/5-waste-treatment-appropriate-measures",
+   "name": "Environment Agency battery-treatment measures"
+  }
+ ],
+ "glossary_terms": [],
+ "watch": [],
+ "decisions": [],
+ "alternates": {
+  "html": "https://activatedigital.ai/knowledge/batteries/second-life-business-case",
+  "markdown": "https://activatedigital.ai/knowledge/batteries/second-life-business-case.md",
+  "json": "https://activatedigital.ai/knowledge/batteries/second-life-business-case.json"
+ }
+}

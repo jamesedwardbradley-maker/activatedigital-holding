@@ -1,49 +1,46 @@
 # What Are the 71 Battery Passport Data Points, and Which Are Actually Required?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/batteries/71-data-points
-Last verified: 1 September 2026
-Summary: The Commission's August 2026 guidance breaks the Batteries Regulation into 71 rows. Which bind, which are conditional, which apply to your battery type.
+Last verified: 2 December 2026
+Summary: Which of the 71 Battery Passport guidance rows apply? Check category, legal conditions, timing, repeated information, model or individual level and supporting evidence.
 
 ## In 60 seconds
 
-The Commission's 71 data points are a guidance map across battery categories. They are not 71 universal mandatory fields. For a particular battery, start with its legal category, check when each underlying requirement applies, then establish the evidence owner, access rights and whether the value describes the model or the individual battery.13
+The Commission’s **71 guidance rows** are not 71 identical duties. For each battery, establish its category, the condition and application date behind each requirement, its evidence and whether the information describes the model or an individual battery. Guidance rows, operational field groups and nested schema leaves count different things.
 
-- **The passport starts on [18 February 2027](https://activatedigital.ai/knowledge/digital-product-passport/timeline)** for light means of transport (LMT) batteries, industrial batteries with a capacity greater than 2 kWh and electric vehicle (EV) batteries placed on the EU market or put into service within the Regulation's scope.3
-- **The current guidance checked for this article is v3.2, dated 19 October 2026.** Its numbered rows include mandatory, conditional, optional and deferred information. Some rows organise information already represented elsewhere.1
 - **A model specification and a measurement from a battery in use are different facts.** Keep their identity, source and timing separate.
-The EU Battery Passport guidance lists 71 data points. Which ones you need depends on the battery category, the applicable date and the conditions behind each requirement. Here is how to make that decision without losing the link to the law or the evidence.
+Keep the mapping product-specific: the required information, its source, its owner and the decisions still needed.
 
-- **The passport starts on [18 February 2027](https://activatedigital.ai/knowledge/digital-product-passport/timeline)** for light means of transport (LMT) batteries, industrial batteries with a capacity greater than 2 kWh and electric vehicle (EV) batteries placed on the EU market or put into service within the Regulation's scope.3
-- **The current guidance checked for this article is v3.2, dated 19 October 2026.** Its numbered rows include mandatory, conditional, optional and deferred information. Some rows organise information already represented elsewhere.1
-- **A model specification and a measurement from a battery in use are different facts.** Keep their identity, source and timing separate.
+- **Article 77 starts on 18 February 2027** for LMT batteries, EV batteries and industrial batteries greater than 2 kWh placed on the EU market or put into service. Start with [which batteries need a passport and who must provide it](https://activatedigital.ai/knowledge/digital-product-passport/batteries).
+- **The current guidance is Version 4, dated 19 November 2026.** It includes mandatory, conditional, optional, deferred and repeated information. The law controls applicability.
 - **A populated field, an operator's declaration and a successful technical test are different kinds of evidence.** None should be substituted for another.
-Source position checked on **28 October 2026**. The binding requirements come from Regulation (EU) 2023/1542 (as amended) and applicable adopted acts. The Commission guidance helps organise them. A BatteryPass-Ready profile tests a particular technical implementation. ActivateDigital's resolver helps turn source material into governed facts and candidates for review.
+The law establishes duties, Commission guidance helps map them and a versioned BatteryPass-Ready profile tests a technical representation. ActivateDigital’s document workflow helps assemble supported values for review; it does not replace operator declarations or future observations.
 
 The useful result is a product-specific applicability record: what is required, what supports it, who must supply or approve it and what remains open. Once that record is clear, the [February 2027 readiness guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/2027-readiness) explains how to build and test the workflow.
 
 ## What is a Battery Passport?
 
-Article 77 requires an electronic record for each covered battery from 18 February 2027. It combines information about the battery model with information specific to the individual battery, including information resulting from its use. The industrial threshold is **greater than 2 kWh**. That threshold is not a general minimum for EV or LMT passports.3
+Article 77 requires an electronic record for each covered battery from 18 February 2027. It combines information about the battery model with information specific to the individual battery, including information resulting from its use. The industrial threshold is **greater than 2 kWh**. That threshold is not a general minimum for EV or LMT passports.
 
 A model's chemistry can be shared across many individual records. A particular battery's status, service history or state of health must stay attached to that battery. A flat spreadsheet can contain both, but it needs explicit relationships between them.
 
-The passport is accessed through the QR code specified in Article 13(6), linked to a unique identifier under Article 77(3). A QR code is the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works). It is not the passport, and a model-level GTIN alone does not establish which physical battery generated a measurement.3
+The passport is accessed through the QR code specified in Article 13(6), linked to a unique identifier under Article 77(3). A QR code is the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works). It is not the passport, and a model-level GTIN alone does not establish which physical battery generated a measurement.
 
 If the category or responsible party is unclear, start with [which batteries need a Battery Passport](https://activatedigital.ai/knowledge/digital-product-passport/batteries#which-batteries-need-a-battery-passport). This guide assumes that scope decision has been made.
 
 ## Where does the number 71 come from?
 
-The number comes from the Commission-published *Guidance Document: Digital Batteries Passport: data points by category*. The original version of this article used v2.0, dated 15 August 2026, alongside the Commission's announcement of 21 August. The current edition inspected here is **v3.2, 19 October 2026**, an 18-page document whose cover identifies that version.12
+The number comes from the Commission’s *Digital Batteries Passport: data points by category*. The current edition in this review is **Version 4, dated 19 November 2026**. The original article used v2.0 of 15 August 2026 and was later updated to v3.2 of 19 October 2026. Keep those editions with historical point references.
 
 The document brings requirements from several legal provisions into numbered rows. Each row provides a data-point description, legal reference, information-access classification and separate EV, LMT and industrial applicability columns. The square brackets in the current descriptions also identify formats such as percentages, free text, lists and links.
 
-Use the [Commission resources page](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en) to find the current edition, then check the PDF cover. A familiar download address is not an edition identifier: the document served at that address can change.9
+Use the [Commission resources page](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en) to find the current edition, then check the PDF cover. A familiar download address is not an edition identifier: the document served at that address can change.
 
 **Keep the edition with the point number.** An earlier reference to point 44 cannot safely be read as point 44 in every later edition. Historical research records should retain the numbering used when that research was performed.
 
 ## Is the 71-point document legally binding?
 
-No. The document supports preparation and a common understanding of the information requirements. It says that it does not add legal requirements or provide an authoritative interpretation of the legislation. It must be read with the Regulation and relevant delegated or implementing acts.12
+No. The document supports preparation and a common understanding of the information requirements. It says that it does not add legal requirements or provide an authoritative interpretation of the legislation. It must be read with the Regulation and relevant delegated or implementing acts.
 
 The distinction matters whenever a row has a condition, an implementation dependency or a future application date.
 
@@ -59,11 +56,13 @@ A guidance update can improve the mapping without creating a new statutory duty.
 
 ## Where BatteryPass-Ready v2 fits
 
-BatteryPass-Ready's Data Attribute Longlist v2.0 and Data Model v2.0 were released on 27 August 2026. They translate regulatory and standards material into implementation resources. The release also identifies draft dependencies and says that the resources will evolve.11 See our [field-by-field test of the BatteryPass-Ready v2.0 schema](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) on public maker data.
+BatteryPass-Ready's Data Attribute Longlist v2.0 and Data Model v2.0 were released on 27 August 2026. They translate regulatory and standards material into implementation resources. The release also identifies draft dependencies and says that the resources will evolve. Version 3.0 of both followed on 30 November 2026, aligned with the Commission's DPP Registry semantic data artefacts v1.0.0. See our [field-by-field test of the BatteryPass-Ready v2.0 schema](https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027) on public maker data.
 
-The test environment's 16 October 2026 changelog introduces **schema v2.0.1**, selected battery profiles and role-dependent testing. A profile selects a schema, sample data and access settings. Those settings are useful test inputs; they are not an independent grant of legal access.12
+The test environment's 16 October 2026 changelog introduces **schema v2.0.1**, selected battery profiles and role-dependent testing. A profile selects a schema, sample data and access settings. Those settings are useful test inputs; they are not an independent grant of legal access.
 
 Keep four references separate: the legal provision, the Commission guidance edition and point, the industry schema/profile version and your own value with its evidence. A schema can have nested properties and technical identifiers that do not correspond one-for-one with the Commission's 71 rows. Counting JSON leaves does not count legal obligations.
+
+Check [which DPP standards are published and cited](https://activatedigital.ai/knowledge/status/standards) separately. A guidance row or test profile is not an Official Journal citation.
 
 ## Are all 71 data points mandatory for every covered battery?
 
@@ -71,37 +70,37 @@ No. Five distinctions explain why a row may require a value for one battery, a d
 
 ### 1. Battery category
 
-The Regulation distinguishes EV, LMT and industrial batteries. Annex XIII point 1(k), for example, identifies the capacity threshold for exhaustion for EV batteries. In v3.2 this is guidance point **33**: required for EV, with no February display for LMT or industrial batteries.13
+The Regulation distinguishes EV, LMT and industrial batteries. Annex XIII point 1(k), for example, identifies the capacity threshold for exhaustion for EV batteries. In **Version 4, row 33**, this is required for EV batteries, with no February display for LMT or industrial batteries.
 
 Industrial batteries also need a subcategory assessment. Rechargeability, stationary energy storage, the presence of a battery management system (BMS) and whether a parameter makes technical sense affect different rows. They are not interchangeable tests.
 
 ### 2. A legal condition has to be true
 
-The commercial-warranty period is relevant where a commercial warranty is envisaged. Cadmium or lead marking depends on the substance-marking provisions. A conditional requirement becomes applicable when its trigger is satisfied; it is not an invitation to choose whether to comply.13
+The commercial-warranty period is relevant where a commercial warranty is envisaged. Cadmium or lead marking depends on the substance-marking provisions. A conditional requirement becomes applicable when its trigger is satisfied; it is not an invitation to choose whether to comply.
 
-Optional information is different. The guidance treats available manufacturer web and email addresses at point 5 as optional where available. New point 40, the discharge C-rate of the relevant cycle-life test, is optional across all three category columns. The underlying legal reference for that row is Annex XIII point 1(p).1
+Optional information is different. The guidance treats manufacturer web and email addresses at row 5 as optional where available. Row 40, introduced in the October mapping, records the discharge C-rate of the relevant cycle-life test and remains optional across all three category columns. Its legal reference is Annex XIII point 1(p).
 
 ### 3. The underlying obligation starts later or depends on another act
 
-The Commission FAQ distinguishes carbon-footprint, recycled-content and due-diligence information from the February 2027 passport start. Their own application rules control when the corresponding passport information is needed.10
+Version 4 marks carbon-footprint rows **17–18** and recycled-content rows **20–23** as not to be filled or displayed at the February 2027 passport start. Their underlying Article 7 and Article 8 scopes, application rules and secondary-act dependencies must be checked separately.
 
-Carbon-footprint declarations and labels have category-specific dates and dependencies under Article 7. Recycled-content documentation follows Article 8 and its methodology provisions. Battery due-diligence obligations under amended Article 48(1) start on **18 August 2027**, subject to their scope and exemptions; Annex XIII point 1(d) refers to the public report under Article 52(3).35
+Battery due-diligence obligations under amended Article 48(1) start on **18 August 2027** for operators within Chapter VII. Annex XIII point 1(d) refers to the annual public report under Article 52(3). V4 row 19 and the Commission’s September FAQ give different first-report years, so this guide does not select a first-report calendar year. Duty commencement and first public reporting remain separate questions.
 
-Do not extend that deferral to every sustainability-related fact. The **share of renewable content**, guidance point 24 and Annex XIII point 1(f), remains separately identified. Renewable content and recycled content are different information requirements.13
+Do not extend that deferral to every sustainability-related fact. The **share of renewable content**, guidance point 24 and Annex XIII point 1(f), remains separately identified. Renewable content and recycled content are different information requirements.
 
 What a passport should show in those rows while they are deferred, and which can carry an estimate, is covered in [what goes in a battery passport when the manufacturer hasn’t published the data](https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet).
 
 ### 4. The row may organise or de-duplicate information
 
-The guidance still treats material-composition point 16 as an organising repetition of earlier information. It treats rated-capacity point 25 as repeating capacity at point 11. These treatments do not remove the underlying composition or capacity facts.1
+The guidance still treats material-composition point 16 as an organising repetition of earlier information. It treats rated-capacity point 25 as repeating capacity at point 11. These treatments do not remove the underlying composition or capacity facts.
 
 A count of rows is therefore not a count of independent facts to collect.
 
 ### 5. Some information is dynamic individual-battery information
 
-Annex XIII point 4 covers performance, state of health, status and information resulting from use. The law explicitly connects performance and durability values to market placement and changes of status.3
+Annex XIII point 4 covers performance, state of health, status and information resulting from use. The law explicitly connects performance and durability values to market placement and changes of status.
 
-A newly supplied battery can have a declared or measured starting performance and an original status without yet having operational history. The Commission FAQ permits initially empty use-generated fields where that information does not yet exist. It does not extend that treatment to the battery's status or its applicable initial performance and durability values.10
+A newly supplied battery can have a declared or measured starting performance and an original status without yet having operational history. The Commission FAQ permits initially empty use-generated fields where that information does not yet exist. It does not extend that treatment to the battery's status or its applicable initial performance and durability values.
 
 ## How do you decide which points apply?
 
@@ -122,46 +121,47 @@ Keep applicability and evidence status in separate fields. A required value can 
 
 ## How are the 71 points structured?
 
-The following ranges describe the inspected **v3.2** table. They are an editorial grouping for navigation, not new legal categories. Read the exceptions with the relevant row and legal provision.13
+The following ranges describe the **Version 4** guidance. They are editorial navigation groups, not additional legal categories or a universal list of independent duties. Apply each row with its legal reference, category and conditions.
 
-| V3.2 points | Main information | How to use the group |
+| V4 rows | Main information | How to use the group |
 |---|---|---|
-| 1–16 | Identity, responsible party, manufacturer contacts, category, model identification, manufacturing location/date, weight, capacity, chemistry, hazardous substances, extinguishing agent, critical raw materials and composition | Establish identity and source ownership. Point 5 is optional where available; point 16 repeats earlier composition information. |
-| 17–24 | Carbon footprint, responsible sourcing, recycled content and renewable content | Separate the deferred information at 17–23 from renewable content at 24. Record the underlying Article 7, 8 or 48 dependency where relevant. |
-| 25–45 | Capacity, voltage, power, lifetime, warranty, efficiency, resistance, C-rates, markings, conformity, waste information and electronic instructions | Apply category and factual conditions. Point 25 repeats capacity; point 40 is optional; point 45 remains an implementation-dependent instructions entry. |
-| 46–49 | Detailed composition, components and spares, dismantling and safety measures | Govern restricted model information under Annex XIII point 2. |
-| 50 | Compliance test-report results | Keep the authority/notified-body evidence under Annex XIII point 3 distinct from public content. |
-| 51–71 | Individual performance, health, status and use history | Apply the different category conditions and lifecycle timing, with the correct individual identity and update process. |
+| 1–16 | Identity, responsible party, contacts, category, manufacturing, technical characteristics and composition | Establish identity and source ownership. Row 8 uses locality; row 12 allows Other with free text. Row 5 is optional where available and row 16 organises earlier composition information. |
+| 17–24 | Carbon footprint, responsible sourcing, recycled content and renewable content | Keep the Article 7, 8 and 48 timing decisions separate. Rows 17–23 have deferred treatments; row 19 has a first-report-year source conflict. Renewable-content row 24 remains a mandatory requirement for the covered categories. |
+| 25–45 | Performance, durability, markings, conformity, waste information and electronic instructions | Apply category and factual conditions. Row 25 repeats capacity at row 11; row 40 is optional. Row 43 uses a declaration link and integrity information. Row 45 retains its proposal/application dependency. |
+| 46–49 | Detailed composition, components and spares, dismantling and safety measures | Govern restricted model information under Annex XIII part 2. Rows 47–49 use document links with integrity information. |
+| 50 | Compliance test-report results | Use linked documents and integrity information. Keep the Annex XIII part 3 regulatory/notified-body route distinct from public or general legitimate-interest access. |
+| 51–71 | Individual performance, health, status and use history | Preserve category conditions, identity and lifecycle timing. Applicable starting performance and status differ from observations that arise through use. |
 
-The public technical group now extends to point 45. The restricted composition group starts at 46. That change matters when maintaining an older mapping, even though the headline total remains 71.
+The October mapping moved electronic instructions from point 44 to point 45 and began the restricted composition group at 46, while retaining the headline total of 71. Preserve that dated numbering when interpreting older mappings.
 
-### What changed in October?
+### What does Version 4 change?
 
-The Commission's update notice identifies a new point 40, a merger of old points 46 and 47 into current point 47, clearer access treatment for 46–49, industrial conditions for 51–66 and histogram treatment for 70–71. The inspected table confirms the current positions.114
+V4’s own change log identifies the following changes from version 3. Retained requirements are listed separately from those declared changes.
 
-| Current reference | Practical consequence |
-|---|---|
-| 40: discharge C-rate | Keep it distinct from charge C-rate at 39 and preserve its optional status. |
-| 47: components and replacement spares | Keep both part numbers and spare-source contact information, even though they now share a guidance row. |
-| 46–49: restricted model data | The guidance names legitimate-interest users and specified regulatory actors. Implement permissions from the legal basis, not from a row number alone. |
-| 51–66: performance and health | Apply the row-specific industrial conditions described below. |
-| 70–71: operating conditions and state of charge | Preserve the histogram representation and its units. A single latest reading does not represent a distribution of use. |
+| V4 reference | Change or retained rule | Practical consequence |
+|---|---|---|
+| 8: manufacturing plant | Declared wording change | Use locality, region and country or jurisdiction. An operator’s office address does not establish the manufacturing plant. |
+| 12: chemistry | Declared format change | Keep the controlled chemistry code and the Other/free-text route. A chemistry label is not a complete composition finding. |
+| 17–23: timing | Declared timing clarifications | Check the separate legal triggers. Keep the row 19 first-report conflict distinct from Article 48 duty commencement. |
+| 43 and 47–50: documents | Declared representation changes | Retain the document link, version and corresponding integrity information, with the correct public or restricted access. Integrity does not prove a document’s factual or legal sufficiency. |
+| 24 and 25 | Retained rules | Renewable-content share remains mandatory for the covered categories. Repeated capacity at 25 does not remove capacity at 11. |
+| Model/unit and 51–71 | Retained identity and lifecycle rules | Reuse model facts where applicable, keep individual identity and distinguish starting values from use history. Preserve row-specific performance/BMS conditions and histogram representations. |
 
-The format clarifications also matter independently of numbering. For example, manufacturing date at point 9 is month and year. Do not invent a day to satisfy a downstream date type. Preserve the source precision and resolve any schema mismatch explicitly.1
+The format clarifications also matter independently of numbering. For example, manufacturing date at point 9 is month and year. Do not invent a day to satisfy a downstream date type. Preserve the source precision and resolve any schema mismatch explicitly.
 
 ## The electronic-instructions example: point 44 becomes point 45
 
-**Electronic instructions appeared at point 44 in the August v2.0 mapping. They are point 45 in the inspected October v3.2 guidance. Current point 44 concerns waste-prevention and management information.**1
+**Electronic instructions appeared at point 44 in the August v2.0 mapping. They are row 45 in Version 4, following the October renumbering. Current row 44 concerns waste-prevention and management information.**
 
-The earlier example examined a guidance reference to proposed Annex XIII point 1(t) against an earlier consolidated Annex XIII that ended at point 1(s). Its purpose was to show why a proposed legal change should not become a mandatory field merely because guidance anticipates it.46
+The earlier example examined a guidance reference to proposed Annex XIII point 1(t) against an earlier consolidated Annex XIII that ended at point 1(s). Its purpose was to show why a proposed legal change should not become a mandatory field merely because guidance anticipates it.
 
-That distinction remains relevant. V3.2 still identifies electronic instructions as not to be filled or displayed for February 2027, referring to application provisions held pending Omnibus adoption. On 28 October 2026, the Commission's simplification tracker described the digitalisation and common-specifications regulation proposal, COM(2025) 504, as provisionally agreed by the co-legislators.17
+V4 retains the treatment that row 45 is not to be filled or displayed for February 2027 pending the relevant Omnibus application provisions. The European Parliament’s [first-reading position of 24 November 2026](https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.pdf) proposes the Annex XIII instructions and safety-information addition for **stationary battery energy storage systems**, with the Annex V amendment applying **30 months after entry into force**. That parliamentary position is not evidence of final enactment or of a settled calendar application date.
 
 Keep this entry as a tracked dependency. Do not use its reference to Annex XIII point 1(t) as proof that an adopted, applicable passport duty already exists. Equally, do not read the passport-row treatment as permission to disregard any separate instructions or safety-information duties that apply to the battery.
 
 ## Which points are model-level and which are about the individual battery?
 
-Article 77(2) expressly includes both. The model is the reference for shared characteristics; the individual record carries the facts that identify and describe the physical battery over time.3
+Article 77(2) expressly includes both. The model is the reference for shared characteristics; the individual record carries the facts that identify and describe the physical battery over time.
 
 ### Model-level information
 
@@ -171,11 +171,11 @@ That does not mean every passport identity or manufacturing fact can be copied i
 
 ### Individual-battery and lifecycle information
 
-Annex XIII point 4 covers performance and durability values, state of health under Article 14, battery status and use information such as cycles, negative events, operating conditions and state of charge. The status list includes original, repurposed, re-used, remanufactured and waste. Article 14 and Annex VII provide the specific BMS health and expected-lifetime context.3
+Annex XIII point 4 covers performance and durability values, state of health under Article 14, battery status and use information such as cycles, negative events, operating conditions and state of charge. The status list includes original, repurposed, re-used, remanufactured and waste. Article 14 and Annex VII provide the specific BMS health and expected-lifetime context.
 
-The October guidance separates the industrial conditions as follows. These are guidance classifications to be applied with the governing provisions; they are not a general exemption for batteries without connectivity.1
+Version 4 retains the following industrial distinctions. Apply these guidance classifications with the governing provisions; they are not a general exemption for batteries without connectivity.
 
-| V3.2 points | EV and LMT treatment | Industrial treatment |
+| V4 rows | EV and LMT treatment | Industrial treatment |
 |---|---|---|
 | 51–56: capacity, power and resistance-related values | Point 51 refers back to capacity at 11; 52–56 are marked mandatory. | Rechargeable batteries; point 51 also refers back to capacity at 11. |
 | 57–58: round-trip efficiency and its fade | If applicable. | Rechargeable batteries, if applicable. |
@@ -185,11 +185,11 @@ The October guidance separates the industrial conditions as follows. These are g
 | 67: battery status | Mandatory. | Mandatory. |
 | 68–71: use history | Applicable once use begins. | Applicable once use begins. |
 
-The BMS condition for industrial health points 62–66 must not be extended to all industrial performance or use-history information. The Commission FAQ specifically says that Annex XIII point 4(d) does not contain the same no-BMS exemption. Nor does an absent BMS settle whether the product complies with Article 14's separate requirements.103
+The BMS condition for industrial health points 62–66 must not be extended to all industrial performance or use-history information. The Commission FAQ specifically says that Annex XIII point 4(d) does not contain the same no-BMS exemption. Nor does an absent BMS settle whether the product complies with Article 14's separate requirements.
 
-Keep rated or modelled starting values distinguishable from observations. A test-derived expected lifetime is not the same as elapsed cycles, and an initial condition is not a fabricated history. The guidance's note on points 51–60 connects their dynamic dimension to changes of status, such as repurposing or remanufacturing.1
+Keep rated or modelled starting values distinguishable from observations. A test-derived expected lifetime is not the same as elapsed cycles, and an initial condition is not a fabricated history. The guidance's note on points 51–60 connects their dynamic dimension to changes of status, such as repurposing or remanufacturing.
 
-Article 77(7) requires a new, linked passport after preparation for re-use, preparation for repurposing, repurposing or remanufacturing. Record the actual operation and the responsibility transfer; a vague “second life” label cannot establish which legal trigger occurred.3
+Article 77(7) requires a new, linked passport after preparation for re-use, preparation for repurposing, repurposing or remanufacturing. Record the actual operation and the responsibility transfer; a vague “second life” label cannot establish which legal trigger occurred.
 
 ## What does that mean for an EV and an industrial battery?
 
@@ -197,7 +197,7 @@ Consider two illustrative products placed on the market after the passport start
 
 **An EV traction battery.** The passport includes applicable public model information and an individual identity. The EV-specific exhaustion threshold and state-of-certified-energy treatment matter. Operator identity, manufacturing records and conformity evidence come from their authorised owners. Operational history accumulates through use; it cannot be established by extracting a sales datasheet.
 
-**A rechargeable 10 kWh stationary storage battery with a BMS.** It is within the industrial capacity scope. Rechargeability matters for points 51–60; stationary storage and the BMS condition matter for industrial health points 62–66. Industrial guidance does not require the EV-specific exhaustion threshold at 33 or SOCE at 61. Warranty, efficiency and other conditional parameters still need their own assessment.13
+**A rechargeable 10 kWh stationary storage battery with a BMS.** It is within the industrial capacity scope. Rechargeability matters for points 51–60; stationary storage and the BMS condition matter for industrial health points 62–66. Industrial guidance does not require the EV-specific exhaustion threshold at 33 or SOCE at 61. Warranty, efficiency and other conditional parameters still need their own assessment.
 
 For another industrial product without a BMS, assess its actual category and legal duties before marking fields not applicable. Record why a particular health field does not apply, while keeping the separate decisions about performance, status and use history. “No BMS” is not a valid blanket answer for the whole lifecycle group.
 
@@ -209,11 +209,11 @@ Give the model and the individual battery explicit identities in your own record
 
 ## Which of the 71 points are public and which are restricted?
 
-Article 77(2) and Annex XIII divide access by information and purpose. Annex XIII point 1 is public model information. Point 2 covers detailed composition, components, dismantling and safety information. Article 77(2)(b) provides regulatory-actor access to points 2 and 3; Article 77(2)(c) provides legitimate-interest access to points 2 and 4 for its stated purposes. Point 3 covers conformity test-report results.3
+Article 77(2) and Annex XIII divide access by information and purpose. Annex XIII point 1 is public model information. Point 2 covers detailed composition, components, dismantling and safety information. Article 77(2)(b) provides regulatory-actor access to points 2 and 3; Article 77(2)(c) provides legitimate-interest access to points 2 and 4 for its stated purposes. Point 3 covers conformity test-report results.
 
-This is why the October guidance's access clarification for rows 46–49 should not be described as creating new statutory access rights. The law already needs to be read across Article 77 and the Annex, rather than from an abbreviated heading alone.
+The guidance’s representation of access does not create new statutory rights. V4’s document links and integrity information at rows 43 and 47–50 also do not determine who is entitled to read a record or whether its contents are true. Apply Article 77 and Annex XIII together.
 
-Article 77(9) set **18 August 2026** as the deadline for the Commission's legitimate-interest implementing act. The Commission published a **draft implementing regulation on 19 October 2026**, with public feedback open until **16 November 2026**; as checked on 28 October, it remains **unadopted**. The Commission FAQ has not yet reflected that consultation status. Neither the draft nor a BatteryPass-Ready access preset establishes final legally binding rules on legitimate interest, downloading, sharing, publishing or reusing restricted information. See the [Commission consultation and draft (19 October 2026)](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16473-Commission-Implementing-Regulation-on-access-rights-to-certain-parts-of-the-battery-passport_en) and the dated legal sources below.3810
+Article 77(9) set **18 August 2026** as the adoption deadline for the legitimate-interest implementing rules. The Commission roadmap checked on **29 November 2026** indicates **Q1 2027** for the act. That milestone is indicative, not evidence of final adoption, and it does not change the **18 February 2027** passport date.
 
 The [battery access-rights guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights) explains the developing rules in more detail. Record an access basis alongside the field and preserve unresolved policy decisions for review.
 
@@ -223,13 +223,13 @@ Build a mapping that can explain each value, its applicability and its owner. Yo
 
 ### Definitely map now
 
-Identify the sources for core identity, manufacturer contacts, category, manufacturing location and date, weight, capacity, chemistry, hazardous substances, critical raw materials and the extinguishing agent. Add applicable technical values, declarations, markings, waste information, restricted composition and service records, spare sources, safety information, conformity evidence and individual-battery information.13
+Identify the sources for core identity, manufacturer contacts, category, manufacturing location and date, weight, capacity, chemistry, hazardous substances, critical raw materials and the extinguishing agent. Add applicable technical values, declarations, markings, waste information, restricted composition and service records, spare sources, safety information, conformity evidence and individual-battery information.
 
 Then assign ownership. ERP or PLM may hold a product record; a laboratory may substantiate a performance result; a supplier may provide composition evidence; the responsible operator controls its declarations and authorisations; a BMS or service process supplies observations. The [battery data-origins guide](https://activatedigital.ai/knowledge/digital-product-passport/batteries/data-origins) explains those source relationships.
 
 ### Map conditionally
 
-Keep the reason for a condition, including category, technical relevance, warranty, substance marking, future application date or lifecycle stage. Use “not applicable” only where the reason is established. Use “unknown” where the fact or trigger has not been established. An empty cell cannot make that distinction.
+Keep a separate applicability state: **required but unresolved**, **not yet required**, **not applicable with an established reason** or **voluntary**. Record the trigger and evidence for that decision. A reasoned blank explains a gap; it does not satisfy an applicable mandatory value.
 
 ### Map access separately
 
@@ -243,7 +243,7 @@ Record the legal trigger, guidance edition and technical-profile version separat
 
 For a material fact, retain its source system or document, page or location, owner, model or item identity, unit, method, effective date, observation time where relevant, last update and requirement/access mapping.
 
-Source-governed resolution makes that work practical. ActivateDigital's approach connects product records and supporting documents to structured values, preserves the evidence and exposes what still needs confirmation. A derived value should retain its inputs and method; conflicting sources should remain visible until reconciled. Operator identity, declarations and future BMS observations need their respective owners.13
+Source-governed resolution makes that work practical. ActivateDigital's approach connects product records and supporting documents to structured values, preserves the evidence and exposes what still needs confirmation. A derived value should retain its inputs and method; conflicting sources should remain visible until reconciled. Operator identity, declarations and future BMS observations need their respective owners.
 
 The commercial value is a clearer evidence trail and a smaller, better-directed set of questions for the business. It is not a claim that every passport field can be inferred from public documents. Explore the [battery passport software](https://activatedigital.ai/battery-passport-software) with a representative product and its evidence to discuss that workflow.
 
@@ -253,27 +253,19 @@ For the wider source-inventory method, [what product data businesses should prep
 
 ### “There are 71 mandatory fields from February 2027”
 
-The guidance spans several categories, conditions and application dates. It also includes optional and repeated information. Establish the applicable information for the battery before counting open fields.1
-
-### “If a field is conditional, it is optional”
-
-A conditional duty applies when its trigger is met. An optional row permits a different decision, but any supplied value still needs to be accurate and supported.
-
-### “If a row is not displayed in February 2027, the legal topic has disappeared”
-
-Track the underlying date or act. Deferred carbon-footprint, recycled-content and due-diligence information should remain in the evidence plan where relevant.35
+The applicability sequence resolves the count, condition and timing questions. Count the requirements that apply to this battery, then assess the evidence for each value.
 
 ### “All 71 points are public”
 
-The Regulation sets different audiences and purposes. A public identifier or QR code does not make every linked record public.3
+The Regulation sets different audiences and purposes. A public identifier or QR code does not make every linked record public.
 
 ### “All 71 points are product-master data”
 
-Annex XIII point 4 contains individual-battery information. Shared product specifications cannot stand in for a particular battery's observed history.3
+Annex XIII point 4 contains individual-battery information. Shared product specifications cannot stand in for a particular battery's observed history.
 
 ### “The guidance can change the Regulation”
 
-Guidance can clarify a mapping. An adopted legal act is needed to change the legislation. The electronic-instructions example shows why those statuses must remain visible.167
+A guidance update can clarify a mapping. It does not enact the proposed electronic-instructions addition. Final law and its application provisions control the duty.
 
 ## How this differs from a universal DPP field list
 
@@ -285,27 +277,27 @@ The Battery Passport's information structure belongs to the battery regime. Othe
 
 ### Are all 71 Battery Passport data points mandatory?
 
-No. The applicable subset depends on category, subcategory, legal date and conditions. Use the inspected guidance edition with the law, rather than treating 71 as a required-field total.13
+No. The applicable subset depends on category, subcategory, legal date and conditions. Use the inspected guidance edition with the law, rather than treating 71 as a required-field total.
 
 ### Is the 71-point list legally binding?
 
-No. It is nonbinding implementation guidance and does not add requirements to the legislation.12
+No. It is nonbinding implementation guidance and does not add requirements to the legislation.
 
 ### Does every battery need a Battery Passport?
 
-No. Article 77(1) covers LMT, EV and industrial batteries greater than 2 kWh placed on the market or put into service from 18 February 2027, within the Regulation's scope.3
+No. Article 77(1) covers LMT, EV and industrial batteries greater than 2 kWh placed on the market or put into service from 18 February 2027, within the Regulation's scope.
 
 ### Are Battery Passport data points model-level or item-level?
 
-Both. Shared model information and the individual battery's identity, status and use information need explicit relationships.3
+Both. Shared model information and the individual battery's identity, status and use information need explicit relationships.
 
 ### Which Battery Passport fields are public?
 
-Annex XIII point 1 is the public model-information group. Other groups have restricted access. Legitimate-interest implementation remains a developing area in the Commission's position checked on 28 October 2026.310
+Annex XIII part 1 covers public model information. Other parts have restricted audiences and purposes. Use the access explanation and the battery access-rights guide to check the relevant entitlement.
 
 ### When must Battery Passport information be available?
 
-The passport duty starts on 18 February 2027 for covered batteries. Later legal obligations and use-generated information have their own triggers. Distinguish a later requirement from a missing value that is already due.13
+The passport duty starts on 18 February 2027 for covered batteries. Later legal obligations and use-generated information have their own triggers. Distinguish a later requirement from a missing value that is already due.
 
 ### What should companies prepare before February 2027?
 
@@ -313,7 +305,7 @@ An applicability map with named owners, evidence, identity levels, access rules 
 
 ## What would change this page?
 
-A revised Commission guidance edition, an adopted access-rights act, a change to Annex XIII, applicable carbon-footprint or recycled-content measures, or legislation changing the electronic-instructions position would require review of the affected mapping. A new industry schema release would require a separate technical comparison, rather than automatic renumbering of the legal map.
+Review the affected mapping when the Commission revises its guidance, an access act is adopted, Annex XIII changes or a relevant underlying requirement becomes applicable. The first public due-diligence report year needs source reconciliation; the access roadmap remains indicative; the electronic-instructions addition remains a proposed legislative change in this review. A new technical-profile version requires its own comparison, not automatic renumbering of the legal map.
 
 ## Also worth reading
 
@@ -332,9 +324,9 @@ The questions this page usually raises next.
 
 ## Sources and legal basis
 
-Sources checked on **28 October 2026** unless identified as historical. Current editions and historical references are identified below.
+This editorial revision uses the source review completed on **29 November 2026**. Version 4’s edition date is **19 November 2026**; it is not a legal application date. Earlier article checks and editions are retained as history.
 
-- [European Commission, Guidance Document: Digital Batteries Passport: data points by category, **v3.2, 19 October 2026**. Cover p. 1; status and limitations pp. 3–4; table pp. 5–17; lifecycle notes p. 18. The original article cited v2.0, 15 August 2026 at this same address. Current point references above use the inspected v3.2 edition. Table summaries are adapted, not reproduced in full.](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf) Official guidance
+- [European Commission, *Digital Batteries Passport: data points by category*, **Version 4, 19 November 2026**. Cover and non-binding status; printed p. 4 change log; rows 1–71 and closing remarks. The change log compares with version 3. Earlier article editions used v2.0 of 15 August and v3.2 of 19 October 2026. Summaries are adapted.](https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en)
 - [European Commission, Guidance to support preparations for the Digital Batteries Passport, **21 August 2026**. Historical announcement and explanation of the guidance's nonbinding role.](https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en) European Commission
 - [Regulation (EU) 2023/1542, consolidated reference dated 13 August 2026, especially Articles 3, 7, 8, 10, 13, 14, 48, 52, 77 and 78 and Annexes VI, VII and XIII. The acts published in the Official Journal are authoritative; the consolidation is a reading aid. The original article used the 31 July 2025 consolidation, retained here as historical provenance.](https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng)
 [https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng](https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng)
@@ -342,12 +334,14 @@ Sources checked on **28 October 2026** unless identified as historical. Current 
 - [Regulation (EU) 2023/1542, Annex XIII in the 31 July 2025 consolidated PDF. Historical source retained for the original point-44 comparison; use source 3 for the current legal reference.](https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng/pdf) EU law
 - [Regulation (EU) 2025/1561, adopted **18 July 2025**, published **30 July 2025**, Article 1(a), amending the Article 48(1) due-diligence date to 18 August 2027.](https://eur-lex.europa.eu/eli/reg/2025/1561/oj) EU law
 - [European Commission, COM(2025) 504: digitalisation and alignment of common specifications, **21 May 2025**. Proposal retained for legislative history, not cited as adopted law.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504) European Commission
-- [European Commission, Simplification tracker, Omnibus IV entry for COM(2025) 504, checked **28 October 2026**. The entry describes provisional agreement.](https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en) European Commission
-- [European Commission, Digital Product Passport portal and implementation timeline, checked **28 October 2026**. Roadmap dates are expressly indicative.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) European Commission
-- [European Commission, DPP resources and documentation, listing battery guidance **v3.2, 19 October 2026**.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en)
-- [European Commission, EU Digital Product Passport FAQ for Batteries, **first edition, manuscript completed September 2026**, checked 28 October. Relevant questions: 1.4, 2.1, 6.3, 7.1–7.3 and 8.1–8.7. Official explanatory guidance, not an amending act.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en)
+- [European Parliament, **P10_TA(2026)0385, first-reading position of 24 November 2026**, opening resolution, Article 8 and Annex V(3). Proposed stationary-BESS instructions/safety addition and 30-month application delay. Final enactment and its calendar application date are not established by this position. The earlier Commission simplification-tracker check of 28 October 2026 recorded provisional agreement and remains legislative history.](https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.pdf)
+[https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en](https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en)
+
+- [European Commission, Digital Product Passport portal and implementation timeline, checked **29 November 2026**. Battery access act: indicative Q1 2027 milestone; passport application: 18 February 2027. A roadmap is not an adopted act.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) European Commission
+- [European Commission, DPP resources and documentation, used to locate **Version 4, 19 November 2026**. Record the PDF edition as well as its download address.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en)
+- [European Commission, EU Digital Product Passport FAQ for Batteries, **first edition, manuscript completed September 2026**; relevant questions 1.4, 2.1, 6.3, 7.1–7.3 and 8.1–8.7. Retained in the 29 November source review as official explanatory guidance. Its first public due-diligence report year conflicts with V4 row 19; neither source amends the Regulation.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en)
 - [BatteryPass-Ready, Data Attribute Longlist v2.0 and Data Model v2.0 release, **27 August 2026**. Industry implementation resources.](https://thebatterypass.eu/news/now-published-data-attribute-longlist-v2-0-and-data-model-v2-0/)
 - [GEFEG, BatteryPass-Ready test-environment changelog, **16 October 2026** release. Industry schema/profile and API test behaviour, not EU legal certification.](https://batterypass-ready.gefeg.com/changelog)
 - ActivateDigital, [Battery Passport software](https://activatedigital.ai/battery-passport-software), checked **28 October 2026**. First-party description of the evidence-mapping and review workflow; not independent performance or compliance certification.
-- [European Commission, Digital Product Passport for Batteries, **19 October 2026 update**, checked 28 October. Official summary of the guidance changes.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en) European Commission
+- [European Commission, Digital Product Passport for Batteries. The **19 October 2026 update, checked 28 October**, is retained as historical numbering provenance. Current row descriptions use source 1, Version 4.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en) European Commission
 For the evidence hierarchy behind this article, see [how ActivateDigital determines regulatory status and uses sources](https://activatedigital.ai/knowledge/digital-product-passport/methodology). This article explains the regulatory position and implementation evidence; it is not personalised legal advice.

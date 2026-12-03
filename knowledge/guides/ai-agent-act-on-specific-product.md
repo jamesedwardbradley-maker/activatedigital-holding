@@ -1,7 +1,7 @@
 # What Has to Be True Before an AI Agent Can Act on a Specific Product?
 
 Source: https://activatedigital.ai/knowledge/guides/ai-agent-act-on-specific-product
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See the stack an AI agent needs to act on a specific product: identity, governed data, trust, authorisation, a callable service and an auditable result.
 
 ## In 60 seconds
@@ -170,7 +170,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [GS1: GS1-Conformant Resolver Standard 1.2.1, 19 August 2026. Used for product-identifier-to-resource and narrow service discovery.](https://ref.gs1.org/standards/resolver/) Standards body
 - [GS1: Resolver archive, 19 August 2026. Supporting source used to confirm the current resolver version.](https://ref.gs1.org/standards/resolver/archive)

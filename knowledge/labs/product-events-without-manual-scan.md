@@ -1,7 +1,7 @@
 # How Can Product Presence Become a Business Event Without a Manual Scan?
 
 Source: https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: See how RFID reads and sensor measurements become governed business events through association, context, filtering and business rules, and where EPCIS fits.
 
 ## In 60 seconds
@@ -189,14 +189,14 @@ This answer should be revisited if:
 - a neutral cross-industry standard establishes a broadly adopted observer-assurance profile for automatic product observations;
 - repeated multi-enterprise deployments demonstrate the same cross-technology observation-to-event architecture without heavy bespoke governance;
 - independent deployment evidence materially changes what is known about false events, missed events or the operating economics of automatic capture.
-Sources as at 6 September 2026.
+Sources as at 3 December 2026.
 
 ## Keep exploring
 
 The questions this page usually raises next.
 
 - [Related questionNext questionWhat Do EPCIS Events Add to Product Master Data?See what EPCIS event data adds to product master data: what happened, where, when, business step, disposition and transformation…→](https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data)
-- [Evidence behind thisNext questionProduct QR Code Scan Rates: What the Measurements ShowThe four field measurements of consumer scanning that carry real denominators, what a resolver log can honestly produce.→](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you)
+- [Evidence behind thisNext questionProduct QR Code Scan Rates: What the Measurements ShowWhy different scan studies cannot supply one consumer rate, and what a resolver log can actually show.→](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you)
 - [What to do nextNext questionWhen Does Lifecycle Data Need to Follow the Individual Product?See when lifecycle decisions need item-level continuity and when model, lot, part or measured condition is enough for repair, reuse…→](https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity)
 - [Related questionNext questionCan You Track Products with BLE or UWB Without Tracking People?BLE, UWB and RFID create different location evidence. Learn what each observation proves, what silence means and when asset…→](https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data)
 
@@ -211,7 +211,7 @@ Related resources this page depends on.
 ## Sources
 
 - [GS1 System Architecture v12.0.0, October 2024. Used for the separation between capture infrastructure, processing/business context and downstream applications. It is architecture evidence, not proof of a particular deployment.](https://ref.gs1.org/architecture/system-architecture/)
-- [GS1 EPCIS Standard 2.0.1, July 2025. Used for EPCIS event and sensor semantics and the boundary between business-oriented event data and raw sensing. A standard does not establish adoption or event truth.](https://ref.gs1.org/standards/epcis/2.0.1/)
+- [GS1 EPCIS Standard 2.0.1, standard release 2.0 ratified June 2022. Used for EPCIS event and sensor semantics and the boundary between business-oriented event data and raw sensing. A standard does not establish adoption or event truth.](https://ref.gs1.org/standards/epcis/2.0.1/)
 - [GS1 EPCIS and CBV Implementation Guideline. Used for practical sensor-information and aggregation guidance. It is guidance, not deployment evidence.](https://ref.gs1.org/guidelines/epcis-cbv/)
 - [Decathlon, Product traceability and RFID technology. Used as first-party evidence of large-scale item-level RFID infrastructure. It does not establish EPCIS use or error-free capture.](https://sustainability.decathlon.com/product-traceability-and-rfid-technology-at-decathlon)
 - [Amazon, Just Walk Out RFID technology. Used as a bounded retail example in which automatic item reads are coupled to a checkout flow.](https://www.aboutamazon.com/news/retail/amazon-just-walk-out-rfid-technology)

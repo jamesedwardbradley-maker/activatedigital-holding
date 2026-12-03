@@ -1,7 +1,7 @@
 # The Programmable Product: What Becomes Possible When Software Can Read One
 
 Source: https://activatedigital.ai/knowledge/guides/programmable-product-stack
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: A programmable product combines persistent identity with resolution, sensing, memory, trust, context, decisions and actions. See what each decision needs.
 
 ## In 60 seconds
@@ -228,7 +228,7 @@ Three narrower questions follow directly from this page:
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [GS1: GS1-Conformant Resolver Standard 1.2.1, August 2026. Used for product identity resolving to multiple machine-discoverable resources.](https://ref.gs1.org/standards/resolver/) Standards body
 - [GS1: Digital Link URI Syntax 1.7.0, August 2026. Used for product identifiers represented in web-resolvable form.](https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/) Standards body

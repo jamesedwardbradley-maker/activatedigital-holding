@@ -1,7 +1,7 @@
 # Critical Raw Materials Act: Permanent-Magnet Data Carriers and Passport Reuse
 
 Source: https://activatedigital.ai/knowledge/regulation/permanent-magnets
-Last verified: 3 September 2026
+Last verified: 2 December 2026
 Summary: Article 28 CRMA creates permanent-magnet label and data-carrier duties. See the corrected implementing deadline, required data and DPP reuse rule.
 
 ## In 60 seconds

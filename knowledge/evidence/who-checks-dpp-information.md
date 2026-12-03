@@ -1,7 +1,7 @@
 # Who Checks DPP Information? Registry, Conformity and Market Surveillance
 
 Source: https://activatedigital.ai/knowledge/evidence/who-checks-dpp-information
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Understand who checks Digital Product Passport information and the difference between Registry validation, evidence, conformity assessment and market surveillance.
 
 ## In 60 seconds

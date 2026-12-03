@@ -1,7 +1,7 @@
 # How Can an AI Agent Prove It Has Permission to Buy for You?
 
 Source: https://activatedigital.ai/knowledge/guides/ai-agent-permission-to-buy
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: An AI agent proves permission to buy through a chain: agent recognition, captured user intent, checkout scope, payment authority, live constraints and merchant acceptance. See what works today and why permission to pay is not permission to act.
 
 ## In 60 seconds
@@ -10,7 +10,7 @@ An AI agent does not prove permission to buy with one credential. A trustworthy 
 
 - Live agentic payments were announced by Mastercard and Santander on **2 March 2026** and by Mastercard, Worldline and ING on **2 June 2026**. Neither proves broad adoption.
 - AP2 v0.2 separates a checkout mandate from a payment mandate.
-- Visa Trusted Agent Protocol is in development or deployment and may not be available in all markets.
+- Visa Trusted Agent Protocol lets merchants verify signed requests from Visa-approved agents; Visa's developer pages do not say where it is available.
 - FIDO announced standards work on trusted AI-agent interactions on 28 April 2026. The cross-provider model is still EMERGING.
 - Permission to pay is not permission to repair, claim warranty, transfer ownership, access an account or resell.
 Parts of that chain work today, including named live agentic payments in European payment infrastructure. The cross-provider model is still **EMERGING**. AP2, Visa Trusted Agent Protocol, Mastercard approaches and FIDO standardisation are moving towards cryptographic proof of intent and authority, but they are not one universally interoperable system.
@@ -91,7 +91,7 @@ Visa Trusted Agent Protocol approaches the problem from the merchant-recognition
 
 Its documentation describes approved-agent recognition, signed requests and signals that can be bound to merchant, purpose and time. That gives a merchant a cryptographic way to distinguish a recognised agent from ordinary automated traffic.
 
-Visa's own material says the capability is in development or deployment and may not be available in all markets. It is first-party mechanism evidence, not proof of universal live adoption.
+Visa's developer pages describe the mechanism but do not say where it is available. It is first-party mechanism evidence, not proof of universal live adoption.
 
 Nor does merchant recognition replace user intent. A signature can prove which agent sent a message. The signed object still needs to carry or connect to the right semantic authority for the action being attempted.
 
@@ -132,7 +132,7 @@ The main systems are converging on similar problems but should not be presented 
 | Initiative | What the accepted evidence supports | Current boundary |
 |---|---|---|
 | AP2 v0.2 | Signed checkout/payment mandates, constraints and verification responsibilities | Specification does not create universal interoperability |
-| Visa Trusted Agent Protocol | Merchant recognition of approved agents through signatures and trust signals | In development/deployment, not universally live |
+| Visa Trusted Agent Protocol | Merchant recognition of approved agents through signatures and trust signals | Availability not stated by Visa; not shown to be universally live |
 | Mastercard Agent Pay / Verifiable Intent work | Bounded live European agentic-payment evidence and permission-focused mechanisms | Named implementations do not prove broad adoption |
 | FIDO Alliance agentic work | Active standards convergence drawing on AP2 and Mastercard Verifiable Intent contributions | The standardisation effort itself shows convergence is incomplete |
 
@@ -174,7 +174,7 @@ Before accepting an AI-agent purchase, be able to answer all six questions:
 - **Can every verifier understand the proof?** Treat ecosystem acceptance and interoperability as a deployment dependency.
 If any layer is missing, “the AI agent is trusted” is too broad a conclusion.
 
-## State of the standards as at 4 September 2026
+## State of the standards as at 3 December 2026
 
 - **NOW:** signed agent messages can be implemented; AP2 defines explicit mandate objects; named live European agentic payments have occurred using regulated payment infrastructure and predefined permissions.
 - **EMERGING:** portable verifiable intent, interoperable agent recognition, shared mandate semantics, consistent revocation patterns and broad merchant/network adoption.

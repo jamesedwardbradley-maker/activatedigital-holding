@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "The EU Right to Repair Directive has moved past the “future law” stage. **Directive (EU) 2024/1799 required Member States to transpose it by [31 July 2026](https://activatedigital.ai/knowledge/data) and to apply their measures from the same date.** The EU-level repair obligation is not a blanket duty to repair every consumer product.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/right-to-repair#legislation-32024l1799",
@@ -23,7 +23,20 @@
    "legislationDate": "2026-01-12"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj",
+   "name": "Directive (EU) 2024/1799"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L1799",
+   "name": "National transposition measures for Directive (EU) 2024/1799"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir_del/2026/74/oj",
+   "name": "Commission Delegated Directive (EU) 2026/74"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

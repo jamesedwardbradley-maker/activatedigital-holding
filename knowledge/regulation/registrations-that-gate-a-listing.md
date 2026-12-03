@@ -1,7 +1,7 @@
 # The registrations that gate a listing are about your company, not your products
 
 Source: https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: Almost everything blocking a listing today is a fact about the business rather than a fact about the garment. Who made it. Who answers for it inside the Union. Which producer scheme the company is registered with, in which country, for which waste stream. None of that is a product attribute, all of it is stored as one, so it gets typed again in every system.
 
 ## In 60 seconds
@@ -9,7 +9,7 @@ Summary: Almost everything blocking a listing today is a fact about the business
 There are two records here and most tooling has only modelled one.
 
 - Marketplaces gate on who you are and whether the product is safe. They do not gate on what the product is made of.
-- bol has held offers naming nobody inside the Union since **April 2026** and has begun taking existing catalogue offline.
+- bol has held new offers naming nobody inside the Union since **April 2026**, and has been taking existing items offline in phases where manufacturer details are missing.
 - Kaufland checks producer registration across nine national schemes and says offers without it will be systematically excluded from selling.
 - Article 22b of Directive (EU) 2025/1892 provides for a producer register in each Member State. A DPP does not replace the producer registration.
 - Nothing read supports any marketplace, retailer or platform refusing a listing today for want of passport data.
@@ -46,7 +46,7 @@ The pattern across the platform rules we read is consistent. Keep it apart from 
 
 **Marketplaces gate on who you are and on whether the product is safe. They do not gate on what the product is made of.**
 
-The mechanics recur, and several of them are published by the platforms themselves. An account cannot publish an offer until an identity block is complete. An offer naming nobody inside the Union to answer for the product is held: bol has run that gate since April 2026 and has begun taking existing catalogue offline as well. A producer registration is checked against a national scheme before a listing is allowed, and Kaufland applies that across nine national schemes with nine different authorities and nine different numbering systems, stating that offers without the information will be systematically excluded from selling. Amazon verifies producer registration in every EU country a seller is active in. eBay, Allegro and OTTO each run a version of the same identity and safety gate.
+The mechanics recur, and several of them are published by the platforms themselves. An account cannot publish an offer until an identity block is complete. An offer naming nobody inside the Union to answer for the product is held: bol has run that gate for new offers since April 2026, and has been taking existing items offline in phases where manufacturer details are missing. A producer registration is checked against a national scheme before a listing is allowed, and Kaufland applies that across nine national schemes with nine different authorities and nine different numbering systems, stating that offers without the information will be systematically excluded from selling. Amazon verifies producer registration in every EU country a seller is active in. eBay, Allegro and OTTO each run a version of the same identity and safety gate.
 
 A rule now requires the platform itself to verify a packaging producer registration before it takes a seller on, which moves the check from something the seller declares to something the intermediary is obliged to confirm.
 
@@ -122,4 +122,4 @@ Used for the gate mechanics and for the existence of multi-scheme registration c
 - A cross-system attribute reuse analysis across seven product data systems, compiled 27 August 2026 Field research
 Used for two claims: that party identity is required across the regulatory and marketplace systems and absent from the commerce feed systems, and that a producer registration number has no home in any commerce data model examined.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

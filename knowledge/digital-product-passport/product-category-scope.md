@@ -1,7 +1,7 @@
 # Does My Product Category Need a Digital Product Passport? Food, Cosmetics, Jewellery and Common Misstatements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Do cosmetics, food or jewellery need an EU Digital Product Passport? See the current category position, adjacent duties and what is not yet established.
 
 ## In 60 seconds

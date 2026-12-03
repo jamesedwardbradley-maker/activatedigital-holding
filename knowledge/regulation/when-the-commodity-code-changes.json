@@ -10,7 +10,40 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952",
+   "name": "Regulation (EU) No 952/2013 laying down the Union Customs Code"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/oj/direct-access.html",
+   "name": "Combined Nomenclature, annual amending regulation to Annex I of (EEC) 2658/87"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1926/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/1926 amending Annex I to Council Regulation (EEC) No 2658/87"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/cache/metadata/en/ext_go_detail_sims.htm",
+   "name": "External trade in goods, detailed data, reference metadata"
+  },
+  {
+   "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2028-edition/amendments-effective-from-1-january-2028.aspx",
+   "name": "Harmonized System 2028 edition, amendments effective from 1 January 2028, and the correlation tables"
+  },
+  {
+   "url": "https://taxation-customs.ec.europa.eu/validity-period-bti-decisions_en",
+   "name": "Validity period of BTI decisions"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#espr",

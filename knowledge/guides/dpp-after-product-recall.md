@@ -1,7 +1,7 @@
 # A Product Has Been Recalled. What Happens to Its Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/guides/dpp-after-product-recall
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A DPP update does not replace a product recall. See how consumer notification, Safety Business Gateway, passport corrections and EU Registry updates stay separate.
 
 ## In 60 seconds
@@ -361,4 +361,4 @@ Related resources this page depends on.
 - **European Commission, Product Safety**
 [https://commission.europa.eu/topics/business-and-industry/product-safety_en](https://commission.europa.eu/topics/business-and-industry/product-safety_en) Supporting Commission entry point for Safety Gate, GPSR and business obligations.
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

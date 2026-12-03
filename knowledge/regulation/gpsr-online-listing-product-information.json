@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "Article 19 of the General Product Safety Regulation applies where a covered product is offered online or by distance sale to EU consumers. Regulation (EU) 2023/988 says the offer must clearly and visibly indicate at least four groups of information, and the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation) making the offer is who has to do it: Manufacturer: The manufacturer's name, registered trade name or registered trade mark, plus its postal and electronic address. EU responsible person, where applicable: If the manufacturer is not established in the EU, the name and postal and electronic address of the responsible person established in the EU. [Who must be your EU responsible person](https://activatedigital.ai/knowledge/regulation/gpsr-responsible-person) covers who can be one and what they carry. Product identification: Information allowing the product to be identified, including a picture of the product, its type and any other product identifier. Warnings and safety information: Any warning or safety information that must be affixed to the product, packaging or an accompanying document under the GPSR or applicable EU harmonisation law, in a language consumers can easily understand as determined by the Member State where the product is made available.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
@@ -25,12 +25,20 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng",
+   "name": "Regulation (EU) 2023/988, Official Journal text, especially Articles 2, 4, 9, 16, 19 and 22"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529",
    "name": "Consolidated Regulation (EU) 2023/988, current version dated 29 May 2026"
   },
   {
    "url": "https://eur-lex.europa.eu/eli/C/2025/6233/oj/eng",
    "name": "Commission Notice C/2025/6233, Guidelines on the application of the EU general product safety legislative framework by businesses"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2019/1020/oj/eng",
+   "name": "Regulation (EU) 2019/1020, Article 4, tasks of economic operators regarding products subject to certain EU harmonisation legislation: The Commission Notice is official guidance. The Regulation is the primary legal source. Product-specific EU legislation and destination-market rules must be checked for the product concerned."
   }
  ],
  "glossary_terms": [

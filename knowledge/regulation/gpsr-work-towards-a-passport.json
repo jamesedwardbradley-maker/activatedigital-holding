@@ -5,12 +5,17 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "The two obligations are separate instruments with different legal bases, and neither one discharges the other.",
- "last_verified": "2026-08-30",
+ "last_verified": "2026-12-02",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-30",
- "dateModified": "2026-08-30",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-12-02",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

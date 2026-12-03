@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "construction-products",
  "direct_answer": "EU construction law already establishes a **Digital Product Passport system framework** for construction products, but the complete construction DPP system is **not operational today**.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -25,8 +25,16 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj",
+   "name": "Regulation (EU) 2024/3110 laying down harmonised rules for the marketing of construction products, especially Article 3(27), Article 22 and Articles 75-80."
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
    "name": "European Commission — Digital Product Passport implementation timeline. Current indicative Q2 2027 construction-materials delegated-act milestone."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 — Ecodesign for Sustainable Products Regulation (ESPR), particularly Articles 12-14 referenced by CPR Article 79."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",

@@ -1,7 +1,7 @@
 # ICT and Electronics Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: How EU DPP rules are emerging for ICT and electronics, where [EPREL](https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse) fits, which data already exists and why there is no universal electronics passport.
 
 ## In 60 seconds
@@ -238,7 +238,7 @@ Existing systems already use other identities:
 - manufacturer/operator identifiers
 - serial numbers in commercial or safety contexts
 - GTIN where businesses choose to use it.
-EPREL now supports GTIN search, but the Commission notes that for many products GTIN is not provided.
+EPREL added GTIN search, and the Commission noted at the time that for many products GTIN is not provided.
 
 That's a warning against treating GTIN as the universal legal identity for every regulated product.
 

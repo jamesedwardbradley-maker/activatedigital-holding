@@ -1,7 +1,7 @@
 # Steel and Aluminium Carbon Data: EPD, PCF, CBAM and Facility Emissions
 
 Source: https://activatedigital.ai/knowledge/evidence/metals-carbon-data-epd-pcf-cbam
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Compare EPD, product carbon footprint, CBAM embedded-emissions and facility figures for steel and aluminium, including when data can be reused and when scope blocks substitution.
 
 ## In 60 seconds
@@ -151,7 +151,7 @@ The principle: **scope compatibility must be proved, not guessed from numerical 
 
 ## Current law and future DPP requirements
 
-As at 10 September 2026, the CBAM definitive period is current. Commission Implementing Regulation (EU) 2025/2547 is the calculation-method act for goods imported from 2026. Its recitals expressly distinguish that regime from Commission Implementing Regulation (EU) 2023/1773, which covered the transitional period from 1 October 2023 to 31 December 2025.
+As at 3 December 2026, the CBAM definitive period is current. Commission Implementing Regulation (EU) 2025/2547 is the calculation-method act for goods imported from 2026. Its recitals expressly distinguish that regime from Commission Implementing Regulation (EU) 2023/1773, which covered the transitional period from 1 October 2023 to 31 December 2025.
 
 The associated current source set also includes verification rules for actual embedded emissions, verifier accreditation and oversight, Registry rules and definitive-period default values with their current corrections. CBAM is version-sensitive. A calculation built from an old transitional template can look plausible while using the wrong legal method for a 2026 import.
 
@@ -177,7 +177,7 @@ Until then, keep the four evidence objects separate and make reuse an explicit d
 - [Commission Implementing Regulation (EU) 2025/2621 on CBAM default values, read with Commission Implementing Regulation (EU) 2026/1740.](https://eur-lex.europa.eu/eli/reg_impl/2025/2621/oj/eng)
 [https://eur-lex.europa.eu/eli/reg_impl/2026/1740/oj/eng](https://eur-lex.europa.eu/eli/reg_impl/2026/1740/oj/eng)
 
-- [European Commission CBAM legislation and guidance, current source index checked 10 September 2026.](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en)
+- [European Commission CBAM legislation and guidance, current source index checked 3 December 2026.](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en)
 - [Hot rolled SSAB Zero steel coils EPD record, International EPD System, revision current 4 June 2026.](https://www.environdec.com/library/epd18717)
 - [Hydro REDUXA 4.0 Extrusion Ingot EPD, EPD Norge.](https://epd-global.com/epder/byggevarer/stal-armering-aluminiumskonstruksjoner/hydro-reduxa-4-0-extrusion-ingot)
 - [Hydro Reduxa 4.0 Wire Rod EPD, EPD Norge.](https://www.epd-norge.no/epder/byggevarer/stal-armering-aluminiumskonstruksjoner/hydro-reduxa-4-0-wire-rod)

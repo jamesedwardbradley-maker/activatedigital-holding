@@ -1,7 +1,7 @@
 # A passport needs three identifiers, and most catalogues hold one
 
 Source: https://activatedigital.ai/knowledge/fields/the-three-identifiers
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: The identifier standard published for digital product passports does not describe a product number. It describes [three identifiers](https://activatedigital.ai/knowledge/passport/from-question-to-published-passport): one for the product, one for the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation) and one for the facility. Almost every business arriving at this subject has thought hard about the first and has never been asked for the other two, and the other two are not product data at all.
 
 ## In 60 seconds
@@ -77,7 +77,7 @@ Two reasons, and neither depends on a delegated act.
 
 **The facility question has a long lead time.** If a future act asks for facility identity at any depth, the constraint will not be technical. It will be that somebody has to ask a supplier a question they have never been asked, and the honest evidence on what happens when you ask is on [getting evidence out of suppliers](https://activatedigital.ai/knowledge/evidence/supplier-evidence).
 
-Deciding it now is cheap because [the identifier is the one thing that does not change](https://activatedigital.ai/#after) once packaging is printed, while everything underneath it will.
+Deciding it now is cheap because [the identifier is the one thing that does not change](https://activatedigital.ai/#outputs) once packaging is printed, while everything underneath it will.
 
 ## What not to do
 
@@ -114,6 +114,6 @@ Scope reached through two independent secondary readings, which agree that it es
 Used only for the publication of the reference and the scope of the presumption, confirmed from the Commission's own harmonised standards page and a testing body's account of the decision.
 
 - General Product Safety Regulation (EU) 2023/988 In force
-Used for one claim, that an offer made at a distance has to identify the manufacturer with a postal and an electronic contact. The articles have not been read by us at the Official Journal and no article number is published here.
+Used for one claim, that an offer made at a distance has to identify the manufacturer with a postal and an electronic contact. Read at the Official Journal on 2 December 2026: Article 19(a).
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

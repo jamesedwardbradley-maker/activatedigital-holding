@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "A finished leather shoe is not brought into EUDR scope merely because it contains cattle leather. The 2026 Annex I amendment **deleted the former cattle hide and leather entries `ex 4101`, `ex 4104` and `ex 4107`**.",
- "last_verified": "2026-09-20",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-12",
- "dateModified": "2026-09-20",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+   "name": "Regulation (EU) 2023/1115 and Annex I"
+  },
   {
    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
    "name": "Commission Delegated Regulation (EU) 2026/2102 amending Annex I"

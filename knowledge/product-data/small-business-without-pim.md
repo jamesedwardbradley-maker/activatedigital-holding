@@ -1,7 +1,7 @@
 # How to Organise Product Data Without a PIM: A Small-Business Operating Model
 
 Source: https://activatedigital.ai/knowledge/product-data/small-business-without-pim
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: How a small ecommerce business can govern product data across Shopify, spreadsheets, shared files and supplier evidence without assuming enterprise software.
 
 ## In 60 seconds
@@ -104,7 +104,7 @@ The business owner of a fact can be a person even where the system of record is 
 
 Do not fill missing values with estimates unless the method and status of the estimate are explicit and appropriate. An unknown with a next action is safer than false precision.
 
-That is the whole idea behind a governed record: [each value keeps the file it was read out of](https://activatedigital.ai/#how), so the evidence does not have to be found again later.
+That is the whole idea behind a governed record: [each value keeps the file it was read out of](https://activatedigital.ai/#how-it-works), so the evidence does not have to be found again later.
 
 ## Keep the evidence with the fact
 

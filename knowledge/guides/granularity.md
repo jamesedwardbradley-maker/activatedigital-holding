@@ -1,19 +1,19 @@
 # How many passports a range needs, and why it is not settled
 
 Source: https://activatedigital.ai/knowledge/guides/granularity
-Last verified: 28 August 2026
-Summary: The framework offers three answers and picks none of them. It leaves the choice between model, batch and item to the product act covering each group of goods, and no such act has been adopted for textiles. The registry that has been built assumes the same three levels and requires them to be linked, so the ladder now has a legal shape with the textile rung still empty. What none of the three contains is a variant level, and that is where the model breaks.
+Last verified: 28 November 2026
+Summary: ESPR Article 9 leaves the choice of model, batch or item level to the applicable product rules. These legal levels do not necessarily match a shop’s catalogue hierarchy. Recital 33 describes a model through shared technical characteristics and a shared model identifier, so a commercial variant may need its own model identity where relevant characteristics differ. A catalogue label alone does not settle the legal level.
 
 ## In 60 seconds
 
 The level has not been decided for textiles. The framework sets the choice out and hands it to the product act covering a group of goods, and no such act has been adopted for textile products. Anybody quoting you a number of passports for your range is quoting an assumption, including anybody quoting you a small one.
 
 - ESPR Article 9 names model, batch and item and leaves the choice to the product act. None of the three is a variant level.
-- The textile DPP delegated act is planned for **Q4 2027** and has not been adopted.
+- The textile DPP delegated act is indicated for 2027 in Commission planning and has not been adopted.
 - Under Regulation (EU) 2026/1778 Article 8, a product caught by rules at different levels is registered at the most granular level, with item, batch and model linked.
 - Adopted regimes differ: detergents and toys are model-level by default, batteries are hybrid and construction products use product type.
-- On one assumed style of 1,200 garments the count runs from 1 passport at model level to 1,200 at item level. That is an illustration, not a measurement.
-The three candidates are the model, the batch and the item. They are not three ways of describing the same thing, and on an ordinary range they differ by three orders of magnitude. Two things have hardened since this page was first written, and they pull in different directions. The registry that has been built assumes the same three levels and requires a business to link them where more than one exists, so the ladder now has a legal shape with the textile rung still empty. And the number of identifiers sitting underneath that ladder turns out not to be a modelling choice at all.
+- The number of records depends on the applicable passport level, relevant technical characteristics, batches and individual items.
+The framework names model, batch and item as possible passport levels. A commercial style may map to more than one model where relevant technical characteristics differ. The applicable product rule must choose the required level; the registry rules govern links where registrations at multiple levels apply.
 
 ## What is established, claim by claim
 
@@ -24,22 +24,22 @@ Claims about passport granularity, with the state of each and what it rests on.
 | Claim | State | What it rests on |
 |---|---|---|
 | The framework names three levels and leaves the choice to the product act | In force | Read at the consolidated text of the framework. It is the sentence the rest of this page turns on. |
-| A registration is made at model, batch or item level, with those registrations linked to each other where more than one of the levels exists | In force | The implementing regulation establishing the registry, read at article level in August 2026. Its internal numbering has not been checked against the Official Journal PDF, so the provision is named here by what it does and no number is published for it. |
+| A registration is made at model, batch or item level, with those registrations linked to each other where more than one of the levels exists | In force | Commission Implementing Regulation (EU) 2026/1778, Article 8, checked against the Official Journal. It governs the Registry configuration and cross-rule granularity; the product act still chooses the required level. |
 | Each style, colour and size variation is a distinct identifier | Scheme rule | The numbering scheme's own management standard, whose worked example turns on exactly this case. It binds because catalogues and selling channels apply it, not because any instrument requires it. |
 | None of the three levels is a variant level | In force | The same provision that names the three. It lists model, batch and item and nothing between them, which is a property of the text rather than an inference from it. |
-| Granularity should follow the traceability practice already in use | Proposed | The study written to inform a decision that has not been taken, read in part at its own address. It is a proposal in a preparatory document, which is a different kind of thing from a rule. |
+| Granularity should follow the traceability practice already in use | Proposed | The May 2026 JRC-hosted textile study, sections 9.1–9.2, is preparatory analysis rather than an adopted product requirement. |
 | The level that will apply to textile products | Not yet set | It arrives with the product act, along with the data, the carrier and who may write to the record. Nothing before that act fixes it. |
-| Whether model means the style or the sellable variant | Unknown | Not defined in the provisions we read, and we did not reach the annexes. This ambiguity carries the largest arithmetic consequence on the page. |
+| Whether model means the style or the sellable variant | Unknown | ESPR Recital 33 describes a model by shared technical characteristics and model identifier. A commercial style or variant is not automatically the legal model; the applicable product measure and actual characteristics decide the mapping. |
 
 Two of those rows use unresolved language on purpose. Where we cannot settle a claim we say so and record where we looked, and the method behind that is set out on [how we know](https://activatedigital.ai/knowledge/evidence).
 
 ## The registry already assumes the ladder
 
-The strongest thing that has changed here is not an opinion about which level will win. It is that a working registry has been built on the assumption that all three exist.
+The Registry legislation supports model, batch and item relationships, but does not choose a textile level.
 
-The registry confirms that the three levels are a real structure rather than a drafting convenience, because a system has been built that accepts records against each of them. It also confirms that they are expected to coexist, which is a different thing from choosing one: a business may end up holding a model record and item records underneath it, joined. What it does not do is pick a level for textiles, and reading it as though it had is the commonest error currently in circulation about this instrument.
+Article 8 of the Registry implementing regulation provides for model, batch and item levels and links where applicable. The product-specific rule chooses the required level; the Registry does not choose one for textiles.
 
-The consequence lands before any product act does. If you hold batch information with no reliable way to say which model it belongs to, you are not merely undecided about a level, you would fail a linking requirement that is already in force for anybody registering. What a registration contains, and what a business has to be before it can make one at all, is set out on [registering a passport](https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry).
+If an applicable rule requires registration at multiple levels, the Registry arrangement can require links between those records. Retain the model–batch–item relationships now so they can be used if relevant. See [registering a passport](https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry) for the actual process.
 
 ## The Registry implements the ladder, but the product rule chooses the rung
 
@@ -53,65 +53,50 @@ The current Commission interface illustrates why **UI state is not the same thin
 
 For the current registration journey use [How to register a DPP in the EU Registry](https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry), and for the wider picture the [Registry Operational State Snapshot](https://activatedigital.ai/knowledge/regulation/where-passport-data-lives#operational-state).
 
-## The arithmetic, and the half of it that is not yours to choose
+## Count the records after mapping the product
 
-The gap between the levels is easiest to see on a single style, and the arithmetic below is an illustration rather than a measurement. Take one style sold in five sizes and six colours, produced in two runs, with 1,200 garments made in total. Those numbers are assumed because they divide cleanly. They are not drawn from anybody's catalogue and nothing in the table is a finding.
+The framework permits a product rule to require passports at model, batch or item level. A commercial style, size or colour is not itself a fourth legal level. To estimate a record count, first map the range to models using relevant technical characteristics, then identify the production batches and individual items that the applicable rule requires.
 
-An illustration on an assumed range shape: one style, five sizes, six colours, two production runs and 1,200 garments. Every count follows from those assumptions and none of it is a measurement.
-
-| Level, as read | What one passport would cover | Passports for this one style |
-|---|---|---|
-| Model, read as the style | Every garment of that style, whatever its size or colour. | 1 |
-| Model, read as the sellable variant | One size in one colour, across both production runs. | 30 |
-| Batch | One production run of one sellable variant. | 60 |
-| Item | One physical garment. | 1,200 |
-
-The outer spread is between one record and 1,200. The more awkward spread is the one inside the first two rows, where the same word produces either one passport or thirty depending on what a model is taken to mean. That ambiguity deserves more attention than it gets, because it sits inside the answer most people assume is the safe one.
-
-**The thirty is not a modelling choice.** It is imposed by the numbering scheme's own management standard, whose worked example makes each style, colour and size variation a distinct identifier. A business does not decide whether a size and a colour need separate identifiers any more than it decides its own postcode. That settles half of the argument this page is having: the identifier count for a given catalogue is a scheme rule, and a vendor arguing about it with you is arguing about the wrong document. What that standard asks, what allocation costs and why the answer depends on which country allocated the numbers is set out under [identifiers](https://activatedigital.ai/knowledge/fields/identifiers).
-
-The two questions still have two different answers. Identifier allocation follows the scheme and what the selling channels enforce. Passport granularity follows the product act. It may land on the same unit as the identifier and it may not, and treating the identifier count as the passport count builds an assumption into the plan at exactly the point where the plan becomes expensive to change, because carriers get printed onto goods that then go into circulation.
-
-None of this changes the amount of information a garment needs behind it. A composition is one fact whether it is published once or twelve hundred times, and [a worked passport](https://activatedigital.ai/knowledge/passport) shows what one of those records holds. What the level changes is how many records exist, how many carriers get printed, how long the records have to be kept reachable and what happens when one of them turns out to be wrong.
+GS1 identifier allocation and passport level are related but separate decisions. A sellable variant may require its own trade item identifier under the applicable scheme rules without automatically becoming a distinct DPP model. Document both mappings before accepting a per-passport price or printing a carrier.
 
 ## The level that is missing, and what it costs
 
-Model, batch and item contain no variant level. A model is a style. A batch is a production run. An item is one physical garment. A colourway is none of those three, and that is where the model breaks in ordinary use rather than in a hard case.
+A model groups products with the same relevant technical characteristics and model identifier. A commercial style or colourway may map to one model or to different models depending on those characteristics and the applicable product rules. Batch and item identity add production-run and individual-product detail; the catalogue label alone does not create a separate legal passport level.
 
-The failure looks like this. One style is made in six colours, and a claim is true of some of them and not the others: [recycled content](https://activatedigital.ai/knowledge/fields/recycled-content) in the black but not the ecru, a certificate that covers one dyehouse, a substance restriction met by four finishes out of six. At model level the record has two options and both are wrong. It can assert of the whole style what is true of part of it, which overstates. Or it can drop the claim entirely, which loses a fact the business paid to establish and can prove.
+A claim may apply to some colourways, batches or items and not others: [recycled content](https://activatedigital.ai/knowledge/fields/recycled-content) in one material, for example, or a certificate covering one dyehouse. Map the claim to the products and evidence it actually covers. Where relevant technical characteristics differ, separate model identifiers may be needed; a catalogue style alone does not establish a shared model.
 
-The batch level does not rescue it, because the join is lossy in the direction that matters. Reading upward is easy: from a batch you can always say which model it belongs to. Reading downward is the hard direction, and it is the one a passport needs. From a model record, or from a garment in a customer's hand, you cannot say which run it came out of unless something was captured at the item at the time it was made. So a claim that is true of one run cannot be attached after the fact to the units that came out of it.
+Batch-level information can distinguish production runs when the business has recorded which units belong to each batch. If that link was never captured, a later claim about one run may not be traceable to particular units. The data model should preserve the relationships needed by the applicable product rule and the claim being made.
 
-What survives that is item-level credentials, which is the most expensive answer on the page and the one nothing has yet required. A per-variant claim has no clean representation in a structure built from models, batches and items. Three routes lead out of it: hold the claim at the item, split the model so that each colourway is its own model, or stop making the claim. Most catalogue systems have already pushed businesses part of the way down the second route by putting the identifier on the variant and the descriptive fields on the product, which is why the split feels natural in a shop and awkward in a passport. Where those fields sit in one common system is worked through under [Shopify](https://activatedigital.ai/knowledge/guides/shopify).
+A claim scoped to a commercial variant can be represented through the appropriate model, batch or item relationships when those relationships match the relevant technical characteristics and evidence. If the mapping is uncertain, qualify or withhold the claim until its product scope is established. Catalogue systems often hold identifiers and descriptive facts at different levels. Check those mappings before publishing a model, batch or item claim; the practical field placement is explained under [Shopify](https://activatedigital.ai/knowledge/guides/shopify).
 
-None of that is an argument for buying item-level identity now. It is an argument for knowing, before anybody quotes you, which of your claims are true of a whole style and which are true of part of one. That inventory takes an afternoon and costs nothing. It is also the thing that decides whether the cheapest level is available to you at all.
+None of that is an argument for buying item-level identity now. It is an argument for knowing, before anybody quotes you, which of your claims are true of a whole style and which are true of part of one. The time and cost of that inventory depend on the records and evidence already available. It is also the thing that decides whether the cheapest level is available to you at all.
 
 ## What a price per passport is actually pricing
 
-A price expressed per passport is a price for a quantity nobody has fixed. The quantity moves by three orders of magnitude between the answers on this page, and the reader is the party carrying that risk.
+A price expressed per passport depends on the applicable level and on how many model, batch or item records the product range needs. Ask what quantity the quote assumes.
 
-The nearest thing to a published price in this territory is identifier allocation. Across the national member organisations of the numbering scheme whose fee pages we read, one prices by turnover band with an allocation capacity attached, one prices by capacity band combined with turnover and one states its fee as independent of the number of codes altogether. Not one of the three prices an identifier individually.
+Identifier allocation is only one part of the cost. Fees vary by issuing organisation and allocation plan; a scheme fee is not a price for preparing, hosting or maintaining a compliant passport.
 
 We went looking for a published self-serve price per unit for passport preparation from a European provider and did not find one. That is a statement about where we looked rather than a claim that none exists anywhere. It is consistent with what the published cost material does show, which is pricing by subscription and by band, and the figures that do exist are set out with their publishers on [what the work costs](https://activatedigital.ai/knowledge/guides/cost).
 
 ### The gradient across the three levels
 
-Cost does not rise evenly as you go down the ladder, and it is more useful to know the shape than a number nobody has measured. Published here as a shape, because the material we read carries fee structures rather than prices per product, and because no cost per product for this work appears anywhere on this site.
+Cost can change with the number of identifiers, carriers, records and corrections. The direction and size depend on the service architecture and quote; the following are cost drivers to test, not measured multipliers.
 
-- **The evidence half is close to flat.** A composition, an origin and a supplier document are the same facts at model, batch and item level. Establishing them once is most of the work and it does not multiply.
+- **The evidence half is close to flat.** Composition, origin and supplier evidence must be scoped to the products they actually cover. They may be shared at model level or differ by batch or item; do not assume one record proves every unit.
 - **The identifier and carrier half rises with the count.** Allocation, artwork, printing and the checking that goes with them all move with how many distinct things exist, which is exactly the dimension the scheme rule above has already settled for identifiers.
-- **Keeping and correcting rises fastest.** A wrong value in one model record is one correction. The same wrong value at item level is a correction exercise across everything already in circulation, and carriers already printed cannot be recalled.
-If the model level holds for textiles, an item-level commercial argument has no basis in the regulation. It may still have a basis in something else, in anti-counterfeit work, in warranty, in a service a business wants to offer, and those are real reasons that should be argued on their own merits. What they are not is a compliance requirement, and a proposal that presents them as one is describing a decision that has not been taken.
+- **Keeping and correcting rises fastest.** The number and scope of corrections depend on how records inherit facts and how the service versions them. Printed carriers may continue to resolve to corrected records if the identifier and resolver remain available; check the actual carrier design.
+If a future textile measure chooses model level, a separate item-level commercial argument would need its own justification. It may still have a basis in something else, in anti-counterfeit work, in warranty, in a service a business wants to offer, and those are real reasons that should be argued on their own merits. What they are not is a compliance requirement, and a proposal that presents them as one is describing a decision that has not been taken.
 
 Three questions for any quote priced per unit, including one from us
 
-Which level does the price assume, and which document says so. What happens to the price if the act picks a different level from the one it assumes. And is the unit being counted the number of styles, the number of sellable variants or the number of garments, given that those three differ by three orders of magnitude on the same range. A quote that cannot answer the third question is not a quote, and this applies to anything this business puts in front of you as much as to anybody else's proposal.
+Which level does the price assume, and which document says so. What happens to the price if the act picks a different level from the one it assumes. And is the unit being counted a commercial style, a sellable variant, a model, a batch or an individual item? Those counts can differ substantially and must be defined for the actual range. A quote that cannot answer the third question is not a quote, and this applies to anything this business puts in front of you as much as to anybody else's proposal.
 
 ## What has been proposed, and what a proposal is
 
 A study prepared to inform the textile decision is the document everybody quotes here, and it is worth reading. What we read in it does not fix a level. It sets out the same three levels the framework names, and it says that where possible the granularity required should be aligned with the traceability practice already established in the value chain. That is a proposal about method rather than a proposal of an answer. Either way a preparatory study exists to be argued with, and the act it informs may take it up, vary it or set it aside.
 
-Two things circulating as findings from that study are held back here. We could not obtain the sections that would carry a proposed level for apparel, so this page attributes no level to it. The other is a claim that the study's identification block names a serialised trade item number, an identifier that distinguishes one physical article from another. In the part we read it does not. The identification concepts there are a [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers), a unique operator identifier and a unique facility identifier, with no serialised form specified.
+The [May 2026 JRC textile study](https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf) is accessible and its granularity discussion in sections 9.1–9.2 can be read. It explores options rather than establishing a legally required apparel level. Its identifier discussion does not by itself require a serialised trade item number; see [the three identifiers](https://activatedigital.ai/knowledge/fields/the-three-identifiers).
 
 The sector's trade association has published a position on granularity as well. An industry position is evidence about what part of an industry is asking for, and it is never evidence about what an act will require. Both of those documents are useful for understanding the argument. Neither of them ends it.
 
@@ -121,11 +106,11 @@ Timing gets merged into this argument constantly. An act being adopted is not an
 
 An open question is not a reason to wait, because almost all of the preparatory work is the same under all three answers. The exceptions are the decisions that are hard to reverse, and those are the ones worth holding.
 
-- **Record every fact at the level it is actually true.** A composition belongs to the style. A dye lot belongs to a run. A wear mark belongs to one garment. Facts filed where they belong can be rendered at whichever level the act picks, and facts flattened onto the wrong unit have to be collected again.
-- **Write down which of your claims are true of part of a style.** That list is the variant gap in your own catalogue, and it is the input to every later decision about level. It costs nothing to make now and it cannot be reconstructed later from records that never carried it.
+- **Record every fact at the level it is actually true.** A composition may vary within a style; record it at the level supported by the actual fabric and production evidence. A dye lot belongs to its run and a wear mark to one garment. Facts filed where they belong can be rendered at whichever level the act picks, and facts flattened onto the wrong unit have to be collected again.
+- **Write down which of your claims are true of part of a style.** That list is the variant gap in your own catalogue, and it is the input to every later decision about level. Record this alongside the existing catalogue while the underlying evidence is available; the effort depends on the quality of those records.
 - **Keep the unit you sell apart from the unit you record.** They are separate columns in the same spreadsheet and they answer to separate rules. Merging them is the cheapest mistake to make now and one of the more expensive to unpick later.
 - **Make sure a batch record can always name its model.** Linking upward is already required of anybody registering at more than one level, and it is far easier to capture at the time than to reconstruct.
-- **Do not print anything that assumes an answer.** A carrier on goods in circulation cannot be recalled, and a serialised carrier commits you to a level before anybody has chosen one.
+- **Avoid printing a carrier design that assumes an answer.** A printed carrier may be hard to replace. Check the proposed identifier, resolver and future product rule before printing a design that assumes item-level serialisation.
 None of that is wasted if the act picks a level nobody expected. That is the test worth applying to any preparation you are asked to pay for now: whether it survives all three answers, or whether it quietly bets on one.
 
 A textile record that [keeps each fact at the level it is true](https://activatedigital.ai/textile-digital-product-passport-software) can be rendered at whichever level the act picks.
@@ -226,7 +211,7 @@ The construction system still needs delegated implementation. But the legal arch
 
 ## Textiles: final granularity is not yet known
 
-The textile DPP delegated act is planned for Q4 2027 and has not been adopted.
+The textile DPP delegated act is indicated for 2027 in Commission planning and has not been adopted.
 
 The JRC's May 2026 preparatory work explores a mixed architecture in which different information may sit naturally at different levels.
 

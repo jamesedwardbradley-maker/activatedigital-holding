@@ -10,13 +10,48 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1 conformant resolver standard, at the reference site"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/",
+   "name": "GS1 Digital Link URI Syntax standard"
+  },
+  {
+   "url": "https://www.iso.org/standard/85540.html",
+   "name": "ISO/IEC 18975, encoding and resolving identifiers over HTTP"
+  },
+  {
+   "url": "https://ecobalyse.beta.gouv.fr/",
+   "name": "Ecobalyse, the French government textile environmental calculator"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/affichage-environnemental-vetements",
+   "name": "French ministry's explanatory page"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/2025%20_%2009_30%20Notice%20m%C3%A9thodologique%20r%C3%A9glementaire_V0.pdf",
+   "name": "method notice, version V0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": "GS1 General Specifications, release 26.0"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
+  "https://activatedigital.ai/knowledge/glossary#echa",
   "https://activatedigital.ai/knowledge/glossary#gs1",
   "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
   "https://activatedigital.ai/knowledge/glossary#gtin",
   "https://activatedigital.ai/knowledge/glossary#resolver",
-  "https://activatedigital.ai/knowledge/glossary#serialisation",
+  "https://activatedigital.ai/knowledge/glossary#scip",
   "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
  ],
  "watch": [],

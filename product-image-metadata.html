@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-<script src="/assets/outage.js?v=392d046b"></script>
 <meta charset="utf-8"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Product Image Metadata Tool</title>
@@ -397,7 +396,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 .ps-close a.ps-b-ghost:hover{background:rgba(255,255,255,.08)}
 </style>
 <link rel="stylesheet" href="/assets/cta-components.css?v=5872d9e7">
-<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="stylesheet" href="/assets/site-experience.css?v=046f6df5">
 </head>
 <body>
 <a class="ps-skip" href="#main">Skip to content</a>
@@ -547,7 +546,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 <!--/kx-nav-knowledge-->
     </nav>
   <div class="sig-mob"><a class="sig-mob-cta" href="/workspace">Open Workspace</a><a href="/account">Your account</a><a href="/partners">Partner Hub</a><a href="/products">All products</a><a href="/about#contact">Talk to us</a></div>
-</aside>
+  </aside>
 </header>
 <main class="ps ps-util" id="main" data-ad-m="product-surface" data-ad-surface="PRODUCT_UTILITY" data-ad-product="image_metadata">
 <div class="ps-fold">
@@ -556,7 +555,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
     <p class="ps-eb">Image metadata</p>
     <h1>Put product identity inside the image. <span>Nothing about it looks different.</span></h1>
     <p class="ps-sup">The identity travels with the file, so a machine reading the picture can tell you which product it is. <a href="/knowledge/guides/ai-agent-act-on-specific-product">Helping an agent act on a specific product</a></p>
-    <div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="primary-cta" data-ad-action="image_metadata.use" data-ad-product="image_metadata" data-ad-impression>Add product identity</a></div>
+    <div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="primary-cta" data-ad-journey-step="hero" data-ad-action="image_metadata.use" data-ad-product="image_metadata" data-ad-impression>Add product identity</a></div>
     <p class="ps-note">Runs in your browser. The image does not leave it.</p>
   </div>
   <div><figure class="ps-pic"><img sizes="(max-width: 1023px) 90vw, 580px" src="/assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.webp" alt="A phone scans the QR code on the tag of a denim jacket while a man and his daughter look on in a clothing shop." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w320.webp 320w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w640.webp 640w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.w960.webp 960w, /assets/editorial/product-identity/shop-clothing-denim-jacket-tag-qr-scan-01.webp 1376w"><figcaption class="ps-chip"><span>Inside the image</span><b>GTIN and Digital Link written in</b></figcaption></figure></div>
@@ -568,18 +567,18 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 <section class="ps-sec ps-det"><div class="ps-in"><div><h2 class="ps-h2">Image metadata questions</h2></div><div><div class="ps-rows"><div><b>Does the picture change?</b><span>No. Only the metadata around the image data changes, so it looks exactly as it did.</span></div><div><b>Is my image uploaded?</b><span>No. It is read and rewritten in your browser, and you download the new file.</span></div><div><b>Do I need a GTIN?</b><span>No. A GTIN is what makes the identity unambiguous, so add it if the product has one. <a href="/gtin-checker">Check it first</a></span></div><div><b>Will it survive being uploaded somewhere?</b><span>Not always. Many platforms re-encode images and strip metadata on the way through. Upload the file where you need it, download what the platform serves back and run that through the <a href="/inspect-product-image">image inspector</a> to see what survived.</span></div><div><b>Why put identity in an image at all?</b><span>Pictures get copied, shared and passed to software a long way from the page they came from. Identity inside the file lets whatever finds the picture tell which product it shows and where its record lives.</span></div></div><ul class="ps-ev"><li><a href="/knowledge/guides/ai-shopping-agents-product-data">What product data AI shopping agents need&nbsp;&rarr;</a></li></ul></div></div></section>
 <section class="ps-sec ps-trust"><div class="ps-in"><div><h2 class="ps-h2">What this tool settles</h2><p>It runs where you are, on what you give it, and tells you the answer immediately. No account, no upload and no record kept.</p></div><aside class="ps-lim"><b>What it does not settle</b><p>Metadata can be stripped. Platforms re-encode images and many remove everything on the way through, so treat this as identity that survives where it survives, not as permanent. <a href="/knowledge/evidence/what-a-scan-tells-you">What a machine can actually read</a></p></aside></div></section>
 <section class="ps-tools"><div class="ps-in"><div class="box"><p><b>Free tools</b><span>No account, no card. Use them now.</span></p><div><a href="/gtin-checker" data-ad-m="tools-strip">GTIN Checker</a><a href="/gs1-digital-link-generator" data-ad-m="tools-strip">Digital Link</a><a href="/dpp-readiness-checker" data-ad-m="tools-strip">Passport Readiness</a><a href="/inspect-product-image" data-ad-m="tools-strip">Image inspector</a><a class="is-all" href="/products" data-ad-m="tools-strip">All products</a></div></div></div></section>
-<section class="ps-close"><div class="ps-in"><div class="box"><h2>Check it survived</h2><p>Run the file back through the inspector and see what a machine still reads. <a href="/inspect-product-image">Inspect an image</a></p><div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="final-cta" data-ad-action="image_metadata.use" data-ad-product="image_metadata">Add product identity</a><a class="ps-b ps-b-ghost ad-passport-start" href="/workspace?upload=1" data-ad-m="close-publish">Publish a passport now</a></div></div></div></section>
+<section class="ps-close"><div class="ps-in"><div class="box"><h2>Check it survived</h2><p>Run the file back through the inspector and see what a machine still reads. <a href="/inspect-product-image">Inspect an image</a></p><div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="final-cta" data-ad-journey-step="closing" data-ad-action="image_metadata.use" data-ad-product="image_metadata">Add product identity</a><a class="ps-b ps-b-ghost ad-passport-start" href="/workspace?upload=1" data-ad-m="close-publish">Publish a passport now</a></div></div></div></section>
 <!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try-->
 </main>
 <footer class="sg-foot">
   <p class="sg-foot-ttl">Standards and regulation we reference</p>
   <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
 </footer>
-<script src="/assets/site-header.js?v=df909a6b"></script>
-<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/site-header.js?v=5bc8cdd0"></script>
+<script src="/assets/signal-auth.js?v=9e0092e9"></script>
 <script src="/assets/tools.js?v=77ee2772"></script>
 <script>(function(){{var m=document.querySelector("[data-ad-tool]");if(m&&window.ADTools){{ADTools.open(m.getAttribute("data-ad-tool"),m);}}}})();</script>
-<script defer src="/assets/analytics.js?v=4c9834a6"></script>
-<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+<script defer src="/assets/analytics.js?v=d97baad1"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics and advertising cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. If you accept, Google may also use this data to measure and personalise advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
 </body>
 </html>

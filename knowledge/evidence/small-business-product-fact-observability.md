@@ -1,7 +1,7 @@
 # Which Product Facts Can a Small Business Verify Itself?
 
 Source: https://activatedigital.ai/knowledge/evidence/small-business-product-fact-observability
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: Separate public, internal, supplier-held and not-reliably-measurable product facts, and understand what each evidence source actually proves.
 
 ## In 60 seconds

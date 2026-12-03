@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "timeline",
  "direct_answer": "There is **no single EU Digital Product Passport deadline**. Different laws and product groups move on different tracks.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -49,6 +49,22 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), especially Articles 9–13 and Annex III"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries, Articles 77–78 and Annex XIII"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants, Articles 21–25 and 37"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj",
+   "name": "Regulation (EU) 2025/2509 on toy safety, Articles 19–23, 49 and 59"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "ESPR and Energy Labelling Working Plan 2025–2030, COM(2025) 187 final"
   },
@@ -71,6 +87,14 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "European Commission, The Digital Product Passport Registry is now live, 20 July 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 on the DPP Registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised DPP standards:"
   }
  ],
  "glossary_terms": [

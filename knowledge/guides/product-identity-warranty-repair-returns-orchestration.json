@@ -5,16 +5,22 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Yes. A persistent product identity can act as the join key across warranty, repair, recall, parts, service history and returns systems. But the identifier should not become the master truth for every underlying fact. A safe system keeps product identity, claimant relationship, entitlement, evidence, policy and action authority separate, and it must be able to return **unknown** or **review** when the required proof is missing.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/guides/product-identity-warranty-repair-returns-orchestration#legislation-32019l0771",
    "celex": "32019L0771",
    "name": "Directive (EU) 2019/771, Directive 2011/83/EU and Directive (EU) 2024/1799 for the separation and jurisdictional nature of statutory rights, withdrawal and repair obligations.",
    "legislationDate": "2019-05-20"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/right-to-repair#legislation-32024l1799",
+   "celex": "32024L1799",
+   "name": "Directive (EU) 2024/1799",
+   "legislationDate": "2024-06-13"
   }
  ],
  "primary_sources": [
@@ -23,8 +29,28 @@
    "name": "GS1 Digital Link URI Syntax 1.7.0 and GS1 Resolver Standard for machine-resolvable identity and link discovery, not entitlement."
   },
   {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "https://ref.gs1.org/standards/resolver/"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2019/771/oj",
+   "name": "Directive (EU) 2019/771, Directive 2011/83/EU and Directive (EU) 2024/1799 for the separation and jurisdictional nature of statutory rights, withdrawal and repair obligations."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1799",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1799"
+  },
+  {
    "url": "https://www.servicenow.com/docs/r/manufacturing/warranty-claims-SOAP-API.html",
    "name": "ServiceNow warranty claims, RMA orchestration and AI-agent release material for production workflow patterns and human handoff."
+  },
+  {
+   "url": "https://www.servicenow.com/docs/r/zurich/order-management/sales-and-order-management/return-merchandise-authorization.html",
+   "name": "https://www.servicenow.com/docs/r/zurich/order-management/sales-and-order-management/return-merchandise-authorization.html"
   },
   {
    "url": "https://developer.ebay.com/api-docs/buy/browse/types/gct:CompatibilityResponse",
@@ -35,8 +61,36 @@
    "name": "First-party service documentation from Ford service history, Ford recalls, Apple Parts and Service History, Apple Repair Assistant, Samsung SmartThings Home Care, Tesla service visits and Tesla remote diagnostics for deployed workflow patterns."
   },
   {
+   "url": "https://www.ford.co.uk/support/how-tos/recall/recalls-and-faqs/is-there-a-recall-on-my-ford-vehicle",
+   "name": "https://www.ford.co.uk/support/how-tos/recall/recalls-and-faqs/is-there-a-recall-on-my-ford-vehicle"
+  },
+  {
+   "url": "https://support.apple.com/en-gb/102658",
+   "name": "https://support.apple.com/en-gb/102658"
+  },
+  {
+   "url": "https://support.apple.com/en-gb/120579",
+   "name": "https://support.apple.com/en-gb/120579"
+  },
+  {
+   "url": "https://www.samsung.com/us/support/answer/ANS10006855/",
+   "name": "https://www.samsung.com/us/support/answer/ANS10006855/"
+  },
+  {
+   "url": "https://www.tesla.com/en_GB/support/service-visits",
+   "name": "https://www.tesla.com/en_GB/support/service-visits"
+  },
+  {
+   "url": "https://service.tesla.com/en-US/remote-connections-diagnostics",
+   "name": "https://service.tesla.com/en-US/remote-connections-diagnostics"
+  },
+  {
    "url": "https://www.nhtsa.gov/recalls",
    "name": "NHTSA recalls and NHTSA datasets/APIs for the boundary between authoritative recall data and downstream service execution."
+  },
+  {
+   "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+   "name": "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
   },
   {
    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000156/f-20260630.htm",
@@ -45,6 +99,14 @@
   {
    "url": "https://doi.org/10.1108/IJPDLM-10-2020-0334",
    "name": "Peer-reviewed research on footwear returns, remote diagnosis simulation and manufacturer-agnostic appliance monitoring for bounded economics and counterevidence."
+  },
+  {
+   "url": "https://doi.org/10.1007/s10696-026-09661-w",
+   "name": "https://doi.org/10.1007/s10696-026-09661-w"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.procir.2024.12.036",
+   "name": "https://doi.org/10.1016/j.procir.2024.12.036"
   }
  ],
  "glossary_terms": [

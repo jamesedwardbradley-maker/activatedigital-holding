@@ -1,7 +1,7 @@
 # What Goes in an EUDR Due Diligence Statement, and What Stays Behind It?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-due-diligence-statement
-Last verified: 12 September 2026
+Last verified: 3 December 2026
 Summary: The statement is what you submit before placing or exporting. The Article 9 information is what you collect and keep. Two five-year clocks, two events.
 
 ## In 60 seconds
@@ -89,7 +89,7 @@ Recheck if:
 - Article 33 is amended, or the Commission publishes binding technical specifications for
 the information system that change what a submission contains.
 
-**Last verified 12 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

@@ -8,11 +8,11 @@ Summary: One garment, one passport, with the rows that resolved and the rows tha
 
 This is an annotated example of a textile passport: one garment, the rows that resolved and the rows that did not, sitting next to each other. The merchant, the garment and every value in it are invented, including the identifier.
 
-- The empty rows are empty for five distinct reasons: a supplier who has not answered, a structural dead end, a standards committee, a commercial arrangement and an undecided market list.
-- Composition and weight sit under four modelled rows. If either is wrong, those rows are wrong and still render.
-- The carbon figure, 7.72 kg CO2e, is Ecobalyse's answer at version 7.0.0: modelled rather than measured and French rather than European.
-- No agreed method for scoring textile recyclability exists yet, so the recyclability row is not published.
-- We publish no scan rate. Field measurements with real populations span roughly three orders of magnitude.
+- The empty rows show different gaps: missing evidence, an unverified SCIP notification, an assessment without established inputs or method, an unconfirmed repair arrangement and an undecided market list.
+- Composition and net product mass can be relevant inputs to modelled results. Each method needs its own input and scope checks.
+- The displayed environmental numbers, including 7.72 kg CO2e, are invented illustrative values. They are not outputs from a reproduced calculation.
+- The recyclability row is unpublished because this specimen lacks an established applicable method, scenario and the necessary inputs.
+- This invented record establishes no scan rate, engagement, conversion, loyalty or revenue effect.
 What is real is the shape: the five groups, the rows, the resolution states and the kinds of reason that sit on an empty row.
 
 ## What you are looking at, and what you are not
@@ -43,7 +43,7 @@ The framework points the same way. Its duty is that the information is reachable
 
 The uses with the best evidence behind them on this site are machine reads rather than human ones. A validator checking the shape of a declared attribute before a listing goes live, an enforcement check run against a value somebody published, a partner asking for a file rather than a link: none of those needs a shopper to open this page, and each of them works better the more boring and correct the record is. That is a statement about where the evidence on this site sits rather than a claim that no consumer ever reads a passport.
 
-**What this page is not evidence of.** It is not evidence that passports drive engagement, conversion or loyalty. Nothing here should be quoted as though it were. We publish no scan rate, because there is no such thing as the rate to publish: the field measurements that carry real populations behind them span roughly three orders of magnitude, and what moves the number is device friction and whether the scan is worth anything to the person doing it. [What a scan actually tells you](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you) sets out the measurements with their populations and refuses to average them.
+**What this page is not evidence of.** This invented passport is not evidence that passports drive engagement, conversion or loyalty. It establishes no scan rate or revenue effect. For the separate evidence question, read [What a scan actually tells you](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you).
 
 So the question about a passport programme isn't how many people opened it. It's whether the values are correct, whether they are reachable and whether somebody named is answerable for each of them. All three are measurable by the party doing the work, which is the whole difference between a compliance record and a campaign.
 
@@ -109,7 +109,7 @@ Six digits, offered from a fetched nomenclature and checked against it. Never te
 - Fibre compositionResolved
 Cotton 100%
 
-Read from a structured field rather than from the description. Ecru is declared as the colour, so it is not read as a fibre name, which it also is. Several rows below inherit this denominator, and the tolerances that decide whether a stated composition survives analysis are on [fibre composition](https://activatedigital.ai/knowledge/fields/fibre-composition).
+In this invented record, Cotton 100% comes from a structured composition field rather than descriptive copy. Ecru is the supplied colour, not an Annex I fibre name. Keep the stated component and fibre-mass basis with the composition; net garment mass is a separate input. See [fibre composition](https://activatedigital.ai/knowledge/fields/fibre-composition) for legal names, component scope and analytical tolerances.
 
 - Country of originResolved
 PT
@@ -119,7 +119,7 @@ Recorded from the store, never searched for and never adjudicated. Where variant
 - Product weightResolved
 0.412 kg
 
-Net product mass, without packaging. Seven kinds of mass exist and only this one publishes. Where a merchant says their weights include packaging, the value is withheld rather than adjusted, because there is no tare table behind an adjustment and an invented one would propagate into four calculated rows.
+The example's 0.412 kg is net product mass, excluding packaging. If a supplied weight includes packaging, obtain the net mass or an evidenced tare rather than inventing an adjustment. A calculation can use mass only on the basis its method requires; an invented tare can distort any result that uses that input.
 
 - Care instructionsResolvedPartial
 Machine wash 30, do not tumble dry, warm iron
@@ -143,32 +143,32 @@ empty
 
 No certificate number was supplied. Having no certificate is entirely lawful, so this row never shares a visual treatment with a legal duty that has not been met. Where a number is supplied it is checked against the scheme's own register, and the answer recorded is that a certificate exists, who checked and when, rather than that the product is certified.
 
-Modelled impact
+Modelled impact: illustrative values
 
-- Carbon footprintResolvedModelled
-7.72 kg CO2e
+- Carbon footprintIllustrativeModelled
+7.72 kg CO2e (illustrative)
 
-Ecobalyse's own answer at version 7.0.0, recorded and republished unaltered with a link that reproduces it. It is the French government calculator's figure and not ours, it is modelled rather than measured, and it is French rather than European. Three significant figures are shown. The calculator returns six, which is serialisation rather than accuracy.
+An invented value illustrating a modelled carbon footprint. It is not a measured impact or the output of a reproduced Ecobalyse run. A real result needs the complete inputs, calculation method and version, system boundary and calculation record.
 
-- Water impactResolvedModelled
-0.611 m³ eq
+- Water impactIllustrativeModelled
+0.611 m³ eq (illustrative)
 
-A scarcity weighted figure, not litres of water. Scarcity factors vary enormously between watersheds, and a garment's [country of origin](https://activatedigital.ai/knowledge/fields/country-of-origin) is not the country its fibre was grown in, so using the making country's factor for cotton grown elsewhere would be wrong by a wide margin and would look entirely plausible.
+An invented example of a water-impact equivalent weighted for water scarcity, not litres withdrawn or consumed by this garment. For a real assessment, the relevant water-use locations and method inputs must be supported. The garment's [country of origin](https://activatedigital.ai/knowledge/fields/country-of-origin) does not establish where its fibre was grown.
 
-- Durability coefficientResolvedModelled
-0.93
+- Durability coefficientIllustrativeModelled
+0.93 (illustrative)
 
-A dimensionless multiplier from a French regulatory formula. It incorporates no test result, no fibre property and no fabric weight, so it is not a physical measurement of how long the garment lasts. Where our figure disagrees with the one the calculator itself divided by, the adjusted result is withheld and the calculator's undivided figure is published instead.
+This dimensionless example represents a model coefficient, not measured physical garment life. The French environmental-cost method includes non-physical durability; a real coefficient needs its prescribed inputs and method version. This illustrative coefficient does not tell you how many wears or washes the garment will withstand.
 
-- Microfibre sheddingResolvedModelled
-72.8 impact points
+- Microfibre sheddingIllustrativeModelled
+72.8 impact points (illustrative)
 
-A semi quantitative supplement under the French official methodology, reproduced against that methodology's own worked example. It is not milligrams per wash, not grams of plastic released and not a measured emission. Where an input is missing the whole figure is withheld, because a sum with a term dropped out of it gets smaller, stays publishable and is wrong.
+An invented impact-point example, not a measurement of fibres shed, milligrams per wash or plastic released. The figure is not a reproduced reference result. An actual assessment needs the applicable method and all of its required inputs.
 
-- Recyclability routeProvisional method
+- Recyclability routeNot established
 not published
 
-No agreed method for scoring textile recyclability exists yet, and the standards committee working on one has not reported. Anyone publishing a recyclability score today is publishing their own opinion. Ours stays off public passports for now.
+No assessment is published for this specimen because an applicable method, scenario and the necessary inputs have not been established. A meaningful assessment needs a named method and version, the process and geographical scenario, material scope and stated evidence limits. This gap does not establish that textile assessment approaches are unavailable elsewhere.
 
 Compliance
 
@@ -185,7 +185,7 @@ No [supplier declaration](https://activatedigital.ai/knowledge/evidence/supplier
 - SCIP referenceNot established
 empty
 
-A reference can be recorded by whoever notified. It cannot be discovered from a product identifier by anybody, and the reasons are properties of the database rather than of our search. See [SCIP reference](https://activatedigital.ai/knowledge/fields/scip-reference).
+ECHA's published [SCIP search help](https://echa.europa.eu/en/scip-database) describes article-identity searches and searches by a top-level product identifier. No SCIP reference was verified for this invented garment. Obtain the relevant notification or confirm a matching record and its scope. Searchability alone does not prove applicability, completeness or a current notification. See [SCIP reference](https://activatedigital.ai/knowledge/fields/scip-reference).
 
 - Repair routeNot established
 empty
@@ -201,9 +201,9 @@ Waiting on a declared market list. Registration duties are per market and the re
 
 Start with the empty rows rather than the full ones. They are empty for five distinct reasons and the annotation under each says which, which is a good deal more informative than the values that resolved.
 
-Some are waiting on a supplier who has not answered. One is a structural dead end that no amount of software fixes, because the value cannot be discovered from a product identifier by anybody. One is waiting on a standards committee that has not reported. One is a commercial arrangement the brand either has or has not made. And one is waiting on a decision about which markets the goods are going to, which nobody has taken yet.
+Some rows lack supplier evidence. The SCIP reference has no verified notification or matching record. The recyclability assessment lacks an established applicable method, scenario and required inputs. The repair route needs the brand to confirm its commercial arrangement. Producer registration needs the intended markets to be stated first. Each gap therefore calls for a different next action.
 
-Then look at the modelled group, which looks like the most sophisticated part of the artefact and is the part most dependent on two of the simplest rows above it: composition and weight. If either of those is wrong, four rows below them are wrong in a way that still renders beautifully.
+For modelled results, check the required inputs and their scope before trusting the number. Composition and net product mass can matter where the chosen method uses them. The figures displayed here are illustrative values; they do not establish a completed calculation for the garment.
 
 That is the honest shape of a textile passport today. Most of the difficulty is not in the technology, and most of the empty boxes are not defects.
 
@@ -258,7 +258,7 @@ Also worth reading
 
 ## Sources
 
-Five sources here, read to four different depths. The differences matter more than the list does. Two are standards published by the organisation that runs a numbering scheme. They appear because we say how far each was read, and the resolver standard was read at the organisation's reference site rather than at its marketing site. One further source, the international standard on encoding and resolving identifiers over HTTP, is sold by ISO and is named for its published scope only.
+The sources below were read to different depths. The differences matter more than the list does. Two are standards published by the organisation that runs a numbering scheme. They appear because we say how far each was read, and the resolver standard was read at the organisation's reference site rather than at its marketing site. One further source, the international standard on encoding and resolving identifiers over HTTP, is sold by ISO and is named for its published scope only.
 
 - [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawArts. 9 to 13CELEX 02024R1781-20240628In forceRelevant provisions reviewed
 The EU framework law behind the passport, read at the consolidated text. Article 9 establishes the passport and requires it to stay available for at least the expected lifetime of the product, Article 10 connects it through a data carrier to a persistent unique product identifier, and Article 11 keeps it available after the business behind it stops.
@@ -272,8 +272,8 @@ GS1's standard for writing a GS1 identifier inside a web address, release 1.7.0 
 - [ISO/IEC 18975, encoding and resolving identifiers over HTTP](https://www.iso.org/standard/85540.html) International StandardRead from the public summary
 ISO sells this standard, ISO/IEC 18975:2024, so we cite it for what its public catalogue entry says: it sets out ways to carry globally unique identifiers in web addresses and defines a basic common interface for asking online services about identified items. GS1's own address and resolver standards state that they conform to it. It is not a product passport standard.
 
-- [Ecobalyse, the French government textile environmental calculator](https://ecobalyse.beta.gouv.fr/) Version pinned at v7.0.0Government modelReviewed in full
-The source of the modelled figures in the impact group. Their answers, republished unaltered and attributed to them, with the version they came from stated because the answer moves when the version does.
+- [Ecobalyse, the French government textile environmental calculator](https://ecobalyse.beta.gouv.fr/) French method contextIllustrative figures onlyNo calculator run verified
+The [French ministry's explanatory page](https://www.ecologie.gouv.fr/politiques-publiques/affichage-environnemental-vetements) describes the voluntary environmental-cost scheme. Section 07, printed pages 48–50 of its [method notice, version V0](https://www.ecologie.gouv.fr/sites/default/files/documents/2025%20_%2009_30%20Notice%20m%C3%A9thodologique%20r%C3%A9glementaire_V0.pdf), explains non-physical durability. These sources do not establish the values displayed in this invented specimen. The Ecobalyse application link is a tool reference, not evidence that a calculation was performed or reproduced.
 
 - [GS1 General Specifications, release 26.0](https://ref.gs1.org/standards/genspecs/) Standards bodyRelevant provisions read
 GS1's core rules for its identifiers, release 26.0 of January 2026. Used here only for reuse: section 4.2.5 says an allocated GTIN must not be reallocated to another trade item, and section 4.16.1 keeps the older time-limited rules, 30 months for clothing, for numbers withdrawn before 1 January 2019.

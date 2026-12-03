@@ -1,7 +1,7 @@
 # EU Vehicle Passport (DCVP): What Changes for Cars and Vans from 2032?
 
 Source: https://activatedigital.ai/knowledge/vehicle-passports/digital-circularity-vehicle-passport
-Last verified: 21 October 2026
+Last verified: 22 November 2026
 Summary: What the EU Digital Circularity Vehicle Passport requires from 2032, which cars and vans are in scope, what data it contains and what QR, VIN, access and Registry details remain open.
 
 ## In 60 seconds

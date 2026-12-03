@@ -1,7 +1,7 @@
 # Is My Product in EUDR Scope? Reading Annex I Against Your CN Code
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-scope
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: EUDR scope is decided by matching the product's CN classification to a relevant-product entry in Annex I, then reading the limits attached to that entry.
 
 ## In 60 seconds
@@ -15,7 +15,7 @@ EUDR scope is decided by matching the product's **CN classification** to a relev
 - Several new downstream oil-palm entries are expressly deferred to **30 December 2027**.
 For current work, use:
 
-**Scope source:** EUDR Annex I as amended by Regulation (EU) 2026/2102 **Effective from:** 18 September 2026 **Classification checked:** 20 September 2026
+**Scope source:** EUDR Annex I as amended by Regulation (EU) 2026/2102 **Effective from:** 18 September 2026 **Classification checked:** 3 December 2026
 
 The amendment materially changed several entries. If a previous decision relied on cattle hide/leather codes `4101`, `4104` or `4107`, rubber codes `4010` or `4016`, or the former broad `4012` treatment, re-run it now.
 

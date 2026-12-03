@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/fields-no-maker-publishes-yet",
  "title": "What Goes in a Battery Passport When the Manufacturer Hasn't Published the Data?",
- "description": "Carbon footprint, recycled content, renewable content and who declared what are blank on every real battery passport. What the law expects and what to show.",
+ "description": "Separate future, inapplicable and unresolved battery passport requirements. Record the gap, name its owner and request the evidence needed to resolve it.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": null,
+ "direct_answer": "**Short answer:** Record which requirement applies, what evidence is missing and who will obtain it. A reasoned gap is transparent, but it does not fulfil an applicable mandatory field. Carbon footprint and recycled content have separate conditional dates. Renewable content is required when the covered passport becomes mandatory; silence is not zero. Row-level provenance is useful voluntary practice. Use the four guides below to request the specific document needed and review it before publication.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-11-07",
@@ -19,20 +19,21 @@
  ],
  "primary_sources": [
   {
-   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
-   "name": "Commission guidance, data points by category"
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Article 77 of Regulation (EU) 2023/1542"
   },
   {
-   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
-   "name": "Commission FAQ on the battery passport"
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital%20Batteries%20Passport%20-%20data%20point%20by%20category.pdf",
+   "name": "Commission’s Version 4 data-point guidance, dated 19 November 2026"
+  },
+  {
+   "url": "https://technical-barriers-trade.ec.europa.eu/en/notification/text/EU1233_EN_ANNEX1_cb5426d98c1ea19db33d1643bd4b7671.pdf",
+   "name": "checked draft methodology"
   }
  ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#carbon-footprint",
-  "https://activatedigital.ai/knowledge/glossary#delegated-act",
-  "https://activatedigital.ai/knowledge/glossary#due-diligence",
-  "https://activatedigital.ai/knowledge/glossary#economic-operator",
-  "https://activatedigital.ai/knowledge/glossary#implementing-act"
+  "https://activatedigital.ai/knowledge/glossary#economic-operator"
  ],
  "watch": [],
  "decisions": [],

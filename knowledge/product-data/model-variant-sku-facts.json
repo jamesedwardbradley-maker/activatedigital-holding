@@ -5,12 +5,25 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Put a product fact at the **highest level at which it remains true for everything underneath it**.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://schema.org/ProductGroup",
+   "name": "Schema.org ProductGroup"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/variants",
+   "name": "Shopify Help Centre, Variants"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/inventory/getting-started-with-inventory/sku",
+   "name": "Shopify Help Centre, Using SKUs to manage your inventory"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",

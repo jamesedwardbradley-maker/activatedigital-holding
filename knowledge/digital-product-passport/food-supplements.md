@@ -1,7 +1,7 @@
 # Do Food Supplements Need a Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/food-supplements
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: An ordinary food supplement marketed as food is outside ESPR and needs no Digital Product Passport. See which five features move a product into the medicinal regime.
 
 ## In 60 seconds
@@ -19,7 +19,7 @@ The word doing the work is *ordinary*. One condition changes the answer: a produ
 
 For the three-category answer across food, cosmetics and jewellery, [the category scope page carries it](https://activatedigital.ai/knowledge/digital-product-passport/product-category-scope).
 
-Sources as at 3 September 2026.
+Sources as at 3 December 2026.
 
 ## Why the word supplement is not enough
 

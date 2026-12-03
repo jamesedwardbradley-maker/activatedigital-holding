@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**The Regulation states the precision itself, so nobody has to infer it. At least six decimal digits of latitude and longitude. A single point is enough for a plot of four hectares or less. Above four hectares, for commodities other than cattle, it has to be a polygon with enough points to describe the perimeter.**",
- "last_verified": "2026-09-12",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-12",
- "dateModified": "2026-09-12",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {

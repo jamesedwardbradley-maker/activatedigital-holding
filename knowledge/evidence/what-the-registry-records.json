@@ -10,7 +10,20 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1725",
+   "name": "Regulation (EU) 2018/1725 on the protection of personal data by Union institutions"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+   "name": "Regulation (EU) 2016/679, General Data Protection Regulation, consolidated text"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#gdpr",

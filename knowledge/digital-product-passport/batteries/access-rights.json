@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights",
  "title": "Which Battery Passport Data Is Public, Restricted or Limited to Legitimate-Interest Users?",
- "description": "Annex XIII of Regulation (EU) 2023/1542 splits the Battery Passport into four tiers, from public to regulators only. The Article 77(9) access act is pending.",
+ "description": "Battery Passport access: three statutory routes across four Annex XIII information parts. Public, regulatory and legitimate-interest access differ from editing.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": "Battery Passport information has different legal audiences. Article 77 and Annex XIII of Regulation (EU) 2023/1542 establish the following structure: 1",
+ "direct_answer": "Under Article 77 and Annex XIII of Regulation (EU) 2023/1542, the public can read applicable point 1 information. Notified bodies, market-surveillance authorities and the Commission have the specified route to points 2 and 3; qualifying legitimate-interest persons have a route to points 2 and 4. A login or verified organisation alone does not establish those rights.",
  "last_verified": "2026-11-07",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
@@ -19,20 +19,52 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng",
+   "name": "Binding law: Regulation (EU) 2023/1542, consolidated text dated 13 August 2026. Articles 14, 77 and 78; Annex VI Part A, Annex VII and Annex XIII."
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
-   "name": "European Commission, Digital Product Passport, current implementation timeline checked 7 November 2026. Shows Battery Access Rights Implementing Act in Q4 2026 and the Battery Passport milestone on 18 February 2027."
+   "name": "Official indicative roadmap: Commission Digital Product Passport page, implementation timeline checked 29 November 2026. Planned milestones are distinct from adoption and statutory application dates."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en?filename=Digital+Batteries+Passport+-+data+point+by+category.pdf",
-   "name": "European Commission, Guidance Document: Digital Batteries Passport – data points by category, version 2.0, 15 August 2026. Used to cross-check public/restricted data-point organisation and applicability by battery category."
+   "name": "Official nonbinding guidance: Digital Batteries Passport: data points by category, Version 4, 19 November 2026. Cover, change log, access legend and rows 43 and 46–50. Research check: 29 November 2026. The guidance does not amend Article 77 or Annex XIII."
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601778",
-   "name": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026, laying down rules for the Digital Product Passport Registry. EUR-Lex"
+   "name": "Binding Registry framework: Commission Implementing Regulation (EU) 2026/1778, 16 July 2026. In particular Article 8 and recital 16; Registry procedures are distinct from passport-content entitlements and substantive compliance."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
-   "name": "European Commission, Digital Product Passport – Batteries, checked 1 September 2026. Describes the decentralised architecture, Battery Passport scope and Registry status."
+   "name": "Commission battery index: Digital Product Passport for Batteries. Scope, decentralised architecture and V4 guidance update dated 19 November 2026. Research check: 29 November 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "Official nonbinding clarification: Commission Battery Passport FAQ, first edition, manuscript completed September 2026, checked 28 October 2026. Sections 1.4, 2, 6 and 8. FAQ statements are paraphrased and distinguished from enacted law."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "name": "Official operational description: The DPP Registry, checked 28 October 2026. Registry scope and separate test environment."
+  },
+  {
+   "url": "https://batterypass-ready.gefeg.com/changelog",
+   "name": "Industry technical source: BatteryPass-Ready changelog, 16 October 2026. Schema v2.0.1, configurable profiles and API/lifecycle test behaviour. Non-government testing, not an EU legal access instrument."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/a71b5d30-ed8b-4c27-809d-757cf5e6030f_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
+   "name": "Official operational manual: DPP Registry User Guide for Economic Operators, cover v1.03, 16 September 2026. Registration section, including the battery limitation on PDF pages 48 and 54. Research check: 29 November 2026. The host’s version label and the PDF cover are distinct; a documented warning is not an executed current registration test."
+  },
+  {
+   "url": "/battery-passport-software",
+   "name": "ActivateDigital Battery Passport software"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/9bce584d-fd9c-453f-862c-55670d2757b7_en?filename=DPP+Registry+%E2%80%93+API+Integration+Guide+for+Economic+Operators.pdf",
+   "name": "Official technical guidance: DPP Registry API Integration Guide for Economic Operators, v1.0, 30 October 2026, Chapters 1–5. Request acceptance, task status and registration outcome are distinct. Research check: 29 November 2026; no API execution is claimed."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/b42673d1-90db-4c0c-b54e-37fa9e0ac6c6_en?filename=DPP+Registry+%E2%80%93+Service+Account+Technical+Integration+Guide.pdf",
+   "name": "Official technical guidance: DPP Registry Service Account Technical Integration Guide, v1.0, 30 October 2026, pages 1–6. Service identity and authentication do not transfer legal responsibility or confer hosted-content rights. Research check: 29 November 2026; no account creation or test is claimed."
   }
  ],
  "glossary_terms": [

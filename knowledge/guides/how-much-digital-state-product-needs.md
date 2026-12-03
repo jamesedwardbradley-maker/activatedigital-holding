@@ -1,7 +1,7 @@
 # Barcode, Passport or Digital Twin: How Much Digital State Does a Product Need?
 
 Source: https://activatedigital.ai/knowledge/guides/how-much-digital-state-product-needs
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Choose the minimum digital state a physical-product decision actually needs, from an identifier or resolver to event history, sensing or a digital twin.
 
 ## In 60 seconds
@@ -303,7 +303,7 @@ That approach also makes later evolution easier. A product can begin with resolv
 
 The architecture does not need to jump from barcode to digital twin in one step.
 
-## Maturity as at 4 September 2026
+## Maturity as at 3 December 2026
 
 - **NOW:** stable identifiers, resolvers, event stores, APIs, sensor-linked events and state models all exist as production technologies.
 - **NOW, bounded:** item-level histories, condition-aware systems and digital twins are deployed in sectors where asset value and operational decisions justify them.

@@ -66,7 +66,7 @@
       h+='<div class="pk-results" role="listbox" aria-label="Passports found">'+(rows===null?'<p class="pk-note">Searching.</p>':'')+
         (rows||[]).map(function(p){var on=!!S.pick[p.code];
           return '<button type="button" class="pk-hit'+(on?' on':'')+'" role="option" aria-selected="'+on+'" data-pick="'+esc(p.code)+'"><span class="pk-tick" aria-hidden="true">'+(on?'✓':'+')+'</span><span><b>'+esc(p.name||'Unnamed product')+'</b><small>'+esc([p.brand,p.code].filter(Boolean).join(' · '))+'</small></span><em>Published</em></button>';}).join('')+
-        off.map(function(p){return '<div class="pk-hit off"><span class="pk-tick" aria-hidden="true">–</span><span><b>'+esc(p.name||'Unnamed product')+'</b><small>Not published yet, so it cannot be shared</small></span><button type="button" class="btn" data-open="'+esc(p.gtin)+'">Open passport</button></div>';}).join('')+
+        off.map(function(p){return '<div class="pk-hit off"><span class="pk-tick" aria-hidden="true">&#8211;</span><span><b>'+esc(p.name||'Unnamed product')+'</b><small>Not published yet, so it cannot be shared</small></span><button type="button" class="btn" data-open="'+esc(p.gtin)+'">Open passport</button></div>';}).join('')+
         (rows&&!rows.length&&!off.length?'<p class="pk-note">'+(FOUND.failed?'Your passports did not load. Try again in a moment.':'No passport matches that.')+'</p>':'')+
         (rows&&FOUND.total>rows.length?'<p class="pk-note">Showing '+rows.length+' of '+FOUND.total+'. Keep typing to narrow it.</p>':'')+'</div>';
     }

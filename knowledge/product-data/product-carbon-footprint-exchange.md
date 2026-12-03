@@ -1,7 +1,7 @@
 # How Do Companies Exchange Product Carbon Footprint Data? PACT and Versioning
 
 Source: https://activatedigital.ai/knowledge/product-data/product-carbon-footprint-exchange
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: How to exchange Product Carbon Footprint data without losing method, identity, version or assurance context, with PACT v3 as a current implementation example.
 
 ## In 60 seconds

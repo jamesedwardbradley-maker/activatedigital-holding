@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "A **Digital Product Passport** is a governed set of product information with regulatory identity, access and interoperability requirements. A **digital twin** is a broader virtual representation of an asset, system or process and may include synchronised state, behaviour or lifecycle information. An **Asset Administration Shell**, or AAS, is a standardised industrial way to represent an asset and organise its information into submodels.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, ESPR"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised DPP standards"
+  },
   {
    "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.2/annex/dpp.html",
    "name": "IDTA AAS v3.2 Digital Product Passport annex"

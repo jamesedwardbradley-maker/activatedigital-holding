@@ -1,22 +1,69 @@
 {
  "url": "https://activatedigital.ai/knowledge/evidence/what-a-product-register-produces",
  "title": "What seven years of a compulsory product register actually produced",
- "description": "Europe has run a compulsory code-on-product register for years. What the Commission reported about it in 2026, and what nobody has studied about its use.",
+ "description": "Europe has run a compulsory code-on-product register for years. What the Commission reported about EPREL in 2026.",
  "territory": "evid",
  "category": null,
- "direct_answer": "The European Product Registry for Energy Labelling is the closest thing to a natural experiment this subject has. It is compulsory, it is public, it is reached through a code printed on the product, and suppliers have been required to populate it since 2019.",
- "last_verified": "2026-08-28",
+ "direct_answer": "The European Product Registry for Energy Labelling is an operating comparator for product registration and public information access. It is compulsory for covered models, has a public part and can be reached through the QR code on an applicable energy label. Supplier registration began in 2019.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
- "legislation": [],
- "primary_sources": [],
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics#legislation-32023r1669",
+   "celex": "32023R1669",
+   "name": "Commission Delegated Regulation (EU) 2023/1669 on energy labelling of smartphones and slate tablets, current consolidated text.",
+   "legislationDate": "2023-06-16"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/ict-electronics#legislation-32023r1670",
+   "celex": "32023R1670",
+   "name": "Commission Regulation (EU) 2023/1670 on ecodesign for smartphones, mobile phones and slate tablets, current consolidated text.",
+   "legislationDate": "2023-06-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1369-20210501",
+   "name": "Regulation (EU) 2017/1369 setting a framework for energy labelling, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0319",
+   "name": "Report on the implementation of Regulation (EU) 2017/1369 on energy labelling, COM(2026) 319 final"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=SWD%3A2026%3A565%3AFIN",
+   "name": "Commission staff working document, impact assessment, SWD(2026) 565 final"
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
+   "name": "European Product Registry for Energy Labelling"
+  },
+  {
+   "url": "https://op.europa.eu/webpub/eca/special-reports/eu-energy-labels-1-2020/en/",
+   "name": "Special report 01/2020, EU action on Ecodesign and Energy Labelling"
+  },
+  {
+   "url": "https://eepliant.eu/images/Documents/EEPLIANT3/Newsletter_and_Comm/4th_Newsletter/EN-EEPLIANT3_4th_Newsletter.pdf",
+   "name": "EEPLIANT3 newsletters and results"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2023/1669/oj/eng",
+   "name": "Commission Delegated Regulation (EU) 2023/1669, energy labelling of smartphones and slate tablets"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1670",
+   "name": "Commission Regulation (EU) 2023/1670, ecodesign requirements for smartphones and tablets"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#dpp-registry",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#eprel",
-  "https://activatedigital.ai/knowledge/glossary#market-surveillance"
+  "https://activatedigital.ai/knowledge/glossary#market-surveillance",
+  "https://activatedigital.ai/knowledge/glossary#qr-code"
  ],
  "watch": [],
  "decisions": [],

@@ -1,15 +1,15 @@
 # Who decides what your product is made of when an AI answers for you
 
 Source: https://activatedigital.ai/knowledge/passport/who-decides-what-your-product-is-made-of
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: The shopping surfaces that answer questions about products do not read passports, and the reason is not that the technology is immature. The feed specification those surfaces consume carries no field for fibre composition, certification, provenance, origin, [recycled content](https://activatedigital.ai/knowledge/fields/recycled-content) or a sustainability claim. There is nowhere to put any of it. Meanwhile Shopify's Global Catalog generates product attributes including material for merchants' products and serves them to buying agents, with its own documentation telling those agents to treat them as merchandising signals rather than as anything the merchant wrote.
 
 ## In 60 seconds
 
 Two things are true at once and the category keeps merging them.
 
-- The Agentic Commerce Protocol product feed specification, read on 30 August 2026, has no field for fibre composition, certification, origin, recycled content or sustainability claims.
-- The one regulated attribute in a major commerce feed supports exactly four schemes, re-verified on 28 August 2026. No textile scheme is among them.
+- The Agentic Commerce Protocol product feed specification, read again on 2 December 2026, has no field for fibre composition, certification, origin, recycled content or sustainability claims.
+- The one regulated attribute in a major commerce feed supports five schemes, re-verified on 2 December 2026. No textile scheme is among them.
 - Rejected: that structured or verified sustainability data improves visibility to AI shopping surfaces. Zero primary sources from any AI surface say so.
 - A study of 137,210 domains found 97 per cent of existing machine readable index files received no traffic at all in a month.
 - Accountability for what is claimed about a product sits with the business that placed it on the market, whatever a platform generates.
@@ -37,31 +37,31 @@ The category talks about this as one property, machine readability, and treats i
 
 This is a schema question rather than an opinion, and anybody can check it against the published specification.
 
-The Agentic Commerce Protocol product feed specification, published by OpenAI and Stripe, was read at source on 30 August 2026. What it carries, and what it does not, splits into three states rather than two.
+The Agentic Commerce Protocol product feed specification, published by OpenAI and Stripe, was read at source on 30 August 2026 and again on 2 December 2026. What it carries, and what it does not, splits into three states rather than two.
 
 |  | State |
 |---|---|
-| A product identifier | **Present.** The specification carries a barcode, with the global trade item number as one of its accepted types. |
+| A product identifier | **Present.** The specification carries a gtin field for one global trade item number, alongside a manufacturer part number. |
 | Quantified fibre composition | **Absent.** |
 | Certification | **Absent.** |
 | Country of origin, or provenance | **Absent.** |
 | Recycled content | **Absent.** |
 | Sustainability claims | **Absent.** |
-| A single primary material as free text | **Not established.** See the note below. |
+| A single primary material as free text | **Present.** An optional free-text field for the principal materials in the item. |
 
 The absences are the load-bearing part and they are consistent across every reading. **None of the attributes a textile passport is built from has a field in this specification.** Where the specification does address compliance, it addresses disclaimers, warnings and age restrictions, which is the seller's legal notice to a buyer rather than data about what the product is.
 
 **A correction to an earlier position, and the reason this page carries the working.** We earlier recorded this specification as containing no [product identifier](https://activatedigital.ai/knowledge/fields/identifiers) at all. That is wrong and it is corrected here. It carries one.
 
-**And one thing this page will not state.** Two reads of the same specification on the same day returned different accounts of whether a primary material field exists, one describing a capped free-text field and one finding none. That is not a difference this page can resolve from outside, so it publishes neither version. What both reads agree on is the list of absences above, and that is what the argument rests on.
+**One earlier uncertainty is now settled.** Two reads on 30 August 2026 disagreed on whether a primary material field exists. Read again on 2 December 2026, the specification carries an optional material field for the principal materials in the item. The list of absences above is unchanged, and that is what the argument rests on.
 
-Even on the reading where a material field does exist, it is a short free-text string for a primary material. Fibre composition under textile labelling rules is a quantified percentage per fibre, drawn from a closed list of names. Those are two different objects sharing a word. The same attribute name describes different objects in different systems, which is [where product data stops meaning the same thing](https://activatedigital.ai/knowledge/guides/what-does-not-map).
+That material field is a free-text string for principal materials. Fibre composition under textile labelling rules is a quantified percentage per fibre, drawn from a closed list of names. Those are two different objects sharing a word. The same attribute name describes different objects in different systems, which is [where product data stops meaning the same thing](https://activatedigital.ai/knowledge/guides/what-does-not-map).
 
 ## The one regulated attribute in production, and why it is there
 
 There is a single place in a major commerce feed where a regulated product attribute exists and is consumed. A certification attribute, with sub attributes for authority, name, code and value.
 
-Re-verified at source on 28 August 2026, it supports **exactly four schemes**: an EU energy labelling registry, vehicle carbon dioxide registries in two member states, and a North American energy programme. No textile scheme. No sustainability scheme. No recycled content scheme. No chain of custody scheme.
+Re-verified at source on 2 December 2026, it supports **five schemes**: an EU energy labelling registry, the UK's energy information rules, vehicle carbon dioxide registries in two member states, and a North American energy programme. No textile scheme. No sustainability scheme. No recycled content scheme. No chain of custody scheme.
 
 It exists because energy labelling law compelled the attribute into the feed. Not because a surface asked for it, and not because merchants supplying it were rewarded with visibility.
 
@@ -141,7 +141,7 @@ Publishing that value doesn't open up everything behind it. Reading a public fie
 
 ## When this page expires
 
-Either named trigger. This page has the shortest half life of anything in this collection and it is written to be replaced rather than defended, and it has already been rewritten once after a re-check. The feed specification, the four scheme certification list and the Shopify Global Catalog opt-out question should all be re-checked before anybody relies on the position above.
+Either named trigger. This page has the shortest half life of anything in this collection and it is written to be replaced rather than defended, and it has already been rewritten once after a re-check. The feed specification, the five scheme certification list and the Shopify Global Catalog opt-out question should all be re-checked before anybody relies on the position above.
 
 ## Keep exploring
 
@@ -160,9 +160,9 @@ Also worth reading
 ## Sources
 
 - [Agentic Commerce Protocol product feed specification, OpenAI and Stripe, read at source 30 August 2026](https://developers.openai.com/commerce/specs/feed/) Secondary sourceSpecification
-Read for its field set. Carried here as an absence claim for quantified fibre composition, certification, provenance, origin, recycled content and sustainability claims, and as a positive finding that it carries a barcode with the global trade item number among its accepted types. Two reads on the same day disagreed on whether a primary material field exists, so no statement about that field is published. This read corrects our earlier statement that the specification carried no product identifier.
+Read for its field set. Carried here as an absence claim for quantified fibre composition, certification, provenance, origin, recycled content and sustainability claims, and as a positive finding that it carries a barcode with the global trade item number among its accepted types. Two reads on 30 August 2026 disagreed on whether a primary material field exists; a read on 2 December 2026 found an optional material field for principal materials. This read corrects our earlier statement that the specification carried no product identifier.
 
-- A major commerce feed specification's certification attribute, re-verified at source 28 August 2026 Specification
+- A major commerce feed specification's certification attribute, re-verified at source 2 December 2026 Specification
 Cited for the count and identity of the supported schemes and for its sub attributes.
 
 - A search operator's own developer documentation on AI features Vendor documentation
@@ -177,4 +177,4 @@ Cited for two figures with their population stated.
 - [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawCELEX 02024R1781-20240628In forceIn force
 Read for the customs interconnection and automated verification provisions only.
 
-Sources as at 30 August 2026. Re-check schedule in the body.
+Sources as at 2 December 2026.

@@ -1,7 +1,7 @@
 # Lot, Serial or Item: Which Identity Level Does an Operational Use Case Need?
 
 Source: https://activatedigital.ai/knowledge/product-data/lot-serial-item-operational-identity
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Choose lot, serial or item-level identity from the operational action and evidence needed, not from an assumption that every product needs serialisation.
 
 ## In 60 seconds
@@ -90,7 +90,7 @@ US pharmaceutical traceability provides one regulated example. Under DSCSA, pack
 
 Swiss Federal Railways provides a different production example. SBB says its trackside monitoring system uses RFID vehicle identification to assign measurements to specific vehicles. The page reports 123 monitoring installations, about 11,000 trains recorded per day and RFID tagging on 50% of recorded vehicles at the current snapshot. The operational reason for identity is clear: a measurement only becomes useful for maintenance when it can be attached to the right vehicle.
 
-Deutsche Bahn provides a component-level example. Its technical delivery terms require globally unique serialised, machine-readable identification for contractually in-scope parts and components, with GS1-based marking recommended. This is a real supplier requirement where agreed in contract. It is not a rail-sector-wide mandate.
+Deutsche Bahn provides a component-level example. Its technical delivery terms require globally unique serialised, machine-readable identification for contractually in-scope parts and components, marked to the GS1 application standard for rail components. This is a real supplier requirement where agreed in contract. It is not a rail-sector-wide mandate.
 
 Retail evidence also shows that item-level visibility can improve a specific operational outcome without proving a universal optimum. A controlled field study by Hardgrave, Aloysius and Goyal found RFID-enabled visibility reduced inventory-record inaccuracy by about 26% in one study. A second study found strongly heterogeneous effects across categories, including categories with no statistically significant improvement. The useful conclusion is not "RFID improves accuracy by 26%". It is that finer identity can create value where the operation can use it, and the effect depends on context.
 
@@ -149,7 +149,7 @@ This answer should be revisited if:
 - GS1 materially changes identifier guidance relevant to these operating patterns;
 - new scaled implementations show that a currently item-level job can reliably be done at a coarser level, or the reverse;
 - durable cross-company service and lifecycle workflows make item continuity materially more common.
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 ## Keep exploring
 

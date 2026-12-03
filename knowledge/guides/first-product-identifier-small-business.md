@@ -1,7 +1,7 @@
 # Your First Product Identifier: GTIN, SKU, Barcode, EAN and UPC
 
 Source: https://activatedigital.ai/knowledge/guides/first-product-identifier-small-business
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Do you need a barcode or GTIN for a new product? Separate SKU, GTIN, EAN, UPC and the barcode carrier, then follow the right first-identifier sequence.
 
 ## In 60 seconds

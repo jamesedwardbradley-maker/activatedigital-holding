@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**A connected toy can be a toy, a radio product and a product with digital elements at the same time**, and those labels answer different legal questions. Under the adopted Regulation (EU) 2025/2509 the toy layer needs a Digital Product Passport from **[1 August 2030](https://activatedigital.ai/knowledge/digital-product-passport/timeline)**, and that passport does not classify the radio, software, cyber or battery layers.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
@@ -65,7 +65,48 @@
    "legislationDate": "2014-04-16"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys - Toy DPP, 1 August 2030 application, cross-law interaction and connected-toy recitals."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng",
+   "name": "Directive 2014/53/EU - Radio Equipment Directive."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2022/30/2023-10-27/eng",
+   "name": "Commission Delegated Regulation (EU) 2022/30, consolidated and Regulation (EU) 2023/2444 - cybersecurity-related RED requirements and the 1 August 2025 application date."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2023/2444/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg_del/2023/2444/oj/eng"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "name": "Regulation (EU) 2024/2847 - Cyber Resilience Act - staged application dates and horizontal cyber framework."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2392 - specific connected-toy classification for internet-connected toys with social interactive or location-tracking features where criteria are met."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2011/65/2026-07-01/eng",
+   "name": "Directive 2011/65/EU - RoHS, current consolidated text."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2012/19/2024-04-08/eng",
+   "name": "Directive 2012/19/EU - WEEE, consolidated."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng",
+   "name": "Regulation (EU) 2023/1542 - Batteries and waste batteries."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+   "name": "Regulation (EU) 2024/1689 - Artificial Intelligence Act - only where an AI system in the toy falls within the relevant scope/classification."
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#cra",

@@ -1,7 +1,7 @@
 # What Can a Mill Test Certificate Prove for a Steel Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/iron-steel/mill-test-certificate-evidence
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: A scope-first steel evidence guide to what a mill test certificate can establish, what multi-heat and date fields do not prove and where current melt-and-pour rules use MTC evidence.
 
 ## In 60 seconds
@@ -113,7 +113,7 @@ Under Regulation (EU) 2026/1384, Commission Implementing Regulation (EU) 2026/19
 
 That is a current trade-law evidence rule. It is not an adopted future ESPR Steel DPP field list.
 
-As at **10 September 2026**, the European Commission still states that any Steel DPP requirements will be defined through a future product-specific delegated act. The exact information requirements are not final. The wider [current Steel DPP readiness and requirement position](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel) owns that question.
+As at **3 December 2026**, the European Commission still states that any Steel DPP requirements will be defined through a future product-specific delegated act. The exact information requirements are not final. The wider [current Steel DPP readiness and requirement position](https://activatedigital.ai/knowledge/digital-product-passport/iron-steel) owns that question.
 
 One evidence object can have a mandatory role under one legal regime without becoming the passport or dictating the fields of another regime.
 
@@ -163,8 +163,8 @@ The scope principle is more durable: whatever the format, a fact is only as stro
 
 ## Sources
 
-- [Commission Implementing Regulation (EU) 2026/1963, current melt-and-pour evidence route, checked 10 September 2026.](https://eur-lex.europa.eu/eli/reg_impl/2026/1963/oj/eng)
+- [Commission Implementing Regulation (EU) 2026/1963, current melt-and-pour evidence route, checked 3 December 2026.](https://eur-lex.europa.eu/eli/reg_impl/2026/1963/oj/eng)
 - [Regulation (EU) 2026/1384, Article 4 basis for melt-and-pour evidence for covered imports.](https://eur-lex.europa.eu/eli/reg/2026/1384/oj)
-- [European Commission: The Digital Product Passport for Iron and Steel, current future-delegated-act position, checked 10 September 2026.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/iron-steel_en) European Commission
+- [European Commission: The Digital Product Passport for Iron and Steel, current future-delegated-act position, checked 3 December 2026.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/iron-steel_en) European Commission
 - [S1SEVEN developer information, evidence that digital certificate and authentication workflows exist; not evidence of universal public transaction retrieval.](https://developers.s1seven.com/docs/information/)
 - [Historical inspection certificate used in the accepted real-case test, third-party public copy used only for scope analysis; issuer authenticity and current physical binding were not independently established.](https://f.machineryhost.com/87ae6fb631f7c8a627e8e28785d9992d/8680ae24faf90d3879b8899e808bcbbd/Heat%20%2338191K.pdf)

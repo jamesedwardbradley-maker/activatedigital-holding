@@ -9,8 +9,28 @@
  "verified_label": "Sources as at",
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/textile-epr#legislation-32008l0098",
+   "celex": "32008L0098",
+   "name": "Current consolidated Waste Framework Directive",
+   "legislationDate": "2008-11-19"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj",
+   "name": "Directive 2008/98/EC on waste, as amended for textile extended producer responsibility"
+  },
+  {
+   "url": "https://www.mdpi.com/2313-4321/6/1/11",
+   "name": "Cura and others, near infrared identification of textile fibres, in Recycling, volume 6 issue 1, article 11"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#epr",
   "https://activatedigital.ai/knowledge/glossary#item-level-identity",

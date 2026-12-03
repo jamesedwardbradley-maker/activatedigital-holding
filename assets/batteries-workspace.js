@@ -6,6 +6,9 @@
   var ADDING='Add battery products';
   var signedAt=0, signing=null, rows={};
 
+  
+  var historyReturnPath = location.hash === '#history' ? location.pathname.replace(/\/$/, '') : '';
+
   function unavailable(e,what){
     return e&&e.message==='signed out'?'Sign in to '+what:
       'The battery service is not answering right now, so you cannot '+what+' yet. Try again shortly.';
@@ -42,7 +45,7 @@
     var all=[],pages=0;
     function more(offset){
       return page(offset,false).then(function(d){
-        all=all.concat((d&&d.products)||[]);
+        all=all.concat((d&&d.products)||[],(d&&d.lifecycle_products)||[]);
         var next=d&&d.next_offset;
         if(typeof next==='number'&&next>offset&&++pages<MOST_PAGES)return more(next);
         return all;
@@ -100,13 +103,10 @@
   }
 
    
-  var watchers=[],settling=null;
+  var watchers=[];
   function onChange(fn){watchers.push(fn);}
   function changed(){
-    clearTimeout(settling);
-    settling=setTimeout(function(){
-      products().then(function(list){watchers.forEach(function(fn){try{fn(list);}catch(e){}});});
-    },600);
+    return products().then(function(list){watchers.forEach(function(fn){try{fn(list);}catch(e){}});});
   }
 
   function address(tab,g){
@@ -145,6 +145,12 @@
         window.removeEventListener('message',listen);
         host.classList.remove('rp-holding');host.removeAttribute('aria-busy');
         if(wait.parentNode)wait.parentNode.removeChild(wait);
+        
+        if(title!==ADDING&&!host.querySelector('.rp-refresh')){
+          var again=document.createElement('button');
+          again.type='button';again.className='btn rp-refresh';again.textContent='Refresh';
+          again.onclick=refresh;host.insertBefore(again,f);
+        }
       }
       function listen(e){
         if(e.origin===location.origin&&e.data&&e.data.type==='batteries:height')ready();
@@ -163,7 +169,7 @@
         say.innerHTML='<b>This is taking longer than it should</b>The workspace has not answered yet.';
         var again=document.createElement('button');
         again.type='button';again.className='btn rp-again';again.textContent='Try again';
-        again.onclick=function(){frame(host,src,title,height)};
+        again.onclick=function(){frame(host,src,title,height,onSelection)};
         wait.appendChild(again);
       },30000);
     }).catch(function(e){
@@ -174,14 +180,58 @@
   }
 
    
-  var POLL_MS=10000, watching=null;
-  function watch(){
-    if(watching)return;
-    watching=setInterval(function(){
-      if(!frames().length){clearInterval(watching);watching=null;return;}
-      if(!document.hidden)changed();
-    },POLL_MS);
+  var job=null, finishedJob=null, note=null;
+  function progressOf(token){
+    return signIn().then(function(t){
+      return fetch(ROOT+'/api/progress/'+encodeURIComponent(token),{credentials:'same-origin',
+        headers:Object.assign({Accept:'application/json'},bearer(t))});
+    }).then(function(r){
+      if(!r.ok)throw new Error('unavailable');
+      return r.json();
+    });
   }
+  function say(words,offer){
+    if(!note)return;
+    var p=note.querySelector('.rp-build-say'),b=note.querySelector('.rp-build-check');
+    if(p)p.textContent=words;
+    if(b&&!offer&&b.parentNode)b.parentNode.removeChild(b);
+  }
+  function checkResult(token,btn){
+    if(btn.disabled)return;
+    btn.disabled=true;
+    if(!token){btn.disabled=false;refresh();return;}   
+    progressOf(token).then(function(p){
+      btn.disabled=false;
+      if(job!==token)return;
+      if(p&&p.done){buildFinished(token);return;}
+      say('Still building. Check again in a minute, or reload the page later.',true);
+    },function(){
+      btn.disabled=false;
+      if(job===token)say('The result could not be read just now. Try again shortly.',true);
+    });
+  }
+  function buildStarted(token,source){
+    job=typeof token==='string'&&/^[A-Za-z0-9_-]{8,128}$/.test(token)?token:null;
+    var f=null;
+    [].forEach.call(frames(),function(x){if(!f||x.contentWindow===source)f=x;});
+    if(note&&note.parentNode)note.parentNode.removeChild(note);
+    note=null;
+    if(!f||!f.parentNode)return;
+    note=document.createElement('div');note.className='rp-build';note.setAttribute('role','status');
+    var p=document.createElement('p');p.className='rp-build-say';p.textContent='Build started';
+    var b=document.createElement('button');b.type='button';b.className='btn rp-build-check';b.textContent='Refresh';
+    var token_=job;b.onclick=function(){checkResult(token_,b);};
+    note.appendChild(p);note.appendChild(b);
+    f.parentNode.insertBefore(note,f);
+  }
+   
+  function buildFinished(token){
+    if(token&&token===finishedJob)return;
+    if(token)finishedJob=token;
+    if(!token||token===job){say('Build finished',false);job=null;}
+    changed();
+  }
+  function refresh(){changed();}
 
   var TABS={product:'review',passport:'passport'};
   function detail(kind,g,host){
@@ -189,10 +239,24 @@
       if(host)host.innerHTML='<div class="pm-note">This view is not available for battery passports yet. Open the passport for everything the battery engine holds.</div>';
       return;
     }
-    watch();
+    if(/^HO-[a-f0-9]{32}$/.test(sessionId(g)) && host){
+      frame(host, ROOT+'/api/operator-handover/'+sessionId(g)+'/screen', 'Battery passport');
+      return;
+    }
+    if(/^LC-[0-9a-f-]{36}$/.test(sessionId(g)) && host){
+      var panel=document.createElement('iframe');
+      panel.title='Battery lifecycle';
+      panel.src=ROOT+'/api/lifecycle/'+encodeURIComponent(sessionId(g).slice(3))+(kind==='passport'?'/public':'/screen');
+      panel.style.cssText='display:block;width:100%;height:78vh;border:0';
+      host.replaceChildren(panel);
+      return;
+    }
+    changed();
     if(kind==='product'){
+      if(!host)return;
       frame(host,address(TABS[kind],g),'Battery product',null,function(next){
-        if(next===g)return;g=next;
+        if(next===g)return;
+        g=next;
         if(window.SignalHub&&SignalHub.batteryContext)SignalHub.batteryContext(g,'product');
       });
       return;
@@ -224,6 +288,8 @@
     if(e.origin!==location.origin||!e.data)return;
     if(e.data.type==='batteries:products'&&onAdded)onAdded();
     if(e.data.type==='batteries:changed')changed();
+    if(e.data.type==='batteries:build-started')buildStarted(e.data.token,e.source);
+    
     if((e.data.type==='batteries:integrations'||e.data.type==='batteries:upgrade')&&window.SignalHub)
       SignalHub.go(e.data.type==='batteries:upgrade'?'upgrade':'integrations');
     if(e.data.type==='batteries:top'){
@@ -280,6 +346,15 @@
   };
   function isPublished(g){var p=rows[g];return !!(p&&p.published_at);}
 
-  window.SignalBatteries={isBattery:isBattery,row:function(g){return rows[g];},products:products,record:record,detail:detail,upload:upload,
-    onChange:onChange,problem:problem,onProblem:onProblem,bin:bin,isPublished:isPublished};
+  function partsAddress(product) {
+    return window.ADComponents && location.pathname.replace(/\/$/, '') === '/workspace/product/' + encodeURIComponent(PREFIX + product)
+      ? '/workspace/components?battery=' + encodeURIComponent(product) : '';
+  }
+  function takeHistoryReturn(product) {
+    if (historyReturnPath !== '/workspace/product/' + encodeURIComponent(PREFIX + product)) return false;
+    historyReturnPath = '';
+    return true;
+  }
+  window.SignalBatteries={takeHistoryReturn:takeHistoryReturn,partsAddress:partsAddress,isBattery:isBattery,row:function(g){return rows[g];},products:products,record:record,detail:detail,upload:upload,
+    onChange:onChange,problem:problem,onProblem:onProblem,bin:bin,isPublished:isPublished,refresh:refresh};
 })();

@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "ISO/IEC JTC 5 was created in 2026 to coordinate international Digital Product Passport standardisation across sectors and systems. Its first project, ISO/AWI 25534-1, is still under development at ISO stage 10.99, “new project approved”. It is not a published International Standard.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -26,11 +26,11 @@
  "primary_sources": [
   {
    "url": "https://www.iso.org/committee/11760382.html",
-   "name": "ISO/IEC JTC 5, Digital Product Passport, ISO, committee record checked 6 September 2026."
+   "name": "ISO/IEC JTC 5, Digital Product Passport, ISO, committee record checked 3 December 2026."
   },
   {
    "url": "https://www.iso.org/standard/90652.html",
-   "name": "ISO/AWI 25534-1, Digital product passport, Part 1: Overview and fundamental principles, ISO, stage record checked 6 September 2026."
+   "name": "ISO/IEC AWI 25534-1, Digital product passport, Part 1: Concepts and terminology, ISO, stage record checked 3 December 2026."
   },
   {
    "url": "https://www.iso.org/home/insights-news/resources/digital-product-passports-explained.html",
@@ -39,6 +39,14 @@
   {
    "url": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-75-din/",
    "name": "New ISO/IEC JTC 5 Digital Product Passport Bridges European Development and Global Standardization, CEN-CENELEC / DIN, 29 July 2026."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, EUR-Lex."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised standards for digital product passports, EUR-Lex."
   },
   {
    "url": "https://unece.org/trade/uncefact/highlights-2026",

@@ -1,27 +1,27 @@
 # DPP service providers: who is allowed to hold your passport data, and what they may do with it
 
 Source: https://activatedigital.ai/knowledge/passport/service-providers
-Last verified: 28 August 2026
-Summary: The framework defines a class of company, requires you to use one, and restricts what it may do with your data. Then it adds four words that turn the restriction into a default you can contract out of. The registry does verify these companies, and that verification establishes who they are rather than whether they are any good at it. The scheme that would establish the second thing is a power the Commission holds and has not used.
+Last verified: 28 November 2026
+Summary: Where an applicable product rule requires a passport, the framework defines a service-provider role, requires a backup through one and restricts what it may do with your data. Then it adds four words that turn the restriction into a default you can contract out of. The registry does verify these companies, and that verification establishes who they are rather than whether they are any good at it. The scheme that would establish the second thing is a power the Commission holds and has not used.
 
 ## In 60 seconds
 
 Four provisions decide this, and reading them together produces a different picture from reading any one of them.
 
-- Article 2(32) defines a provider as an independent third-party authorised by the economic operator. The authorisation comes from you, in a contract, not from a regulator.
+- Article 2(32) defines a provider as an independent third-party authorised by the economic operator. The economic operator authorises the provider; the provision does not prescribe the form of that authorisation.
 - The ban on reusing your passport data is expressly subject to specific agreement with you. If the contract is silent, the default restriction applies.
 - Commission Implementing Regulation (EU) 2026/1778 verifies identity and establishment. Article 5(4) makes verified status expire within three years.
 - Verification establishes nothing about competence, security or solvency. No provider requirements act has been adopted and the Commission's roadmap places one in 2027.
 - Under Article 19(4) a third party may act on your behalf, but you remain fully responsible for compliance.
-**You must use one.** Article 10(4) of the [Ecodesign for Sustainable Products Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024R1781-20240628) requires the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation), when placing the product on the market, to make available a backup copy of the passport through a digital product passport service provider. This is not optional and it is not satisfied by hosting it yourself.
+**Where a passport duty applies, a backup through one is required.** Article 10(4) of the [Ecodesign for Sustainable Products Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024R1781-20240628) requires the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation), when placing the product on the market, to make available a backup copy of the passport through a digital product passport service provider. This is not optional and it is not satisfied by hosting it yourself.
 
 **They are restricted in what they may do with your data.** The second subparagraph of Article 11 says that where a passport is stored or otherwise processed by such providers, they "shall not sell, reuse or process such data, in whole or in part, beyond what is necessary for the provision of the relevant storing or processing services".
 
-**Except that the same sentence ends "unless specifically agreed with the economic operator placing the product on the market or putting it into service".** The restriction is a default, not a prohibition. It can be switched off by agreement, and the party agreeing is you.
+**Except that the same sentence ends "unless specifically agreed with the economic operator placing the product on the market or putting it into service".** This particular use restriction has a specific-agreement exception. Any agreement must be read with the framework's other technical duties and applicable law.
 
 **And they are verified, though not for the thing you would assume.** The registry keeps a list of verified providers, and the verification behind that word is an identity check performed to an eIDAS standard. The separate power to set requirements for becoming one of these companies, and to certify them against those requirements, sits in the third subparagraph of Article 11 and has not been used.
 
-So the short answer: a provider on that list has proved who it is and nothing further, the only binding restriction on what it does with your data is one that your own contract can waive, and the thing to go and read this week is that contract.
+Check both the provider’s verified status and the contract. The specific-agreement exception in Article 11 concerns additional sale, reuse or processing of passport data. It does not remove the framework’s other technical requirements or obligations under other applicable law, including data protection law.
 
 ## What one actually is
 
@@ -31,7 +31,7 @@ Article 2(32) defines it, and two phrases in the definition do real work:
 
 **"Independent third-party."** On the face of it, a subsidiary inside your own group is not an independent third party. A business planning to satisfy Article 10(4) by pointing at its own hosting arrangement should test that reading with somebody qualified before relying on it. We have not found the point addressed anywhere, and how we handle a question in that state is set out at [how we know](https://activatedigital.ai/knowledge/evidence).
 
-**"Authorised by the economic operator."** The authorisation is private. It comes from you, in a contract. It does not come from a regulator, and we found nothing in either instrument that has a regulator review the terms of it.
+**"Authorised by the economic operator."** The economic operator authorises the provider. Article 2(32) does not prescribe a particular document or a regulator approval process; record the authorisation and data-use terms clearly in the provider agreement.
 
 ## Hosting does not transfer claim ownership
 
@@ -39,11 +39,11 @@ Hosting or backing up a passport does not automatically give a provider ownershi
 
 ## The four words that matter most
 
-The prohibition on selling, reusing or processing your passport data beyond what the service requires is real, and it binds the provider directly rather than through your contract. It is also expressly subject to specific agreement with you. So the protection you have is not a statutory floor. It is whatever your contract says, with the statute supplying the answer only where the contract is silent.
+Article 11 restricts a provider from selling, reusing or processing passport data beyond what is necessary to provide its service unless the operator specifically agrees. That exception concerns this use restriction; the provider still has applicable security, integrity, privacy and other legal duties.
 
 Three things follow, all actionable this week.
 
-- **Somebody should read the data clauses in your provider agreement against that sentence.** A clause permitting the provider to use aggregated, anonymised or derived data for product development, benchmarking or analytics is the clause that constitutes the specific agreement. It may be entirely reasonable. It should be a decision rather than a discovery.
+- **Somebody should read the data clauses in your provider agreement against that sentence.** A clause permitting the provider to use aggregated, anonymised or derived data for product development, benchmarking or analytics may be the proposed specific agreement. Check exactly what the operator agreed, for which data and purposes, before treating the exception as engaged.
 - **Silence favours you.** If the contract says nothing, the default restriction applies. That's an unusual position in commercial contracting, and one not to trade away by accident.
 - **The restriction only binds the provider.** It says nothing about who else may reach the data, which is a separate question decided per product group in the delegated act, and set out at [what a delegated act will actually decide about your products](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides).
 
@@ -118,7 +118,7 @@ For the separate software-buying decision, [evaluate DPP software with a represe
 
 ## What to do now
 
-For most readers there is no obligation here yet, because the passport duty itself arrives with a product act that has not been adopted, and every date in that chain is kept on the [status record](https://activatedigital.ai/knowledge/status/textile-passport) rather than asserted here.
+For textile operators, no textile passport duty applies yet because the delegated act has not been adopted. Other product groups may have duties under their own Union rules, and every date in that chain is kept on the [status record](https://activatedigital.ai/knowledge/status/textile-passport) rather than asserted here.
 
 Two things are still worth doing, and neither needs a budget.
 

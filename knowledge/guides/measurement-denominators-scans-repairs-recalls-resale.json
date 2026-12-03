@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "A scan, repair, recall response or resale percentage is interpretable only when four things are explicit: **the numerator, the eligible denominator, what counts as exposure and the time window**. Different connected-product funnels need different denominators, so the total number of products made, codes printed or products in market is not a universal base.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://ref.gs1.org/standards/epcis/",
-   "name": "GS1: EPCIS and CBV Standard, 1 July 2025. Used for standard lifecycle-event dimensions; not treated as evidence of universal event sharing or causal attribution."
+   "name": "GS1: EPCIS and CBV Standard, release 2.0 ratified June 2022. Used for standard lifecycle-event dimensions; not treated as evidence of universal event sharing or causal attribution."
   },
   {
    "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",

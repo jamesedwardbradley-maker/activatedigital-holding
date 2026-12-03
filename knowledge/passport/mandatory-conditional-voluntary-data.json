@@ -5,12 +5,46 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "The safest way to read a DPP field list is to separate four things that are often collapsed into “required”: **Mandatory**: The applicable law requires the information for this product/actor/case. Build and evidence it before the relevant application date. **Conditional**: The law requires the information **if a stated condition is true**. Store the condition and test it; do not treat the field as optional. **Voluntary**: The operator may include the information even though the applicable mandatory set does not require it. Keep it visibly separate from mandatory data and govern accuracy. **Preparatory / policy priority**: An official study or methodology proposes or prioritises information for future rulemaking. Useful for readiness, not a current universal duty.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
- "legislation": [],
- "primary_sources": [],
+ "dateModified": "2026-12-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/batteries#legislation-32023r1542",
+   "celex": "32023R1542",
+   "name": "Regulation (EU) 2023/1542, Battery passport Articles 77-78",
+   "legislationDate": "2023-07-12"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en"
+  },
+  {
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC145830",
+   "name": "https://publications.jrc.ec.europa.eu/repository/handle/JRC145830"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

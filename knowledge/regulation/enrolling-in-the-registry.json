@@ -31,6 +31,18 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
    "name": "European Commission, DPP Registry User Guide for Economic Operators, v1.03, last published 16 September 2026"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778, especially Articles 3 to 6 and 19"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2014/910/oj",
+   "name": "Regulation (EU) No 910/2014 on electronic identification and trust services, as amended"
+  },
+  {
+   "url": "https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls",
+   "name": "https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls"
   }
  ],
  "glossary_terms": [

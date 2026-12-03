@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "tyres",
  "direct_answer": "Tyres do **not currently have an adopted product-specific Digital Product Passport requirement under the [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) (ESPR)**.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -29,8 +29,16 @@
    "name": "European Commission — Digital Product Passport implementation timeline. Current Q3-Q4 2027 tyre delegated-act roadmap."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2020/740/oj",
+   "name": "Regulation (EU) 2020/740 on the labelling of tyres with respect to fuel efficiency and other parameters, especially Articles 4-7 and Annexes I-III and VII."
+  },
+  {
    "url": "https://energy-efficient-products.ec.europa.eu/product-list/tyres_en",
    "name": "European Commission — Tyres. Current tyre-labelling and EPREL implementation information."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 — Ecodesign for Sustainable Products Regulation (ESPR), especially Articles 9-14 and Annex III."
   },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
@@ -49,6 +57,10 @@
    "name": "European Commission Joint Research Centre — product-priority studies supporting the ESPR Working Plan. Tyre environmental and circularity policy analysis. Final JRC priority assessment confirming tyres as a potential priority"
   },
   {
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC138903",
+   "name": "https://publications.jrc.ec.europa.eu/repository/handle/JRC138903"
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0565",
    "name": "European Commission proposal of 24 June 2026 amending energy and tyre labelling rules for simplification and better use of digital options, COM(2026) 565. Proposed adjacent-law change, not final DPP law."
   },
@@ -59,6 +71,10 @@
   {
    "url": "https://energy-efficient-products.ec.europa.eu/suppliers_en",
    "name": "European Commission — EPREL information for product suppliers / generated labels and product information sheets."
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/suppliers/eprel-generated-labels-and-pdfs_en",
+   "name": "https://energy-efficient-products.ec.europa.eu/suppliers/eprel-generated-labels-and-pdfs_en"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",

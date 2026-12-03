@@ -1,8 +1,8 @@
 # Signing passport data, and the gap a signature does not close
 
 Source: https://activatedigital.ai/knowledge/passport/signing-the-record
-Last verified: 30 August 2026
-Summary: A European standard on data authentication and integrity for digital product passports is at formal vote. It specifies electronically signed data constructs, so that anybody reading a record can verify it came from the operator it claims to come from and has not been altered since. That is genuinely useful and it is worth understanding precisely, because it closes one gap and leaves the one most people assume it closes wide open.
+Last verified: 2 December 2026
+Summary: A European standard on data authentication and integrity for digital product passports, EN 18246, was approved by CEN in August 2026 and published in September 2026. It specifies electronically signed data constructs, so that anybody reading a record can verify it came from the operator it claims to come from and has not been altered since. That is genuinely useful and it is worth understanding precisely, because it closes one gap and leaves the one most people assume it closes wide open.
 
 ## In 60 seconds
 
@@ -10,7 +10,7 @@ A signature proves things about a **record**. It proves nothing about an **objec
 
 - A signature closes origin, alteration and attribution over time. It does not bind the record to the object.
 - EN 18246 covers the integrity, authenticity and reliability of DPP data exchange. It excludes secure elements and cryptographic security features for unique product identifiers.
-- The EN 18246 project was at stage 50.60 from 16 July 2026. It is not treated as OJEU-cited, so no presumption of conformity is claimed.
+- EN 18246 was approved by CEN on 17 August 2026 and published as BS EN 18246:2026 on 30 September 2026. It is not cited in the Official Journal, so no presumption of conformity is claimed.
 - The published data carrier standard explicitly excludes secure elements and any other cryptographic security features.
 - CIRPASS-2's mock EU Registry verifies detached JWS signatures but is exploratory and non-normative. It does not show that DPP law requires JWS.
 Signed passport data tells you that this data was published by this operator and has not been changed. It does not tell you that the garment in your hand is the garment the data describes, because the thing connecting the two is a printed code, and a printed code can be photographed and reprinted.
@@ -25,7 +25,7 @@ That is relevant to fraud. Better verification of who produced a record, whether
 
 The standard still does not close the physical-object gap. Its published project scope excludes DPP architecture itself, secure elements associated with data carriers and cryptographic security features for unique product identifiers. In other words, it can harden trust in the data exchange without defining the secure binding between that record and the physical item.
 
-The project record for EN 18246 was at **stage 50.60 from 16 July 2026** in the official standards-project material reviewed for this page. It is not treated here as OJEU-cited, so this page does not claim that it currently carries a legal presumption of conformity under ESPR. The same discipline applies to EN 18239 on DPP access rights: an EN project stage, national adoption record and OJEU citation are different events.
+EN 18246 was approved by CEN on **17 August 2026** and published as BS EN 18246:2026 on 30 September 2026, according to the national standards body that publishes it. Its reference is not cited in the Official Journal, so this page does not claim that it currently carries a legal presumption of conformity under ESPR. The same discipline applies to EN 18239 on DPP access rights: an EN project stage, national adoption record and OJEU citation are different events.
 
 That is the useful standards boundary. Data authentication is becoming more specified. The question “is this the real physical product?” still needs its own mechanism.
 
@@ -87,15 +87,15 @@ A signature is a good answer to "is this record genuine". It is not an answer to
 
 **Do not wait for the authentication standard to start the governance work.** Recording who declared each value, against what, on what date, is the part a signature later makes portable. It does not need a standard and it is worth doing regardless.
 
-**Treat a conformance claim against either draft as a statement about engineering, not about law.** It may be an entirely good product decision. It carries no presumption and it should not be sold as though it did.
+**Treat a conformance claim against either standard as a statement about engineering, not about law.** It may be an entirely good product decision. It carries no presumption and it should not be sold as though it did.
 
 **If the requirement is genuinely authentication, price it separately.** It is a different purchase with a cost nobody publishes, and the honest state of that market is on the code proves the record.
 
 ## What would change this page
 
-Either draft having its reference published in the Official Journal, which would extend the presumption to authentication or to [access rights](https://activatedigital.ai/knowledge/passport/who-sees-what) and change what a conformance claim is worth.
+Either standard having its reference published in the Official Journal, which would extend the presumption to authentication or to [access rights](https://activatedigital.ai/knowledge/passport/who-sees-what) and change what a conformance claim is worth.
 
-Anybody reading the authentication draft and publishing what it requires, which would let this page describe a mechanism rather than a subject.
+Anybody reading the published authentication standard in full and publishing what it requires, which would let this page describe a mechanism rather than a subject.
 
 A carrier standard, or a revision to the published one, taking secure elements inside its scope. Today it excludes them explicitly, and that exclusion is the clearest evidence on this page.
 
@@ -115,10 +115,10 @@ Also worth reading
 
 ## Sources
 
-- FprEN 18246, data authentication and integrity for digital product passports European standard at formal vote
-Subject and citation state reached through two independent secondary readings. Neither the draft nor its requirements were read, and nothing on this page describes a requirement inside it. Used for two claims only: that the subject is being standardised as electronically signed data constructs, and that its reference is not published in the Official Journal.
+- EN 18246:2026, data authentication, reliability and integrity for digital product passports European standard, published as BS EN 18246:2026 on 30 September 2026
+Scope read at the national standards body that publishes it; citation state checked at EUR-Lex and the Commission's harmonised standards page. Its requirements were not read, and nothing on this page describes a requirement inside it. Used for two claims only: that the subject is being standardised as electronically signed data constructs, and that its reference is not published in the Official Journal.
 
-- FprEN 18239, access rights management European standard in final draft
+- EN 18239:2026, access rights management European standard, published as BS EN 18239:2026 on 30 September 2026
 Subject and citation state reached the same way, and carried here only as the second of the two standards outside the presumption.
 
 - BS EN 18220:2026, Digital product passport. Data carriers European standard adopted as a British Standard, published 31 May 2026
@@ -127,4 +127,4 @@ Scope read at the national standards body that publishes it. The load bearing so
 - Commission Implementing Decision (EU) 2026/1736 of 14 July 2026 In force
 Used for which references are published and therefore which standards carry a presumption. Confirmed at the Commission's harmonised standards page and through a testing body's account of the decision.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

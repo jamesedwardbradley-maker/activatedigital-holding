@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "toys",
  "direct_answer": "Yes. The adopted EU Toy Safety Regulation requires allergen-related information in the Digital Product Passport, but it is a **narrow fragrance-allergen requirement**, not a universal allergen, chemical or material disclosure rule.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
@@ -23,7 +23,16 @@
    "legislationDate": "2026-07-16"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys, especially Articles 19 to 23, Article 49, Article 59, Annex V, Annex VI and the Appendix to Annex II."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 on the Digital Product Passport Registry."
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

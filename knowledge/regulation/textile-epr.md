@@ -1,7 +1,7 @@
 # EU Textile EPR: Dates, Registration and the Product Data Behind Producer Fees
 
 Source: https://activatedigital.ai/knowledge/regulation/textile-epr
-Last verified: 3 September 2026
+Last verified: 2 December 2026
 Summary: EU textile EPR now has a binding framework. See the 2027/2028 dates, Member-State registration model, producer fees and product data to prepare.
 
 ## In 60 seconds

@@ -67,12 +67,40 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj/eng",
+   "name": "Directive 2014/53/EU (RED), EU; In force. Connected smartwatch radio-equipment definition/essential requirements."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0065-20250101",
    "name": "Directive 2011/65/EU (RoHS) consolidated, EU; In force. EEE hazardous-substance restrictions."
   },
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32012L0019",
+   "name": "Directive 2012/19/EU (WEEE), EU; In force. EEE end-of-life/producer obligations."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng",
+   "name": "Regulation (EU) 2023/1542 on batteries, EU; In force; Article 11 applies 18 February 2027. Portable battery rules, Article 11 and battery-passport scope."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
+   "name": "Regulation (EU) 2017/745 (MDR), EU; In force. Medical intended-purpose boundary for health-monitoring wearables."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "name": "Regulation (EU) 2024/2847 (Cyber Resilience Act), EU; In force; staged application. Connected product/software cybersecurity; Article 14 11 September 2026; general application 11 December 2027."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2025/2392, EU; In force. CRA technical descriptions expressly reference non-MDR/IVDR health-monitoring personal wearables incl smartwatches, fitness trackers, smart jewellery/clothing."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006R1907-20250901",
    "name": "Regulation (EC) 1907/2006 (REACH), consolidated, EU; In force. Material restrictions relevant to wrist-contact/watch articles under specified conditions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/964/oj",
+   "name": "Commission Implementing Regulation (EU) 2024/964, European Commission; In force. Classifies one described battery-powered Bluetooth smartwatch under a wristwatch CN heading."
   },
   {
    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1770/oj",
@@ -87,8 +115,16 @@
    "name": "Judgment C-512/24, BÁV, 1 August 2025, Court of Justice of the European Union; Judgment. Current interpretation relevant to cadmium/jewellery material restriction context."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), EU; In force. Framework for future product-specific/horizontal ecodesign and DPP requirements."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "COM(2025) 187 — ESPR Working Plan 2025-2030, European Commission; Current working plan. ICT/electronics horizontal repairability and recycled-content/recyclability work in official development."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+   "name": "Regulation (EU) 2023/988 (GPSR), EU; Applicable. General consumer-product safety and online offer information within scope/interactions."
   }
  ],
  "glossary_terms": [

@@ -1,7 +1,7 @@
 # Supply-chain mapping, traceability and chain of custody: what is the difference?
 
 Source: https://activatedigital.ai/knowledge/guides/supply-chain-mapping-traceability-chain-of-custody
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Understand the practical difference between supply-chain mapping, visibility, provenance, traceability and chain of custody, and which capability fits which job.
 
 ## In 60 seconds

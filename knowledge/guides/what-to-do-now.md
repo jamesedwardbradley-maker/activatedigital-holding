@@ -1,166 +1,163 @@
-# What to do now, and what to refuse to do now
+# How to Prepare for a Digital Product Passport
 
 Source: https://activatedigital.ai/knowledge/guides/what-to-do-now
-Last verified: 28 August 2026
-Summary: There is no date by which a textile Digital Product Passport must exist, no adopted act that says what one would carry, and no draft act published for consultation. The Commission publishes a planned adoption for the act and marks the timing as indicative and liable to change. So preparation cannot be sequenced against a deadline, because there is not one. Sequence it by whether a decision can be undone instead. Most of this work is reversible and cheap. Four decisions cannot be undone once goods are made, three of the four get taken by people who do not know they are taking one, and one kind of work stops being possible the moment a season moves on.
+Last verified: 29 November 2026
+Summary: Prepare one product for a Digital Product Passport: confirm its market and your role, reuse existing records and resolve evidence gaps before wider investment.
 
 ## In 60 seconds
 
-There is no date by which a textile Digital Product Passport must exist, no adopted act that says what one would carry and no draft act published for consultation. So preparation cannot be sequenced against a deadline.
+Start with one representative product and six steps: identify its markets, confirm your role, reuse existing records, organise facts already governed today, log unresolved questions and ask suppliers for the missing evidence. The result is a usable product record and a clear next action. Textiles provide the worked example here; the approach also helps other product businesses prepare.
 
-- The ESPR Article 9 duty is conditional on a delegated act existing. For textiles none has been adopted and none published in draft.
-- Requirements apply no earlier than eighteen months from a delegated act entering into force, except in duly justified cases. The Commission's textile timing is a planned adoption, labelled indicative.
-- Once passports exist, Article 10 requires the operator to give dealers and online marketplaces a digital copy of the carrier or identifier free of charge within five working days of a request.
-- The destruction ban under Article 25(1) of Regulation (EU) 2024/1781 has applied since **19 July 2026**. Medium-sized enterprises enter it on 19 July 2030 and micro or small businesses are not reached.
-- Nothing in the passport provisions carries a size test of any kind.
-Sequence it by whether a decision can be undone instead. Most of this work is reversible and cheap. Four decisions cannot be undone once goods are made, three of the four get taken by people who do not know they are taking one, and one kind of work stops being possible the moment a season moves on.
+- Start with one representative product and six steps: identify its markets, confirm your role, reuse existing records, organise facts already governed today, log unresolved questions and ask suppliers for the missing evidence.
+- The result is a usable product record and a clear next action.
+- Textiles provide the worked example here; the approach also helps other product businesses prepare.
 
-## Textile DPP Preparation Strategy
+## Start with one product and the records you already have
 
-There is no deadline or specification for the textile Digital Product Passport, so plan around irreversible decisions rather than non-existent timelines:
-
-- **Reversible decisions:** Most preparatory work is cheap and can be undone later.
-- **Irreversible decisions:** Four choices cannot be undone once goods are made, three of which are made unintentionally.
-- **Time-sensitive work:** Certain data collection stops being possible as soon as a season ends.
-
-## What the framework actually establishes, and what it leaves open
-
-The [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) is in force. Article 9 establishes the passport and states that information requirements are to provide that products can be placed on the market only if a passport is available in accordance with the applicable delegated acts, and that the data in it is to be accurate, complete and up to date. Article 10 sets the essential requirements for the passport itself. Article 11 governs its technical design and operation.
-
-The Article 9 duty is conditional on a [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides) existing for the product group. For textiles, none has been adopted, none has been published in draft, and the preparatory work behind one has a milestone whose timing the Commission records as still to be communicated.
-
-The delegated act decides the content, the carrier, the level, who may write to the record and who may read it. All of that arrives in one document, at one time. Anything a business commits to before that document exists is committed against somebody's guess at it. There is a route for [taking part before the act is adopted](https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act).
-
-The framework separately sets a floor: requirements apply no earlier than eighteen months from a delegated act entering into force, except in duly justified cases.
-
-The Commission does publish a timing for the textile act. It appears under a heading calling the timeline indicative, it is described as a planned adoption rather than a date of application, and it carries a note that implementation timelines may evolve as legislative and technical work progresses. A planned adoption plus a floor is arithmetic, not a deadline, performed on a number its own author says may move. We publish the working and not the result. What is adopted, what is in force, what is planned and what has only been signalled is maintained on the status tracker, with the Commission's own framing kept intact.
-
-None of that argues for doing nothing. It argues against sequencing by a date: a plan built on a date that moves has to be rebuilt when it moves, and a plan built on reversibility does not.
-
-## The four decisions you cannot undo
-
-Each is made once and early, and can't be walked back once goods carrying it are in circulation.
-
-### What is printed on the goods
-
-A carrier printed onto a swing tag or a sewn-in label is a physical object with a print run behind it and a garment in front of it. The garment is in somebody's wardrobe years later. Ink, geometry and the number inside are fixed at the moment the label is made, and nothing about the printed square can be edited afterwards.
-
-The part of that decision that matters least is which symbology is fashionable this year. The part that matters most is what address the code carries, because the address has to keep answering for as long as the goods exist.
-
-### Whose domain is in that address, and whose account holds the identifier
-
-Both are ownership questions dressed as configuration, so they get decided by whoever sets up the system rather than whoever will live with the consequence.
-
-If the domain printed into the code belongs to a supplier, the supplier controls whether anything answers a scan of your garment. If the identifier licence sits on a provider's account rather than yours, the licence is theirs, the annual renewal decision is theirs, and the identity printed on your goods depends on a payment you do not control. Every persistence commitment we have read carries a condition, and the condition is usually a renewal.
-
-Neither is revisitable after the goods ship, which puts both in a category with your company name rather than with your software.
-
-### Committing to a level by printing one
-
-The framework names three levels a delegated act may choose between, and none has been chosen for textiles. Printing a serialised carrier commits you to the most expensive of the three before anybody has decided it is required, and the commitment is physical rather than contractual.
-
-The counts involved are not a modelling preference either. Under the numbering scheme's own management standard, each style, colour and size variation is a distinct identifier, so one shirt in five sizes and six colours is thirty identifiers whatever anybody thinks about passports. Which of the three levels a passport eventually sits at, and why the gap between them runs to three orders of magnitude on an ordinary range, is set out on [how many passports a range needs](https://activatedigital.ai/knowledge/guides/granularity).
-
-### Putting the wrong kind of value into an identifier field
-
-An internal stock code written into a barcode field is the most common identity defect in this subject. It's free to fix today and not fixable at all once it has travelled into artwork, into a channel feed and onto a garment, because a corrected identifier passes the arithmetic and may now name somebody else's product. What allocating an identifier commits you to, and why two identical catalogues can face different bills depending on where the business is incorporated, is on [identifiers](https://activatedigital.ai/knowledge/fields/identifiers).
-
-## The work that expires, which is the only genuinely urgent part
-
-Everything above is about not deciding too early. This is the opposite, and it is why waiting is not free.
-
-Some facts about a product exist only at the moment it is made and cannot be recovered afterwards from anything anybody kept. If they are not captured then, they are gone, and no software bought later reconstructs them.
-
-**Which production run a variant came from.** Reading upward is easy: from a batch you can always name the model. Reading downward is the direction a claim needs, and from a model record, or from a garment in a customer's hand, you cannot say which run it came out of unless something was captured at the time. A certificate covering one dyehouse, a recycled input used in one run, a finish that met a restriction on four colourways out of six: each is a fact that is true of part of a style and has no home unless the join was recorded when it existed.
-
-**What a document actually covered.** A certificate arrives, is filed and the scope printed on its face is never written down beside it. A year later that scope is a matter of somebody's memory. Writing the coverage onto the row when the document arrives takes a minute and cannot be done later without reading every document again.
-
-**What is attached to the fabric.** Trims, coatings, laminates and the elastane fraction are known at the point of design and forgotten within a season. Nobody currently asks a brand to record them, and they are the material every downstream process turns on.
-
-**What you asked, of whom, on what date.** Without a request log an absence cannot be typed at all. There is no way to tell a fact nobody has looked for from a fact somebody looked for and did not find, and those two license completely different sentences. It is the cheapest record to start keeping and the only one whose past cannot be recovered.
-
-That is the honest cost of waiting, and it is not a licence fee. Most of what you defer here you can do later at broadly what it costs today. These four get more expensive every season they are left, and some of what they capture stops being recoverable altogether. Their value does not depend on which fields a delegated act eventually names. For the dates that do exist, see [every dated rule, in one table](https://activatedigital.ai/knowledge/data).
-
-## The obligation that arrives with the passport and nobody prepares for
-
-One provision creates a workflow rather than a data set, and workflows take longer to build than fields do.
-
-Article 10 requires the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation) placing a product on the market to give dealers and providers of online marketplaces a digital copy of the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works) or the [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers), so that they can make it accessible to customers who cannot physically handle the product. It requires that copy, or a webpage link, to be provided free of charge and in any event within five working days of a request.
-
-That is a service level, not a field. It applies once passports exist for the goods concerned, and it lands on whoever answers the phone to a wholesale customer or a marketplace. A business selling through its own store will barely notice it. A business selling through fifty stockists will need a route from an incoming request to a correct answer in five working days, and that route is a process, an owner and a record rather than a metafield.
-
-Nothing requires it yet. It's the one future obligation whose shape a business can usefully know now, and building a request-and-answer process is work that survives whatever the delegated act says.
-
-## The afternoon's work that survives every outcome
-
-Start with one representative product and the records you already have. The aim is to find what can be established now and who can resolve the remaining questions. This is a starting exercise, not a promise that every product or supplier enquiry can be finished in an afternoon.
+The aim is to find what can be established now and who can resolve the remaining questions. This is a starting exercise, not a promise that every product or supplier enquiry can be finished in an afternoon.
 
 - **Record the markets where the business actually places goods.** Keep this with the company information and review it when trading arrangements change. A shipping setting is not evidence that a particular product has been placed on a market.
 - **Record your role in each supply arrangement.** Manufacturer, importer, distributor and dealer are [economic-operator roles](https://activatedigital.ai/knowledge/glossary#economic-operator) with different responsibilities. One business can have more than one role. Ask the business owner to confirm facts such as the legal entity and trading arrangement; assess the duties against the applicable rules.
 - **Let your existing records answer first.** Check what each value describes, which products or batches it covers, where it came from and whether another source contradicts it. Use [the product data you already have](https://activatedigital.ai/knowledge/guides/the-data-you-already-have) for that decision. A usable source value should not become another supplier question simply because it began in a different file.
-- **Structure facts already governed today.** Fibre composition has its own labelling rules, separate from a future textile passport. Preserve the declared composition, the products and components it covers and the supporting evidence. Do not turn a store description into a verified test result.
+- **Structure facts already governed today.** For textiles, fibre composition has its own labelling rules, separate from a future passport. Preserve the declared composition, the products and components it covers and the supporting evidence. Do not turn a store description into a verified test result.
 - **Record each unresolved fact and why it remains unresolved.** Identify the person who can answer it, the evidence needed and the next review. A private production fact, a missing certificate and a business declaration are different owner-only gaps. An explicit unknown is useful; it is not evidence for a positive claim.
 - **Make a targeted supplier request and retain the response history.** Ask for the specific missing fact and its scope, rather than sending the entire catalogue questionnaire again. Preserve the request, dates, documents received and unanswered items. [Getting evidence out of suppliers](https://activatedigital.ai/knowledge/evidence/supplier-evidence) explains the request and its limits; supplier work may take substantially longer than the initial review.
 Once you have chosen that product, start from wherever its records live: [Shopify](https://activatedigital.ai/shopify-digital-product-passport), [WooCommerce](https://activatedigital.ai/woocommerce-digital-product-passport) or [a CSV, spreadsheet or supplier file](https://activatedigital.ai/textile-digital-product-passport-software). Use the existing evidence first, then confirm the facts only you or your supplier can know. Choosing a route does not mean the future textile rules have been settled.
 
-## What to refuse to do yet
+You can complete the initial review in your own spreadsheet or records system. If you use ActivateDigital, the journey is **Connect, Build, Activate**: bring in the product information, build the passport from the available evidence, review the remaining questions and activate the record when it is ready to share. Begin with one useful product outcome before deciding how far to scale.
 
-The shorter list, and the one a vendor will not write for you.
+## What the framework establishes, and what it leaves open
 
-**Do not print anything that assumes an answer.** A serialised carrier commits you to a level nobody has chosen. A code carrying somebody else's domain commits you to their continued existence. Printed decisions do not get revised.
+The Ecodesign for Sustainable Products Regulation is in force. Its passport framework depends on applicable product-specific measures. Start with [Digital Product Passport requirements by product category](https://activatedigital.ai/knowledge/digital-product-passport), then establish the product, market and business role involved.
 
-**Do not buy a platform against a requirement that has not been written.** The fields, the carrier, the level and who may write to the record all arrive together in one document. A system selected before that document exists is selected against a guess. Data structured for its own sake survives whatever the act says; a system chosen to satisfy a guess may not.
+For textiles, the Commission's timetable describes indicative adoption of a measure, not a universal compliance deadline. The Article 9 passport duty depends on applicable product-specific requirements in a delegated act. For textiles, none has been adopted or published in draft. The Commission lists planned Q4 2027 adoption, explicitly as an indicative timeline rather than an application date. Requirements apply no earlier than eighteen months from a delegated act entering into force, except in duly justified cases. The eventual textile act and its transition provisions determine application. Keep those dates separate from the dates of any present labelling, claims or waste obligations. The [textile passport status tracker](https://activatedigital.ai/knowledge/status/textile-passport) maintains that distinction.
 
-**Do not commission a full life cycle assessment because a passport might want a number.** Nothing requires an environmental figure on a textile product today, and the proposal that exists permits secondary data and default values rather than requiring measurement. The composition and the weight underneath any such figure are worth fixing first, because every modelled figure is built from one and divides by the other.
+A [delegated act](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides) specifies matters such as the required information, carrier, passport level and access rights. Those unresolved choices matter when designing a compliance programme. They do not prevent a useful voluntary pilot or investment that already has a clear operational purpose. There is also a route for [taking part before the act is adopted](https://activatedigital.ai/knowledge/guides/influencing-a-delegated-act).
 
-**Do not buy item-level identity as compliance.** It may be a good idea for anti-counterfeit work, warranty or a service you want to offer, and those are real arguments on their own merits. Today item-level identity is not a requirement, and a proposal presenting it as one describes a decision nobody has taken.
+| Useful work now | Decision to scope before committing |
+|---|---|
+| Review one product, its sources and its unresolved facts. | Decide what the pilot should deliver and how you will assess it. |
+| Keep production links, document coverage and supplier request history. | Check whether a proposed data requirement applies to your product, market and role. |
+| Check identifiers, domain control and the route from a scan to the record. | Test carrier and identity choices before committing a large print run. |
+| Structure information that has a present business or legal use. | Agree how software or an assessment will adapt when the relevant rules change. |
 
-**Do not treat a marketplace as the deadline.** Nothing read in any platform or marketplace rule requires passport data as a condition of listing, and the largest supplier manual we have read describes a passport as expected rather than obligatory across three versions of the document.
+## Four decisions that become harder to change after goods ship
 
-## Two duties that do already reach a clothing business
+These choices can create physical, contractual or data dependencies. Check them before committing a range, while the people responsible for artwork, product data and supplier contracts can still resolve them together.
 
-Neither is a passport duty and both get lost in conversations about one.
+### What is printed on the goods
 
-A prohibition on destroying unsold apparel, clothing accessories and footwear is already in application, made under the same framework. It is graded by the size of the business, which is the one place in this architecture where size changes what is owed. If you are a micro or small business it does not reach you at all. Medium-sized businesses are not reached until 2030, and large ones are bound now. That grading is the most plausible origin of a belief we meet constantly: that small businesses will be carved out of the passport. Nothing in the passport provisions carries a size test of any kind.
+A carrier printed onto a swing tag or a sewn-in label is a physical object with a print run behind it and a garment in front of it. The garment may remain in somebody's wardrobe for years. The printed code itself cannot be edited remotely. Correcting it can require relabelling goods you can still reach; goods already with customers are harder to reach.
 
-The instrument is Article 25(1) of Regulation (EU) 2024/1781, its scope is Annex VII and it has applied since [19 July 2026](https://activatedigital.ai/knowledge/data). Medium-sized enterprises enter it on 19 July 2030. For the prohibition and its derogations in full, use [EU ban on destroying unsold textiles](https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock).
+The destination behind a code may be managed separately from the print, depending on the design. Check the address it carries, who controls that address and how a changed destination will be handled. The choice of symbology is only part of that decision.
 
-A second instrument reaches any business making environmental claims to consumers in the Union, with no size relief at all, and its date is close. For most brands the work it creates is a copy and packaging change rather than an evidence project, and it is considerably cheaper to do before it starts than after.
+### Whose domain is in that address, and whose account holds the identifier
 
-Both dates, and which instruments are in force, adopted or merely indicated, are kept on [what already applies today](https://activatedigital.ai/knowledge/regulation/what-applies-today). This page carries no date of its own, deliberately, because a page about sequencing is the easiest place on a site for a date to be read as a deadline.
+These are ownership questions that can look like configuration. If the domain printed into the code belongs to a supplier, continued access depends on arrangements with that supplier. If an identifier licence sits on a provider's account, establish who controls renewal and what happens if the relationship ends.
+
+Write down domain control, licence responsibility, recurring charges and any transfer arrangements before printing. A change may be possible, but it can depend on contracts, technical access or cooperation from another party. That is a dependency to understand while you still have options.
+
+### Committing to a level by printing one
+
+Model, batch and item records answer different questions. Serialising individual garments can serve anti-counterfeit, warranty or other business purposes, but it also changes the volume of identifiers and the work of printing and managing them. Assess that benefit and cost without presenting item-level identity as a settled textile DPP requirement.
+
+One shirt in five sizes and six colours has thirty sellable variants. Under GS1 allocation guidance, separately traded product variants can need distinct identifiers; the count for a range depends on the variants actually sold and the applicable allocation rule. That catalogue count does not establish how many material batches exist or how many statutory passports will be required. A variant can span production runs and a run can feed several variants. See [how many passports a range needs](https://activatedigital.ai/knowledge/guides/granularity) before pricing the unit you intend to manage.
+
+### Putting the wrong kind of value into an identifier field
+
+An internal stock code and an externally allocated product identifier serve different purposes. Check what a barcode field contains before the value travels into artwork, channel feeds and labels. A correction can involve several systems and a reprint; a number passing a check-digit calculation does not establish that it was allocated to your product.
+
+Keep the original value, establish the correct identity and record the mapping. The [identifier guide](https://activatedigital.ai/knowledge/fields/identifiers) explains allocation, ownership and the questions to settle before the value is reused.
+
+## Capture evidence while its context is available
+
+Some information becomes harder to recover as staff, suppliers and production seasons change. Separate facts that remain in a retained document from connections that were never recorded.
+
+**Which production run a variant came from.** A model record alone may not identify the run behind a particular garment. A certificate covering one dyehouse, a recycled input used in one run or a finish that met a restriction on four colourways out of six may apply to only part of a style. Record the link between the product, run and evidence. If that link is absent, the catalogue alone cannot establish it.
+
+**What a document actually covered.** Keep the document and record its products, components, facilities, dates and other relevant scope beside it. If the certificate still exists, rereading it may recover what it says. Recording its coverage on arrival avoids relying on memory or repeatedly opening every document. It does not extend the certificate beyond its stated scope.
+
+**What is attached to the fabric.** Trims, coatings, laminates and the elastane fraction can matter to product decisions and downstream processing. Keep the design and material records while their meaning is clear. Whether a particular detail is legally required or requested by a buyer depends on the product and market; it is not safe to assume nobody needs it.
+
+**What you asked, of whom, on what date.** Preserve requests, responses and unanswered items. A fact nobody has looked for differs from a fact somebody requested but did not receive. Earlier emails or documents may reconstruct part of the history, but an absence by itself cannot show which enquiries were made.
+
+This is a practical reason to capture context promptly. It does not mean every missing fact is permanently lost or that every product needs the same evidence. For applicable dates, use [every dated rule, in one table](https://activatedigital.ai/knowledge/data).
+
+## Plan how product information will reach dealers and marketplaces
+
+The ESPR passport framework includes provision for dealers and online marketplaces to receive the carrier or identifier or a link through which customers can access it. The relevant requirement operates in the context of the applicable product-specific passport rules; it is not a present universal textile passport duty. Once passports exist, Article 10 requires the operator to give dealers and online marketplaces a digital copy of the carrier or identifier free of charge within five working days of a request.
+
+Identify the [economic operator](https://activatedigital.ai/knowledge/regulation/who-carries-the-obligation) responsible, the person who will receive requests and the record they should use to answer. Keep the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works), [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers) and destination matched to the correct product.
+
+A business selling through fifty stockists needs a dependable route from an incoming request to the right record. A smaller sales network needs the same clarity about responsibility, even if the process is simpler. Capture the request, response and version supplied. This is a workflow to test alongside the pilot, then adapt to the applicable rule and commercial agreement.
+
+## Decide what a pilot or investment needs to achieve
+
+**Before a print run, test the carrier and the arrangements behind it.** Check the destination, domain control, identifier ownership and intended record level. A limited pilot can reveal practical issues before you commit a whole range.
+
+**Before buying a platform, define the present job.** Reusing product data, sharing supplier evidence or providing a useful customer record can justify work before final textile rules exist. Ask what the system supports now, how it treats unresolved information and how your data can be exported or adapted. Assess a stated outcome rather than an assurance that every future requirement is already settled.
+
+**Before commissioning environmental data, establish its purpose and method.** An applicable information duty, a substantiated claim, a buyer request or a product decision may justify an assessment. A future textile passport alone does not settle the method or scope. Confirm the product and component coverage, source data and required method before paying for work. Composition and weight are useful inputs to organise, but do not by themselves determine a complete environmental assessment.
+
+**Before buying item-level identity, name the business benefit.** [Item-level identity](https://activatedigital.ai/knowledge/glossary#item-level-identity) may support anti-counterfeit work, warranty or another service. Judge that benefit on its own merits and keep it separate from an unadopted textile requirement.
+
+**Before treating a buyer's request as a deadline, read the actual requirement.** Ask for the current document, affected products, market, required information and effective date. No general textile-passport listing duty has been established for the sources reviewed here. A trading partner can set a commercial condition that differs from a statutory DPP obligation. Check the agreement that reaches your business rather than assuming every marketplace has the same rule.
+
+## Check existing duties alongside passport preparation
+
+These are selected examples for a clothing business, not a complete list of its obligations. Scope each one by product, market and role.
+
+- **Textile labelling.** Fibre composition rules already govern relevant textile products. Keep the declared composition, component scope and evidence together; a voluntary digital record does not remove those duties.
+- **Unsold apparel, clothing accessories and footwear.** The ESPR destruction prohibition has applied to large enterprises since 19 July 2026. Medium-sized enterprises enter it on 19 July 2030; micro and small enterprises are exempt from this prohibition under Article 25(1), while Article 25(2) bars using an exempt recipient to circumvent it. Article 9 provides no general micro or small business exemption from a future applicable passport duty; product-group exemptions and the final delegated act still matter. Those size rules do not determine the scope of a future textile passport duty. Use the [EU ban on destroying unsold textiles](https://activatedigital.ai/knowledge/regulation/destroying-unsold-stock) for the specific scope and exceptions.
+- **Environmental claims.** Directive (EU) 2024/825 sets 27 September 2026 as the application date for national measures implementing its changes. Check the rules implemented in the market where you address consumers and the wording and evidence behind your claim. Sustainability labels and generic environmental claims have different tests. The [environmental-claims guide](https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026) explains that boundary.
+- **Extended producer responsibility.** Existing national textile schemes can create obligations before the newer EU-wide timetable takes effect. Establish the relevant producer definition and product scope in each market. The [textile EPR guide](https://activatedigital.ai/knowledge/regulation/textile-epr) separates national schemes from later implementation milestones.
+Product safety, chemical restrictions and other applicable duties also need their own scope check. Use [what already applies today](https://activatedigital.ai/knowledge/regulation/what-applies-today) to find the relevant owner guidance. A passport record helps organise information; it does not itself complete the decisions or actions those rules require.
 
 ## Four questions any quotation should be able to answer
 
-Each has a checkable answer rather than a persuasive one, and each works against anything this business puts in front of you as well as anybody else's.
+Each has a checkable answer, and each works against anything this business puts in front of you as well as anybody else's.
 
-**Which level does the price assume, and which document says so.** The unit being counted is styles, sellable variants or garments, and those differ by three orders of magnitude on the same range. A quotation that cannot say which it counted is not a quotation.
+**Which level does the price assume, and which document says so?** Establish whether the unit being counted is a style, sellable variant, batch or individual garment. Ask for the quantity and the basis for that choice. The volume can change substantially with the level being priced.
 
-**Which of these charges recur, and which stop being optional once goods carrying a code are in circulation.** The published costings we have looked at price a first year. Very little of the real work has the shape of a first year.
+**Which charges recur, and which stop being optional once goods carrying a code are in circulation?** Separate initial work from continuing hosting, licences, maintenance and other commitments. Ask what happens to the printed codes and records if a contract ends.
 
-**Whose account holds the identifier licence, and whose domain is printed on the garment.** Both answers should be yours. If either is not, the reason should be written down before anything is printed.
+**Whose account holds the identifier licence, and whose domain is printed on the garment?** Seek control that fits the intended life of the product record. If another party controls either, have the reason and the continuity arrangements written down before anything is printed.
 
-**Which half of this quotation is data work.** Tidying, deduplicating and attributing product data is not a new market and has had a published price for years. A reader being quoted for a passport programme is partly being quoted for that, and asking which half is which is fair and answerable.
+**Which part of this quotation is data work?** Separate tidying, deduplicating and attributing existing information from software, identity, printing and continuing service. Ask what evidence and usable records you will have at the end of each part.
 
-## What would change this page
+## What would change this advice
 
-A draft or adopted textile act, at which point the reversibility analysis is replaced by a requirement and this page is rewritten around it rather than defended.
+A draft or adopted textile measure could change the required content, access arrangements or passport level. Its application provisions would change the planning dates. A current buyer or marketplace agreement could establish a separate commercial requirement for your products.
 
-A published requirement from a marketplace or a large buyer making passport data a condition of supply, which would be the first genuine commercial deadline in this subject and which we have looked for and not found.
+Review the pilot against those specific changes. Keep the product identity, evidence and request history available so that new requirements can be assessed against information already held.
 
-A decision on the level at which a textile passport sits, which is the single input that most changes what is safe to print.
+## Start with the data you already have
 
-## Related
+No clean dataset required. ActivateDigital structures what you give it and shows what is still missing. Build one product's passport, review the evidence and decide the next useful step.
 
-- [How a DPP Requirement Moves from EU Planning to an Applicable Product Rule](https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect): How a planned DPP rule becomes applicable
-- [Where Do I Start With a Digital Product Passport?](https://activatedigital.ai/knowledge/start): Where to start, and the six routes through Knowledge
+[Activate my product](https://activatedigital.ai/) · [What happens between evidence and an answer](https://activatedigital.ai/about#engine)
 
 ## Keep exploring
 
-The question this one usually raises next.
+The questions this page usually raises next.
 
-- [Another angleRules & scopeEvery date we holdWhat is in application, what is adopted and what is merely indicated, with sources and check dates.→](https://activatedigital.ai/knowledge/status/textile-passport)
+- [Another angleNext questionHow a DPP requirement moves from EU planning to an applicable product ruleHow a DPP requirement moves from EU planning to an applicable product rule: understand the steps between an announced plan and a duty that reaches your goods.→](https://activatedigital.ai/knowledge/regulation/how-dpp-requirements-take-effect)
+- [Related questionNext questionWhere do I start with a Digital Product Passport?Where do I start with a Digital Product Passport?: choose the route through Knowledge that fits your question.→](https://activatedigital.ai/knowledge/start)
+- [CompareNext questionWhat a textile passport programme costsWhat a textile passport programme costs: separate data preparation, identity and continuing service costs.→](https://activatedigital.ai/knowledge/guides/cost)
+- [Another angleNext questionWhen the link diesWhen the link dies: examine domains, licences and persistence before printing.→](https://activatedigital.ai/knowledge/passport/when-the-link-dies)
+- [CompareNext questionDigital Product Passport readiness for small businessesDigital Product Passport readiness for small businesses: apply the preparation sequence with a small team or simple systems.→](https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness)
 Also worth reading
 
-- [CompareImplementationWhat this work costs, and who can tell youThe published estimates, who published them and the half of the work nobody has priced.→](https://activatedigital.ai/knowledge/guides/cost)
-- [Another anglePassport technologyWhen the link diesThe questions to settle about domains, licences and persistence before anything is printed.→](https://activatedigital.ai/knowledge/passport/when-the-link-dies)
-- [CompareSmall businessDigital Product Passport Readiness for Small Businesses: What to Check FirstRunning a smaller product business with a small team or simple systems?→](https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness)
+## Sources and scope
+
+The textile regulatory position used here reflects the source review to **29 November 2026**. The Commission timetable is a policy plan, not an adopted textile dataset. National implementation must be checked for the market concerned.
+
+- [European Commission, Textile apparel: Digital Product Passport: scope, indicative timetable and preparation.](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en) European Commission
+- [European Union, Regulation (EU) 2024/1781: the ESPR framework. This guide leaves the exact application provisions and detailed procedural requirements to the applicable measure and specialist guidance.](https://eur-lex.europa.eu/eli/reg/2024/1781/eng)
+- [European Union, Regulation (EU) No 1007/2011, consolidated 15 February 2018: textile fibre names, composition and labelling. This guide uses the general distinction from DPP preparation, not a new interpretation of testing or tolerance rules.](https://eur-lex.europa.eu/eli/reg/2011/1007/2018-02-15/eng)
+- [European Commission, Ban on destruction of unsold clothes and shoes enters application: the headline timing and enterprise-size scope. Detailed derogation and disclosure mechanics are outside this short preparation guide.](https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en)
+- [European Union, Directive (EU) 2024/825: relevant environmental-claim and sustainability-label provisions and Article 4 application arrangements.](https://eur-lex.europa.eu/eli/dir/2024/825/oj) EU law
+- [European Union, Directive (EU) 2025/1892: the textile EPR framework and implementation timetable. Existing national obligations need their own check, including the French ministry's textile guidance and Dutch inspectorate's textile EPR guidance.](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L1892)
+[https://www.ecologie.gouv.fr/politiques-publiques/produits-textiles-tlc](https://www.ecologie.gouv.fr/politiques-publiques/produits-textiles-tlc)
+
+[https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile](https://english.ilent.nl/topics/extended-producer-responsibility/epr-textile)

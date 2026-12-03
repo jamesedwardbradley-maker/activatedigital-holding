@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**From [19 July 2026](https://activatedigital.ai/knowledge/data), Article 25 of the Ecodesign for Sustainable Products Regulation prohibits large enterprises from destroying the unsold apparel, clothing accessories and footwear listed in Annex VII.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 - ESPR"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32026R0002",
+   "name": "Commission Implementing Regulation (EU) 2026/2"
+  },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202601806",
    "name": "Commission notice on the relationship between Article 25 ESPR and French unsold-product rules"

@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "Start with **where the product will be placed or sold**, not where your business is based.",
- "last_verified": "2026-09-07",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-07",
- "dateModified": "2026-09-07",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -24,7 +24,7 @@
    "name": "Department for Business and Trade, Placing CE marked products on the market in the EU"
   },
   {
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2022%3A247%3ATOC&amp;uri=uriserv%3AOJ.C_.2022.247.01.0001.01.ENG",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2022%3A247%3ATOC&uri=uriserv%3AOJ.C_.2022.247.01.0001.01.ENG",
    "name": "European Commission, The Blue Guide on the implementation of EU product rules 2022"
   }
  ],

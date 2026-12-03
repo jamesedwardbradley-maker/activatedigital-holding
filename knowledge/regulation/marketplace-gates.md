@@ -1,15 +1,15 @@
 # Why a listing gets refused: what the law requires, and what the platform adds
 
 Source: https://activatedigital.ai/knowledge/regulation/marketplace-gates
-Last verified: 28 August 2026
-Summary: A refused listing has two possible causes and they are fixed in different places. One is a short set of safety and identity information that law fixes for any distance offer. The other is a platform rule, which is a commercial decision rather than a legal duty, and the two look identical from inside a seller account.
+Last verified: 28 November 2026
+Summary: A refused listing needs its exact source checked. GPSR distance-offer information, textile composition and other product rules can apply alongside a platform’s own policy. The account message alone does not show which rule caused the block.
 
 ## In 60 seconds
 
 If a listing is blocked, start with the block itself rather than guessing at the law. Record five things before deciding what the requirement means: what is blocked, who imposed it, what source supports it, whether any claimed legal basis has been verified separately, and what happens next.
 
-- The listing rules fix four things on a distance offer: the manufacturer with a postal address and electronic contact, a person inside the Union where needed, product identification and warnings.
-- They require no unique identifier per item, no data carrier, no machine-readable record and no product passport.
+- GPSR Article 19 fixes four minimum information groups on a distance offer: the manufacturer with a postal address and electronic contact, a person inside the Union where needed, product identification and warnings.
+- Article 19 itself requires no new unique identifier per item or data carrier, no machine-readable record and no product passport.
 - A market surveillance campaign on textile labelling recorded 49 of 132 garments as non compliant. That is a campaign sample, not a sector rate.
 - Where a passport is required, the operator gives dealers and marketplaces a digital copy of the carrier or identifier free of charge within **five working days** of a request.
 - Toy marketplace duties apply with the new Toy Regulation from **1 August 2030**.
@@ -25,80 +25,61 @@ Product safety law fixes what has to be clearly and visibly indicated on an offe
 
 The last of those four is where the widest misreading sits. An identifier here means one the product already has, of the kind a model number or a batch number supplies. It is not an instruction to mint a new one, and it says nothing about how the identifier is encoded or whether anything on the garment can be scanned.
 
-The duty to make information available in electronic form is a separate provision and it is permissive. An operator may additionally provide the information digitally. Additionally is doing the work in that sentence: a digital version supplements the information the offer already carries and never replaces it.
+A separate permission to provide some information digitally does not remove Article 19’s requirement that the specified information be clearly and visibly indicated on the distance offer.
 
-The obligations here are written by class of actor. Traders offering a product hold the information and supply it. Providers of online marketplaces are obliged to design and organise their interface so that a trader can give that information and so that a buyer sees it. That distinction explains something sellers find baffling from inside an account: a platform builds a mandatory field because law obliges it to make the field exist, then enforces the field because an empty one leaves the platform exposed. The field is the platform's. The information behind it is yours. The platform side is set out in [what the GPSR asks of an online marketplace](https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties).
+The obligations here are written by class of actor. Traders offering a product hold the information and supply it. Providers of online marketplaces are obliged to design and organise their interface so that a trader can give that information and so that a buyer sees it. Article 22 requires marketplace providers to design the interface for applicable product-safety information. A platform may also add its own fields. Check the relevant message before attributing a particular block to law. The platform side is set out in [what the GPSR asks of an online marketplace](https://activatedigital.ai/knowledge/regulation/gpsr-online-marketplace-duties).
 
 How well this page knows what it is telling you
 
-The articles imposing these duties have not been read at the Official Journal. Two independent programmes hit a truncation wall on every retrieval route tried, and we reached the articles through a secondary reproduction instead, which was then checked for numbering against government guidance. Their effect is described here. Their wording is deliberately not quoted, and no article number for them is published on this page. When a consolidated rendering has been read, this page will carry the numbers and this note will say so.
+Articles 19 and 22 of Regulation (EU) 2023/988 were checked against the Official Journal and consolidated text for this review. Article 19 sets the minimum distance-offer information; Article 22 sets distinct online-marketplace-provider duties. Product-specific law can add other listing information.
 
 ## What the listing rules do not require
 
-None of the following is part of the listing duty as we have understood the articles.
+The following are not requirements created by GPSR Article 19 itself. Other applicable product rules and platform policies must be checked separately.
 
 - **No unique identifier per item.** The duty reaches identification of the product, satisfied by identifiers the product already carries.
 - **No data carrier.** Nothing has to be printed on the goods, and nothing has to be scannable.
 - **No machine-readable record.** The information is shown to a person reading an offer.
-- **No composition, durability or repairability data.** Those are governed by other instruments where they are governed at all, never by the listing rules.
+- The GPSR listing information is not the complete set of requirements for every product. Textile composition must also be clearly visible to consumers before purchase, including electronic purchase, under [Article 16 of Regulation (EU) No 1007/2011](https://eur-lex.europa.eu/eli/reg/2011/1007/oj/eng). Check the product-specific rules as well as the GPSR fields.
 - **No recycled content and no supply chain disclosure.** Sustainability data is gated by nothing in this instrument.
 - **No product passport.** No product act has been adopted for textiles, so nothing in the passport chapter is a condition of listing a garment.
-The gates that exist today are about safety and identity. The data that everybody is being asked about is neither, and a seller who reads a delisting as a sustainability failure will spend a quarter fixing the wrong thing.
+A blocked listing can reflect product safety, textile composition, another product law or a platform policy. Use the actual block and its source before deciding the cause.
 
-## What platforms actually gate on, and how well we know it
+## What a platform gate proves
 
-The table below is split into two tiers because the evidence behind it is of two qualities. In the first tier a platform's own policy carries a described mechanic and a described consequence. In the second, the material reached us through an integrator's documentation or through a sibling research stream. It was not re-verified and it rests on a single reading. The split is four in the first tier and two in the second.
+A required field, blocked listing or document request proves that the platform is applying a rule in that account and market. It does not establish whether the rule comes from law, the platform’s own policy or a particular review of the product.
 
-No platform is named in the rows. The rows describe the mechanic, because a mechanic survives a policy edit and a platform name does not.
+For a real block, keep the platform name, the exact message, account and market, dated policy or help page, field value and appeal path. Check any cited legal requirement separately at its primary source. The earlier anonymous platform examples on this page lacked named, dated source documents and have been withdrawn.
 
-Marketplace listing gates, arranged in two tiers by how well we know each one, and by nothing else.
-
-| The gate | What the platform does | What happens to a listing | Evidence, as read on 28 August 2026 |
-|---|---|---|---|
-| Who you are | Collects seller identity and business details, verifies them and then designates a seller as a trader automatically where the account behaves like one. | The account cannot publish an offer until the identity block is complete. | First tier Platform's own seller policy. Dated, mechanised, consequence described. |
-| A person inside the Union | Blocks an offer that names nobody inside the Union to answer for the product, and states in its own help material that it does not supply that person itself. | Offers held until a name and an address are entered. Sellers are pointed at paid providers. | First tier Platform's own seller policy. Dated, mechanised, consequence described. |
-| Fibre composition, in the platform's own shape | Enforces an existing labelling obligation through its own attribute format and its own error codes, rather than through the instrument's wording. | The offer fails validation on the shape of the value, not on whether the value is true. | First tier Two platforms, each read at its own policy. Error behaviour described. |
-| Packaging producer registration | Asks for a producer registration number during onboarding, then asks for the evidence sitting behind it. | Onboarding fails and evidence demands follow. Automatic delisting is not what the material shows. | First tier Platform's own onboarding material. Consequence described. |
-| A national producer number and a score | Reached through an integrator's documentation rather than at the platform. A government page describes the score as voluntary, against vendor material describing it as a mandate. | Not established. The vendor version and the government version disagree and we have read only one side at source. | Second tier Integrator documentation. Undated, not re-verified. |
-| Sustainability data as a badge | Reported to open placement and promotion rather than to gate supply, which is a merchandising decision and not a condition of trading. | Nothing read makes it a condition of listing anywhere. | Second tier A sibling research stream. Single source, not re-verified. |
-
-A platform rule can be looser than the law behind it
-
-One platform's published rule, read once and flagged for verification rather than confirmed, appears to ask for less than the underlying legal duty asks for. That is third-tier evidence and it is labelled as such here. Act on the consequence anyway, because it runs the direction people do not expect: passing a platform's field is not the same as satisfying the instrument behind it, and a seller can clear the gate and still breach the law. A platform rule is never a safe harbour, because the platform did not write the duty. Most of what a platform blocks on is a fact about the seller rather than about the garment, and [those registrations are a company record, not product data](https://activatedigital.ai/knowledge/regulation/registrations-that-gate-a-listing).
+Passing a platform field also does not prove compliance with every product rule. Textile composition, GPSR offer information and any product-specific passport requirement must each be checked in their own scope.
 
 ## The product-passport access layer
 
 For products that require a DPP, there is also a product-passport access layer before purchase. [See the ecommerce DPP requirement separately.](https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page)
 
-## What a document demand looks like when it arrives
+## When a document demand arrives
 
-This section is lived experience rather than policy. It comes from seller community records, it is not written down in any instrument and no platform publishes it as a rule. It is also the stage of this workflow where money visibly and repeatedly moves.
+Record the exact product and listing affected, requested document, model or batch identifier, deadline, platform source and appeal route. Check the document’s own product and test scope before submitting it. A report that the platform accepts may still be insufficient for the underlying legal duty, and a legally relevant report may still need a different format for the platform.
 
-The pattern is retroactive. A demand for evidence about a product arrives months or years after the offer went up, on goods that have been selling untroubled the whole time. Nothing changed about the product. What changed was the platform's own risk position, and the clock starts when the message lands.
-
-- **An exact model-number match.** The document has to name the model number on the listing. A report covering the range, the fabric or the sister style is refused, and so is a report whose model number differs by a suffix.
-- **A standard report may not be enough.** For some categories the ordinary laboratory report a supplier already holds is treated as insufficient, and a specific test is named instead.
-- **A suspended laboratory means a refused report.** Where the issuing laboratory's accreditation has been suspended, its report is refused, whatever the report itself says and whenever it was issued.
-- **A stated service level.** The review runs to a published turnaround, which is the seller's window and not a negotiation.
-Two of those four cost money outright: a fresh test to the named method, and a fresh test because the first laboratory lost its accreditation after the fact. The other two cost time at the worst moment. The defence is dull and it works, which is to hold the document set filed by the model number printed on the product rather than by supplier or by season. What each of those documents establishes, as against what a platform will accept, is [a separate question with its own page](https://activatedigital.ai/knowledge/evidence/documents). What a retail or wholesale partner asks for is a different list again, and [four supplier manuals read directly say what is on it](https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for).
+The earlier claims of retroactive requests, exact suffix rejection, laboratory suspension and a published service level came from unidentified seller records. They cannot be treated as platform-wide rules and have been removed pending named evidence.
 
 ## What a regulator measured, and what it did not publish
 
 A market surveillance campaign on textile labelling recorded 49 of 132 garments as non compliant, a campaign sample drawn across several member states rather than a census, so no sector rate can be built from it ([what the campaign shows and does not](https://activatedigital.ai/knowledge/fields/fibre-composition#enforcement)).
 
-The same campaign compared online offers against physical retail and recorded a difference between the two channels. This page describes that difference and does not quantify it, because the per-channel denominators are not in the reproduction that reached us, and a channel figure without its denominator is the kind of number we refuse to republish. The publication doesn't state the tolerance thresholds it applied either, so its headline is a count of recorded non compliance, not a rate of wrongness. How we decide what an absence like that permits it to say is set out in [how we know](https://activatedigital.ai/knowledge/evidence).
+The primary Commission publication describes online and physical-retail observations in its tested sample. Those observations do not establish that a sales channel caused a labelling error or provide a population-wide rate. The publication also does not report each product’s discrepancy against the applicable tolerance. See [how we know](https://activatedigital.ai/knowledge/evidence) for how this source limit is recorded.
 
-What survives is still useful to a seller. Label accuracy is measurably worse in the channel where nobody can touch the garment, which is the channel this page is about, and the attribute at issue is composition rather than anything a passport chapter governs.
+The cited campaign found non-compliant composition labels in its selected sample. That sample does not establish that online listings generally have worse label accuracy than physical retail, or identify the sales channel as the cause.
 
 ## The one passport provision that points this way
 
-One provision in the ecodesign framework connects passports to this part of the world, and it runs the opposite way to the usual story. Where a passport is required, the economic operator placing the product on the market has to give dealers and providers of online marketplaces a digital copy of the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works) or the [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers), free of charge, on request.
+One provision in the ecodesign framework connects passports to this part of the world, and it runs the opposite way to the usual story. Where a passport is required, Article 10(3) requires the placing operator to provide dealers and marketplace providers with a digital copy of the [data carrier](https://activatedigital.ai/knowledge/passport/choosing-a-carrier-that-still-works) or [unique product identifier](https://activatedigital.ai/knowledge/fields/the-three-identifiers) as relevant; the requested copy or webpage link must be provided free of charge promptly and within five working days.
 
-It is not a platform demanding passport data from a brand. It is a brand obliged to hand a copy of an identifier to a platform, once passports exist for the goods concerned. What is in force, adopted or merely indicated is kept on the [status tracker](https://activatedigital.ai/knowledge/status/textile-passport). A passport would not discharge a listing obligation either: the two instruments ask different things of different actors, and satisfying one leaves the other where it was.
+This is a conditional legal handoff from the placing operator to dealers or marketplace providers when a passport is required for the goods concerned. What is in force, adopted or merely indicated is kept on the [status tracker](https://activatedigital.ai/knowledge/status/textile-passport). A passport would not discharge a listing obligation either: the two instruments ask different things of different actors, and satisfying one leaves the other where it was.
 
 The document that would falsify this section
 
-One large fashion platform's supplier manual tells suppliers, in the present tense, that a passport is expected and not obligatory. That manual was read across three versions and eighteen months and it says the same thing in each. The current version is unread, and it is the single highest-value document we have not read, because a supplier manual is the surface on which a first real commercial mandate would appear. This section describes that version and no later one. If the next version converted a preparation clause into an obligation, the sentence above would stop being true and this page would change the same week.
+A current, named platform policy could introduce a commercial requirement before a product-specific legal passport duty applies. Check the policy version and market directly; no unnamed supplier manual is evidence of a general mandate.
 
 ## When a product-specific DPP rule applies: who has to hand off, display and police what
 
@@ -144,37 +125,18 @@ Article 14 requires the online-marketplace interface to let sellers provide:
 - the Toy DPP data carrier or a web link to the passport
 Article 19(12) also requires the manufacturer or importer to pass the DPP carrier and unique product identifier to distributors and online marketplaces. If a digital copy of the carrier or a web link is requested, it must be supplied free of charge within **five working days**.
 
-These duties apply with the new Toy Regulation from **1 August 2030**. Keep them separate from GPSR marketplace duties that apply today. A current GPSR listing failure should not be relabelled as a Toy DPP breach four years early.
+These duties apply with the new Toy Regulation from **1 August 2030**. Keep them separate from GPSR marketplace duties that apply today. A current GPSR listing failure should not be relabelled as a Toy DPP breach before the new Toy Regulation applies.
 
 See [Toy Digital Product Passport Requirements](https://activatedigital.ai/knowledge/digital-product-passport/toys) and **Where Does a Digital Product Passport Have to Appear on an Ecommerce Product Page?**
 
-## Diagnosing a listing that is down
+## Diagnose a blocked listing
 
-Work the short legal set first, because it is four items long, published and identical across platforms. Check the two that are easiest to leave half done: the electronic contact for the manufacturer, and the person inside the Union who answers for the product where the manufacturer sits outside it. Both tend to exist somewhere in a business without ever reaching the offer itself.
-
-Three questions that separate a legal cause from a platform cause
-
-1Is the short legal set complete, on the offer itself?
-
-- One of the four is missing, or it sits on a page behind the offerThat is the legal cause. It is the same on every platform and in every member state, so fixing it once fixes it everywhere you sell.
-- All four are present and completeThe short information set described on this page may be complete. Now check whether the platform cites another product rule, a market-specific duty or its own seller policy. Do not use a completed field set as a verdict on the listing's overall legal compliance.
-- I cannot tell which four they areStart with the list in the section above. It is short, it is published and it does not vary by channel.
-Source[General Product Safety Regulation (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng)Checked 28 August 2026
-
-2Is the thing being asked for about you, or about the product?
-
-- An address, an electronic contact, a registration number or a person inside the UnionThis is the commonest shape of a real gate. Identity is what the mechanised gates on the record test.
-- A test report, a certificate or an attribute value in the platform's own formatRead it as a platform evidence demand rather than as a legal condition of listing. What each document establishes is a separate question from whether the platform will accept its shape.
-- Composition, recycled content or another sustainability fieldNothing read for this page makes sustainability data a condition of supply. Where it appears at all it behaves as a placement condition, and that is a commercial rule.
-SourceMarketplace and platform seller policy documentationChecked 28 August 2026
-
-3Did anything arrive first, or did the listing simply stop?
-
-- A demand arrived, naming a document and a date to answer byThat is a platform evidence process running. It has a stated service level and an appeal route, and the cost of it is the seller's.
-- Nothing arrived and the offer went downA marketplace provider acting on a market surveillance order or a notice about an unsafe product is working to a clock it is obliged to keep. The seller sees the effect and not the cause.
-SourceMarketplace and platform seller policy documentationChecked 28 August 2026
-
-This says where to look. It cannot say what any particular platform's rule contains, because that rule is published by the platform, changes without notice and is not evidence of a legal duty.
+- Save the exact platform message, listing, market and time.
+- Check GPSR Article 19’s manufacturer, responsible-person, product-identification and safety-information requirements on the offer, where applicable.
+- Check other product rules, including the textile composition information required before purchase by Regulation 1007/2011 Article 16.
+- Ask the platform for the dated policy or legal citation behind any additional field or document request. Verify a claimed law separately.
+- Fix the actual missing information or use the platform’s review route. Keep the evidence and outcome attached to the listing.
+These steps identify the next source to check. They cannot establish the cause of a particular block without the platform’s message and product facts.
 
 What this means for a seller whose listing has just come down
 
@@ -188,18 +150,18 @@ You do not need yet
 
 - A product passport. No product act covers textiles, so nothing in the passport chapter is a condition of listing a garment.
 - A data carrier, a code to scan or a machine-readable record. The listing rules ask for none of them.
-- Composition, durability, repairability, recycled content or supply chain disclosure. None of it is part of the listing duty.
+- Textile composition may be required before purchase under a separate regulation. Durability, repairability and other fields require their own applicable rule or platform source.
 Worth preparing
 
-- The identity block, held once and reused, because every mechanised gate on the record tests it.
+- A verified manufacturer and responsible-person record, reused in each applicable offer.
 - A single record of which identifier each product already carries, so a listing never invents a new one.
-- A document set filed by the model number printed on the product, because an exact model match is what a retroactive demand asks for.
+- A document set indexed by the identifiers it actually covers, so a later request can be checked against its scope.
 Still unknown
 
-- Which of the two causes took your listing down. Law and platform policy look identical from inside a seller account and are fixed differently.
-Source[General Product Safety Regulation (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng)Checked 28 August 2026
+- Which requirement caused this specific block until the platform message and product facts are checked.
+Source[General Product Safety Regulation (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng)Checked 28 November 2026
 
-Beyond that, the work that pays is boring. The identity block and the product data assembled to clear a listing gate is largely the same data a passport would want, so the effort is not wasted if a product act eventually reaches textiles.
+Beyond that, the work that pays is boring. Manufacturer, contact and product identity records can also support later passport preparation, but the applicable requirements must be checked separately.
 
 ## Keep exploring
 
@@ -221,17 +183,17 @@ Also worth reading
 
 ## Sources
 
-- [General Product Safety Regulation (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) EU lawCELEX 32023R0988In forceReached through a secondary reproduction, primary text not read
-The product safety regulation, and the source for what a distance offer has to show. The official record was reached and the instrument identified there, but two independent programmes hit a truncation wall on every retrieval route, and the listing information articles were never read at the Official Journal. Their content reached us through a secondary reproduction and was checked for numbering against government guidance. This page therefore states the effect of those articles, quotes no wording from them and publishes no article number for them. It will carry the article numbers when a consolidated rendering has been read, and not before.
+- [General Product Safety Regulation (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) EU lawCELEX 32023R0988In forceOfficial Journal Articles 19 and 22 checked
+Articles 19 and 22 were checked in the Official Journal and consolidated rendering for this review. Article 19 sets four minimum information groups for distance offers; Article 22 imposes separate duties on online-marketplace providers. This source does not replace product-specific rules such as textile composition labelling.
 
-- Marketplace and platform seller policy documentation Platform policy, not lawRelevant provisions reviewed
-Platform seller policy documentation, read at a mixed depth, which is why the table on this page is split into two tiers rather than presented as one list. Four platforms carry dated and mechanised gates with a described consequence. Two further platforms reached us through an integrator's documentation or through a sibling research stream and neither was re-verified, and those rows carry the weaker badge for that reason. Nothing in this material supports any statement that a marketplace requires passport data. One large platform's own supplier manual says the opposite in the present tense, read across three versions and eighteen months, and the current version of that manual is unread.
+- [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawArts. 9, 10(3), 31, 35CELEX 02024R1781-20240628In forceRelevant provisions reviewed
+Articles 9, 10(3), 31 and 35 were checked against the regulation. The data-carrier or identifier handoff, dealer access and marketplace cooperation are distinct conditional duties; each depends on an applicable product rule.
 
-- [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawArts. 2, 9, 10CELEX 02024R1781-20240628In forceRelevant provisions reviewed
-The ecodesign framework, here for the one passport provision that already points at dealers and marketplace providers. Articles 1 to 29 and the definitions were read at the consolidated text. Every route stopped inside Article 29, so the articles on distributors and dealers were not read and nothing here describes them.
+- [Commission joint enforcement campaign on textile labelling, 2026](https://single-market-economy.ec.europa.eu/news/inaccurate-clothing-labels-systemic-issue-eu-testing-finds-2026-06-18_en) Regulator publicationPrimary Commission publication checked
+The primary publication supports the 49-of-132 result in the tested sample. Its channel observations do not establish causation or a population rate; the article does not infer either. The publication does not specify every tested product’s discrepancy against the legal tolerance.
 
-- Commission joint enforcement campaign on textile labelling, 2026 Regulator publicationReached through a secondary reproduction, primary text not read
-A market surveillance campaign on textile labelling, here for one figure with its denominator and for two absences. The publication does not state the tolerance thresholds it applied, so its headline is not republished here as a rate of wrongness. Its channel comparison between online offers and physical retail is described on this page and not quantified, because the per-channel denominators are not in the reproduction that reached us. One sub figure in the same campaign rests on five garments and is not published by us in any form.
+- [Toy Safety Regulation (EU) 2025/2509](https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng) EU lawArts. 14, 19(12), 59Applies from 1 August 2030
+A future product-specific example, not a present textile listing duty. The marketplace-interface and operator handoff provisions and the application date were checked against the adopted text.
 
 ## What kind of requirement is this?
 

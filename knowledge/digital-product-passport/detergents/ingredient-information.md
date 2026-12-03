@@ -1,7 +1,7 @@
 # What Ingredient Information Must Be in a Detergent Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/detergents/ingredient-information
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What ingredient data must a detergent DPP contain under EU Regulation 2026/405? See intentionally added substances, microorganism rules and SDS exceptions.
 
 ## In 60 seconds

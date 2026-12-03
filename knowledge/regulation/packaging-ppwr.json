@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**No. The Packaging and Packaging Waste Regulation does not create a general “packaging Digital Product Passport”.** Regulation (EU) 2025/40 applies from **[12 August 2026](https://activatedigital.ai/knowledge/data)**, but its Article 12 creates a different digital-information architecture from a passport.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr#legislation-32025r0040",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+   "name": "Regulation (EU) 2025/40 - PPWR"
+  },
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202603084",
    "name": "Commission Notice C/2026/3084"

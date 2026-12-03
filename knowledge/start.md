@@ -1,7 +1,7 @@
 # Where Do I Start With a Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/start
-Last verified: 19 September 2026
+Last verified: 3 December 2026
 Summary: Scope first. Then identity, then data, then evidence. The passport is what those four produce. Seven routes through Knowledge, and the one that matches the question you actually have.
 
 ## In 60 seconds
@@ -88,7 +88,7 @@ Or open a section: [all regulation pages](https://activatedigital.ai/knowledge/r
 The questions this page usually raises next.
 
 - [Another angleNext questionDigital Product Passport Timeline: What Applies When?Adopted, in force, applying or only planned: every Digital Product Passport date by category, and which of those four kinds of date…→](https://activatedigital.ai/knowledge/digital-product-passport/timeline)
-- [Another angleNext questionHow to Build a Textile Digital Product Passport From Just a Handful of InputsActivateDigital builds the passport. You confirm the few facts only you can know.→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
+- [Another angleNext questionHow to build a textile passport from the data you already haveBuild a textile passport from existing data. See the workflow, reported internal test and evidence gaps, then start with Shopify…→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
 - [Another angleNext questionFrom Question to Published Passport: The Five Steps, and Who Does Each OneThe five steps between deciding you need a product passport and having one that works: identifier, carrier, resolver, access and…→](https://activatedigital.ai/knowledge/passport/from-question-to-published-passport)
 - [CompareNext questionKnowledge Terminology GlossaryEvery term used across ActivateDigital Knowledge, defined once and linked to the canonical page that owns it.→](https://activatedigital.ai/knowledge/glossary)
 

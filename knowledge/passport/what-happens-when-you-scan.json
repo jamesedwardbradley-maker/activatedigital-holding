@@ -10,7 +10,28 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1 conformant resolver standard, at the reference site"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/",
+   "name": "GS1 Digital Link URI Syntax standard"
+  },
+  {
+   "url": "https://www.iso.org/standard/85540.html",
+   "name": "ISO/IEC 18975, encoding and resolving identifiers over HTTP"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": "GS1 General Specifications, release 26.0"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#gs1",
   "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",

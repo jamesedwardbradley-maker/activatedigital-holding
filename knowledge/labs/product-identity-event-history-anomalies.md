@@ -1,7 +1,7 @@
 # What Can Product Identity and Event History Flag as Suspicious?
 
 Source: https://activatedigital.ai/knowledge/labs/product-identity-event-history-anomalies
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: See how serial product identity and event history can flag duplicate, route, timing and movement anomalies, and why alerts are evidence for investigation rather than proof of counterfeit.
 
 ## In 60 seconds
@@ -15,7 +15,7 @@ Yes. If the same product identity is observed across a sequence of events, softw
 - Not supported: a browser QR scan as trusted product location. An anomaly alert is not automatic proof of counterfeit or diversion.
 Persistent serial identity plus a sufficiently trustworthy event history can flag duplicate identities, unexpected routes, odd timing, invalid state changes and implausible movement. The useful output is a risk signal for investigation, not automatic proof that a product is counterfeit or diverted.
 
-**Sources as at 6 September 2026.** Broad event-history anomaly alerting is deployed in regulated and commercial systems. Strict impossible-movement inference is a narrower composition and remains less mature because it depends on trustworthy time, location, event coverage and physical binding.
+**Sources as at 3 December 2026.** Broad event-history anomaly alerting is deployed in regulated and commercial systems. Strict impossible-movement inference is a narrower composition and remains less mature because it depends on trustworthy time, location, event coverage and physical binding.
 
 That capability is already deployed in bounded forms. The European medicines verification system uses serialised pack identity and product states to generate alerts. Avery Dennison's atma.io has documented anomaly callouts based on transfer time, processing time and item-state transitions. Motul and Scantrust provide a production example where secure product identity, traceability data and scan intelligence are combined to support counterfeit and grey-market investigation.
 
@@ -151,7 +151,7 @@ Before deployment, define what happens after each alert: who receives it, what e
 
 ## What is deployed, composable and not supported
 
-| Capability | Maturity as at 6 September 2026 | Boundary |
+| Capability | Maturity as at 3 December 2026 | Boundary |
 |---|---|---|
 | Anomaly or state alerts from serial identity and event history, using rules, heuristics or ML | **DEPLOYED** | Named regulated and commercial systems demonstrate the composition, but performance is use-case specific. |
 | Strict impossible-movement signal using trusted time, location and movement constraints | **COMPOSABLE** | The components fit and research supports the logic, but independently documented production performance for the strict composition is not established. |
@@ -200,7 +200,7 @@ The questions this page usually raises next.
 
 - [Another angleNext questionWhat Do EPCIS Events Add to Product Master Data?See what EPCIS event data adds to product master data: what happened, where, when, business step, disposition and transformation…→](https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data)
 - [Another angleNext questionDoes a Product Passport Prove a Product Is Genuine?A product passport (DPP) proves a record exists and is reachable.→](https://activatedigital.ai/knowledge/passport/identity-authentication-and-ownership)
-- [Related questionNext questionProduct QR Code Scan Rates: What the Measurements ShowThe four field measurements of consumer scanning that carry real denominators, what a resolver log can honestly produce.→](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you)
+- [Related questionNext questionProduct QR Code Scan Rates: What the Measurements ShowWhy different scan studies cannot supply one consumer rate, and what a resolver log can actually show.→](https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you)
 
 ## Where this connects
 
@@ -219,6 +219,6 @@ Related resources this page depends on.
 - [Avery Dennison / atma.io, Spring '22 release notes](https://rfid.averydennison.com/en/home/products-solutions/iot/spring-22-release-notes.html)
 - [Scantrust, Motul counterfeit prevention and grey-market traceability case](https://www.scantrust.com/case-studies/counterfeit-prevention-and-consumer-engagement-with-tamper-evident-secure-qr-codes-for-motul/)
 - [GS1, Digital Signatures Guideline, Release 1.1.0](https://ref.gs1.org/guidelines/digital-signatures/)
-- [W3C, Geolocation, Candidate Recommendation Snapshot, 26 March 2026](https://www.w3.org/TR/geolocation/)
+- [W3C, Geolocation, Candidate Recommendation Draft, 18 November 2026](https://www.w3.org/TR/geolocation/)
 - [PLOS ONE, Clone tag detection in distributed RFID systems](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193951)
 - [The Impact of Serialisation on Operational Efficiency and Productivity in Irish Pharmaceutical Sites](https://pmc.ncbi.nlm.nih.gov/articles/PMC11335768/)

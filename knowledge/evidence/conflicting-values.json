@@ -4,13 +4,30 @@
  "description": "What the textile fibre labelling regulation does when an accredited test result differs from a supplier composition statement.",
  "territory": "evid",
  "category": null,
- "direct_answer": "An accredited result that differs from a supplier's composition statement is not automatically a contradiction. The textile fibre labelling regulation sets tolerances, and inside them a declared value and an analysed value are both correct at the same time. So the first question is arithmetic rather than legal: how far apart are the two numbers, and were they produced by the same method.",
- "last_verified": "2026-08-28",
+ "direct_answer": "A laboratory result that differs from a supplier's composition statement needs a scope and method check before the numbers are compared. The textile fibre labelling regulation permits defined tolerances; a result within one may leave the label compliant, but it does not establish that both values are factually correct.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/news/inaccurate-clothing-labels-systemic-issue-eu-testing-finds-2026-06-18_en",
+   "name": "Commission joint enforcement campaign on textile labelling, 2026"
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2025-12/Textile-Prep-Study_3rd-Milestone_SUM_20251212.pdf",
+   "name": "Joint Research Centre, textile preparatory study third milestone summary, December 2025"
+  },
+  {
+   "url": "https://thebatterypass.eu/",
+   "name": "Battery Pass Consortium data model"
+  }
+ ],
  "glossary_terms": [],
  "watch": [],
  "decisions": [],

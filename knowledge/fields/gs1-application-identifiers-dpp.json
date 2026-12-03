@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "GS1 Application Identifiers tell a system what a GS1 data element means. They are the small numeric prefixes behind values such as **GTIN, lot or batch number, expiration date and serial number**.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -39,6 +39,14 @@
   {
    "url": "https://knowledge.bsigroup.com/products/digital-product-passport-unique-identifiers",
    "name": "BS EN 18219:2026 public scope"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736"
   }
  ],
  "glossary_terms": [

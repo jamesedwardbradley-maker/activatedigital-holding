@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "Use **EUDR Annex I as amended by Commission Delegated Regulation (EU) 2026/2102** for current classification work. The Commission adopted the amendment in July 2026, it was published in the Official Journal on **17 September 2026** and it entered into force on **18 September 2026**.",
- "last_verified": "2026-09-20",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-12",
- "dateModified": "2026-09-20",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/eudr#legislation-32023r1115",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+   "name": "Regulation (EU) 2023/1115 on deforestation-free products"
+  },
   {
    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
    "name": "Commission Delegated Regulation (EU) 2026/2102 amending Annex I"

@@ -5,19 +5,19 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "The fastest way to repair a broken traceability chain is to classify the failure before changing the system.",
- "last_verified": "2026-09-10",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-10",
- "dateModified": "2026-09-10",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
    "url": "https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en.html",
-   "name": "OECD, Enhancing Resilience Through Traceability: Insights from Lithium and Nickel Supply Chains in Latin America and Southeast Asia (9 September 2026)"
+   "name": "OECD, (9 September 2026)"
   },
   {
    "url": "https://csrc.nist.gov/pubs/ir/8536/final",
-   "name": "NIST IR 8536, Supply Chain Traceability: Manufacturing Meta-Framework (final, September 2026)"
+   "name": "NIST IR 8536, (final, September 2026)"
   },
   {
    "url": "https://ref.gs1.org/standards/epcis/artefacts",

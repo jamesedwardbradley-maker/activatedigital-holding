@@ -1,7 +1,7 @@
 # Digital Product Passport Readiness for Small Businesses: What to Check First
 
 Source: https://activatedigital.ai/knowledge/guides/small-business-dpp-readiness
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: A practical DPP readiness sequence for small product businesses using simple systems, supplier evidence and existing product data.
 
 ## In 60 seconds

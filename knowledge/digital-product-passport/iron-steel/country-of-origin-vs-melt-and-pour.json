@@ -25,6 +25,14 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj/eng",
+   "name": "Regulation (EU) 2026/1384 of the European Parliament and of the Council, especially Articles 4 and 14."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1963/oj/eng",
+   "name": "Commission Implementing Regulation (EU) 2026/1963, especially Articles 1 to 3."
+  },
+  {
    "url": "https://taxation-customs.ec.europa.eu/customs/rules-origin-goods/non-preferential-rules-origin_en",
    "name": "European Commission: Non-preferential rules of origin."
   }

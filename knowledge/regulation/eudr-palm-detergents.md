@@ -1,7 +1,7 @@
 # Are Palm Derivatives in Detergents in EUDR Scope, and What Do You Collect?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-palm-detergents
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: A detergent is not automatically an EUDR relevant product because it contains a palm-derived ingredient.
 
 ## In 60 seconds

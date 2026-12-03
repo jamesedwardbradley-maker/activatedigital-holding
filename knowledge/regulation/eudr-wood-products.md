@@ -1,7 +1,7 @@
 # Are Furniture, Flooring, Panels and Wooden Packaging in EUDR Scope?
 
 Source: https://activatedigital.ai/knowledge/regulation/eudr-wood-products
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: Many wood products remain within EUDR Annex I, but scope must be decided from the current CN entry and its wording, not from the fact that an article looks.
 
 ## In 60 seconds

@@ -1,7 +1,7 @@
 # What Repair Information Can a Digital Product Passport Actually Provide?
 
 Source: https://activatedigital.ai/knowledge/evidence/repairers
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A Digital Product Passport can help a repairer only when the applicable product rules require useful repair information and give that repairer access to it. Here is how to tell what is real for your product.
 
 ## In 60 seconds
@@ -11,7 +11,7 @@ A Digital Product Passport can provide useful repair information when four thing
 - The ESPR names professional repairers, independent operators, refurbishers and remanufacturers among the actors that can have access to DPP information. The product-group rule decides who sees what.
 - Disassembly instructions, diagnostic information and compatible spare parts and tools are the Commission's repair examples. Examples, not a horizontal statutory checklist.
 - Batteries are the adopted example: from **18 February 2027** each electric vehicle, light means of transport and industrial battery above 2 kWh must have a battery passport.
-- The Article 77(9) legitimate-interest access act was due by 18 August 2026 and had not been located in the Official Journal as checked on 3 September 2026.
+- The Article 77(9) legitimate-interest access act was due by 18 August 2026; the Commission's DPP hub now schedules the implementing act for battery access rights for Q1 2027.
 - Right to Repair under Directive (EU) 2024/1799 is a separate legal route from DPP access.
 A repairer does not need a passport because it is digital. A repairer needs a small number of facts that can change a real decision: what the product is, how it comes apart, which part fits, which tool is needed, what is unsafe and whether the record is current enough to trust.
 
@@ -110,7 +110,7 @@ That does **not** make the battery list a template for textiles, furniture, elec
 
 It proves the opposite. Product-specific law can decide that some technical information belongs in a passport and that some of it belongs behind a restricted access tier.
 
-Article 77(9) required the legitimate-interest access implementing act by 18 August 2026 and, as checked for this article on 3 September 2026, it had not been located in the Official Journal: treat the legal structure as adopted, but do not hard-code the final legitimate-interest access workflow until that implementing act is published ([who qualifies and what they may do with the data](https://activatedigital.ai/knowledge/digital-product-passport/batteries#the-unresolved-access-rights-point)).
+Article 77(9) required the legitimate-interest access implementing act by 18 August 2026, and the Commission's DPP hub now schedules the implementing act for battery access rights for Q1 2027: treat the legal structure as adopted, but do not hard-code the final legitimate-interest access workflow until that implementing act is published ([who qualifies and what they may do with the data](https://activatedigital.ai/knowledge/digital-product-passport/batteries#the-unresolved-access-rights-point)).
 
 For the battery-specific access model, use [battery passport access rights](https://activatedigital.ai/knowledge/digital-product-passport/batteries/access-rights).
 
@@ -218,9 +218,9 @@ The questions this page usually raises next.
 ## Sources
 
 - [**Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation**, especially Articles 9 to 11. Official Journal / EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng) EU law
-- [**European Commission, Digital Product Passport for Repairers and Recyclers.** Checked 3 September 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en) European Commission
-- [**European Commission, Digital Product Passport FAQs.** Checked 3 September 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en) European Commission
-- [**Regulation (EU) 2023/1542 concerning batteries and waste batteries**, especially Articles 77 and 78 and Annex XIII. Consolidated text checked 3 September 2026](https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng) EU law
+- [**European Commission, Digital Product Passport for Repairers and Recyclers.** Checked 3 December 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en) European Commission
+- [**European Commission, Digital Product Passport FAQs.** Checked 3 December 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en) European Commission
+- [**Regulation (EU) 2023/1542 concerning batteries and waste batteries**, especially Articles 77 and 78 and Annex XIII. Consolidated text checked 3 December 2026](https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/eng) EU law
 - [**European Commission, Guidance to support preparations for the Digital Batteries Passport**, 21 August 2026](https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en) European Commission
 - [**Directive (EU) 2024/1799 on common rules promoting the repair of goods.** EUR-Lex](https://eur-lex.europa.eu/eli/dir/2024/1799/oj/eng) EU law
-- [**European Commission, Directive on repair of goods.** Checked 3 September 2026](https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en) European Commission
+- [**European Commission, Directive on repair of goods.** Checked 3 December 2026](https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en) European Commission

@@ -5,16 +5,43 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "The law already assumes this happens. The framework requires a passport to stay available for at least the expected lifetime of the product, and the requirement is written to hold after insolvency, liquidation or cessation of activity. Somebody drafting that sentence expected passports to outlive the businesses that made them.",
- "last_verified": "2026-08-28",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
- "legislation": [],
- "primary_sources": [],
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
+   "celex": "32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736",
+   "legislationDate": "2026-07-14"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1 conformant resolver standard, at the reference site"
+  },
+  {
+   "url": "https://www.gs1au.org/how-to-get-a-barcode",
+   "name": "GS1 Australia barcode membership and licence-fee page"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng",
+   "name": "Commission Implementing Decision (EU) 2026/1736"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
   "https://activatedigital.ai/knowledge/glossary#gs1",
+  "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
+  "https://activatedigital.ai/knowledge/glossary#implementing-act",
   "https://activatedigital.ai/knowledge/glossary#resolver"
  ],
  "watch": [],

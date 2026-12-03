@@ -1,7 +1,7 @@
 # Detergent and Surfactant Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/detergents
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What Regulation (EU) 2026/405 requires for detergent and end-user surfactant DPPs, including model-level data, ingredients, carriers and 2029 timing.
 
 ## In 60 seconds

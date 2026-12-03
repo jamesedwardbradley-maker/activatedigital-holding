@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-<script src="/assets/outage.js?v=392d046b"></script>
 <meta charset="utf-8"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GS1 Digital Link Generator: GTIN to QR Code</title>
@@ -397,7 +396,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 .ps-close a.ps-b-ghost:hover{background:rgba(255,255,255,.08)}
 </style>
 <link rel="stylesheet" href="/assets/cta-components.css?v=5872d9e7">
-<link rel="stylesheet" href="/assets/site-experience.css?v=2da7d81a">
+<link rel="stylesheet" href="/assets/site-experience.css?v=046f6df5">
 </head>
 <body>
 <a class="ps-skip" href="#main">Skip to content</a>
@@ -547,7 +546,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 <!--/kx-nav-knowledge-->
     </nav>
   <div class="sig-mob"><a class="sig-mob-cta" href="/workspace">Open Workspace</a><a href="/account">Your account</a><a href="/partners">Partner Hub</a><a href="/products">All products</a><a href="/about#contact">Talk to us</a></div>
-</aside>
+  </aside>
 </header>
 <main class="ps ps-util" id="main" data-ad-m="product-surface" data-ad-surface="PRODUCT_UTILITY" data-ad-product="digital_link">
 <div class="ps-fold">
@@ -556,7 +555,7 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
     <p class="ps-eb">Digital Link</p>
     <h1>GTIN in. <span>GS1 Digital Link and QR out.</span></h1>
     <p class="ps-sup">Build the address a scan resolves to, and read back what it encodes, before anything is printed. <a href="/knowledge/passport/what-happens-when-you-scan">What happens when you scan</a></p>
-    <div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="primary-cta" data-ad-action="digital_link.use" data-ad-product="digital_link" data-ad-impression>Build a Digital Link</a></div>
+    <div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="primary-cta" data-ad-journey-step="hero" data-ad-action="digital_link.use" data-ad-product="digital_link" data-ad-impression>Build a Digital Link</a></div>
     <p class="ps-note">Built in your browser. Nothing is registered.</p>
   </div>
   <div><figure class="ps-pic"><img sizes="(max-width: 1023px) 90vw, 580px" src="/assets/editorial/packaging-label/studio-personal-care-bottle-qr-scan-01.webp" alt="A white bottle with a QR label beside a hand holding a phone showing charts." width="1376" height="768" decoding="async" fetchpriority="high" srcset="/assets/editorial/packaging-label/studio-personal-care-bottle-qr-scan-01.w320.webp 320w, /assets/editorial/packaging-label/studio-personal-care-bottle-qr-scan-01.w640.webp 640w, /assets/editorial/packaging-label/studio-personal-care-bottle-qr-scan-01.w960.webp 960w, /assets/editorial/packaging-label/studio-personal-care-bottle-qr-scan-01.webp 1376w"><figcaption class="ps-chip"><span>GS1 Digital Link</span><b>/01/05012345000015 and its QR</b></figcaption></figure></div>
@@ -568,18 +567,18 @@ box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 <section class="ps-sec ps-det"><div class="ps-in"><div><h2 class="ps-h2">Digital Link questions</h2></div><div><div class="ps-rows"><div><b>Do I need my own resolver?</b><span>Not to start. Leave the resolver empty and the link uses GS1's own resolver at id.gs1.org. Put your own domain in when you want to decide where a scan lands for the life of the product.</span></div><div><b>Why is my GTIN 14 digits in the link?</b><span>The standard carries a 14-digit GTIN. A shorter one gets leading zeros, which do not change the number, so a 13-digit EAN and its padded form are the same product.</span></div><div><b>Is the GTIN checked first?</b><span>Yes. A number with a wrong check digit is refused rather than turned into a code, and where one digit is the problem the tool shows the number that would be valid.</span></div><div><b>What can I download?</b><span>The QR code as PNG or SVG, the identity as a JSON file, or all of it together with the link as one ZIP.</span></div><div><b>Can I add a batch or serial number?</b><span>Not here. This builds the product-level link from the GTIN. A batch adds /10/ and a serial adds /21/ after it, as the example above shows, and both belong to the record behind the product rather than to the artwork.</span></div><div><b>Will an ordinary phone open it?</b><span>Yes. A QR code holding a Digital Link reads as a web address in any phone camera. What the person sees next is decided by the resolver and the page it sends them to.</span></div></div><ul class="ps-ev"><li><a href="/knowledge/passport/2d-product-identity-map">QR Code vs Data Matrix vs GS1 DataMatrix&nbsp;&rarr;</a></li></ul></div></div></section>
 <section class="ps-sec ps-trust"><div class="ps-in"><div><h2 class="ps-h2">What this tool settles</h2><p>It runs where you are, on what you give it, and tells you the answer immediately. No account, no upload and no record kept.</p></div><aside class="ps-lim"><b>What it does not settle</b><p>This builds the URI and the symbol. It does not register an identity, and it does not guarantee that a resolver or a resource exists at the other end. <a href="/knowledge/passport/choosing-a-carrier-that-still-works">Choosing a carrier that still works</a></p></aside></div></section>
 <section class="ps-tools"><div class="ps-in"><div class="box"><p><b>Free tools</b><span>No account, no card. Use them now.</span></p><div><a href="/gtin-checker" data-ad-m="tools-strip">GTIN Checker</a><a href="/dpp-readiness-checker" data-ad-m="tools-strip">Passport Readiness</a><a href="/product-image-metadata" data-ad-m="tools-strip">Image metadata</a><a href="/inspect-product-image" data-ad-m="tools-strip">Image inspector</a><a class="is-all" href="/products" data-ad-m="tools-strip">All products</a></div></div></div></section>
-<section class="ps-close"><div class="ps-in"><div class="box"><h2>The address is the part worth settling</h2><p>Settle it before the symbol, not after, and check <a href="/knowledge/regulation/packaging-ppwr">whether PPWR packaging information can share one carrier</a>. <a href="/textile-digital-product-passport-software">Build the governed record behind it</a></p><div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="final-cta" data-ad-action="digital_link.use" data-ad-product="digital_link">Build a Digital Link</a><a class="ps-b ps-b-ghost ad-passport-start" href="/workspace?upload=1" data-ad-m="close-publish">Publish a passport now</a></div></div></div></section>
+<section class="ps-close"><div class="ps-in"><div class="box"><h2>The address is the part worth settling</h2><p>Settle it before the symbol, not after, and check <a href="/knowledge/regulation/packaging-ppwr">whether PPWR packaging information can share one carrier</a>. <a href="/textile-digital-product-passport-software">Build the governed record behind it</a></p><div class="ps-acts"><a class="ps-b" href="#main" data-ad-m="final-cta" data-ad-journey-step="closing" data-ad-action="digital_link.use" data-ad-product="digital_link">Build a Digital Link</a><a class="ps-b ps-b-ghost ad-passport-start" href="/workspace?upload=1" data-ad-m="close-publish">Publish a passport now</a></div></div></div></section>
 <!--kx-try--><aside class="try-ws" aria-labelledby="tryWsH"><div class="try-ws-in"><div class="try-ws-t"><h2 id="tryWsH">Try it in your Workspace</h2><p>Turn the product data you already have into a Digital Product Passport.</p></div><a class="sa-open" href="/workspace">Open Workspace</a></div></aside><!--/kx-try-->
 </main>
 <footer class="sg-foot">
   <p class="sg-foot-ttl">Standards and regulation we reference</p>
   <div class="sg-foot-in"><a href="https://www.iso.org/standard/85540.html" target="_blank" rel="noopener" title="ISO/IEC 18975:2024, encoding and resolving identifiers over HTTP">ISO/IEC 18975, identifier resolution</a><span class="sep" aria-hidden="true"></span><a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj/eng" target="_blank" rel="noopener" title="Commission Implementing Regulation (EU) 2026/1778, digital product passport registry">EU Reg 2026/1778</a><span class="sep" aria-hidden="true"></span><a href="/about">About</a><span class="sep" aria-hidden="true"></span><a href="/partners">Partners</a><span class="sep" aria-hidden="true"></span><a href="/position">Where we stand</a><span class="sep" aria-hidden="true"></span><span>ICO registered. ZC137914</span><span class="sep" aria-hidden="true"></span><span>ActivateDigital is a trading name of <a href="https://www.signalanalytics.ai" target="_blank" rel="noopener">SIGNALANALYTICS.AI</a> LTD, registered in England and Wales, company no. 16798718.</span><span class="sep" aria-hidden="true"></span><a href="/privacypolicy">Privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/privacy">App privacy policy</a><span class="sep" aria-hidden="true"></span><a href="/terms">Terms</a></div>
 </footer>
-<script src="/assets/site-header.js?v=df909a6b"></script>
-<script src="/assets/signal-auth.js?v=a2ae66e8"></script>
+<script src="/assets/site-header.js?v=5bc8cdd0"></script>
+<script src="/assets/signal-auth.js?v=9e0092e9"></script>
 <script src="/assets/tools.js?v=77ee2772"></script>
 <script>(function(){{var m=document.querySelector("[data-ad-tool]");if(m&&window.ADTools){{ADTools.open(m.getAttribute("data-ad-tool"),m);}}}})();</script>
-<script defer src="/assets/analytics.js?v=4c9834a6"></script>
-<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. Nothing here is used for advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
+<script defer src="/assets/analytics.js?v=d97baad1"></script>
+<section class="ad-ck" id="ad-consent" role="dialog" aria-modal="false" aria-labelledby="ad-ck-h" aria-describedby="ad-ck-p" data-css="/assets/consent.css?v=3af98acf" hidden><p class="ad-ck-h" id="ad-ck-h">Analytics and advertising cookies</p><p class="ad-ck-p" id="ad-ck-p">We use analytics to understand how people use ActivateDigital and improve the site. If you accept, Google may also use this data to measure and personalise advertising.</p><div class="ad-ck-r"><button type="button" class="ad-ck-b ad-ck-no">Reject</button><button type="button" class="ad-ck-b ad-ck-yes">Accept</button><a class="ad-ck-pv" href="/privacypolicy#cookies" target="_blank" rel="noopener">Privacy</a></div></section><script id="ad-consent-early">(function(){try{var r=localStorage.getItem("ad_consent_analytics");if(r!=="granted"&&r!=="denied"){var p=document.getElementById("ad-consent"),l=document.createElement("link"),go=function(){p.hidden=false;document.body.classList.add("ad-consent-open");};l.rel="stylesheet";l.href=p.getAttribute("data-css");l.onload=l.onerror=go;document.head.appendChild(l);}}catch(e){}})();</script>
 </body>
 </html>

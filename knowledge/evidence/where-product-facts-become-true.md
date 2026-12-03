@@ -1,7 +1,7 @@
 # Where Does a Product Fact Become True?
 
 Source: https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: A practical method for working out where a product fact becomes true, who holds it, what evidence establishes it and whether a downstream business can reuse it.
 
 ## In 60 seconds

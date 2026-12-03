@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**Your EU responsible person has to be a business established in the EU: the manufacturer, the importer, an authorised representative with a written mandate, or a fulfilment service provider, in that order. It is a condition the product has to satisfy before it can be placed on the Union market, so if your supply chain has none of them, the product cannot be sold there.**",
- "last_verified": "2026-09-12",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-12",
- "dateModified": "2026-09-12",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information#legislation-32019r1020",
@@ -21,6 +21,10 @@
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0988-20260529",
    "name": "Regulation (EU) 2023/988, General Product Safety Regulation, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1020",
+   "name": "Regulation (EU) 2019/1020 on market surveillance and compliance of products"
   }
  ],
  "glossary_terms": [

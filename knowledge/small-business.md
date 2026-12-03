@@ -1,7 +1,7 @@
 # Product Data and Digital Product Passports for Small Businesses
 
 Source: https://activatedigital.ai/knowledge/small-business
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 
 ActivateDigital Knowledge
 
@@ -10,7 +10,7 @@ Too many questions. Not enough straight answers.
 Start by checking whether a product rule applies to your product at all. For a lot of small catalogues the honest answer today is the labelling, substance and safety rules that already applied, not a passport.
 
 **Last verified**
-2 September 2026
+2 December 2026
 
 01 · The timeline
 

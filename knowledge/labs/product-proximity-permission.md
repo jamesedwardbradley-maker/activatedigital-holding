@@ -1,7 +1,7 @@
 # When Does Product Proximity Become a Permission?
 
 Source: https://activatedigital.ai/knowledge/labs/product-proximity-permission
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: See when UWB, Bluetooth or other proximity evidence can safely inform a product action, why proximity is not permission and what Digital Key proves in production.
 
 ## In 60 seconds
@@ -64,7 +64,7 @@ The final decision still belongs to the application. A warehouse tool may allow 
 
 The Connectivity Standards Alliance released Aliro 1.0 in February 2026 for digital access credentials across home and commercial access. It supports NFC, Bluetooth Low Energy and hands-free BLE plus UWB paths.
 
-There is already early product evidence. The CSA lists certified Aliro products including the Last Lock C100 and Aqara Smart Lock U400. Schlage's current Sense Pro material also shows why distance alone is often not enough: its UWB implementation combines distance with direction and approach intent before hands-free unlocking.
+There is already early product evidence. The CSA lists certified Aliro products including the Last Lock C100. Schlage's current Sense Pro material also shows why distance alone is often not enough: its UWB implementation combines distance with direction and approach intent before hands-free unlocking.
 
 A released standard and early certified products establish a real ecosystem. They do not yet establish broad multi-vendor prevalence across homes, offices, hotels, campuses and general product-service interactions.
 
@@ -152,7 +152,7 @@ Proximity is not a universal permission bit. It is a bounded piece of evidence t
 
 The neighbouring [scanless observation](https://activatedigital.ai/knowledge/labs/product-events-without-manual-scan) question is broader: how automatic observations become governed events at all. Proximity is one observation mode inside that layer. A product-history anomaly can inform risk policy, but an anomaly is not permission or proof on its own.
 
-## Maturity as at 6 September 2026
+## Maturity as at 3 December 2026
 
 | Capability or composition | Maturity | What the evidence supports |
 |---|---|---|
@@ -208,7 +208,7 @@ Related resources this page depends on.
 - [UWB Secure Ranging in FiRa, FiRa Consortium](https://www.firaconsortium.org/sites/default/files/2022-08/FIRA-Whitepaper-UWB-Secure-Ranging-August-2022.pdf)
 - [Introducing Aliro 1.0, Connectivity Standards Alliance](https://csa-iot.org/newsroom/introducing-aliro-1-0-a-unified-standard-to-transform-the-access-control-ecosystem/)
 - [C100 Aliro certified product, Connectivity Standards Alliance](https://csa-iot.org/csa_product/c100/)
-- [Aqara Smart Lock U400 Aliro certified product, Connectivity Standards Alliance](https://csa-iot.org/csa_product/aqara-smart-lock-u400/)
+- [Aqara Smart Lock U400 Matter certified product, Connectivity Standards Alliance](https://csa-iot.org/csa_product/aqara-smart-lock-u400/)
 - [Bluetooth Core Specification 6.3, Bluetooth SIG](https://www.bluetooth.com/specifications/specs/core-specification-6-3/)
 - [Bluetooth Channel Sounding, Bluetooth SIG](https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/channel-sounding/)
 - [BLE Proximity Authentication Vulnerable to Relay Attacks, NCC Group](https://www.nccgroup.com/research/technical-advisory-ble-proximity-authentication-vulnerable-to-relay-attacks/)

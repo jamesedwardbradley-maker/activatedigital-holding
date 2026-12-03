@@ -1,7 +1,7 @@
 # What a retailer or a wholesaler actually asks you for
 
 Source: https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: Four supplier manuals were read directly for this page, from Zalando, a British department store group, a French department store and a German online retailer. None of them requires a Digital Product Passport. The largest of the four says in its own contractual document that the passport is not obligatory yet. The claim that retailers are already mandating passports traces back to an article about that document rather than to the document itself.
 
 ## In 60 seconds
@@ -12,18 +12,18 @@ No retailer or wholesale channel we looked at requires passport data as a condit
 - Faire states that the general product safety regime does not apply to business-to-business online platforms like itself.
 - The only provenance-shaped mandatory field found anywhere in wholesale is a six-digit customs classification code.
 - Zalando collects risk assessments, bills of materials, test reports and declarations of conformity as PDF attachments, in English, article by article.
-- Four supplier manuals were read as at 27 August 2026. One has a newer version that was not read.
+- Four supplier manuals were read as at 27 August 2026. The newer version of Zalando's, version 13, was read on 2 December 2026.
 What they do require splits three ways. Commercial and merchandising data, which is most of it. Identity and safety data, which is the part with law behind it. And, from the one channel that asks for evidence at all, a set of documents attached to an article, in English, as PDFs.
 
 That last point is the useful one: the shape of what they ask for is a document vault. A passport is structured data behind a resolvable identifier. Nobody is bridging those two objects and nobody is being forced to.
 
 ## What the manuals actually say
 
-The largest of the four is Zalando's Quality Assurance Manual, which binds partners whether or not they sign it. Its section on the passport, in the current version read for this page and unchanged across the two versions before it, says that even though the passport is not obligatory yet it is expected to come into force, and that early preparation for its requirements and data will help ensure compliance once it does.
+The largest of the four is Zalando's Quality Assurance Manual, which binds partners whether or not they sign it. Its section on the passport, in version 13, in effect from 1 July 2026 and read on 2 December 2026, says that even though the passport is not obligatory yet it is expected to come into force, and that early preparation for its requirements and data will help ensure compliance once it does.
 
 Both halves matter. It is not a mandate. It is Europe's largest fashion platform telling its partners in a contractual document to prepare, accurately, in the present tense. That is a real and useful thing for a brand to know, and it is a weaker claim than the one in circulation.
 
-A search of that same document set for the name of the ecodesign framework returns nothing at all. Zalando's separate Platform Rules mention the passport, the framework and ecodesign nowhere, and describe product sustainability standards as voluntary.
+Version 13 names the ecodesign framework once, in its list of regulations, as the framework for the passport. Zalando's separate Platform Rules mention the passport, the framework and ecodesign nowhere, and describe product sustainability standards as voluntary.
 
 The other three go further in the same direction. The British department store group's supplier manual, revised in the middle of this year, contains no match for sustainability, for the passport, for the framework, for carbon or for [recycled content](https://activatedigital.ai/knowledge/fields/recycled-content). The French department store makes country of manufacture and sustainability certification optional. The German retailer asks for a [product identifier](https://activatedigital.ai/knowledge/fields/identifiers), imagery and trade statistics data.
 
@@ -78,7 +78,7 @@ That does not make passport preparation pointless. It makes the justification fo
 
 It does not say retailers will never require passport data. The largest manual read here tells partners to prepare, which is a signal even though it is not a requirement.
 
-It does not name all four retailers. The document carrying the load-bearing finding is named, because that finding is accurate and reflects well on the party that wrote it. The three whose manuals are described by an absence are not named, because an absence in a document is a fact about that document's scope and would read as a judgement about the company. Every claim attaches to the version actually read, and one of the four has a newer version we did not read.
+It does not name all four retailers. The document carrying the load-bearing finding is named, because that finding is accurate and reflects well on the party that wrote it. The three whose manuals are described by an absence are not named, because an absence in a document is a fact about that document's scope and would read as a judgement about the company. Every claim attaches to the version actually read, and the newer version of the manual quoted above was read on 2 December 2026.
 
 It does not generalise from four manuals to the retail sector. Four supplier manuals and one wholesale platform's published position is what was read. It is enough to disprove a universal claim that retailers are mandating passports, which is what it is used for here, and it is not enough to describe what retail as a whole requires.
 
@@ -86,7 +86,7 @@ It does not generalise from four manuals to the retail sector. Four supplier man
 
 A supplier manual, from any retailer, making passport data a condition of supply with a date attached. That would be the first, and this page would carry it.
 
-The newer version of the manual quoted above, which has not been read. If its passport section has changed, this page changes with it.
+A later version of the manual quoted above. Version 13, read on 2 December 2026, still describes the passport as not yet obligatory.
 
 ## What to do about it
 
@@ -113,7 +113,7 @@ Also worth reading
 ## Sources
 
 - Four retailer and department store supplier manuals, read directly, versions as read on 27 August 2026 First-party supplier documentation
-Used for what each requires and does not require, including a term search of one document set for the ecodesign framework which returned nothing. The retailers are described by type rather than named, and each claim attaches to the version read. One of the four has a newer version that was not read, and that is recorded rather than smoothed over.
+Used for what each requires and does not require, including a term search of one document set for the ecodesign framework which returned nothing. The retailers are described by type rather than named, and each claim attaches to the version read. The newer version of one, Zalando's version 13, was read on 2 December 2026.
 
 - A wholesale platform's own published position on product safety scope, November and December 2024 First-party platform statement
 Cited for the two statements described, and for the platform's published mandatory listing fields.
@@ -124,4 +124,4 @@ Cited only as the traceable origin of the retailer mandate claim, and for the sp
 - Marketplace and retailer requirement research, compiled 27 August 2026 Field research
 Used for the document-vault finding, the assortment rule and the layer-level composition requirement.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

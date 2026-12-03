@@ -1,7 +1,7 @@
 # What you can take with you when you leave a product passport provider
 
 Source: https://activatedigital.ai/knowledge/passport/what-you-can-take-with-you
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: Nobody sells a guide to leaving. Across the educational material surveyed for this page, eight resources touched what happens to your product data when you move away from the platform holding it, and not one of them was published by a vendor. That silence is structural rather than accidental, and it means the questions below have to be asked before you sign, because they cannot be researched afterwards.
 
 ## In 60 seconds
@@ -139,4 +139,4 @@ Read for what conformance consists of and, as an absence, for the fact that the 
 - Exit and portability material across sixteen organisations' educational estates, surveyed 27 August 2026 Field research
 Cited for one measurement: eight resources across six organisations touched the subject and none was published by a vendor. The survey read a sample rather than the whole corpus, and the figure is a count of resources observed rather than a claim about everything published.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

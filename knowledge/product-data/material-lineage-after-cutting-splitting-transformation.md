@@ -1,7 +1,7 @@
 # How Do You Preserve Material Lineage After Cutting, Splitting or Transformation?
 
 Source: https://activatedigital.ai/knowledge/product-data/material-lineage-after-cutting-splitting-transformation
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: How to preserve parent-child material evidence after cutting, slitting, splitting or transformation, with steel and aluminium worked examples and clear inheritance limits.
 
 ## In 60 seconds

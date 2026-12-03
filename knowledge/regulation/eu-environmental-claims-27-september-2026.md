@@ -1,12 +1,12 @@
 # What Environmental Claims Can You Still Make in the EU from 27 September 2026?
 
 Source: https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What EU businesses can still claim since [27 September 2026](https://activatedigital.ai/knowledge/data), what is now prohibited or constrained and what evidence and product data to hold.
 
 ## In 60 seconds
 
-Businesses can still make environmental claims to EU consumers after 27 September 2026. The change is that several familiar practices become expressly prohibited or more tightly controlled under the Unfair Commercial Practices Directive, as amended by Directive (EU) 2024/825.
+Businesses can still make environmental claims to EU consumers after 27 September 2026. The change is that several familiar practices became expressly prohibited or more tightly controlled under the Unfair Commercial Practices Directive, as amended by Directive (EU) 2024/825.
 
 - Directive (EU) 2024/825, adopted 28 February 2024, in force 26 March 2024.
 - Transposition deadline **27 March 2026**.
@@ -21,17 +21,17 @@ The highest-risk practices include:
 - making a future environmental-performance claim without the commitments, targets, implementation plan, resources and independent verification that the amended law requires.
 This is not a ban on environmental marketing. A specific, accurate and substantiated statement may remain possible. It must say what changed, for which product or variant, against what scope or baseline, using what method and evidence. Avoid letting a narrow fact become a broad impression.
 
-Marketing teams should review live product pages, packs, paid media, labels, product names and imagery before the application date. Product-data and compliance teams should build a governed record that connects each public claim to the product, scope, evidence, method, owner and validity period behind it.
+Marketing teams should review live product pages, packs, paid media, labels, product names and imagery now; the rules have applied since 27 September 2026. Product-data and compliance teams should build a governed record that connects each public claim to the product, scope, evidence, method, owner and validity period behind it.
 
 This resource explains the EU-wide framework. Directive (EU) 2024/825 is a Directive, not a Regulation. Businesses must also check the implementing law, language, enforcement practice and remedies in every Member State in which they market.
 
 ## What changes from 27 September 2026?
 
-New definitions, misleading-practice controls and Annex I prohibitions become part of the national consumer-law rules that Member States must apply. The result is a sharper distinction between a specific evidenced product fact and a vague or over-broad environmental impression.
+New definitions, misleading-practice controls and Annex I prohibitions have become part of the national consumer-law rules that Member States must apply. The result is a sharper distinction between a specific evidenced product fact and a vague or over-broad environmental impression.
 
 ## Not the Green Claims Directive
 
-The separate Green Claims proposal, COM(2023) 166 / 2023/0085/COD, is still recorded by EUR-Lex as an ongoing legislative procedure as at 3 September 2026. It is **not** the legal basis for the rules on this page, which apply from 27 September 2026 through national measures implementing Directive (EU) 2024/825, and a proposed substantiation or pre-verification mechanism in the Green Claims file is not a current compliance requirement merely because it appeared in a draft.
+The separate Green Claims proposal, COM(2023) 166 / 2023/0085/COD, is still recorded by EUR-Lex as an ongoing legislative procedure as at 2 December 2026. It is **not** the legal basis for the rules on this page, which apply from 27 September 2026 through national measures implementing Directive (EU) 2024/825, and a proposed substantiation or pre-verification mechanism in the Green Claims file is not a current compliance requirement merely because it appeared in a draft.
 
 [What actually happened to the Green Claims Directive proposal?](https://activatedigital.ai/knowledge/status/green-claims-directive) [See the wider EU Product Regulation Action Radar.](https://activatedigital.ai/knowledge/regulation/what-applies-today)
 
@@ -60,7 +60,7 @@ The amended rules apply to business-to-consumer commercial practices before, dur
 
 A Directive binds Member States as to the result to be achieved, but national measures give effect to it. National authorities and courts enforce those measures, and the Court of Justice of the European Union gives authoritative interpretations of EU law.
 
-So cross-border businesses should use the EU text as the common baseline and maintain a country check for transposition, enforcement authority, remedies and any permitted national detail. Complete, uniform transposition could not safely be assumed at the verification date. On 28 May 2026, the European Commission announced infringement action against 20 Member States for failing to notify complete transposition. The Commission's June 2026 FAQ also described transposition as ongoing. Later notifications do not remove the need to verify the target country's current law.
+So cross-border businesses should use the EU text as the common baseline and maintain a country check for transposition, enforcement authority, remedies and any permitted national detail. Complete, uniform transposition could not safely be assumed at the verification date. On 28 May 2026, the European Commission announced infringement action against 20 Member States for failing to notify complete transposition. The Commission's September 2026 Q&A also described transposition as still ongoing. Later notifications do not remove the need to verify the target country's current law.
 
 The application date also matters to products already on the market. The Commission's coordinated consumer-enforcement note says the rules apply to commercial practices from 27 September 2026, including claims on existing products. It describes practical steps such as stickers or additional information and a proportionate enforcement approach for genuine transition difficulties. That is not an extension of the legal application date.
 
@@ -100,7 +100,7 @@ Icons and product presentation also matter. Leaves, water drops, green imagery, 
 
 The amended UCPD defines a sustainability label broadly as a voluntary public or private trust mark, quality mark or equivalent that sets apart and promotes a product, process or business by reference to environmental or social characteristics. Mandatory labels required by EU or national law are excluded from that definition.
 
-Displaying a sustainability label becomes an Annex I prohibited practice unless the label is:
+Displaying a sustainability label is now an Annex I prohibited practice unless the label is:
 
 - based on a certification scheme meeting the Directive's requirements; or
 - established by a public authority.
@@ -283,7 +283,7 @@ Primary and official sources checked on 1 September 2026:
 
 - [Directive (EU) 2024/825, Official Journal text](https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng) EU law
 - [National transposition measures for Directive (EU) 2024/825](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=oj%3AL_202400825)
-- [European Commission, Questions and Answers on Directive (EU) 2024/825, June 2026](https://commission.europa.eu/document/download/3c257883-bb2a-4dd9-a6dc-501d587bb34f_en?filename=faq-empowerting-consumers-gtd.pdf) European Commission
+- [European Commission, Questions and Answers on Directive (EU) 2024/825, September 2026](https://commission.europa.eu/document/download/3c257883-bb2a-4dd9-a6dc-501d587bb34f_en?filename=faq-empowerting-consumers-gtd.pdf) European Commission
 - [European Commission, Sustainable consumption](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en) European Commission
 - [European Commission, coordinated action on environmental claims and existing products](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/sustainable-consumption-actions_en) European Commission
 - [European Commission, May 2026 infringement decisions on transposition](https://ec.europa.eu/commission/presscorner/detail/en/inf_26_1097) European Commission

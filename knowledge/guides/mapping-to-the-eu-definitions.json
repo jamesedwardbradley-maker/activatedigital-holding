@@ -10,7 +10,32 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf",
+   "name": "DPP Registry user guide for economic operators"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400903",
+   "name": "Regulation (EU) 2024/903 (Interoperable Europe Act)"
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/dcat-ap",
+   "name": "DCAT-AP, the DCAT application profile for data portals in Europe"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601736",
+   "name": "Commission Implementing Decision (EU) 2026/1736 on harmonised standards for digital product passports"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "Digital Batteries Passport, data point by category"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",

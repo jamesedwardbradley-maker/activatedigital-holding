@@ -8,7 +8,8 @@
 .pt-intro,.pt-help { color:var(--ink-faint); font-size:.875rem; line-height:1.6; margin:0; }
 .pt-tabs { display:flex; gap:var(--space-2); border-bottom:1px solid var(--line); margin-bottom:var(--space-6); padding-bottom:var(--space-3); overflow-x:auto; }
 .pt-workspace .pt-tabs .pt-button { border-color:transparent; background:transparent; white-space:nowrap; }
-.pt-workspace .pt-tabs [aria-current="page"] { background:var(--accent-wash); color:var(--accent-ink); }
+html.ui-v2 #main .pt-tabs button.pt-button.btn { font-weight:600; border-radius:var(--radius-2,10px); }
+html.ui-v2 #main .pt-tabs button.pt-button.btn[aria-current="page"] { background:transparent; color:var(--ad-blue,#245ad5); border-radius:0; border-bottom:2px solid var(--ad-blue,#245ad5); margin-bottom:-13px; }
 .pt-panel { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius-3); padding:var(--space-6); box-shadow:var(--shadow-1); margin-bottom:var(--space-5); }
 .pt-panel h3 { font-size:1rem; font-weight:600; margin:0 0 var(--space-5); }
 .pt-panel p { line-height:1.6; }
@@ -80,4 +81,4 @@
 .pt-empty-icon { margin:0 0 var(--space-4); }
 
 
-.pt-heading .wsh-t .adb i { color:#2366e9; }
+html.ui-v2 #main .pt-heading .wsh-t .adb i { color:var(--ad-blue,#245ad5); }

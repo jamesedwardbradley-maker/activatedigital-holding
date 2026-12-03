@@ -1,7 +1,7 @@
 # Digital Product Passports and Personal Data: Where GDPR May Apply
 
 Source: https://activatedigital.ai/knowledge/passport/personal-data-and-gdpr
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Understand where personal data can arise around a Digital Product Passport: product data, customer data, Registry accounts and business processing under GDPR.
 
 ## In 60 seconds

@@ -1,14 +1,14 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/textiles",
- "title": "Textile Digital Product Passport Requirements",
- "description": "What is actually known about EU textile Digital Product Passport requirements, what Q4 2027 means, which data are still developing and what to prepare now.",
+ "title": "Textile and apparel Digital Product Passport requirements",
+ "description": "Textile and apparel scope, current information duties and preparation while final EU textile Digital Product Passport (DPP) requirements remain unsettled.",
  "territory": "dpp",
  "category": "textiles",
- "direct_answer": "Textiles and apparel do **not yet have an adopted product-specific EU Digital Product Passport requirement under the [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) (ESPR)**.",
- "last_verified": "2026-09-01",
+ "direct_answer": "Textiles and apparel do not yet have an adopted product-specific EU Digital Product Passport requirement under ESPR. The Commission's indicative plan is to adopt the textile measure in Q4 2027. The eventual act and its transition provisions will determine application. ActivateDigital's internal 22-field readiness model supports preparation; it is not a final statutory field list.",
+ "last_verified": "2026-11-29",
  "verified_label": "Last verified",
  "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "dateModified": "2026-11-29",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -26,50 +26,74 @@
  "primary_sources": [
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
-   "name": "European Commission — Textile apparel and the Digital Product Passport. Current textile status and Q4 2027 planned delegated-act adoption."
+   "name": "European Commission: Textile apparel and the Digital Product Passport. Scope, timetable and preparation sections. Q4 2027 is indicative planned adoption; the product-specific rules remain subject to adoption."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
-   "name": "European Commission — Digital Product Passport implementation timeline. Current cross-category roadmap, including Q3-Q4 2027 textiles/aluminium/tyres."
+   "name": "European Commission: Digital Product Passport programme and timeline. Cross-category programme context. Programme milestones do not establish textile application."
   },
   {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
-   "name": "JRC / Product Bureau — Study in support of the Digital Product Passport for textiles, May 2026. Official supporting study; candidate data, identifier, granularity and access analysis."
+   "name": "JRC Product Bureau: study supporting the textile Digital Product Passport, 13 May 2026. Sections 2.1.4, 3.1, selected material in section 7, section 9.1 and Table 13, section 9.2 and Table 14 and conclusions. Preparatory analysis of candidate information, granularity and access."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/2018-02-15/eng",
+   "name": "Regulation (EU) No 1007/2011: textile fibre names and composition labelling, consolidation of 15 February 2018. Relevant composition, component and labelling provisions and Annex I. These are current textile-law duties within the Regulation's scope, distinct from future DPP fields."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng",
+   "name": "Regulation (EU) 2024/1781: Ecodesign for Sustainable Products Regulation. Horizontal framework and scope. The Commission explanations in sources 1 and 8 provide the product-specific application context used here; no exact numerical transition interval is stated."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
-   "name": "European Commission — DPP for Economic Operators. Transition statement following ESPR delegated acts."
+   "name": "European Commission: DPP for economic operators. Product priorities and operator scope. Use the applicable legal measure for binding obligations and dates."
   },
   {
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
-   "name": "ESPR and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final."
+   "url": "https://environment.ec.europa.eu/document/download/5f7ff5e2-ebe9-4bd4-a139-db881bd6398f_en?filename=FAQ-UPDATE-4th-Iteration_clean.pdf",
+   "name": "European Commission: ESPR and Energy Labelling Working Plan 2025–2030, COM(2025) 187 final, 16 April 2025. Section 2.2.1, textile/apparel row; section 2.2.3, separate footwear study; section 3.2, product-specific DPP information. The document's identifier is COM(2025) 187 despite the download filename."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
-   "name": "European Commission — Digital Product Passport FAQs. Product-by-product evaluation and legally binding date distinction."
+   "name": "European Commission: Digital Product Passport FAQs. Product-specific evaluation and selected explanations of data, carriers and access. Use the current textile page for its later sector timetable."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
-   "name": "European Commission — The Digital Product Passport Registry is now live, 20 July 2026."
+   "name": "European Commission: The Digital Product Passport Registry is now live, 20 July 2026. Dated launch explanation and decentralised architecture."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
-   "name": "European Commission — The DPP Registry. Registry scope and decentralised architecture."
+   "name": "European Commission: The DPP Registry. Registry scope, identifiers, metadata and decentralised product records. Registration depends on applicable legislation."
+  },
+  {
+   "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+   "name": "European Commission: Ban on destruction of unsold clothes and shoes enters application, 17 July 2026. Application headline and enterprise-size scope. Detailed derogations require the underlying acts."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L1892",
+   "name": "Directive (EU) 2025/1892: Waste Framework Directive amendment. Article 2 and inserted textile provisions in Articles 22a–22d and 41, including the relevant producer and microenterprise conditions. National implementation remains a separate check."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link Standard: URI Syntax, release 1.7.0. Section 2, relevant URI grammar and examples. Identifier syntax is a technical matter, distinct from verifying product facts."
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1-Conformant Resolver Standard, version 1.2.1. Introduction 1.1, sections 2.4.1 and 2.6.2–2.6.3 and normative summary section 4. Resolver behaviour is distinct from link syntax; citing the standard is not a deployment or conformance test."
   }
  ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
-  "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
-  "https://activatedigital.ai/knowledge/glossary#dpp-registry",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#espr",
   "https://activatedigital.ai/knowledge/glossary#granularity",
   "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
   "https://activatedigital.ai/knowledge/glossary#gtin",
   "https://activatedigital.ai/knowledge/glossary#legitimate-interest",
-  "https://activatedigital.ai/knowledge/glossary#sku"
+  "https://activatedigital.ai/knowledge/glossary#resolver",
+  "https://activatedigital.ai/knowledge/glossary#sku",
+  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
  ],
  "watch": [],
  "decisions": [

@@ -1,7 +1,7 @@
 # Why Supply-Chain Traceability Breaks
 
 Source: https://activatedigital.ai/knowledge/guides/why-supply-chain-traceability-breaks
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Diagnose supply-chain traceability failures by identity, scope, transformation, semantics, version, evidence, access or conflict before choosing the repair.
 
 ## In 60 seconds

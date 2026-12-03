@@ -1,7 +1,7 @@
 # Product as an API Endpoint: Why Discovery Is Not Permission
 
 Source: https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Product identity can make a service discoverable. It cannot make the call authorised. See what has to be in place before software may act on a product.
 
 ## In 60 seconds
@@ -190,7 +190,7 @@ The same test works when someone shows you a list of things a product record can
 
 A [governed product record](https://activatedigital.ai/knowledge/guides/the-data-you-already-have#reusable-product-data) gives each operation a stable identity and the evidence behind each fact to work from. It doesn't make a retailer integration, an agent action or a service workflow live. Keeping those three states apart is what turns a list of uses into something you can plan against.
 
-## Maturity as at 4 September 2026
+## Maturity as at 3 December 2026
 
 - **NOW:** GS1 identity and resolver mechanisms can point to machine-readable resources; APIs and webhooks can expose actions; MCP can expose structured tools for machine invocation.
 - **NOW, bounded:** automotive digital key and vehicle parts compatibility combine product identity with specific service or entitlement semantics.

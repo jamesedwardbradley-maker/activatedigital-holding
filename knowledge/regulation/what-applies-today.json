@@ -4,11 +4,11 @@
  "description": "Which EU product rules apply now: the unsold apparel destruction ban, PPWR, CRA reporting, right to repair, green claims and EUDR, and what to do next.",
  "territory": "reg",
  "category": null,
- "direct_answer": "As at 20 September 2026, the most immediate cross-regulation actions span six regimes. They are the live ESPR ban on destroying unsold apparel and footwear for large enterprises, PPWR now applying while major labelling specifications remain dependent on implementing measures, Cyber Resilience Act Article 14 reporting now live for manufacturers of in-scope products with digital elements, national implementation of the Right to Repair Directive, environmental-claims rules applying from 27 September 2026 and EUDR preparation for 30 December 2026 using Annex I as amended by Regulation (EU) 2026/2102.",
- "last_verified": "2026-09-20",
+ "direct_answer": "As at 3 December 2026, the most immediate cross-regulation actions span six regimes. They are the live ESPR ban on destroying unsold apparel and footwear for large enterprises, PPWR now applying while major labelling specifications remain dependent on implementing measures, Cyber Resilience Act Article 14 reporting now live for manufacturers of in-scope products with digital elements, national implementation of the Right to Repair Directive, environmental-claims rules applying from 27 September 2026 and EUDR preparation for 30 December 2026 using Annex I as amended by Regulation (EU) 2026/2102.",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-01",
- "dateModified": "2026-09-20",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -67,12 +67,48 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 establishing the Ecodesign for Sustainable Products Regulation"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+   "name": "Regulation (EU) 2025/40 on packaging and packaging waste"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+   "name": "Regulation (EU) 2024/2847, Cyber Resilience Act"
+  },
+  {
    "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
    "name": "European Commission, CRA reporting obligations"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj",
+   "name": "Directive (EU) 2024/1799 on common rules promoting the repair of goods"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+   "name": "Directive (EU) 2024/825 on empowering consumers for the green transition"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+   "name": "Regulation (EU) 2023/1115, EUDR"
+  },
+  {
    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
    "name": "Commission Delegated Regulation (EU) 2026/2102 amending EUDR Annex I"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj",
+   "name": "Directive (EU) 2025/1892 amending the Waste Framework Directive as regards food and textile waste"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+   "name": "Regulation (EU) 2024/1252, Critical Raw Materials Act"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1738/oj",
+   "name": "Regulation (EU) 2026/1738 on circularity requirements for vehicle design and management of end-of-life vehicles"
   }
  ],
  "glossary_terms": [

@@ -1,7 +1,7 @@
 # Which Product Facts Actually Change a Business Decision?
 
 Source: https://activatedigital.ai/knowledge/guides/product-data-worth-fixing-once
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: Every supplier sends a different format, half the attributes are missing, the feed throws errors and nobody has ever agreed what the categories mean. That's the ordinary condition of an apparel catalogue and it isn't a failure of discipline. Only two of your attributes pay off in more than one place, three of them will waste your time by looking as though they do, and one of them is permanent work that never finishes.
 
 ## In 60 seconds
@@ -573,4 +573,4 @@ Cited only as the traceable origin of a widely restated figure, and for what it 
 - Search demand evidence on merchant product data language, compiled 27 August 2026 Field research
 Used for the merchant vocabulary in the opening and for the observation that this demand is served by feed tools, product information vendors and platform help centres rather than by anybody connecting it to product compliance. Demand in that research is qualitative throughout and no volume figure exists, so none appears here.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

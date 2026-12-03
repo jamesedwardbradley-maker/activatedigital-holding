@@ -1,7 +1,7 @@
 # Selling into GB, Northern Ireland or the EU: Which Product Rules Apply?
 
 Source: https://activatedigital.ai/knowledge/regulation/gb-ni-eu-market-rules
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Selling products in Great Britain, Northern Ireland or the EU? Start with the destination market, then check your role, product category and current rules.
 
 ## In 60 seconds
@@ -24,7 +24,7 @@ Use this order:
 - If a rule is size-graded, check the size clause in that rule. Do not assume a general SME exemption.
 This page is a routing decision. It does not give a final legal verdict for a product.
 
-**Source state:** route-level government guidance checked 7 September 2026.
+**Source state:** route-level government guidance checked 3 December 2026.
 
 ## 1. Choose the destination first
 

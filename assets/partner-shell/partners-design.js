@@ -93,7 +93,57 @@ function report(ctx,m){const root=document.querySelector('.pa .rv');if(!root)ret
   header.innerHTML=`<p class="eyebrow">${ctx.cat==='tex'?'Textile':'Battery'} report</p>`;
   first.insertBefore(header,h);header.append(h);
   const meta=document.createElement('p');meta.className='briefing-date';meta.textContent=String(date||'').replace(/^Partner briefing\s*[·|]\s*/i,'');header.append(meta);
-  if(article?.key==='textile-report2'){header.dataset.visual='textile-report2';}else illustrateHeader(header,article?.key==='briefing2'?'briefing2':ctx.cat);
+  if(article?.research){header.dataset.visual='research';}else if(article?.key==='textile-report2'){header.dataset.visual='textile-report2';}else illustrateHeader(header,article?.key==='briefing2'?'briefing2':ctx.cat);
+ });
+ 
+ root.querySelectorAll('.ph-research').forEach(article=>{
+  
+  article.querySelectorAll('figure').forEach(figure=>{
+   const next=figure.nextElementSibling;
+   if(next?.tagName==='P'&&/^Figure \d+\./.test(next.textContent.trim())){
+    let caption=figure.querySelector('figcaption');
+    if(!caption){caption=document.createElement('figcaption');figure.append(caption);}
+    
+    caption.replaceChildren(next);
+   }
+  });
+  article.querySelectorAll('.ph-tw').forEach(w=>{
+   if(w.querySelectorAll('thead tr:first-child th').length>=8)w.classList.add('research-wide-table');
+  });
+  
+  const NUM=/^[\u2212+\-]?[\d.,]+(e[\u2212+\-]?\d+)?%?$/i;
+  article.querySelectorAll('td,th').forEach(cell=>{
+   if(cell.tagName==='TD'&&NUM.test(cell.textContent.trim())){cell.classList.add('num');return;}
+   const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);const texts=[];for(let n=walker.nextNode();n;n=walker.nextNode())texts.push(n);
+   texts.forEach(t=>{
+    if(!/[^\s]{13,}/.test(t.data)||!/[_/]/.test(t.data))return;
+    const frag=document.createDocumentFragment();
+    t.data.split(/(?<=[_/])/).forEach((part,i)=>{if(i)frag.append(document.createElement('wbr'));frag.append(part);});
+    t.replaceWith(frag);
+   });
+  });
+  const keepWithNext=()=>article.querySelectorAll('h2,h3,h4,h5,h6').forEach(h=>{
+   
+   
+   const next=h.nextElementSibling;
+   if(!next||!next.matches('.ph-tw,figure')||h.parentElement.matches('.research-keep'))return;
+   const g=document.createElement('div');g.className='research-keep';
+   if(next.classList.contains('research-wide-table')){next.classList.remove('research-wide-table');g.classList.add('research-wide-table');}
+   
+   h.before(g);g.append(h,next);
+  });
+  const start=article.querySelector(':scope > [data-report-part="research"]');if(!start){keepWithNext();return;}
+  const paper=document.createElement('section');paper.className='ph-report report-reading research-paper';
+  start.before(paper);
+  const tail=[];for(let n=start;n;n=n.nextElementSibling)tail.push(n);
+  const title=document.createElement('div');title.className='ph-rtitle';
+  const kicker=document.createElement('p');kicker.className='page-part';kicker.textContent='Research report';
+  title.append(kicker,start);paper.append(title);
+  for(const node of tail.slice(1)){
+   if(/^H[2-5]$/.test(node.tagName)&&!node.dataset.reportPart){const h=document.createElement('h'+(Number(node.tagName[1])+1));h.id=node.id;h.className=node.className;while(node.firstChild)h.append(node.firstChild);node.replaceWith(h);paper.append(h);}
+   else paper.append(node);
+  }
+  keepWithNext();
  });
  root.querySelectorAll('.paper-body').forEach(host=>{
   const ps=[...host.querySelectorAll(':scope > .ph-stand')];if(ps.length>1){const intro=document.createElement('div');intro.className='briefing-intro';ps[0].before(intro);ps.forEach(p=>intro.append(p));}

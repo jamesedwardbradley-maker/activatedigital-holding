@@ -1,7 +1,7 @@
 # How Should Product Evidence Travel Downstream?
 
 Source: https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: What should travel with a product fact so a downstream business can reuse, verify or challenge it? A practical evidence-envelope model for cross-company product data.
 
 ## In 60 seconds
@@ -15,7 +15,7 @@ Do not hand off only the value. Preserve enough context to know what the value d
 - As at 10 September 2026, UNTP still describes its work as work in progress / pre-production pilot, not a final DPP exchange profile.
 A product fact becomes reusable when the next business receives more than the value. This page sets out an evidence envelope for carrying the fact, its scope and its supporting context across company boundaries without pretending one format or technology makes the claim true.
 
-As at 10 September 2026, there is no single cross-sector evidence envelope mandated for every Digital Product Passport. Product-specific rules can require a narrower or richer set. So the model here is an architecture and acceptance guide, not a universal legal schema.
+As at 3 December 2026, there is no single cross-sector evidence envelope mandated for every Digital Product Passport. Product-specific rules can require a narrower or richer set. So the model here is an architecture and acceptance guide, not a universal legal schema.
 
 The handoff question starts after an earlier one has been answered. If you do not yet know who can establish the fact, what evidence can support it or at what scope it becomes true, start with [where a product fact becomes true](https://activatedigital.ai/knowledge/evidence/where-product-facts-become-true).
 
@@ -77,7 +77,7 @@ Several established and emerging technologies can carry parts of the envelope. T
 
 **EPCIS.** GS1 EPCIS / CBV 2.0.1 is a published event standard for visibility data. It is useful when the evidence depends on what happened to identified objects, when, where and why. An EPCIS event is not automatically the source of every static product fact, and the existence of the standard is not evidence of universal deployment.
 
-**UNTP.** UN/CEFACT's Digital Traceability Events and Digital Product Passport specifications illustrate an emerging pattern that links product, facility, party and evidence references and can use verifiable credentials or an EPCIS profile. As at 10 September 2026, UNTP still describes this work as work in progress / pre-production pilot. It should not be presented as a final universal DPP exchange profile.
+**UNTP.** UN/CEFACT's Digital Traceability Events and Digital Product Passport specifications illustrate an emerging pattern that links product, facility, party and evidence references and can use verifiable credentials or an EPCIS profile. As at 3 December 2026, UNTP still describes this work as work in progress / pre-production pilot. It should not be presented as a final universal DPP exchange profile.
 
 **Data spaces.** A data space can govern discovery, permissions, agreements and cross-company exchange while the underlying product facts remain in different source systems. That can be valuable where evidence is permissioned or distributed. It does not turn the data space into the source of truth. The architecture question belongs with [data spaces for cross-company exchange](https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x).
 
@@ -95,6 +95,8 @@ Before reusing an incoming product fact, ask seven questions.
 - **Is it still current and accessible?** Check version, effective date, access state and any expiry, supersession, correction or revocation signal.
 - **What happens if it conflicts?** Preserve the incoming evidence and the disagreement. Do not erase provenance merely because a downstream system needs one display value.
 A receiver does not have to copy every upstream document into its own master system. It does need enough governed context to explain why the value was accepted, rejected or left unresolved. That is what turns evidence portability into a controlled reuse decision rather than simple data copying.
+
+For battery handovers, [decide what a battery’s next holder needs to know](https://activatedigital.ai/knowledge/batteries/lifecycle-business-decisions) by matching its physical identity to condition evidence, service events, access rights and any unresolved gaps.
 
 When buying the software that will make this handoff, [test a named retailer, marketplace or API output](https://activatedigital.ai/knowledge/guides/choose-digital-product-passport-software#outputs). Check that the receiving format preserves the product scope and evidence context, not just the headline value.
 
@@ -118,5 +120,5 @@ UNTP finalisation would warrant another review if it materially changes the rela
 - [NIST IR 8536, Supply Chain Traceability: Manufacturing Meta-Framework, NIST, September 2026.](https://csrc.nist.gov/pubs/ir/8536/final)
 - [EPCIS / CBV 2.0.1, GS1.](https://ref.gs1.org/standards/epcis/artefacts)
 - [Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025.](https://www.w3.org/TR/vc-data-model-2.0/)
-- [UN Transparency Protocol: Digital Traceability Events, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026.](https://untp.unece.org/docs/specification/DigitalTraceabilityEvents/)
-- [UN Transparency Protocol: Digital Product Passport, UN/CEFACT, work in progress / pre-production pilot as checked 10 September 2026.](https://untp.unece.org/docs/specification/DigitalProductPassport/)
+- [UN Transparency Protocol: Digital Traceability Events, UN/CEFACT, work in progress / pre-production pilot as checked 3 December 2026.](https://untp.unece.org/docs/specification/DigitalTraceabilityEvents/)
+- [UN Transparency Protocol: Digital Product Passport, UN/CEFACT, work in progress / pre-production pilot as checked 3 December 2026.](https://untp.unece.org/docs/specification/DigitalProductPassport/)

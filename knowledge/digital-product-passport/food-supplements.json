@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "food-supplements",
  "direct_answer": "No generic ESPR Digital Product Passport applies to an **ordinary** food supplement marketed as food. Food is outside the scope of the Ecodesign for Sustainable Products Regulation, and EU food-supplement law treats supplements as foodstuffs. As a scope outcome that is **Not applicable** rather than Not established: the instrument excludes food, so there is nothing here awaiting evidence.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "datePublished": "2026-09-05",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -49,8 +49,32 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation. EU law, in force. Article 1 scope and exclusions; food is excluded from ESPR."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002L0046-20250316",
    "name": "Directive 2002/46/EC on food supplements. EU law, in force as amended. Defines food supplements as foodstuffs marketed in dose form; supplement labelling; the disease-treatment presentation prohibition; optional national notification."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+   "name": "Regulation (EU) No 1169/2011 on food information to consumers. EU law, in force. Responsible food-business operator, mandatory food particulars, distance selling under Article 14."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2002/178/oj",
+   "name": "Regulation (EC) No 178/2002, General Food Law. EU law, in force. Food definition and Article 18 traceability."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2011/91/oj/eng",
+   "name": "Directive 2011/91/EU on indications identifying the lot. EU law, in force. Lot and batch identification for foodstuffs."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32006R1924",
+   "name": "Regulation (EC) No 1924/2006 on nutrition and health claims. EU law, in force. Controls nutrition and health claims and the substantiation and authorisation framework."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2001/83/2022-01-01/eng",
+   "name": "Directive 2001/83/EC on medicinal products for human use. EU law, in force as amended. Medicinal product definitions and the rule of doubt for a product falling within both the medicinal definition and another EU category."
   },
   {
    "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-supplements_en",

@@ -10,7 +10,24 @@
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://cirpassproject.eu/wp-content/uploads/2024/03/CIRPASS-A-study-on-DPP-costs-and-benefits-for-SMEs-v1.0-1.pdf",
+   "name": "CIRPASS, A study on DPP costs and benefits for SMEs, version 1.0, March 2024"
+  },
+  {
+   "url": "https://passportcraft.com/",
+   "name": "PassportCraft published passport cost estimate for a small brand"
+  },
+  {
+   "url": "https://www.renoon.com/blog/how-much-does-a-digital-product-passport-solution-cost",
+   "name": "Renoon, published cost bands for a digital product passport solution"
+  },
+  {
+   "url": "https://apps.shopify.com/",
+   "name": "Published passport application listing prices and review counts in two commerce app markets"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#gs1",
   "https://activatedigital.ai/knowledge/glossary#resolver"

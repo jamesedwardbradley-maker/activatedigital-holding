@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "**A GS1 Digital Link is a GS1 identifier expressed as a web URI. It turns a key such as a GTIN into an address a browser can open, and it can carry qualifiers such as batch or serial identity in the same address.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1736",
+   "name": "Commission Implementing Decision (EU) 2026/1736"
+  },
   {
    "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
    "name": "GS1 Digital Link Standard: URI Syntax 1.7.0"

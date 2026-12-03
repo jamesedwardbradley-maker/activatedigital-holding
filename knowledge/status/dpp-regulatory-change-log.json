@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "There is no single DPP clock. A change log should tell you **what moved**, not re-explain the whole law.",
- "last_verified": "2026-09-20",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-20",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/evidence/how-product-evidence-travels-downstream#legislation-32026d1736",
@@ -43,6 +43,14 @@
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
    "name": "European Commission, DPP Registry European Commission"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778 Implementing act"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj",
+   "name": "EUR-Lex, Commission Implementing Decision (EU) 2026/1736 Implementing act"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/digital-product-passport-dpp_en",

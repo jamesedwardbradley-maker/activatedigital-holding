@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "detergents",
  "direct_answer": "Regulation (EU) 2026/405 creates an adopted Digital Product Passport regime for **detergents and end-user surfactants**. The Regulation entered into force on **[22 March 2026](https://activatedigital.ai/knowledge/digital-product-passport/timeline)** and generally applies from **23 September 2029**.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants, especially Articles 2, 8, 21-24, 35-37 and Annex VI"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), horizontal DPP system and Registry architecture"
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "European Commission, DPP Registry now live, 20 July 2026"

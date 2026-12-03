@@ -1,28 +1,96 @@
 {
  "url": "https://activatedigital.ai/knowledge/guides/the-data-you-already-have",
- "title": "How to Build a Textile Digital Product Passport From Just a Handful of Inputs",
- "description": "Build a textile Digital Product Passport from the data you already have. ActivateDigital builds the passport. You confirm the facts only you can know.",
+ "title": "How to build a textile passport from the data you already have",
+ "description": "Build a textile passport from existing data. See the workflow, reported internal test and evidence gaps, then start with Shopify, WooCommerce or files.",
  "territory": "dpp",
  "category": null,
- "direct_answer": "Yes. Start with the catalogue, spreadsheets and evidence you already hold. ActivateDigital connects product identity, reconciles sources and calculates what the available inputs support across **22 textile-readiness checks**. We build the passport; you confirm the private facts only you or your supplier can know.",
- "last_verified": "2026-10-05",
- "verified_label": "Sources as at",
+ "direct_answer": "Build a textile passport from the catalogue, spreadsheets and evidence you already hold. ActivateDigital connects product identity, matches evidence and calculates what the available inputs support. You confirm the facts that still need you or your supplier, then publish once the required checks are met.",
+ "last_verified": "2026-11-29",
+ "verified_label": "Last verified",
  "datePublished": "2026-09-01",
- "dateModified": "2026-10-05",
- "legislation": [],
- "primary_sources": [],
+ "dateModified": "2026-11-29",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "name": "Textile Apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "ESPR framework"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "DPP FAQs"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql/2026-10/objects/InventoryItem",
+   "name": "InventoryItem"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql/2026-10/objects/ProductVariant",
+   "name": "ProductVariant"
+  },
+  {
+   "url": "https://shopify.dev/docs/api/admin-graphql/2026-10/objects/InventoryItemMeasurement",
+   "name": "InventoryItemMeasurement"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+   "name": "product CSV"
+  },
+  {
+   "url": "https://help.shopify.com/en/manual/inventory-and-locations/setup/inventory-csv",
+   "name": "inventory CSV"
+  },
+  {
+   "url": "https://wordpress.org/plugins/activatedigital-digital-product-passports-for-woocommerce/",
+   "name": "ActivateDigital's published plugin description"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+   "name": "battery overview"
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
+   "name": "EPREL overview"
+  },
+  {
+   "url": "https://energy-efficient-products.ec.europa.eu/suppliers_en",
+   "name": "supplier guidance"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/cpr-2024-revision_en",
+   "name": "Construction Products Regulation revision overview"
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
+   "name": "Preparatory study on textile Digital Product Passports"
+  },
+  {
+   "url": "https://environment.ec.europa.eu/document/download/5f7ff5e2-ebe9-4bd4-a139-db881bd6398f_en?filename=FAQ-UPDATE-4th-Iteration_clean.pdf",
+   "name": "ESPR and Energy Labelling Working Plan 2025–2030, COM(2025) 187"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
-  "https://activatedigital.ai/knowledge/glossary#epr",
   "https://activatedigital.ai/knowledge/glossary#eprel",
-  "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#erp",
+  "https://activatedigital.ai/knowledge/glossary#granularity",
+  "https://activatedigital.ai/knowledge/glossary#gs1",
   "https://activatedigital.ai/knowledge/glossary#gs1-digital-link",
   "https://activatedigital.ai/knowledge/glossary#gtin",
-  "https://activatedigital.ai/knowledge/glossary#ppwr",
-  "https://activatedigital.ai/knowledge/glossary#resolver",
-  "https://activatedigital.ai/knowledge/glossary#scip",
+  "https://activatedigital.ai/knowledge/glossary#pim",
   "https://activatedigital.ai/knowledge/glossary#sku"
  ],
  "watch": [],

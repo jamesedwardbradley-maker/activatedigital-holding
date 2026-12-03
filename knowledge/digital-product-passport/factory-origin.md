@@ -1,7 +1,7 @@
 # Factory, Manufacturing Location and Country of Origin in Digital Product Passports
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/factory-origin
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Does a DPP require factory or country-of-origin data? Separate manufacturer, plant, facility ID, country of manufacture, origin, provenance and supplier location by regime.
 
 ## In 60 seconds

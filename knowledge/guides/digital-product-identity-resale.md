@@ -1,7 +1,7 @@
 # Does Digital Product Identity Make Resale Easier?
 
 Source: https://activatedigital.ai/knowledge/guides/digital-product-identity-resale
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See which resale frictions persistent digital identity can reduce, and why it does not prove ownership, authenticity or higher resale value.
 
 ## In 60 seconds
@@ -156,7 +156,7 @@ This answer should be revisited if:
 - controlled evidence establishes realised transaction, conversion or price effects rather than perceptions or stated intent.
 When measuring any of those outcomes, the denominator matters. A scan rate, resale rate or repair rate can look very different depending on whether the denominator is products sold, eligible products, codes scanned or products entering a programme. [Use the measurement denominator guide before turning an operational signal into a performance claim](https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale).
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 ## Keep exploring
 

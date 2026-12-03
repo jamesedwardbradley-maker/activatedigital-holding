@@ -1,7 +1,7 @@
 # The EU DPP Registry is live. What does your business still need to do?
 
 Source: https://activatedigital.ai/knowledge/guides/eu-dpp-registry-what-businesses-still-need
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: The EU DPP Registry indexes registrations, not full passports. See what businesses still need to structure, host, resolve, evidence and maintain, and where DPP software fits.
 
 ## In 60 seconds
@@ -363,4 +363,4 @@ Related resources this page depends on.
 - **European Commission, Digital Product Passport programme and roadmap**
 [https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en)
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

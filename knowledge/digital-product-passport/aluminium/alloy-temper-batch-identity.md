@@ -1,7 +1,7 @@
 # Alloy, Temper and Batch: What Actually Identifies Aluminium?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/aluminium/alloy-temper-batch-identity
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Understand the difference between aluminium alloy designation, temper, product form, governing specification and delivered batch identity without turning nominal values into batch facts.
 
 ## In 60 seconds
@@ -17,7 +17,7 @@ An alloy designation can establish the material family and its nominal chemistry
 
 Delivered-material truth needs delivery evidence bound to the right cast, batch, lot, coil or equivalent producer identity. If that join is missing, keep the batch assertion unresolved rather than filling it from a technical sheet.
 
-As at 10 September 2026, no final Aluminium DPP field set has been adopted. This page is an evidence and identity guide, not a claim that a future aluminium DPP must use this exact stack. The broader regulatory position remains with [the current Aluminium DPP status and readiness position](https://activatedigital.ai/knowledge/digital-product-passport/aluminium).
+As at 3 December 2026, no final Aluminium DPP field set has been adopted. This page is an evidence and identity guide, not a claim that a future aluminium DPP must use this exact stack. The broader regulatory position remains with [the current Aluminium DPP status and readiness position](https://activatedigital.ai/knowledge/digital-product-passport/aluminium).
 
 ## The aluminium identity stack
 

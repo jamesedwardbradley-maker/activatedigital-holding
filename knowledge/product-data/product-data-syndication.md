@@ -1,7 +1,7 @@
 # What Is Product Data Syndication? How Product Data Becomes Retailer Feeds
 
 Source: https://activatedigital.ai/knowledge/product-data/product-data-syndication
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: Product data syndication explained: govern source facts once, map and transform them for each retailer or marketplace, validate by version and keep destination errors separate.
 
 ## In 60 seconds
@@ -15,7 +15,7 @@ A business should govern the strongest reusable product facts upstream, then cre
 - Classify each destination error first. Only a genuine source-fact error flows back to the authoritative source.
 Product data syndication is not simply exporting the same master record to every channel. It is the controlled process of mapping governed product facts into the exact schema, category rules and validation contract a retailer, marketplace or commercial feed expects, then keeping the destination result and errors separate from the source truth.
 
-**Sources as at 6 September 2026.** The architecture below is based on current GS1, Amazon, Walmart and Google specifications. These destination contracts change, so the mapping and target version are part of the governed system.
+**Sources as at 3 December 2026.** The architecture below is based on current GS1, Amazon, Walmart and Google specifications. These destination contracts change, so the mapping and target version are part of the governed system.
 
 Validate the package against a known destination specification before publishing it. After publication, keep acceptance status, destination identifiers, warnings and errors as destination state. Only a genuine correction to the underlying product fact should flow back into the authoritative source.
 
@@ -223,7 +223,7 @@ Re-check the operating examples when:
 The questions this page usually raises next.
 
 - [Another angleNext questionDo Retailers Require a Digital Product Passport?Four supplier manuals read directly, and none requires a passport.→](https://activatedigital.ai/knowledge/regulation/what-a-retailer-actually-asks-for)
-- [Another angleNext questionWhat an Online Listing Has to Carry by LawA refused listing has two possible causes and they are fixed in different places.→](https://activatedigital.ai/knowledge/regulation/marketplace-gates)
+- [Another angleNext questionWhat an Online Listing Has to Carry by LawA refused listing needs its exact source checked: GPSR distance-offer information, other product law and platform policy can each…→](https://activatedigital.ai/knowledge/regulation/marketplace-gates)
 - [What to do nextNext questionWhat Product Data Do AI Shopping Agents Need?What product data AI shopping agents need, why product truth and offer truth should stay separate, and how product feeds, UCP and…→](https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data)
 
 ## Related

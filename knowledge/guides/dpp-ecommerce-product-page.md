@@ -1,7 +1,7 @@
 # Where Does a DPP Have to Appear on an Ecommerce Product Page?
 
 Source: https://activatedigital.ai/knowledge/guides/dpp-ecommerce-product-page
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: ESPR requires DPP access before a distance-sale contract, but no universal button position exists yet. See what Shopify, retailers and marketplaces need to prepare.
 
 ## In 60 seconds
@@ -320,4 +320,4 @@ The questions this page usually raises next.
 - **Regulation (EU) 2023/988, General Product Safety Regulation**
 [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988) Relevant here only for the separate online-offer information duties discussed in the boundary section.
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

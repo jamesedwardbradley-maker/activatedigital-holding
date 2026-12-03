@@ -1,7 +1,7 @@
 # What happens to your passports when the business changes hands
 
 Source: https://activatedigital.ai/knowledge/regulation/passport-transfer
-Last verified: 28 August 2026
+Last verified: 28 November 2026
 Summary: A registered passport can move to another verified operator that takes over the obligations attached to it, from a date the parties indicate. That single provision is doing a lot of work, because a product stays in use, in resale and in scope long after the company that placed it on the market has merged, sold the brand or stopped trading. What the instrument builds is an orderly hand-over. What it does not build is anything that happens automatically.
 
 ## In 60 seconds
@@ -11,7 +11,7 @@ Article 6a of [Commission Implementing Regulation (EU) 2026/1778](https://eur-le
 - The receiving party must already be a verified economic operator or verified value chain actor. What moves is the obligation, from the date indicated for the transfer.
 - A share sale usually needs no transfer because the legal person is unchanged. An asset sale of a brand, range or division is where Article 6a does its work.
 - Verification is capped at **three years** from the date of verification under Articles 4(4) and 5(4).
-- Changing your passport service provider is not a transfer. Article 19(4) leaves you fully responsible.
+- Changing the hosting provider does not by itself transfer the operator’s responsibilities. Articles 8(7)(e) and 8(9)(c) qualify the backup-link check and service-provider reference with “where relevant”. Article 19 keeps responsibility for registered data with the operator when a third party registers on its behalf. A transfer of responsibility under Article 6a is a separate procedure.
 - Not settled: who initiates a transfer, what happens if the transferor is dissolved first and whether an insolvency practitioner can act.
 Registered digital product passports may be transferred to another verified economic operator or, where applicable, to a verified value chain actor that takes over the obligations from the previous actor in relation to those digital product passports from the date indicated for the transfer.
 
@@ -19,7 +19,7 @@ Three words in that sentence decide most of what follows. **May** means nothing 
 
 Recital 10 says what the mechanism is for: an operator or value chain actor that did not pass identity verification before the deadline, and organisational changes "such as merging, splitting or sale of all or parts of the actor, cessation of activities or other circumstances".
 
-So the machinery exists, it covers the events a corporate lawyer would expect it to cover, and it is entirely manual.
+Article 6a provides a legal transfer mechanism for the stated organisational changes. Its text does not establish whether a Registry interface or API can support the practical steps.
 
 ## Why a product outlives the arrangement that made it
 
@@ -45,9 +45,9 @@ Which entity occupies which role in the first place is prior to all of this and 
 
 Article 6a transfers to "another verified economic operator" or, where applicable, a verified value chain actor. Not to any company. To one that has already been through the identity verification in Article 4 or Article 5.
 
-That is a sequencing problem with a clock on it. Verification runs on an electronic identity means, and Articles 4(4) and 5(4) cap it at three years from the date of verification, or the expiry of the underlying means if that comes sooner. So a transfer has a precondition that itself takes procurement time, because the credential involved is bought from a commercial trust service provider rather than applied for from the Commission. What that status requires, and what it costs a legal entity to obtain, is set out at [what a business has to be before it can register anything](https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry).
+Verification is a prerequisite to check before a transfer. Articles 4(4) and 5(4) limit verification to three years, or the expiry of the underlying means if sooner. For legal persons, Article 4(2) provides electronic-seal and attestation routes under its stated conditions. Article 4(5) allows equivalent prior verification in an integrated Union system to be reused. Check the route available to the [incoming operator](https://activatedigital.ai/knowledge/regulation/enrolling-in-the-registry) before planning the transfer.
 
-So the order is the reverse of the one people assume. The buyer becomes a verified economic operator, and only then can the passports move. Doing it the other way round is not slow, it is impossible.
+So the order is the reverse of the one people assume. The receiving actor must qualify as a verified economic operator or, where applicable, a verified value chain actor before the passports move. Doing it the other way round is not slow, it is impossible.
 
 ## What verification and lifecycle mean operationally
 
@@ -55,7 +55,7 @@ The transferee being "already verified" is now a concrete operational state rath
 
 The registration lifecycle around a transfer - what is submitted, what the Registry checks and what identifier comes back - is covered in the [Registry registration lifecycle](https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry).
 
-Neither changes what this page says about legal responsibility. A transfer of Registry records is not a transfer of the economic operator's obligations, and being verified in the Registry is not evidence that a product complies.
+Neither changes what this page says about legal responsibility. An Article 6a transfer moves the stated obligations to the verified receiving actor from the indicated date. Changing a hosting provider does not do that, and Registry verification is not evidence that a product complies.
 
 ## Changing your provider is not a transfer
 
@@ -63,7 +63,7 @@ Two things get confused here: one is a legal event and the other is a supplier c
 
 A **transfer** under Article 6a moves the obligations from one operator to another. The responsible party changes.
 
-**Changing the party that hosts your passport data** changes nothing about who is responsible. The registry stores the service provider reference and confirms the backup link at the point of registration, but under Article 19 the verified economic operator answers for accuracy and completeness at registration and continuously, and is controller of the data it submits; Article 19(4) lets a third party act on your behalf and leaves you fully responsible ([what stays with you](https://activatedigital.ai/knowledge/regulation/where-passport-data-lives#what-stays-with-you-and)).
+Changing the [hosting provider](https://activatedigital.ai/knowledge/regulation/where-passport-data-lives#what-stays-with-you-and) does not by itself transfer the operator’s responsibilities. Articles 8(7)(e) and 8(9)(c) qualify the backup-link check and service-provider reference with “where relevant”. Article 19 keeps responsibility for registered data with the operator when a third party registers on its behalf. A transfer of responsibility under Article 6a is a separate procedure.
 
 So a hosting migration is a data project with a registry record to update. A transfer is a change of who answers for the record. A vendor describing the first as the second is describing something that did not happen. What the framework permits a hosting provider to do with your data in the meantime, and who is checking them, is set out at [who is allowed to hold your passport data](https://activatedigital.ai/knowledge/passport/service-providers). What breaks when hosting fails rather than changes hands, and what to settle before signing, is worked through at [when the link dies](https://activatedigital.ai/knowledge/passport/when-the-link-dies).
 
@@ -87,7 +87,7 @@ Article 6a is one sentence, and it leaves a lot open. Each of these is a questio
 
 - **Who initiates it, and what the transferee has to do to accept.** The instrument says passports may be transferred. It sets out no procedure and names no consent step.
 - **What happens if the transferor is dissolved before transferring.** Article 6a assumes a transferor exists to act. Recital 10 contemplates cessation of activities without saying who acts once the entity is gone.
-- **Whether an insolvency practitioner can act.** Nothing found by us addresses it. The office holder is not the economic operator and would presumably act for it, but the instrument does not say so.
+- **Whether an insolvency practitioner can act.** Nothing found by us addresses it. The instrument does not specify the office holder's role in initiating or accepting a transfer.
 - **What happens to proofs of registration already issued.** A proof names the operator responsible at the time it was generated. Whether an old proof remains meaningful after a transfer is not addressed.
 - **What happens to the ten year retention clock.** Article 10(3) runs the deletion period from registration. Whether a transfer restarts anything is not stated, and on the face of the text it does not.
 - **What happens to the log history.** Article 14 keeps data modification logs for the duration of the registration. Whether a transferee inherits visibility of the transferor's edit history is not addressed. What the registry records and who can reach it is set out at [what the registry records about you](https://activatedigital.ai/knowledge/evidence/what-the-registry-records).
@@ -98,10 +98,10 @@ These are gaps in the published instrument as we read it, not oversights we have
 These belong in a transaction rather than in a system.
 
 - **Establish whether it is a share sale or an asset sale first.** Everything else follows from that answer and it is usually already settled by the time anybody asks about passports.
-- **Make the buyer's verified status a condition, not a completion task.** It takes procurement time and the transfer cannot happen without it.
+- Confirm the recipient’s qualifying verified status and its validity before planning the transfer. Use the verification route available to that recipient.
 - **Name a transfer date.** Article 6a hangs the hand-over on the date indicated for it. Leaving it unstated leaves the obligations ambiguous at exactly the moment somebody would want them clear.
-- **List what is moving.** A transfer is per passport. A range with thousands of registrations needs a schedule, not a sentence.
-- **Agree who answers a correction after completion.** The duty in Article 19(2) to keep the information accurate, complete and up to date is continuing, and it lands on whoever holds the registration at the moment the error surfaces. Where that duty sits in practice is worked through at [who has to own this](https://activatedigital.ai/knowledge/evidence/owning-a-published-field).
+- **List what is moving.** Article 6a covers registered passports but does not prescribe the transaction schedule or interface. List the registrations affected and the indicated transfer date in the transaction records.
+- **Agree who answers a correction after completion.** Article 19(2) requires a verified economic operator to keep Registry information accurate, complete and up to date. Article 6a says the receiving actor takes over the transferred obligations from the indicated date; document who will correct the affected registrations after that date. Where that duty sits in practice is worked through at [who has to own this](https://activatedigital.ai/knowledge/evidence/owning-a-published-field).
 - **Ask where the data is hosted and what happens to that arrangement.** The registrations can move cleanly to a buyer who then discovers the passport content sits behind a contract that did not.
 None of this is exotic. It is the same diligence a business already does for domain names, trade marks and product certifications, applied to an asset most legal teams do not yet know exists.
 
@@ -123,7 +123,7 @@ Also worth reading
 
 A note on the article number. Article 6a is unusual numbering for a freshly adopted implementing regulation, so it was checked. The Official Journal PDF, published 17 July 2026, carries twenty five articles numbered 1 to 6, then 6a, then 7 to 24, and Article 6a is headed Transfer of registered digital product passports.
 
-- [Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778) Delegated or implementing actRelevant provisions reviewed
+- [Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport registry](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778) Commission implementing regulationRelevant provisions reviewed
 Article 6a quoted in full from the enacting terms, plus recital 10, Articles 4(4), 5(4), 8(9)(c), 10(3), 14(3) and 19. The gaps listed above were established by reading the enacting terms rather than inferred from a summary.
 
 - [Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628) EU lawRelevant provisions reviewed

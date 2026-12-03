@@ -1,17 +1,31 @@
 {
  "url": "https://activatedigital.ai/knowledge/evidence/what-a-scan-tells-you",
  "title": "What a scan actually tells you",
- "description": "The four field measurements of consumer scanning that carry real denominators, what a resolver log can honestly produce.",
+ "description": "Why different scan studies cannot supply one consumer rate, and what a resolver log can actually show.",
  "territory": "evid",
  "category": null,
- "direct_answer": "A code on a garment produces one thing when somebody points a phone at it. A request arrives at a server, carrying a time, an identifier and whatever the requesting device chooses to disclose about itself. Everything beyond that is inference, and most of the inference in circulation has no population underneath it.",
- "last_verified": "2026-08-28",
+ "direct_answer": "When a person opens a web address from a product code, the destination service may record a request. That request is not evidence that the person read the information, bought the product or represents everyone who saw the code.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R2117",
+   "name": "Regulation (EU) 2021/2117, electronic labelling of wine and the rules governing that carrier"
+  },
+  {
+   "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en",
+   "name": "EDPB Guidelines 2/2023 on the technical scope of Article 5(3) of the ePrivacy Directive"
+  }
+ ],
  "glossary_terms": [
+  "https://activatedigital.ai/knowledge/glossary#access-rights",
   "https://activatedigital.ai/knowledge/glossary#resolver"
  ],
  "watch": [],

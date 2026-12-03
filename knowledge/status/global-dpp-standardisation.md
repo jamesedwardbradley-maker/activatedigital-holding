@@ -1,7 +1,7 @@
 # Do ISO/IEC JTC 5 and ISO 25534-1 Change the EU DPP Standards?
 
 Source: https://activatedigital.ai/knowledge/status/global-dpp-standardisation
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: ISO/IEC JTC 5 now coordinates global DPP standardisation, but ISO 25534-1 is still an early work item. See how it relates to Europe’s EN 182xx standards and ESPR.
 
 ## In 60 seconds
@@ -10,14 +10,14 @@ ISO/IEC JTC 5 was created in 2026 to coordinate international Digital Product Pa
 
 - ISO/AWI 25534-1 was approved as a new project on **12 February 2026**. It is not a finished International Standard.
 - CEN-CENELEC JTC 24 developed eight European DPP standards. Six references are published in the Official Journal under Commission Implementing Decision (EU) 2026/1736.
-- As at 6 September 2026, ISO 25534-1 has no OJEU reference and gives no ESPR presumption of conformity.
+- As at 3 December 2026, ISO 25534-1 has no OJEU reference and gives no ESPR presumption of conformity.
 - ITU-T L.1071 (11/2024) is listed by ITU as in force. It is an ITU-T Recommendation, not an EU legal instrument.
-- The inaugural ISO/IEC JTC 5 plenary is listed for 7 to 9 September 2026 in Berlin. No post-plenary change to ISO/AWI 25534-1 is established.
+- The inaugural ISO/IEC JTC 5 plenary was scheduled for 7 to 9 September 2026 in Berlin. ISO's record still shows the project at stage 10.99, with the next meeting listed for March 2027.
 Europe’s EN 182xx standards and EU law still determine the current EU standards route.
 
 There is now a real international coordination layer, but not yet a finished ISO 25534-1 standard for a product team to implement. CEN-CENELEC describes the new international committee as building on and cooperating with Europe’s JTC 24 work, not replacing it.
 
-For the EU, the legal position is separate. ESPR remains the framework law. A presumption of conformity under ESPR depends on harmonised-standard references being published in the Official Journal. As at 6 September 2026, ISO 25534-1 is not one of those references.
+For the EU, the legal position is separate. ESPR remains the framework law. A presumption of conformity under ESPR depends on harmonised-standard references being published in the Official Journal. As at 3 December 2026, ISO 25534-1 is not one of those references.
 
 ## What changed in 2026
 
@@ -27,7 +27,7 @@ ISO/IEC created JTC 5 as a joint technical committee for Digital Product Passpor
 
 The committee is also deliberately bounded. Its scope excludes sector-specific standards and work already covered by other ISO or IEC technical committees. So JTC 5 should not be read as an attempt to pull every identifier, data carrier, cybersecurity, product-sector or supply-chain standard into one new stack.
 
-The second change was the approval of ISO/AWI 25534-1, titled *Digital product passport, Part 1: Overview and fundamental principles*. ISO’s record shows it at stage 10.99, with the new project approved on 12 February 2026.
+The second change was the approval of ISO/AWI 25534-1, now titled *Digital product passport, Part 1: Concepts and terminology* in ISO's record. ISO’s record shows it at stage 10.99, with the new project approved on 12 February 2026.
 
 Neither fact means “ISO now has a global DPP standard”. A committee exists and a project exists. The International Standard does not yet.
 
@@ -35,7 +35,7 @@ Neither fact means “ISO now has a global DPP standard”. A committee exists a
 
 Read the current position as a decision ladder, not as a substitute for ISO’s formal development-stage catalogue.
 
-| Question | Position at 6 September 2026 | What that lets you conclude |
+| Question | Position at 3 December 2026 | What that lets you conclude |
 |---|---|---|
 | Does the international DPP committee exist? | Yes | ISO/IEC JTC 5 is an active international standardisation body. |
 | Has its first DPP project been approved? | Yes | ISO/AWI 25534-1 is an approved work item at stage 10.99. |
@@ -117,7 +117,7 @@ For the trust and authentication question inside the current European DPP layer,
 
 ## What to watch next
 
-ISO’s committee record lists the inaugural ISO/IEC JTC 5 plenary for **7 to 9 September 2026 in Berlin**. As at this page’s 7 September 2026 verification point, that meeting is in progress and no public committee record reviewed here establishes a post-plenary change to ISO/AWI 25534-1. Do not infer meeting outcomes before ISO publishes them.
+The inaugural ISO/IEC JTC 5 plenary was scheduled for **7 to 9 September 2026 in Berlin**. As at 3 December 2026, ISO's public record still shows the project at stage 10.99 and lists the next JTC 5 meeting for **16 to 19 March 2027 in Sydney**; no public record reviewed here shows a change to the project from the September plenary. Do not infer meeting outcomes before ISO publishes them.
 
 ISO/AWI 25534-1 remains **under development at stage 10.99, New project approved**, with the project approval dated 12 February 2026. It is not a finished International Standard and it does not become an EU legal requirement merely because the work item exists.
 
@@ -136,7 +136,7 @@ Revisit this answer if any of the following happens:
 
 - ISO 25534-1 moves beyond its current approved-work-item stage
 - ISO publishes a draft or final International Standard that materially changes the intended scope described here
-- the 7 to 9 September 2026 JTC 5 plenary publishes decisions that alter the work programme
+- the JTC 5 meeting of 16 to 19 March 2027 publishes decisions that alter the work programme
 - CEN-CENELEC or ISO publishes a formal alignment or adoption decision that changes the JTC 24 and JTC 5 relationship
 - the EU references ISO 25534-1, or a successor document, in legislation or Official Journal material.
 Until then, the reliable position is narrower than the headlines: a global committee now exists, its first foundational project is real, and Europe’s current legal and harmonised-standards route remains separate.
@@ -146,13 +146,13 @@ Until then, the reliable position is narrower than the headlines: a global commi
 The questions this page usually raises next.
 
 - [CompareNext questionWhich Digital Product Passport standards carry a presumption of conformity?A committee produced eight European standards for digital product passports.→](https://activatedigital.ai/knowledge/status/standards)
-- [Related questionNext questionSigned Passport Data and What a Signature Does Not ProveA DPP data authentication standard is at formal vote. What signed product passport data establishes, and why the carrier standard…→](https://activatedigital.ai/knowledge/passport/signing-the-record)
+- [Related questionNext questionSigned Passport Data and What a Signature Does Not ProveA DPP data authentication standard is now published. What signed product passport data establishes, and why the carrier standard…→](https://activatedigital.ai/knowledge/passport/signing-the-record)
 - [Another angleNext questionEU Product Regulation Action Radar: What Applies Now and What to DoSources rechecked to 20 September 2026.→](https://activatedigital.ai/knowledge/regulation/what-applies-today)
 
 ## Sources
 
-- [ISO/IEC JTC 5, Digital Product Passport, ISO, committee record checked 6 September 2026.](https://www.iso.org/committee/11760382.html)
-- [ISO/AWI 25534-1, Digital product passport, Part 1: Overview and fundamental principles, ISO, stage record checked 6 September 2026.](https://www.iso.org/standard/90652.html)
+- [ISO/IEC JTC 5, Digital Product Passport, ISO, committee record checked 3 December 2026.](https://www.iso.org/committee/11760382.html)
+- [ISO/IEC AWI 25534-1, Digital product passport, Part 1: Concepts and terminology, ISO, stage record checked 3 December 2026.](https://www.iso.org/standard/90652.html)
 - [Digital product passports explained, ISO.](https://www.iso.org/home/insights-news/resources/digital-product-passports-explained.html)
 - [New ISO/IEC JTC 5 Digital Product Passport Bridges European Development and Global Standardization, CEN-CENELEC / DIN, 29 July 2026.](https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-75-din/)
 - [Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation, EUR-Lex.](https://eur-lex.europa.eu/eli/reg/2024/1781/oj) EU law

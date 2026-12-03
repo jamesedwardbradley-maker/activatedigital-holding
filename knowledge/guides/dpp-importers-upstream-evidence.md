@@ -1,7 +1,7 @@
 # DPPs for Importers: What Data and Evidence to Get From the Manufacturer
 
 Source: https://activatedigital.ai/knowledge/guides/dpp-importers-upstream-evidence
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: If you import a product into the EU, the DPP job starts before the border. Confirm the product-specific rule, then build a manufacturer-to-importer handoff for the data, evidence and current passport you must be able to verify.
 
 ## In 60 seconds
@@ -308,8 +308,8 @@ The questions this page usually raises next.
 ## Sources
 
 - [**Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation**, especially Articles 9, 10, 27, 28, 29, 31 and 36. Official Journal / EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng) EU law
-- [**European Commission, Digital Product Passport: Economic operators.** Checked 3 September 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en) European Commission
-- [**European Commission, Digital Product Passport FAQs.** Checked 3 September 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en) European Commission
-- [**European Commission, Digital Product Passport Registry.** Checked 3 September 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en) European Commission
+- [**European Commission, Digital Product Passport: Economic operators.** Checked 3 December 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en) European Commission
+- [**European Commission, Digital Product Passport FAQs.** Checked 3 December 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en) European Commission
+- [**European Commission, Digital Product Passport Registry.** Checked 3 December 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en) European Commission
 - [**Commission Implementing Regulation (EU) 2026/1778 establishing the DPP Registry.** EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778) Delegated or implementing act
-- [**Regulation (EU) 2023/988, General Product Safety Regulation**, including Article 22 for online marketplace providers. Consolidated text checked 3 September 2026](https://eur-lex.europa.eu/eli/reg/2023/988/2026-05-29/eng) EU law
+- [**Regulation (EU) 2023/988, General Product Safety Regulation**, including Article 22 for online marketplace providers. Consolidated text checked 3 December 2026](https://eur-lex.europa.eu/eli/reg/2023/988/2026-05-29/eng) EU law

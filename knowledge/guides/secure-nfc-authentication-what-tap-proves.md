@@ -1,7 +1,7 @@
 # What Does a Secure NFC Tap Actually Prove?
 
 Source: https://activatedigital.ai/knowledge/guides/secure-nfc-authentication-what-tap-proves
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Secure NFC can prove protected key participation and freshness signals, but not complete product authenticity. See the proof chain and its limits.
 
 ## In 60 seconds
@@ -156,7 +156,7 @@ The questions this page usually raises next.
 - [Related questionNext questionWhat Does a Verifiable Credential Actually Prove?Can a machine verify a product certificate? What verifiable credentials and Digital Conformity Credentials prove, and what they do…→](https://activatedigital.ai/knowledge/evidence/verifiable-credentials)
 - [CompareNext questionProduct as an API Endpoint: Why Discovery Is Not PermissionProduct identity can make a service discoverable. It cannot make the call authorised.→](https://activatedigital.ai/knowledge/guides/product-identity-api-endpoint)
 
-## Sources as at 4 September 2026
+## Sources as at 3 December 2026
 
 Key sources used for this article include:
 
@@ -176,4 +176,4 @@ Key sources used for this article include:
 - [Commission Delegated Regulation (EU) 2016/161 for the falsified-medicines counterexample.](https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32016R0161)
 **Boundary:** these sources establish secure-tag mechanisms, verifier requirements and real deployment patterns. They do not establish absolute physical-product authenticity, universal counterfeit reduction or generic ROI.
 
-**Last verified:** 4 September 2026.
+**Last verified:** 3 December 2026.

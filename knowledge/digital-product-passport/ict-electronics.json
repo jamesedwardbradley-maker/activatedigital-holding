@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "ict-electronics",
  "direct_answer": "There is **not one universal EU Digital Product Passport for all ICT and electronics**.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -43,6 +43,10 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), especially Articles 9-13 and Annex III."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025-2030, COM(2025) 187 final."
   },
@@ -59,8 +63,20 @@
    "name": "European Commission, DPP for Economic Operators."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj",
+   "name": "Regulation (EU) 2017/1369 setting a framework for energy labelling."
+  },
+  {
    "url": "https://energy-efficient-products.ec.europa.eu/eprel_en",
    "name": "European Commission, EPREL."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2023/1669",
+   "name": "Commission Delegated Regulation (EU) 2023/1669 on energy labelling of smartphones and slate tablets, current consolidated text."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1670/2025-06-20/eng",
+   "name": "Commission Regulation (EU) 2023/1670 on ecodesign for smartphones, mobile phones and slate tablets, current consolidated text."
   },
   {
    "url": "https://energy-efficient-products.ec.europa.eu/ecodesignenergy-labelling-review-electronic-displays_en",
@@ -73,6 +89,10 @@
   {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0065-20250101",
    "name": "Directive 2011/65/EU (RoHS), current consolidated text."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2012/19/oj",
+   "name": "Directive 2012/19/EU on WEEE."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",

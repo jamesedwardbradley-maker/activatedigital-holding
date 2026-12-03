@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Price a connected-product system around the actor that captures observable value and controls the relevant decision. Where the beneficiary, decision-maker and cost owner are different organisations, design the cost-sharing explicitly rather than assuming the manufacturer should pay for every layer.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -18,6 +18,10 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781 (ESPR), Articles 9-11, European Union / EUR-Lex"
+  },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
    "name": "The Digital Product Passport Registry is now live, European Commission DG GROW"

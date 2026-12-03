@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Not everything in a technical file should become product data. A technical file is an evidence system, and a governed product record has a different job.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
@@ -31,6 +31,18 @@
   {
    "url": "https://www.w3.org/TR/prov-primer/",
    "name": "W3C, PROV Model Primer / PROV Data Model, Recommendation family, 2013. Used as a formal provenance reference for origins, entities, activities and agents. It is not presented as a product-compliance requirement."
+  },
+  {
+   "url": "https://www.w3.org/TR/prov-dm/",
+   "name": "https://www.w3.org/TR/prov-dm/"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys, particularly the technical-documentation and DPP annexes. Used only as a current regulatory example of a broad evidence layer and a narrower structured output layer."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants, particularly the separate technical/composition and DPP information layers. Used as a second current regulatory example."
   }
  ],
  "glossary_terms": [

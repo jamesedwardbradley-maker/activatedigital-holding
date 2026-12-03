@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "From **1 September 2032**, each vehicle within the adopted Article 13 of Regulation (EU) 2026/1738 must have a Digital Circularity Vehicle Passport, or DCVP. In practical terms, the core scope is ordinary **M1 passenger cars and N1 light commercial vehicles**, subject to the Regulation's exclusions. Heavy M2/M3/N2/N3/O vehicles, L-category vehicles and special-purpose vehicles are expressly outside Article 13.",
- "last_verified": "2026-10-21",
+ "last_verified": "2026-11-22",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-10-21",
+ "dateModified": "2026-11-22",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -49,8 +49,32 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1738/oj",
+   "name": "Regulation (EU) 2026/1738 on circularity requirements for vehicle design and management of end-of-life vehicles"
+  },
+  {
    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en",
    "name": "European Commission, End-of-Life Vehicles"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj",
+   "name": "Regulation (EU) 2024/1257 on Euro 7"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1707/oj",
+   "name": "Commission Implementing Regulation (EU) 2025/1707 on Euro 7 vehicle information requirements"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 establishing the ESPR framework EU law"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 on the DPP Registry Implementing act"
   },
   {
    "url": "https://catena-x.net/wp-content/uploads/2026/02/20260209_Catena-X_Expert-Group_Digital-Product-Passport.pdf",

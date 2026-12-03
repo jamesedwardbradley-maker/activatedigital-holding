@@ -22,7 +22,16 @@
   fetch('/api/files/' + encodeURIComponent(slug) + '/info', { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (f) {
-      if (!f) { return; }
+      if (!f) { throw new Error('File details unavailable'); }
+      $('fd-status').hidden = true;
+      if (f.download === '/api/files/' + encodeURIComponent(slug) + '/download') {
+        $('fd-shared-title').textContent = f.title;
+        $('fd-download').href = f.download;
+        $('fd-shared').hidden = false;
+        $('fd-next').hidden = true;
+      } else {
+        $('fd-ready').hidden = false;
+      }
       $('fd-by').textContent = 'Shared with you by ' + f.shared_by;
       $('fd-title').textContent = f.title;
       Array.prototype.forEach.call(document.querySelectorAll('[data-title]'), function (t) { t.textContent = f.title; });
@@ -31,7 +40,10 @@
       $('fd-notice').textContent = f.notice;
       $('fd-doc').hidden = false;
       document.title = f.title + ' | ActivateDigital.ai';
-    }).catch(function () {});
+    }).catch(function () {
+      $('fd-status').textContent = 'Could not load this file. Refresh the page to try again.';
+      $('fd-status').hidden = false;
+    });
   function enter(code) { location.assign(HUB + '#' + code); }
   form.addEventListener('submit', function (e) {
     e.preventDefault();

@@ -92,8 +92,8 @@ This answer would change if the textiles delegated act is adopted, if the Code d
 
 The questions this page usually raises next.
 
-- [Another angleNext questionTextile and Apparel Digital Product Passport RequirementsWhat is actually known about EU textile Digital Product Passport requirements, what Q4 2027 means, which data are still developing…→](https://activatedigital.ai/knowledge/digital-product-passport/textiles)
-- [Another angleNext questionHow to Build a Textile Digital Product Passport From Just a Handful of InputsActivateDigital builds the passport. You confirm the few facts only you can know.→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
+- [Another angleNext questionTextile and apparel Digital Product Passport requirementsUnderstand textile and apparel scope, current information duties and useful preparation while final EU textile DPP requirements…→](https://activatedigital.ai/knowledge/digital-product-passport/textiles)
+- [Another angleNext questionHow to build a textile passport from the data you already haveBuild a textile passport from existing data. See the workflow, reported internal test and evidence gaps, then start with Shopify…→](https://activatedigital.ai/knowledge/guides/the-data-you-already-have)
 - [Evidence behind thisNext questionCarbon, Water and Environmental Data in a Textile DPPDoes a Digital Product Passport include a carbon footprint? Not universally.→](https://activatedigital.ai/knowledge/evidence/environmental-figures)
 
 ## Sources

@@ -16,7 +16,7 @@ html.ui-v2 .osx-side .nav-i.on{background:var(--v2-bg-hover);color:var(--v2-ink)
 html.ui-v2 .osx-side .nav-i .ct{background:transparent;border:0;color:var(--v2-ink-3);font-size:var(--v2-t12);font-weight:500;padding:0}
 html.ui-v2 .osx-side .side-grp{display:none}
 html.ui-v2 .v2-more{margin-top:var(--v2-s3);border-top:1px solid var(--v2-line);padding-top:var(--v2-s2)}
-html.ui-v2 .v2-more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:var(--v2-r-sm);color:var(--v2-ink-3);font-size:var(--v2-t12);font-weight:600;letter-spacing:.02em}
+html.ui-v2 .v2-more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:var(--v2-r-sm);color:var(--v2-ink-2);font-size:var(--v2-t12);font-weight:600;letter-spacing:.02em}
 html.ui-v2 .v2-more>summary::-webkit-details-marker{display:none}
 html.ui-v2 .v2-more>summary:hover{background:var(--v2-bg-hover);color:var(--v2-ink)}
 html.ui-v2 .v2-more>summary::after{content:"";margin-left:auto;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform var(--v2-d2) var(--v2-ease)}
@@ -331,3 +331,5 @@ html.ui-v2 #main .intg .foot .btn{max-width:100%;height:auto;min-height:44px;whi
 html.ui-v2 #main .intg .v2-links{flex-wrap:wrap;gap:12px}
 @media(max-width:700px){html.ui-v2 #main :is(.bt-problem,.tx-problem,.shop-reading){flex-wrap:wrap;justify-content:flex-start;gap:12px}html.ui-v2 #main :is(.bt-problem,.tx-problem,.shop-reading) button{flex-shrink:0;white-space:nowrap;min-height:44px}}
 .imp-cloud{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px}.imp-cloud-l{font-size:.875rem;color:var(--ink-soft)}.imp-cloud .cloud-attach{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.imp-cloud .cloud-attach-said{flex-basis:100%;text-align:center;font-size:.8125rem;color:var(--ink-soft)}.imp-cloud-hint{text-align:center;margin-top:10px}
+
+@media (max-width:700px){html.ui-v2 .rm-tabs{flex-wrap:wrap!important;overflow-x:visible!important;white-space:normal}html.ui-v2 .rm-tab{height:auto;min-height:44px}}

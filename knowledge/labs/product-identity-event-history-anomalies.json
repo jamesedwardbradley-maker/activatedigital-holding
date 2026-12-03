@@ -5,10 +5,10 @@
  "territory": "evid",
  "category": null,
  "direct_answer": "Yes. If the same product identity is observed across a sequence of events, software can compare that history with expected locations, timings, routes and state transitions and flag patterns that look wrong.",
- "last_verified": "2026-09-06",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-06",
- "dateModified": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [],
  "primary_sources": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://www.w3.org/TR/geolocation/",
-   "name": "W3C, Geolocation, Candidate Recommendation Snapshot, 26 March 2026"
+   "name": "W3C, Geolocation, Candidate Recommendation Draft, 18 November 2026"
   },
   {
    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193951",

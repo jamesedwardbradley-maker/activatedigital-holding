@@ -73,24 +73,60 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation - ESPR framework and unsold-goods provisions."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187",
    "name": "COM(2025) 187, ESPR and Energy Labelling Working Plan 2025–2030 - separates Footwear from Textiles/apparel and sets the end-2027 Footwear study milestone."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31994L0011",
+   "name": "Directive 94/11/EC - current footwear material labelling for upper, lining and sock and outer sole."
   },
   {
    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/296/oj",
    "name": "Commission Delegated Regulation (EU) 2026/296 - derogations associated with the unsold apparel/footwear destruction prohibition."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/2 - harmonised unsold-goods disclosure format applying from 2 March 2027."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj",
+   "name": "Directive (EU) 2025/1892 - adopted Footwear EPR framework including CN 6401–6405."
+  },
+  {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/fi/product-groups",
    "name": "JRC Product Bureau product groups and JRC Footwear project page - public status check at the accepted cutoff."
+  },
+  {
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/434/home",
+   "name": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/434/home"
   },
   {
    "url": "https://eur-lex.europa.eu/eli/dec/2016/1349/2026-01-06/eng",
    "name": "EU Ecolabel footwear criteria and Decision (EU) 2026/66 - voluntary criteria and current validity."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/dec/2026/66/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/dec/2026/66/oj/eng"
+  },
+  {
    "url": "https://environment.ec.europa.eu/news/new-eu-rules-measuring-environmental-impact-clothes-and-shoes-2025-06-25_en",
    "name": "Commission Apparel & Footwear PEFCR and Product Environmental Footprint method - official environmental-footprint methods."
+  },
+  {
+   "url": "https://green-forum.ec.europa.eu/green-business/environmental-footprint-methods/pef-method_en",
+   "name": "https://green-forum.ec.europa.eu/green-business/environmental-footprint-methods/pef-method_en"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/2021-10-01/eng",
+   "name": "REACH Regulation (EC) 1907/2006, Annex XVII and Regulation (EU) 2018/1513 - relevant material/substance restrictions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2018/1513/oj/eng",
+   "name": "https://eur-lex.europa.eu/eli/reg/2018/1513/oj/eng"
   }
  ],
  "glossary_terms": [

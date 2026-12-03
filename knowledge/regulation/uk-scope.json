@@ -4,15 +4,41 @@
  "description": "Whether a UK clothing business sits inside the product passport regime, what the UK framework statute creates, and why a UK record and an EU passport differ.",
  "territory": "reg",
  "category": null,
- "direct_answer": "No UK requirement for a digital product record reaches a clothing business at the moment this page was last checked. The statute that could eventually carry one is in force. What is in force is the power, and a power is not a duty.",
- "last_verified": "2026-08-28",
+ "direct_answer": "No textile digital-product-record duty under the Product Regulation and Metrology Act 2025 was identified in this review; existing textile and consumer-protection duties still apply. The statute that could eventually carry one is in force. What is in force is the power, and a power is not a duty.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://www.gov.uk/government/calls-for-evidence/call-for-evidence-digital-product-record-policy",
+   "name": "Call for evidence: digital product records policy"
+  },
+  {
+   "url": "https://www.legislation.gov.uk/ukpga/2025/20",
+   "name": "Product Regulation and Metrology Act 2025 (2025 c. 20)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://www.legislation.gov.uk/ukpga/2024/13",
+   "name": "Digital Markets, Competition and Consumers Act 2024 (2024 c. 13)"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/making-green-claims-getting-it-right-across-the-supply-chain/making-green-claims-getting-it-right-across-the-supply-chain",
+   "name": "CMA, Making green claims: getting it right across the supply chain"
+  },
+  {
+   "url": "https://www.gov.uk/government/consultations/product-regulation-the-uks-new-product-safety-framework",
+   "name": "Product regulation: the UK's new product safety framework"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
+  "https://activatedigital.ai/knowledge/glossary#due-diligence",
   "https://activatedigital.ai/knowledge/glossary#espr"
  ],
  "watch": [],

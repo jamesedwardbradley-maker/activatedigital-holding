@@ -1,7 +1,7 @@
 # What a passport programme looks like when it works
 
 Source: https://activatedigital.ai/knowledge/guides/what-a-working-programme-looks-like
-Last verified: 30 August 2026
+Last verified: 2 December 2026
 Summary: A digital product identity programme becomes useful infrastructure or it becomes a compliance artefact, and the thing that separates the two is not the quality of the information it carries. In the programmes still running, the scan does something. It books a repair, blocks a sale, pays a small sum, routes a listing, stops a pallet. The ones that quietly ended asked somebody to scan in order to read.
 
 ## In 60 seconds
@@ -126,4 +126,4 @@ Used for one purpose only: the division of interactions by product lines, which 
 - Two European passport pilot programmes and their published closure dates Programme publications
 Cited for the fact and the dates of closure and for nothing about what the pilots found.
 
-Sources as at 30 August 2026.
+Sources as at 2 December 2026.

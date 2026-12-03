@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "factory-origin",
  "direct_answer": "A Digital Product Passport does **not** universally require factory information or [country of origin](https://activatedigital.ai/knowledge/fields/country-of-origin). Several concepts that are often grouped under “where was it made?” are legally and operationally different: manufacturer legal entity; manufacturer or operator address; manufacturing facility; factory or plant location; facility identifier; country of manufacture; country of origin; provenance; supplier location; upstream supply-chain information.",
- "last_verified": "2026-09-01",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
- "datePublished": "2026-09-01",
- "dateModified": "2026-09-01",
+ "datePublished": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -61,12 +61,44 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), Articles 9–13 and Annex III"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries, Annex XIII"
+  },
+  {
    "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2026-05/Textiles_DPP_20260513.pdf",
    "name": "JRC/Product Bureau, Study in support of the Digital Product Passport for textiles"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj",
+   "name": "Regulation (EU) 2025/2509 on toy safety, Annexes V–VI"
+  },
+  {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
    "name": "European Commission, Textile apparel and the Digital Product Passport"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants, Annex VI"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+   "name": "Regulation (EU) No 1169/2011 on food information, Article 26"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+   "name": "Regulation (EC) No 1223/2009 on cosmetic products"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+   "name": "Regulation (EU) 2023/988 on general product safety"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/821/oj",
+   "name": "Regulation (EU) 2017/821 on conflict-minerals due diligence:"
   }
  ],
  "glossary_terms": [

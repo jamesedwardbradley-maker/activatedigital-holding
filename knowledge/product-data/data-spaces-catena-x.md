@@ -1,7 +1,7 @@
 # What Is a Data Space, and How Does Catena-X Fit DPP Architecture?
 
 Source: https://activatedigital.ai/knowledge/product-data/data-spaces-catena-x
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: What a data space does, how Catena-X combines connectors, digital twins and contracts, plus why that stack is not required for every EU DPP.
 
 ## In 60 seconds
@@ -11,7 +11,7 @@ A data space is not the database where a Digital Product Passport lives. It is t
 - EU law requires interoperable DPPs. It does not require Catena-X, Asset Administration Shells, Gaia-X or Eclipse Dataspace Components.
 - Six DPP standards were cited as harmonised standards in **July 2026**. They create interoperability outcomes, not a universal implementation.
 - The Catena-X Digital Twin Registry is not the EU DPP Registry. Joining Catena-X does not replace EU registration obligations.
-- ISO/IEC 20151-1 on dataspaces was still at Final Draft International Standard stage as at 6 September 2026.
+- ISO/IEC 20151-1 on dataspaces was under publication (stage 60.00) as at 3 December 2026, with publication expected in December 2026.
 - Not established: independent, market-wide proof of ROI or adoption for DPP data-space architectures.
 Catena-X is a concrete automotive implementation of that idea, but neither Catena-X nor the wider data-space stack is a universal requirement for an EU Digital Product Passport.
 
@@ -51,7 +51,7 @@ A real cross-company exchange has several questions to answer at once:
 - **Semantic:** do the parties mean the same thing by the data they exchange?
 - **Technical:** how are datasets discovered, contracted for and transferred?
 - **Operational:** how are identities, versions, logs and failures managed over time?
-The emerging ISO terminology should not be overstated. As at 6 September 2026, ISO/IEC 20151-1 on dataspaces was still at Final Draft International Standard stage. That makes the standards work real but still moving. It's safer to describe the job the architecture performs than to imply that one final universal data-space model has already settled.
+The emerging ISO terminology should not be overstated. As at 3 December 2026, ISO lists ISO/IEC 20151-1 on dataspaces as under publication (stage 60.00), with publication expected in December 2026. That makes the standards work real but not yet published. It's safer to describe the job the architecture performs than to imply that one final universal data-space model has already settled.
 
 ## IDSA, DSSC, Dataspace Protocol, EDC and Gaia-X are not synonyms
 
@@ -154,7 +154,7 @@ The test: **what cross-company problem would the extra layer solve?** If the ans
 
 **NOW:** ESPR's interoperability requirements are law. Six DPP standards were cited as harmonised standards in July 2026. Catena-X, the Dataspace Protocol, EDC, Gaia-X and AAS all have current specifications or implementations that can be used today.
 
-**EMERGING:** formal international data-space terminology is still settling. ISO/IEC 20151-1 remained at FDIS stage on 6 September 2026. Semantic convergence across different modelling approaches is also still developing.
+**EMERGING:** formal international data-space terminology is still settling. ISO/IEC 20151-1 was under publication (stage 60.00) on 3 December 2026, not yet published. Semantic convergence across different modelling approaches is also still developing.
 
 **NOT ESTABLISHED:** public evidence is much stronger for specifications, products and pilots than for independent, market-wide proof of ROI or adoption for DPP data-space architectures. Vendor and ecosystem examples demonstrate capability. They should not be turned into universal economic claims.
 
@@ -177,7 +177,7 @@ If those questions point to repeated governed exchange across organisations, a d
 
 This answer would need material review if:
 
-- ISO/IEC 20151-1 moves from FDIS to a final published standard with materially different concepts;
+- ISO/IEC 20151-1 is published with materially different concepts;
 - Catena-X materially changes its DPP, Digital Twin Registry or connector architecture;
 - the Dataspace Protocol or EDC changes in a way that alters the role boundaries described here;
 - EU DPP rules begin to prescribe an industrial data-space technology that the current framework does not require;

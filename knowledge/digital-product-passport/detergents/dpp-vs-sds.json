@@ -5,10 +5,10 @@
  "territory": "dpp",
  "category": "detergents",
  "direct_answer": "**No. A Detergent Digital Product Passport does not replace a Safety Data Sheet.**",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-02",
- "dateModified": "2026-09-02",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
@@ -24,6 +24,14 @@
   }
  ],
  "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants, especially Articles 8, 21 and 37; Annex IV; Annex VI Part A(h)."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/2026-05-11/eng",
+   "name": "Regulation (EC) No 1907/2006 (REACH), consolidated version current to 11 May 2026, especially Article 31 and Annex II."
+  },
   {
    "url": "https://echa.europa.eu/safety-data-sheets",
    "name": "European Chemicals Agency, Safety Data Sheets. Current regulator guidance on when SDSs are supplied and their role."

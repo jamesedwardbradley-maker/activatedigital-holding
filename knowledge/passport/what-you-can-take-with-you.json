@@ -5,12 +5,17 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "Four things can leave with you, and they leave under different conditions.",
- "last_verified": "2026-08-30",
+ "last_verified": "2026-12-02",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-30",
- "dateModified": "2026-08-30",
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-12-02",
  "legislation": [],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
   "https://activatedigital.ai/knowledge/glossary#erp",

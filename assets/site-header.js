@@ -31,7 +31,14 @@
     catch (x) {   }
     b.disabled = true;
     loadTools().then(function (T) { b.disabled = false; T.open(id); },
-                     function () { b.disabled = false; });
+                     function () {
+                       b.disabled = false;
+                       
+                       
+                       var href = b.getAttribute('href') || '';
+                       if (/^\/[a-z0-9\/_-]+(?:[?#][^\s]*)?$/i.test(href) &&
+                           href.indexOf('//') !== 0) { window.location.assign(href); }
+                     });
   });
 
    
@@ -213,7 +220,7 @@
 
   function measureChrome() {
     var root = document.documentElement;
-    var lowest = 0;
+    var lowest = 0, headerHeight = null;
     CHROME.forEach(function (sel) {
       [].forEach.call(document.querySelectorAll(sel), function (el) {
         var cs = getComputedStyle(el);
@@ -222,7 +229,7 @@
         var h = el.getBoundingClientRect().height;
         if (h <= 0 || h > 200) { return; }
         if (sel === '.sig-hdr') {
-          root.style.setProperty('--ad-hdr-h', Math.round(h) + 'px');
+          headerHeight = Math.round(h) + 'px';
         }
          
         var top = parseFloat(cs.top);
@@ -230,7 +237,14 @@
         if (top + h > lowest) { lowest = top + h; }
       });
     });
-    if (lowest > 0) { root.style.setProperty('--ad-chrome-h', Math.round(lowest) + 'px'); }
+    
+    if (headerHeight !== null && root.style.getPropertyValue('--ad-hdr-h') !== headerHeight) {
+      root.style.setProperty('--ad-hdr-h', headerHeight);
+    }
+    var clearance = Math.round(lowest) + 'px';
+    if (lowest > 0 && root.style.getPropertyValue('--ad-chrome-h') !== clearance) {
+      root.style.setProperty('--ad-chrome-h', clearance);
+    }
   }
 
    
@@ -283,13 +297,20 @@
   ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (t) {
     window.addEventListener(t, function () { userMoved = true; }, { passive: true, once: true });
   });
-  measureChrome();
-  reanchor();
-  window.addEventListener('resize', measureChrome);
-  window.addEventListener('load', function () { measureChrome(); reanchor(); settleAnchor(); });
+  var chromeFrame = 0;
+  function scheduleChrome() {
+    if (chromeFrame) { return; }
+    chromeFrame = requestAnimationFrame(function () {
+      chromeFrame = 0;
+      measureChrome(); reanchor();
+    });
+  }
+  scheduleChrome();
+  window.addEventListener('resize', scheduleChrome);
+  window.addEventListener('load', function () { scheduleChrome(); settleAnchor(); });
   if (window.ResizeObserver) {
     var hdr = document.querySelector('.sig-hdr');
-    if (hdr) { new ResizeObserver(measureChrome).observe(hdr); }
+    if (hdr) { new ResizeObserver(scheduleChrome).observe(hdr); }
   }
 })();
 

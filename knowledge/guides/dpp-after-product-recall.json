@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "A recall does **not** turn the Digital Product Passport into the recall system.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -31,8 +31,24 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988",
+   "name": "Regulation (EU) 2023/988, General Product Safety Regulation Relevant here: Articles 9 to 12, 22, 27 and 35 to 37."
+  },
+  {
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025XC06238",
    "name": "Commission Notice C/2025/6238, Guidelines for the practical implementation of the Safety Business Gateway Supports the current operational description of mandatory business reporting through the Safety Business Gateway."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation Relevant here: Articles 9, 27, 29 and the product-specific DPP availability architecture."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 Relevant here: Articles 10 and 19 on registration-data versioning, logs and economic-operator responsibility."
+  },
+  {
+   "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+   "name": "https://commission.europa.eu/topics/business-and-industry/product-safety_en"
   }
  ],
  "glossary_terms": [

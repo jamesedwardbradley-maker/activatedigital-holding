@@ -1,7 +1,7 @@
 # 2D Product Identity Map: QR Code vs GS1 DataMatrix vs GS1 Digital Link
 
 Source: https://activatedigital.ai/knowledge/passport/2d-product-identity-map
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: Compare QR Code, GS1 DataMatrix and Data Matrix with GS1 Digital Link for a Digital Product Passport. Separate the carrier, identifier, syntax, resolver and legal requirement before choosing what to print.
 
 ## In 60 seconds
@@ -195,7 +195,7 @@ The carrier, identifier and encoded syntax can be difficult or impossible to cha
 
 ## What is established, and what is not
 
-| Statement | Status at 3 September 2026 |
+| Statement | Status at 3 December 2026 |
 |---|---|
 | ESPR requires a DPP to connect through a data carrier to a persistent UPI | **Required by EU framework law** |
 | Every future ESPR DPP must use QR Code | **Not established** |
@@ -215,7 +215,7 @@ Recheck this page if:
 - the Official Journal citation status changes;
 - GS1 changes the recognised retail POS 2D options or transition conditions;
 - GS1 Digital Link URI Syntax moves beyond version 1.7.0 in a way that affects the comparisons here.
-**Last verified 3 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**Directive (EU) 2025/1892 makes extended producer responsibility binding for textiles, textile-related products and footwear, but it creates no single EU registration and no single EU fee. Member States must transpose it by [17 June 2027](https://activatedigital.ai/knowledge/data), and textile EPR schemes must be established by 17 April 2028.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-02",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-02",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/regulation/textile-epr#legislation-32008l0098",
@@ -23,7 +23,16 @@
    "legislationDate": "2025-09-10"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj",
+   "name": "Directive (EU) 2025/1892"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/dir/2008/98",
+   "name": "Current consolidated Waste Framework Directive"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#epr",

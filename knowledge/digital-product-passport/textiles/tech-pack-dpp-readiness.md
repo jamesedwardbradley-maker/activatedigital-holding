@@ -10,26 +10,20 @@ A textile tech pack can be one of the most useful starting evidence objects for 
 
 A tech pack can seed a strong textile DPP-readiness record, but it is not itself a Digital Product Passport and it is not proof of every downstream fact.
 
-- As at **25 September 2026**, the final textile/apparel-specific statutory DPP field list has not been adopted.
-- The Commission describes Q4 2027 as the planned adoption point for the textile delegated act. That is planning language, not an application date.
-- The May 2026 JRC study on textile DPP content is preparatory. Its proposed data points and methods are not adopted requirements.
-- Fibre-composition labelling is already regulated under Regulation (EU) No 1007/2011. That current law is not a final Textile DPP field requirement.
+- At the 29 November 2026 research cut-off, the Commission's Q4 2027 date was indicative adoption of the textile delegated act, not an application date. The May 2026 JRC proposals were preparatory; these sources did not establish a final textile DPP dataset.
+- Fibre-composition labelling under Regulation (EU) No 1007/2011 applies separately. Preparing a textile DPP does not replace those current duties.
 - 220 GSM describes fabric mass per unit area, not garment weight. A nominated factory is not proof the production run was made there.
 Some values can become governed facts when the tech pack is the right authority for them and the document is approved, current and correctly scoped. Style and variant definitions, approved care instructions and some final specification facts can fall into this group.
 
 Other values need more evidence. A recycled-content percentage may be a design requirement rather than chain-of-custody proof. A nominated factory is not proof that the production run was made there. Fabric GSM is not finished-product mass. BOM data can feed an environmental calculation without establishing the final carbon or water figure. A certificate number can point you to evidence without proving that the certificate is current or covers the product.
 
-As at 25 September 2026, the final textile/apparel-specific statutory DPP field list has not been adopted. So the job today is evidence readiness: identify what the tech pack can establish, keep weaker values in the right evidence state and ask for the smallest additional evidence object that closes each gap.
+Use the tech pack for evidence readiness: identify what it can establish, keep weaker values in the right evidence state and ask for the smallest additional evidence object that closes each gap.
 
 ## Why this is readiness, not a final Textile DPP checklist
 
-The EU Ecodesign for Sustainable Products Regulation creates the horizontal Digital Product Passport framework, but product-specific delegated acts set the product-specific requirements. For textiles and apparel, no final statutory field list has yet been adopted.
+Use a tech pack to establish the facts it can support, keep the evidence limits visible and request the missing information. Current fibre-labelling duties apply separately from the future product-specific DPP rules.
 
-Textiles/apparel are a priority product group in the 2025–2030 ESPR Working Plan. The Commission currently describes 2027 as indicative and Q4 2027 as the planned adoption point for the textile/apparel delegated act. That is planning language, not an application date or a current compliance deadline. The May 2026 JRC study on textile DPP content is preparatory and recommendatory. Its proposed data points and methods are not adopted requirements.
-
-This page does not try to recreate the full legal picture. For the current status, timing and what can be prepared now, use the [Textile DPP requirements and timeline guide](https://activatedigital.ai/knowledge/digital-product-passport/textiles).
-
-There are also textile facts governed by current law today. Fibre names and fibre-composition labelling are already regulated under Regulation (EU) No 1007/2011, for example. That current fibre-composition law should not be confused with a final Textile DPP field requirement. A brand can govern useful product facts now without pretending the future textile passport schema is already fixed.
+For textile DPP status, timing and preparation, use the [Textile DPP requirements and timeline guide](https://activatedigital.ai/knowledge/digital-product-passport/textiles).
 
 ActivateDigital uses a [22-field textile readiness and evidence model](https://activatedigital.ai/knowledge/fields) to organise this preparation work. It is an internal readiness model, not a claim that the final statutory Textile DPP will contain exactly 22 fields.
 
@@ -202,7 +196,7 @@ You can [turn tech-pack evidence and existing data into a textile passport](http
 
 ### Can I create a Textile DPP from a tech pack?
 
-You can use a tech pack to seed a readiness record or draft product-data set, but you should not treat the document as a complete Textile DPP. Some values can become governed facts. Others need supplier evidence, production records, tests, registry evidence or governed calculations. The final statutory textile-specific field list has not yet been adopted.
+You can use a tech pack to seed a readiness record or draft product-data set, but you should not treat the document as a complete Textile DPP. Some values can become governed facts. Others need supplier evidence, production records, tests, registry evidence or governed calculations.
 
 ### Is data in a tech pack proof?
 
@@ -229,7 +223,7 @@ The evidence model itself would need additional validation before anyone publish
 The questions this page usually raises next.
 
 - [Another angleNext questionWhich System Should Own Each Product Fact?Learn how to choose the authoritative source for each product fact, separate system of record from evidence and resolve conflicts…→](https://activatedigital.ai/knowledge/product-data/which-system-owns-each-fact)
-- [Broader questionNext questionTextile and Apparel Digital Product Passport RequirementsWhat is actually known about EU textile Digital Product Passport requirements, what Q4 2027 means, which data are still developing…→](https://activatedigital.ai/knowledge/digital-product-passport/textiles)
+- [Broader questionNext questionTextile and apparel Digital Product Passport requirementsUnderstand textile and apparel scope, current information duties and useful preparation while final EU textile DPP requirements…→](https://activatedigital.ai/knowledge/digital-product-passport/textiles)
 - [Related questionNext questionTextile DPP Data: 22-Field GuideNot one of the twenty two attributes here is a statutory textile requirement yet.→](https://activatedigital.ai/knowledge/fields)
 
 ## Sources

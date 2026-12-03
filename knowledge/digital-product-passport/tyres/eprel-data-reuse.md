@@ -1,7 +1,7 @@
 # Which Tyre Label and EPREL Data Can You Reuse for a Future Tyre DPP?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/tyres/eprel-data-reuse
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: See which tyre label and EPREL data is regulated today, what can be reused for DPP readiness and what future tyre DPP rules are not yet final.
 
 ## In 60 seconds

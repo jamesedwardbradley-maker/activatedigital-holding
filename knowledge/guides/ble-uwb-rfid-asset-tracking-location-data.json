@@ -5,10 +5,10 @@
  "territory": "data",
  "category": null,
  "direct_answer": "Yes. A business can track products or assets without necessarily creating a person-tracking system, but only if the architecture keeps observation, inference and person linkage separate.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data#legislation-32016r0679",
@@ -31,8 +31,32 @@
    "name": "Bluetooth Direction Finding and Bluetooth Channel Sounding for engineered positioning and newer ranging mechanisms."
   },
   {
+   "url": "https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/channel-sounding/",
+   "name": "https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/channel-sounding/"
+  },
+  {
    "url": "https://www.firaconsortium.org/resource-hub/technical-faq",
    "name": "FiRa UWB Technical FAQ, Android UWB and Apple Nearby Interaction for UWB ranging capability and security boundaries."
+  },
+  {
+   "url": "https://developer.android.com/develop/connectivity/uwb",
+   "name": "https://developer.android.com/develop/connectivity/uwb"
+  },
+  {
+   "url": "https://developer.apple.com/documentation/NearbyInteraction",
+   "name": "https://developer.apple.com/documentation/NearbyInteraction"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+   "name": "GDPR, the European Commission’s GDPR principles and ICO worker-monitoring guidance for personal-data, minimisation, retention and worker-monitoring boundaries."
+  },
+  {
+   "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+   "name": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/",
+   "name": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/"
   },
   {
    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-dult-threat-model-05",
@@ -41,6 +65,18 @@
   {
    "url": "https://www.sewio.net/customer-projects/toyota-motors/",
    "name": "Named industrial RTLS case material from Toyota, SEG Automotive, Dyer Engineering and Enel as deployment evidence only, not independent ROI proof."
+  },
+  {
+   "url": "https://www.sewio.net/customer-projects/seg-automotive/",
+   "name": "https://www.sewio.net/customer-projects/seg-automotive/"
+  },
+  {
+   "url": "https://www.quuppa.com/case-studies/case-study-dyer-engineering/",
+   "name": "https://www.quuppa.com/case-studies/case-study-dyer-engineering/"
+  },
+  {
+   "url": "https://www.sewio.net/customer-projects/enel/",
+   "name": "https://www.sewio.net/customer-projects/enel/"
   }
  ],
  "glossary_terms": [

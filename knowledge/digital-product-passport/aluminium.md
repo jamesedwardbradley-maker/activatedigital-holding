@@ -1,7 +1,7 @@
 # Aluminium Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/aluminium
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: Current EU aluminium DPP status, 2027 ESPR timing, CBAM overlap, what data is not final and the low-regret product data to prepare now.
 
 ## In 60 seconds
@@ -109,7 +109,7 @@ The Working Plan establishes:
 - expected complementarity with ETS and CBAM.
 The current Commission DPP hub confirms the Q3-Q4 2027 sector-specific DPP requirements track.
 
-A 2026 JRC DPP methodology publication described aluminium product-specific DPP work as not yet started at its drafting point while still listing the 2027 indicative timeline. It is useful as a maturity signal, but the current dossier does **not** use it to claim no work could have begun since then. **No later official public aluminium product-specific DPP field proposal was identified at our check on 1 September 2026**.
+A 2026 JRC DPP methodology publication described aluminium product-specific DPP work as not yet started at its drafting point while still listing the 2027 indicative timeline. It is useful as a maturity signal, but the current dossier does **not** use it to claim no work could have begun since then. **No later official public aluminium product-specific DPP field proposal was identified at our check on 2 December 2026**.
 
 That absence is information: a detailed field checklist would currently be more confident than the evidence.
 

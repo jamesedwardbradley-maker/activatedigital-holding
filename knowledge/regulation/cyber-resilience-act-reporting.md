@@ -1,7 +1,7 @@
 # Cyber Resilience Act Article 14 Reporting: What Manufacturers Must Do Now
 
 Source: https://activatedigital.ai/knowledge/regulation/cyber-resilience-act-reporting
-Last verified: 20 September 2026
+Last verified: 3 December 2026
 Summary: Cyber Resilience Act Article 14 reporting has applied since 11 September 2026.
 
 ## In 60 seconds
@@ -85,7 +85,7 @@ If business size matters to the case, record exactly which Article 64 treatment 
 
 The live reporting date is deliberately earlier than the wider Regulation's general application point.
 
-As at 20 September 2026:
+As at 3 December 2026:
 
 - **Article 14 reporting is live** from 11 September 2026
 - most CRA obligations generally apply from **11 December 2027**

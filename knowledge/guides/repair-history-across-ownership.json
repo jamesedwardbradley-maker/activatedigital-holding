@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "Yes, repair or service history can already follow a product to its next owner inside some governed ecosystems. Apple provides a consumer-electronics example and Ford provides a mature vehicle example.",
- "last_verified": "2026-09-04",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
- "datePublished": "2026-09-04",
- "dateModified": "2026-09-04",
+ "datePublished": "2026-09-06",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/guides/when-lifecycle-data-needs-item-level-identity#legislation-32018r0858",
@@ -29,6 +29,10 @@
   {
    "url": "https://www.ford.co.uk/support/how-tos/ford-services/parts-and-service/what-is-a-digital-service-record",
    "name": "Ford UK, What is a Digital Service Record?: subsequent-owner access and controlled independent-repairer contributions."
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2018/858/2024-07-01/eng",
+   "name": "Regulation (EU) 2018/858, Article 61: EU automotive precedent for independent-repairer access/write to central manufacturer records where those records are kept."
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/repairers-and-recyclers_en",

@@ -5,10 +5,10 @@
  "territory": "reg",
  "category": null,
  "direct_answer": "**No. On the official sources reviewed, a Digital Product Passport does not automatically replace a SCIP notification.**",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -33,12 +33,20 @@
    "name": "ECHA, Suppliers of articles - duty holders, threshold, date and information to collect"
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+   "name": "Regulation (EU) 2024/1781 (ESPR), Articles 9-13 - DPP content, granularity, identifiers and Registry framework"
+  },
+  {
    "url": "https://echa.europa.eu/en/scip-format",
    "name": "ECHA, SCIP format - XML/IUCLID format and current version"
   },
   {
    "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en",
-   "name": "European Commission, DPP Registry now live, 20 July 2026"
+   "name": "European Commission, DPP Registry now live, 20 July 2026 - decentralised data and central registration metadata"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj",
+   "name": "Commission Implementing Regulation (EU) 2026/1778, Article 12 - DPP semantic repository and evidence links"
   }
  ],
  "glossary_terms": [

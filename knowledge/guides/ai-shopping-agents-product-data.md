@@ -1,7 +1,7 @@
 # What Product Data Do AI Shopping Agents Need?
 
 Source: https://activatedigital.ai/knowledge/guides/ai-shopping-agents-product-data
-Last verified: 6 September 2026
+Last verified: 3 December 2026
 Summary: What product data AI shopping agents need, why product truth and offer truth should stay separate, and how product feeds, UCP and MCP fit together.
 
 ## In 60 seconds
@@ -9,7 +9,7 @@ Summary: What product data AI shopping agents need, why product truth and offer 
 An AI shopping agent needs enough structured information to identify the exact purchasable product or variant and understand what it is. It also has to connect that to the seller and know the current commercial state the task needs. That commonly means stable product identity and descriptive facts plus live or frequently refreshed data such as price, availability and market-specific offer conditions.
 
 - Keep stable product and variant facts separate from fast-changing seller and offer state such as price and availability.
-- OpenAI's Stable product feed schema is supported today. The Draft schema is for planning and feedback, not production.
+- OpenAI's product feed reference covers supported file uploads, starting with discovery data. Ads and checkout need further fields, and checkout needs a separately enabled integration.
 - Google's Merchant Center UCP integration was gradual early access in the United States, with checkout for select merchants, as at **3 September 2026**.
 - Feeds carry product and offer data, UCP describes commerce workflows and MCP exposes tools. None proves a product claim is true.
 - No reviewed source supports a DPP, provenance or confidence field improving AI-shopping ranking or visibility.
@@ -19,7 +19,7 @@ Don't make the agent interface the new master record. Govern the strongest reusa
 
 Feeds, Universal Commerce Protocol (UCP) and Model Context Protocol (MCP) do different jobs. A feed or catalogue carries product and offer data. UCP describes commerce capabilities and workflows. MCP can expose tools and authorised access to them. None of those layers proves that every product claim is true, and none replaces the need to know which system owns each fact.
 
-**Sources as at 6 September 2026.** OpenAI product feeds and Shopify's agent-facing catalogue tools are current operational examples. Google's Universal Commerce Protocol checkout integration in Merchant Center is still early access in the United States for select merchants, so it is treated separately below.
+**Sources as at 3 December 2026.** OpenAI product feeds and Shopify's agent-facing catalogue tools are current operational examples. Google's Universal Commerce Protocol checkout integration in Merchant Center is still early access in the United States for select merchants, with Australia and Canada to follow, so it is treated separately below.
 
 ## Separate product truth from offer truth
 
@@ -46,11 +46,11 @@ To test your own pictures, [see what a machine can read from your product image]
 
 ## What OpenAI's supported product feed requires now
 
-OpenAI's current [Agentic Commerce product feed specification](https://developers.openai.com/commerce/specs/file-upload/products) is a concrete example. The Stable schema is a supported discovery feed today.
+OpenAI's current [Agentic Commerce product feed specification](https://developers.openai.com/commerce/specs/file-upload/products) is a concrete example. It covers supported file uploads, starting with discovery data.
 
 The feed is oriented around the **purchasable item or variant**, not just a high-level product family. It expects stable identity and seller context, and it includes current commercial state such as price and availability. That is the pattern above: a destination representation combines reusable product facts with current offer facts.
 
-OpenAI also separates its Stable and Draft schemas. The [Merchant Feed Terms of Service](https://openai.com/policies/merchant-feed-terms-of-service/) and product specification make clear that the feed specification can change, while the Draft schema is for planning and feedback rather than production support. Requirements for advertising and checkout are separated from the discovery feed.
+OpenAI separates the discovery data from the extra fields for Ads or checkout. The [Merchant Feed Terms of Service](https://openai.com/policies/merchant-feed-terms-of-service/) allow OpenAI to change its terms, and the product specification says some optional fields need support confirmed during onboarding. Requirements for advertising and checkout are separated from the discovery feed.
 
 A business should not treat an experimental field or a future checkout concept as if it were already a stable production requirement. It should version the destination mapping and know which schema it is producing against.
 
@@ -138,7 +138,7 @@ The same pattern appears across other product-data destinations. [Product Data A
 
 ## What is NOW and what is still EMERGING
 
-| Capability | Status as at 6 September 2026 | Boundary |
+| Capability | Status as at 3 December 2026 | Boundary |
 |---|---|---|
 | OpenAI supported product discovery feed | **NOW** | OpenAI-specific destination contract. Ads and checkout have separate requirements. |
 | Shopify Storefront Catalog tools over MCP | **NOW** | Shopify-specific implementation. It does not make MCP a product source of truth. |
@@ -166,7 +166,7 @@ That is the point where agentic commerce becomes an activation problem rather th
 
 Re-check this answer if:
 
-- OpenAI changes the supported Stable product-feed model or combines discovery, ads and checkout requirements;
+- OpenAI changes the supported product-feed model or combines discovery, ads and checkout requirements;
 - Google materially changes UCP availability, geography or Merchant Center integration requirements;
 - Shopify materially changes its Storefront Catalog MCP or UCP profile;
 - the MCP specification changes the relevant tool, transport or authorisation model;

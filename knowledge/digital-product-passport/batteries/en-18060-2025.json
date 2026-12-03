@@ -25,6 +25,10 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542 concerning batteries and waste batteries, especially Articles 10, 15, 77 and 78 and Annexes IV and XIII."
+  },
+  {
    "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2048/oj",
    "name": "Commission Implementing Decision (EU) 2026/2048, publishing the reference to EN 18060:2025."
   },
@@ -33,12 +37,20 @@
    "name": "European Commission: Digital Product Passport for Batteries."
   },
   {
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj",
+   "name": "Commission Implementing Decision (EU) 2026/1736, on harmonised standards for digital product passports under ESPR."
+  },
+  {
    "url": "https://knowledge.bsigroup.com/products/road-vehicles-rechargeable-batteries-with-internal-energy-storage-performance-and-durability-of-alkali-ion-li-ion-na-ion-pb-nimh-and-combined-chemistries-ev-modules-and-batteries",
    "name": "BSI: BS EN 18060:2025, authorised public standards metadata and scope."
   },
   {
    "url": "https://www.evs.ee/en/evs-en-18060-2025",
    "name": "EVS: EVS-EN 18060:2025 and AENOR: EN 18060:2025, authorised public standards metadata used to bound scope and avoid unsupported clause-level claims."
+  },
+  {
+   "url": "https://tienda.aenor.com/p/norma-cen-en-18060-2025-77365",
+   "name": "https://tienda.aenor.com/p/norma-cen-en-18060-2025-77365"
   }
  ],
  "glossary_terms": [

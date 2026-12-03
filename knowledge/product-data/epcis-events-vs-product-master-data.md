@@ -1,14 +1,14 @@
 # What Do EPCIS Events Add to Product Master Data?
 
 Source: https://activatedigital.ai/knowledge/product-data/epcis-events-vs-product-master-data
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: See what EPCIS event data adds to product master data: what happened, where, when, business step, disposition and transformation, without treating a passport as an event history.
 
 ## In 60 seconds
 
 Product master data describes what a product, variant, batch or item **is**. EPCIS event data describes **what happened to identified objects**, in a business context, over time. A governed product record can tell you the declared facts about an object without giving you an operational history of where it moved, what business step occurred or what transformation was observed.
 
-- GS1 published EPCIS 2.0.1 in **July 2025**. Its event classes are object, aggregation, transaction, transformation and association events.
+- GS1's EPCIS standard is release 2.0, ratified in **June 2022**; its current online artefacts are labelled 2.0.1. Its event classes are object, aggregation, transaction, transformation and association events.
 - An ErrorDeclaration marks assertions in a previous event as erroneous while preserving the original event and the correction.
 - The Commission's tobacco traceability system reported more than two billion unit packet unique identifiers in February 2024 and an average 0.567 billion events or messages per month.
 - FDA guidance recommends EPCIS for DSCSA tracing information exchange. The guidance is nonbinding.
@@ -39,7 +39,7 @@ So adding more fields to a PIM, ERP or passport record isn't the same as creatin
 
 ## What EPCIS 2.0.1 actually standardises
 
-GS1 published EPCIS 2.0.1 in July 2025. The standard defines event structures and interfaces for sharing supply-chain visibility data across applications. Its event classes include object, aggregation, transaction, transformation and association events.
+GS1's EPCIS standard is release 2.0, ratified in June 2022; GS1 labels its current online artefacts 2.0.1. The standard defines event structures and interfaces for sharing supply-chain visibility data across applications. Its event classes include object, aggregation, transaction, transformation and association events.
 
 EPCIS establishes a technical capability and a common language for exchanging event information. It is not evidence that every supply chain, DPP programme or enterprise uses EPCIS.
 
@@ -177,7 +177,7 @@ This answer should be revisited if:
 - product-specific EU rules begin to require particular event exchanges rather than only product information;
 - repeatable DPP implementations establish a different relationship between the passport record and operational event history;
 - cross-enterprise event exchange becomes demonstrably common enough to change the current EMERGING/POSSIBLE boundary.
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 ## Keep exploring
 
@@ -190,7 +190,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-- [GS1 EPCIS Standard 2.0.1, July 2025. Used for the current event model, event classes and standard capability. It does not establish adoption prevalence or data truthfulness.](https://ref.gs1.org/standards/epcis/2.0.1/)
+- [GS1 EPCIS Standard 2.0.1, standard release 2.0 ratified June 2022. Used for the current event model, event classes and standard capability. It does not establish adoption prevalence or data truthfulness.](https://ref.gs1.org/standards/epcis/2.0.1/)
 - [GS1 Global Traceability Standard 2.0, August 2017. Used for the distinction between traceable-object identity, Critical Tracking Events and Key Data Elements.](https://ref.gs1.org/standards/global-traceability/2.0.0/)
 - [GS1 EPCIS linked data model. Used for `ErrorDeclaration` and the preservation of a previous event alongside its correction.](https://ref.gs1.org/epcis/?show=classes)
 - [European Commission, Systems for tobacco traceability and security features. Used as jurisdiction-scale implementation evidence, not as a cross-industry template or ROI claim.](https://health.ec.europa.eu/tobacco/product-regulation/systems-tobacco-traceability-and-security-features_en)

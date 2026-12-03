@@ -1,7 +1,7 @@
 # DPP vs EPREL: Does EPREL Replace, Feed or Sit Alongside a Passport?
 
 Source: https://activatedigital.ai/knowledge/regulation/dpp-vs-eprel
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: EPREL can reduce duplicate DPP data, but it is not simply the DPP. See current law, the June 2026 proposal and safe data-reuse boundaries.
 
 ## In 60 seconds
@@ -11,7 +11,7 @@ Summary: EPREL can reduce duplicate DPP data, but it is not simply the DPP. See 
 - In June 2026 the Commission proposed COM(2026) 565: equivalent EPREL information would not have to be registered again in the DPP Registry.
 - Not yet adopted law. EUR-Lex lists procedure 2026/0169/COD as ongoing as at **3 September 2026**.
 - Current ESPR Article 9 lets the Commission exempt a product group where another Union digital system achieves the DPP objectives. The 2025 working plan names EPREL as the example.
-- Suppliers register models before the first unit is placed on the market. Since **20 July 2026** they can add a commercial name, GTIN and model picture.
+- Suppliers register models before the first unit is placed on the market. They can add a commercial name and GTIN, and a model picture from **20 July 2026**.
 - EPREL is a model register. DPPs can be model, batch or item level depending on the applicable law.
 Today, EPREL is the European Product Registry for Energy Labelling used for product models covered by the energy-labelling framework. The ESPR establishes the DPP framework and allows another Union digital system to stand in where the Commission considers it achieves the relevant DPP objectives. The Commission's 2025 ESPR working plan names EPREL as the example.
 
@@ -43,7 +43,7 @@ That last row is the part most likely to be misread. **The Commission is proposi
 
 The Commission's supplier guidance says suppliers must register product models in EPREL before the first unit of a model covered by the energy-labelling rules is placed on the EU market. EPREL separates public model information from a compliance system used by authorities.
 
-The public record is designed to help purchase choice and includes information used to generate the energy label and product information. As of [20 July 2026](https://activatedigital.ai/knowledge/digital-product-passport/timeline), suppliers can also add a commercial name, GTIN and model picture to registered models.
+The public record is designed to help purchase choice and includes information used to generate the energy label and product information. Suppliers can also add a commercial name and GTIN to registered models, and a model picture from [20 July 2026](https://activatedigital.ai/knowledge/digital-product-passport/timeline).
 
 That makes EPREL unusually useful for DPP preparation because several identity and model-level values already exist in structured form.
 
@@ -174,7 +174,7 @@ The policy direction is explicitly to avoid duplicate entry of equivalent model 
 
 ### Can a GTIN from EPREL be reused in a DPP?
 
-Yes, where it is present and identifies the same object at the same level. EPREL has allowed suppliers to add GTIN to registered models since 20 July 2026.
+Yes, where it is present and identifies the same object at the same level. EPREL allows suppliers to add a GTIN to registered models.
 
 ### Is EPREL the source of truth for every DPP field?
 
@@ -208,6 +208,6 @@ Re-check when:
 - [**Regulation (EU) 2024/1781 (ESPR), Article 9** - DPP content, model/batch/item granularity and exemption where another Union digital system achieves the relevant objectives](https://eur-lex.europa.eu/eli/reg/2024/1781/oj) EU law
 - [**COM(2026) 565** - proposed once-only principle and EPREL-DPP Registry interlink](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0565) European Commission
 - [**EUR-Lex procedure 2026/0169/COD** - current legislative status](https://eur-lex.europa.eu/procedure/EN/2026_169)
-- [**European Commission, EPREL information for product suppliers** - model registration, public/compliance systems and optional commercial name, GTIN and model picture from 20 July 2026](https://energy-efficient-products.ec.europa.eu/suppliers_en) European Commission
+- [**European Commission, EPREL information for product suppliers** - model registration, public/compliance systems and optional commercial name and GTIN, and model picture from 20 July 2026](https://energy-efficient-products.ec.europa.eu/suppliers_en) European Commission
 - [**Commission Implementing Regulation (EU) 2026/1778** - DPP Registry implementation and semantic repository](https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj) Delegated or implementing act
 - [**Commission Staff Working Document SWD(2026) 565** - impact-assessment treatment of EPREL data not needing re-entry into DPP when linked](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0565) European Commission

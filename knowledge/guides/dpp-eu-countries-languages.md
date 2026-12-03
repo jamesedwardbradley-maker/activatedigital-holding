@@ -1,7 +1,7 @@
 # Do I Need a Different Digital Product Passport for Every EU Country or Language?
 
 Source: https://activatedigital.ai/knowledge/guides/dpp-eu-countries-languages
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: EU DPP rules do not generally require a new passport just because the language or Member State changes. Separate product identity from multilingual market presentation.
 
 ## In 60 seconds
@@ -320,4 +320,4 @@ The questions this page usually raises next.
 - **European Commission, Textile Apparel and the DPP**
 [https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en) Supports the current product-specific roadmap and the fact that exact textile DPP requirements remain for the future delegated act.
 
-**Last verified: 3 September 2026. This page is practical guidance, not personalised legal advice.**
+**Last verified: 3 December 2026. This page is practical guidance, not personalised legal advice.**

@@ -4,24 +4,55 @@
  "description": "Who may carry Digital Product Passport obligations in the EU, including manufacturers and importers, and what is not yet settled for textiles.",
  "territory": "reg",
  "category": null,
- "direct_answer": "The [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) attaches passport duties to the economic operator placing the product on the EU market. For most apparel brands that is the manufacturer, and the word manufacturer here has almost nothing to do with owning a factory.",
- "last_verified": "2026-08-28",
+ "direct_answer": "The [Ecodesign for Sustainable Products Regulation](https://activatedigital.ai/knowledge/digital-product-passport) defines manufacturer, importer and other economic-operator roles. A product-specific measure and its application date determine whether a passport is required. The same person may hold more than one role for one product; an apparel brand can be the manufacturer even if another supplier sews it.",
+ "last_verified": "2026-11-28",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-28",
- "dateModified": "2026-08-28",
- "legislation": [],
- "primary_sources": [],
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-11-28",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/dpp-after-product-recall#legislation-32023r0988",
+   "celex": "32023R0988",
+   "name": "Regulation (EU) 2023/988 on general product safety",
+   "legislationDate": "2023-05-10"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information#legislation-32019r1020",
+   "celex": "32019R1020",
+   "name": "Regulation (EU) 2019/1020, Article 4, tasks of economic operators regarding products subject to certain EU harmonisation legislation: The Commission Notice is official guidance. The Regulation is the primary legal source. Product-specific EU legislation and destination-market rules must be checked for the product concerned.",
+   "legislationDate": "2019-06-20"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2019/1020/oj/eng",
+   "name": "Regulation (EU) 2019/1020 on market surveillance and compliance of products"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1778",
+   "name": "Commission Implementing Regulation (EU) 2026/1778 establishing the Digital Product Passport Registry"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng",
+   "name": "General Product Safety Regulation (EU) 2023/988"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",
   "https://activatedigital.ai/knowledge/glossary#dpp-service-provider",
   "https://activatedigital.ai/knowledge/glossary#economic-operator",
   "https://activatedigital.ai/knowledge/glossary#epr",
+  "https://activatedigital.ai/knowledge/glossary#espr",
   "https://activatedigital.ai/knowledge/glossary#eudr",
+  "https://activatedigital.ai/knowledge/glossary#gpsr",
   "https://activatedigital.ai/knowledge/glossary#implementing-act",
   "https://activatedigital.ai/knowledge/glossary#placing-on-the-market",
-  "https://activatedigital.ai/knowledge/glossary#reach",
-  "https://activatedigital.ai/knowledge/glossary#unique-product-identifier"
+  "https://activatedigital.ai/knowledge/glossary#reach"
  ],
  "watch": [],
  "decisions": [],

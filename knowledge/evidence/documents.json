@@ -9,8 +9,36 @@
  "verified_label": "Sources as at",
  "datePublished": "2026-09-01",
  "dateModified": "2026-10-18",
- "legislation": [],
- "primary_sources": [],
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents/dpp-vs-sds#legislation-32006r1907",
+   "celex": "32006R1907",
+   "name": "Regulation (EC) No 1907/2006, REACH. Particularly Annex XVII restrictions relevant to articles, including defined jewellery uses.",
+   "legislationDate": "2006-12-18"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+   "name": "REACH Regulation (EC) No 1907/2006, Articles 3(33) and 33"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215",
+   "name": "Regulation (EU) No 1007/2011 on textile fibre names and related labelling, consolidated text"
+  },
+  {
+   "url": "https://www.oeko-tex.com/fileadmin/user_upload/Marketing_Materialien/STANDARD_100/Standard/OEKO-TEX_STANDARD_100_Standard_EN.pdf",
+   "name": "Published rules of the main textile chemical schemes (OEKO-TEX STANDARD 100, ECO PASSPORT and Terms of Use)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008D0768",
+   "name": "Decision No 768/2008/EC (Annexes I to III) and General Product Safety Regulation (EU) 2023/988, Article 9"
+  },
+  {
+   "url": "https://echa.europa.eu/candidate-list-table",
+   "name": "ECHA Candidate List of substances of very high concern"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#granularity"
  ],

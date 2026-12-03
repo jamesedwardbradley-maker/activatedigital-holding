@@ -1,7 +1,7 @@
 # GS1 Digital Link: What It Is, What Resolves It and How It Carries a Passport
 
 Source: https://activatedigital.ai/knowledge/fields/gs1-digital-link
-Last verified: 3 September 2026
+Last verified: 3 December 2026
 Summary: A GS1 Digital Link is a GS1 identifier expressed as a web URI, so a GTIN becomes an address a browser can open. It is not a barcode, it is not a resolver and it is not a Digital Product Passport.
 
 ## In 60 seconds
@@ -26,7 +26,7 @@ Four decisions stay separate, and most confusion about Digital Link is two of th
 - **the physical carrier**, such as QR Code or Data Matrix, that holds the URI;
 - **whether the URI points straight at a resource or is handled by a resolver**.
 
-## Status at 3 September 2026
+## Status at 3 December 2026
 
 | Question | Current status | What that means |
 |---|---|---|
@@ -35,7 +35,7 @@ Four decisions stay separate, and most confusion about Digital Link is two of th
 | Is 2027 a Digital Link legal deadline? | No | The 2027 date belongs to GS1's retail 2D transition goal, not to a universal Digital Link law. |
 | Can a retailer, marketplace or other trading partner require it? | Possible commercial requirement | Check the current requirement from that issuer, for the relevant account and market. A commercial requirement does not become law simply because it uses mandatory language. |
 | Can a business choose Digital Link voluntarily? | Yes, where it fits the architecture | It can be a useful web identity approach where GS1 is the chosen identity system and the applicable product rule does not require a conflicting implementation. |
-| Freshness | Checked 3 September 2026 | Recheck the GS1 standard version and any product-specific legal rule before freezing an implementation. |
+| Freshness | Checked 3 December 2026 | Recheck the GS1 standard version and any product-specific legal rule before freezing an implementation. |
 
 ### Starting with product identity?
 
@@ -316,7 +316,7 @@ You can [build a Digital Link from an identifier and see the URI it produces](ht
 
 ## What is established, and what is not
 
-| Statement | Status at 3 September 2026 |
+| Statement | Status at 3 December 2026 |
 |---|---|
 | GS1 Digital Link is a GS1 URI syntax standard | **Established** |
 | Current URI Syntax version is 1.7.0 | **Established** |
@@ -334,7 +334,7 @@ Recheck if:
 - GS1 Digital Link URI Syntax changes materially beyond 1.7.0;
 - the GS1-Conformant Resolver Standard changes materially beyond 1.2.1;
 - EN 18219 or EN 18220 changes in a way that affects the relationship between identifier, syntax and carrier.
-**Last verified 3 September 2026.**
+**Last verified 3 December 2026.**
 
 ## Keep exploring
 

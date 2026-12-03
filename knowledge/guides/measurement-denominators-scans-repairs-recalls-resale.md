@@ -1,7 +1,7 @@
 # The Denominator Problem: How to Measure Scans, Repairs, Recalls and Resale
 
 Source: https://activatedigital.ai/knowledge/guides/measurement-denominators-scans-repairs-recalls-resale
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Measure scan, repair, recall and resale rates with the right eligible population, exposure rule and time window instead of dividing actions by the wrong total.
 
 ## In 60 seconds
@@ -137,10 +137,10 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [GS1: GS1-Conformant Resolver Standard, 19 August 2026. Used to establish the measurable resolver-request boundary and its limits.](https://ref.gs1.org/standards/resolver/) Standards body
-- [GS1: EPCIS and CBV Standard, 1 July 2025. Used for standard lifecycle-event dimensions; not treated as evidence of universal event sharing or causal attribution.](https://ref.gs1.org/standards/epcis/)
+- [GS1: EPCIS and CBV Standard, release 2.0 ratified June 2022. Used for standard lifecycle-event dimensions; not treated as evidence of universal event sharing or causal attribution.](https://ref.gs1.org/standards/epcis/)
 - [US FDA: FSMA Final Rule: Requirements for Additional Traceability Records for Certain Foods, 21 November 2022. Used as a bounded example of cross-actor traceability built around defined events, data elements and lot codes.](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods)
 - [SmartLabel: Consumer Research 2021. Used to distinguish stated survey behaviour from an observed exposure-adjusted scan rate.](https://smartlabel.org/wp-content/uploads/2022/10/Consumer-Research_2021-topline-prez-with-idis.pdf)
 - [GS1 UK / Polytag / Ocado: rewarding recycling with unique QR codes. Used to show why coded/printed units are not automatically an eligible exposure denominator.](https://www.gs1uk.org/sites/default/files/GS1UK-Polytag-Ocado-Case-study.pdf)

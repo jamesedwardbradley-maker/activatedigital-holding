@@ -1,7 +1,7 @@
 # How to Test Whether Product Information Changes a Business Outcome
 
 Source: https://activatedigital.ai/knowledge/guides/testing-product-information-business-outcomes
-Last verified: 4 September 2026
+Last verified: 3 December 2026
 Summary: Test whether product information changes a business outcome with one treatment, a credible comparison, a pre-set outcome and a fixed measurement period.
 
 ## In 60 seconds
@@ -161,7 +161,7 @@ The questions this page usually raises next.
 
 ## Sources
 
-**Sources as at 4 September 2026.**
+**Sources as at 3 December 2026.**
 
 - [d'Adda, Gao & Tavoni / Nature Energy: randomised refrigerator energy-cost information trial, 7 April 2022. Used as controlled evidence that a specific product-information treatment can causally change search and purchase choices.](https://www.nature.com/articles/s41560-022-01002-z)
 - [Behavioural Insights Team: repairability index design and evaluation. Used for randomised design testing and quasi-experimental sales evidence, including the overall non-statistically-significant result and channel heterogeneity.](https://www.bi.team/publications/leveraging-behavioural-insights-to-design-and-test-the-repairability-index-in-france/)

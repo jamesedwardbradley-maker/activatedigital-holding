@@ -1,7 +1,7 @@
 # Toy Digital Product Passport Requirements
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/toys
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: What the EU Toy Digital Product Passport contains, when it applies, how model-level identity works and why factory technical-documentation data is not automatically passport data.
 
 ## In 60 seconds
@@ -261,7 +261,7 @@ As at 1 September 2026:
 - Detailed create/update roles may be supplemented by delegated action.
 - The Registry/customs technical workflow will need to be implemented operationally before the 2030 application date.
 - Annex VI can be amended under the Regulation's delegated powers, so the adopted dataset should be monitored rather than treated as permanently frozen.
-Six DPP standards are OJ-cited under Decision (EU) 2026/1736 as at 6 September 2026. The remaining two should stay “not yet cited” at this evidence date. A September roadmap milestone is not the same as an adopted OJ decision.
+Six DPP standards are OJ-cited under Decision (EU) 2026/1736 as at 2 December 2026. The remaining two should stay “not yet cited” at this evidence date. A November 2026 roadmap milestone is not the same as an adopted OJ decision.
 
 The detailed Toy Article 49 access, carrier and updater rules remain the category-specific implementation boundary.
 

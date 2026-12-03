@@ -83,7 +83,7 @@ The set of decisions we assembled holds fifty-nine records. Not one advertiser i
 
 A claim counts as generic where its specification isn't given in clear and prominent terms on the same medium as the claim, so a link to a landing page doesn't rescue a generic claim on a label. Two cautions: the definition, at point (p) of the amended definitions article, does not mention links, and the directive's own examples of the same medium are the same advertising spot, the packaging and the online selling interface; and clear and prominent is a standard, not a measurement, so nobody can tell you in advance how small the qualifying words may be. The rule in full: [generic environmental claims from 27 September 2026](https://activatedigital.ai/knowledge/regulation/eu-environmental-claims-27-september-2026#generic-environmental-claims).
 
-In practice that means [every claim on a product page traces back to the evidence behind it](https://activatedigital.ai/#proof), and a claim with no traceable evidence does not get published.
+In practice that means [every claim on a product page traces back to the evidence behind it](https://activatedigital.ai/#coverage), and a claim with no traceable evidence does not get published.
 
 ## The certification gateway has three limbs, not two
 

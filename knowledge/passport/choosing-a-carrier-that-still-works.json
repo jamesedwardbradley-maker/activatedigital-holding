@@ -5,12 +5,72 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "Six things have to still be working for a scan in 2031 to do anything, and the printed square is only one of them. The architecture that gives you the best chance is the one that puts everything volatile at the far end and keeps the printed part small, stable and boring.",
- "last_verified": "2026-08-30",
+ "last_verified": "2026-12-02",
  "verified_label": "Sources as at",
- "datePublished": "2026-08-30",
- "dateModified": "2026-08-30",
- "legislation": [],
- "primary_sources": [],
+ "datePublished": "2026-09-01",
+ "dateModified": "2026-12-02",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/detergents#legislation-32026r0405",
+   "celex": "32026R0405",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants",
+   "legislationDate": "2026-02-11"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport/toys#legislation-32025r2509",
+   "celex": "32025R2509",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys",
+   "legislationDate": "2025-11-26"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/packaging-ppwr#legislation-32025r0040",
+   "celex": "32025R0040",
+   "name": "Regulation (EU) 2025/40 - PPWR",
+   "legislationDate": "2024-12-19"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://ref.gs1.org/guidelines/2d-in-retail/",
+   "name": "GS1 2D Barcodes at Retail Point-of-Sale Implementation Guideline 1.1.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/",
+   "name": "GS1 Digital Link Standard: URI Syntax 1.7.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/genspecs/",
+   "name": "GS1 General Specifications 26.0"
+  },
+  {
+   "url": "https://ref.gs1.org/standards/resolver/",
+   "name": "GS1 conformant resolver standard, at the reference site"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1781-20240628",
+   "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781, consolidated text"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R2117",
+   "name": "Regulation (EU) 2021/2117, electronic labelling of wine"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng",
+   "name": "Regulation (EU) 2025/40 on packaging and packaging waste"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2025/2509/oj/eng",
+   "name": "Regulation (EU) 2025/2509 on the safety of toys"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+   "name": "Regulation (EU) 2026/405 on detergents and surfactants"
+  },
+  {
+   "url": "https://knowledge.bsigroup.com/products/digital-product-passport-data-carriers",
+   "name": "BS EN 18220:2026, Digital product passport - Data carriers, public scope"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#data-carrier",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

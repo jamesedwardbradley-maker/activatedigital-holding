@@ -1,7 +1,7 @@
 # Does Traceability Prove Supply-Chain Due Diligence?
 
 Source: https://activatedigital.ai/knowledge/regulation/traceability-vs-due-diligence
-Last verified: 10 September 2026
+Last verified: 3 December 2026
 Summary: Understand why supply-chain traceability can support due diligence without replacing risk assessment, mitigation and other regime-specific due-diligence duties.
 
 ## In 60 seconds

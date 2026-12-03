@@ -5,10 +5,10 @@
  "territory": "impl",
  "category": null,
  "direct_answer": "**Start with scope, not with the passport. Work out whether a product rule applies to your product and when it bites, then fix product identity, then the product data, then the evidence behind it. The passport is what those four produce, not the thing you build first.**",
- "last_verified": "2026-09-19",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-19",
- "dateModified": "2026-09-19",
+ "dateModified": "2026-12-03",
  "legislation": [
   {
    "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
@@ -17,7 +17,12 @@
    "legislationDate": "2024-06-13"
   }
  ],
- "primary_sources": [],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+   "name": "Regulation (EU) 2024/1781, Ecodesign for Sustainable Products Regulation"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#gs1",

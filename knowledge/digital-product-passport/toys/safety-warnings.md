@@ -1,7 +1,7 @@
 # Are Toy Safety Warnings Mandatory in the Toy Digital Product Passport?
 
 Source: https://activatedigital.ai/knowledge/digital-product-passport/toys/safety-warnings
-Last verified: 2 September 2026
+Last verified: 2 December 2026
 Summary: Not universally. Learn which toy safety warnings are optional DPP content, which warnings are mandatory elsewhere and what stays in technical documentation.
 
 ## In 60 seconds
@@ -231,7 +231,7 @@ The key source is Regulation (EU) 2025/2509, especially Articles 6, 7, 19, 25, 2
 - The **Article 49 delegated acts** setting detailed Toy DPP carrier, access, create/update and technical rules.
 - Any Article 49(2) amendment to Annex VI that changes the mandatory or optional DPP dataset before [1 August 2030](https://activatedigital.ai/knowledge/digital-product-passport/timeline).
 - Commission SME guidance on creating Toy DPPs, due no later than 1 August 2029, where it clarifies implementation without changing the law.
-As of 2 September 2026, no current primary source identified a change that turns Annex VI Part II warnings into universal mandatory DPP fields.
+As of 2 December 2026, no current primary source identified a change that turns Annex VI Part II warnings into universal mandatory DPP fields.
 
 ## Where this connects
 

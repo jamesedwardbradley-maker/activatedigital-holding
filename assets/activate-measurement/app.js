@@ -187,7 +187,13 @@
       var mine = S.status.sources.filter(function (s) { return s.kind === 'shopify' && s.external && s.external.shop === st.shop; });
       var label = {ready: 'Connected', approval_required: 'Needs order access', needs_reconnect: 'Reconnect needed', disconnected: 'Disconnected'}[st.state] || st.state;
       var actions = '';
-      if (st.state === 'ready') actions = '<button class="primary" data-sync="' + esc(st.shop) + '">' + (mine.length ? 'Read new orders' : 'Read orders') + '</button>';
+      if (st.state === 'ready') {
+        var sync = shopifySyncEntry(st.shop), waiting = sync.busy || (sync.operation && sync.state !== 'complete');
+        actions = '<button class="primary" data-sync="' + esc(st.shop) + '"' + (waiting ? ' disabled' : '') + '>' + (mine.length || sync.state === 'complete' ? 'Read new orders' : 'Read orders') + '</button>' +
+          '<button class="secondary" data-sync-check="' + esc(st.shop) + '"' + (sync.busy ? ' disabled' : '') + '>Refresh</button>';
+        if (sync.operation && (['unknown', 'failed', 'interrupted', 'idle'].indexOf(sync.state) >= 0 || (sync.checked && ['queued', 'running'].indexOf(sync.state) >= 0))) actions += '<button class="secondary" data-sync-retry="' + esc(st.shop) + '"' + (sync.busy ? ' disabled' : '') + '>Try again</button>';
+        if (sync.message) actions += '<small>' + esc(sync.message) + '</small>';
+      }
       else if (st.state === 'approval_required') actions = '<a class="primary btn" target="_blank" rel="noopener" href="' + esc(st.approval_url) + '">Approve order access in Shopify</a><button class="secondary" data-recheck="1">I have approved, check again</button>';
       else actions = connectForm(st.shop);
       return '<div class="store"><div class="srcline"><div><b>Connected: ' + esc(st.shop) + '</b>' + ranges(mine) + '<small>Money and product ids only. No customer names, emails or addresses are read.' + (st.message ? '<br>' + esc(st.message) : '') + (st.state === 'ready' && !st.all_orders ? '<br>Shopify shows apps only the last 60 days of orders. Refunds on older orders are not visible.' : '') + '</small></div>' + badge(label, st.state === 'ready' ? 'green-badge' : '') + '</div>' + mine.map(sourceLine).join('') + '<div class="source-actions">' + actions + '</div></div>';
@@ -258,29 +264,140 @@
     $$('#source-grid [data-kind="' + kind + '"] [data-field]').forEach(function (el) { out[el.dataset.field] = el.value; });
     return out;
   }
+  var previewRequests = {}, previewNotice = null;
+  function clearPreview(kind) {
+    var pending = previewRequests[kind];
+    delete S.previews[kind];
+    delete previewRequests[kind];
+    if (pending && previewNotice === pending) {
+      previewNotice = null; busy(''); setNotice('', false);
+    }
+  }
+  function checkCsv(kind) {
+    var file = S.files[kind];
+    if (!file) { setNotice('Choose a CSV file first.', false); return; }
+    clearPreview(kind);
+    var request = {}, options = fields(kind);
+    previewRequests[kind] = request;
+    previewNotice = request;
+    busy('Checking ' + file.name + '…');
+    renderCards();
+    post('/csv/preview', options, file).then(function (result) {
+      if (previewRequests[kind] !== request) return;
+      delete previewRequests[kind];
+      S.previews[kind] = result;
+      renderCards();
+      if (previewNotice === request) {
+        previewNotice = null; busy('');
+        setNotice(result.ok ? 'File checked. Nothing is imported until you confirm.' : 'The file has problems. Nothing was imported.', false);
+      }
+    }, function (error) {
+      if (previewRequests[kind] !== request) return;
+      delete previewRequests[kind];
+      if (previewNotice === request) {
+        previewNotice = null; busy(''); setNotice(error.message, false);
+      }
+    });
+  }
   function wireCards() {
     $$('[data-use]').forEach(function (b) { b.onclick = function () { var sel = selected(); chooseSources(b.dataset.family === 'sales' ? b.dataset.use : sel.sales, b.dataset.family === 'ads' ? b.dataset.use : sel.ads); }; });
     $$('[data-sconnect]').forEach(function (b) { b.onclick = function () { var box = b.parentNode.querySelector('[data-shopname]'), name = box ? box.value.trim() : ''; if (!name) { setNotice('Type the address of your Shopify store first.', false); return; } busy('Opening Shopify…'); post('/shopify/connect', {shop: name}).then(function (r) { (window.top || window).location.href = r.redirect; }, function (e) { busy(''); setNotice(e.message, false); }); }; });
     $$('[data-recheck]').forEach(function (b) { b.onclick = function () { refresh(true); }; });
     $$('[data-sync]').forEach(function (b) { b.onclick = function () { syncShopify(b.dataset.sync); }; });
+    $$('[data-sync-check]').forEach(function (b) { b.onclick = function () { checkShopify(b.dataset.syncCheck); }; });
+    $$('[data-sync-retry]').forEach(function (b) { b.onclick = function () { syncShopify(b.dataset.syncRetry, true); }; });
     $$('[data-gaccounts]').forEach(function (b) { b.onclick = function () { busy('Asking Google for your accounts…'); post('/google/accounts').then(function (r) { S.accounts = r.accounts; busy(''); render(); setNotice('Choose the advertising account to measure.', false); }, function (e) { busy(''); setNotice(e.message, false); }); }; });
     $$('[data-gchoose]').forEach(function (b) { b.onclick = function () { busy('Checking that account…'); post('/google/choose', {customer_id: b.dataset.gchoose}).then(function () { busy(''); S.accounts = null; return refresh(true); }, function (e) { busy(''); setNotice(e.message, false); }); }; });
     $$('[data-gsync]').forEach(function (b) { b.onclick = function () { busy('Reading advertising spend…'); post('/google/sync', {customer_id: b.dataset.gsync}).then(function (r) { busy(''); S.flash = 'Read ' + r.rows + ' campaign days from Google Ads.'; return refresh(true); }, function (e) { busy(''); load().then(render); setNotice(e.message, false); }); }; });
     $$('[data-gdisconnect]').forEach(function (b) { b.onclick = function () { post('/google/disconnect').then(function () { S.accounts = null; return refresh(true); }, function (e) { setNotice(e.message, false); }); }; });
     $$('[data-template]').forEach(function (a) { a.onclick = function (ev) { ev.preventDefault(); get('/template?kind=' + a.dataset.template, 'blob').then(function (blob) { AM.save(blob, 'activate-measurement-' + a.dataset.template + '-template.csv'); }, function (e) { setNotice(e.message, false); }); }; });
-    $$('[data-file]').forEach(function (el) { el.onchange = function () { S.files[el.dataset.file] = el.files[0] || null; delete S.previews[el.dataset.file]; renderCards(); }; });
-    $$('[data-preview]').forEach(function (b) { b.onclick = function () { var k = b.dataset.preview, f = S.files[k]; if (!f) { setNotice('Choose a CSV file first.', false); return; } busy('Checking ' + f.name + '…'); post('/csv/preview', fields(k), f).then(function (r) { S.previews[k] = r; busy(''); renderCards(); setNotice(r.ok ? 'File checked. Nothing is imported until you confirm.' : 'The file has problems. Nothing was imported.', false); }, function (e) { busy(''); setNotice(e.message, false); }); }; });
+    $$('[data-file]').forEach(function (el) { el.onchange = function () { S.files[el.dataset.file] = el.files[0] || null; clearPreview(el.dataset.file); renderCards(); }; });
+    $$('#source-grid [data-field]').forEach(function (el) { el.onchange = function () { clearPreview(el.closest('[data-kind]').dataset.kind); renderCards(); }; });
+    $$('[data-preview]').forEach(function (b) { b.onclick = function () { checkCsv(b.dataset.preview); }; });
     $$('[data-commit]').forEach(function (b) { b.onclick = function () { var k = b.dataset.commit, f = S.files[k], p = S.previews[k]; busy('Importing…'); post('/csv/commit', Object.assign(fields(k), {expect_sha256: p.file_sha256}), f).then(function (r) { delete S.previews[k]; S.files[k] = null; S.flash = 'Imported ' + r.records + ' rows' + (r.already_committed ? ' (already imported)' : '') + '. Choose it above to include it.'; busy(''); return refresh(true); }, function (e) { busy(''); setNotice(e.message, false); }); }; });
     $$('[data-undo]').forEach(function (b) { b.onclick = function () { var parts = b.dataset.undo.split('|'); post('/csv/reverse', {source_id: parts[0], batch_id: parts[1], reason: 'Undone by the merchant'}).then(function () { S.run = null; return refresh(); }, function (e) { setNotice(e.message, false); }); }; });
   }
-  function syncShopify(shop) {
-    busy('Reading orders from Shopify…');
-    (function step() {
-      return post('/shopify/sync', {shop: shop}).then(function (r) {
-        if (!r.done) { setNotice('Reading orders from Shopify… ' + r.orders_read + ' so far. You can keep this page open.', false); return new Promise(function (ok) { setTimeout(ok, r.retry_after_ms || 1500); }).then(step); }
-        if (!r.orders_read) { S.flash = 'Shopify has no orders for ' + shop + ' in the last 60 days, so nothing is included yet. Place an order or try again later.'; busy(''); return refresh(true); } var sel = selected(); if (!sel.sales) { S.flash = 'Read ' + r.orders_read + ' orders from ' + shop + '. They are included in this measurement.'; busy(''); return chooseSources('shopify:' + shop, sel.ads); } S.flash = 'Read ' + r.orders_read + ' orders. Choose the store above to include it.'; busy(''); return refresh(true);
-      }, function (e) { busy(''); return load().then(render).then(function () { setNotice(e.message, false); }); });
-    })();
+  
+  
+  var shopifySyncs = {};
+  function shopifySyncKey(shop) {
+    var user = authority() && authority().user;
+    return user && user.uid ? 'ad-measure-sync:' + ROOT + ':' + encodeURIComponent(user.uid) + ':' + encodeURIComponent(shop) : '';
+  }
+  function shopifySyncEntry(shop) {
+    var key = shopifySyncKey(shop);
+    if (!shopifySyncs[key]) {
+      var operation = '';
+      try { operation = key && sessionStorage.getItem(key) || ''; } catch (e) {}
+      if (!/^[a-f0-9]{24,64}$/.test(operation)) operation = '';
+      shopifySyncs[key] = {operation: operation, state: operation ? 'unknown' : 'idle', busy: false, result: null, message: ''};
+    }
+    return shopifySyncs[key];
+  }
+  function saveShopifyIdentity(key, operation) {
+    if (!key) throw new Error('Sign in to your Workspace to use Activate&Measure.');
+    sessionStorage.setItem(key, operation);
+    if (sessionStorage.getItem(key) !== operation) throw new Error('That did not work (0). Nothing was changed.');
+  }
+  function newShopifyIdentity() {
+    var bytes = new Uint8Array(16);
+    window.crypto.getRandomValues(bytes);
+    return Array.prototype.map.call(bytes, function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+  }
+  function shopifySyncMessage(shop, result) {
+    if (result.state === 'complete' && result.done) return result.orders_read ? 'Read ' + result.orders_read + ' orders. Choose the store above to include it.' : 'Shopify has no orders for ' + shop + ' in the last 60 days, so nothing is included yet. Place an order or try again later.';
+    if (result.state === 'failed' || result.state === 'interrupted') return result.message || 'Try again';
+    if (result.state === 'queued' || result.state === 'running') return 'Reading orders from Shopify…';
+    return '';
+  }
+  function showShopifyResult(shop, key, held, result) {
+    held.busy = false;
+    if (shopifySyncKey(shop) !== key) return;
+    if (result.operation) {
+      if (!/^[a-f0-9]{24,64}$/.test(result.operation)) throw new Error('That did not work (0). Nothing was changed.');
+      saveShopifyIdentity(key, result.operation);
+      held.operation = result.operation;
+    }
+    held.state = result.state || 'unknown'; held.result = result; held.busy = false;
+    held.message = shopifySyncMessage(shop, result);
+    busy(''); renderCards(); setNotice(held.message, false);
+    
+    
+    if (result.state === 'complete' && result.done) { S.flash = held.message; return refresh(true); }
+  }
+  function shopifySyncFailed(shop, key, held, error) {
+    held.busy = false;
+    if (shopifySyncKey(shop) !== key) return;
+    held.message = error.message;
+    busy(''); renderCards(); setNotice(held.message, false);
+  }
+  function syncShopify(shop, retry) {
+    var key = shopifySyncKey(shop), held = shopifySyncEntry(shop);
+    if (held.busy || (!retry && held.operation && held.state !== 'complete')) return;
+    var operation, resume = retry && (held.state === 'failed' || held.state === 'interrupted' || held.state === 'queued' || held.state === 'running');
+    try {
+      operation = retry ? held.operation : newShopifyIdentity();
+      if (!operation) return;
+      saveShopifyIdentity(key, operation); 
+    } catch (e) {
+      return shopifySyncFailed(shop, key, held, new Error(key ? 'That did not work (0). Nothing was changed.' : 'Sign in to your Workspace to use Activate&Measure.'));
+    }
+    held.operation = operation; held.state = 'unknown'; held.result = null; held.busy = true; held.checked = false;
+    held.message = 'Reading orders from Shopify…'; busy(held.message); renderCards();
+    var fields = {shop: shop, operation: operation};
+    if (resume) fields.resume = '1';
+    return post('/shopify/sync', fields).then(function (result) {
+      return showShopifyResult(shop, key, held, result);
+    }).catch(function (error) { shopifySyncFailed(shop, key, held, error); });
+  }
+  function checkShopify(shop) {
+    var key = shopifySyncKey(shop), held = shopifySyncEntry(shop);
+    if (held.busy) return;
+    if (held.result && held.state === 'complete' && held.result.done) { setNotice(held.message, false); return; }
+    held.busy = true; held.checked = true; renderCards();
+    return get('/shopify/sync?shop=' + encodeURIComponent(shop) + (held.operation ? '&operation=' + encodeURIComponent(held.operation) : '')).then(function (result) {
+      return showShopifyResult(shop, key, held, result);
+    }).catch(function (error) { shopifySyncFailed(shop, key, held, error); });
   }
 
    
@@ -430,7 +547,7 @@
   var step = new URLSearchParams(location.search).get('step');
   var googleResult = new URLSearchParams(location.search).get('google');
   var googleReturned = googleResult === 'connected' || googleResult === 'refused';
-  tab(step === 'shopify' || googleReturned ? 'sources' : embedded ? 'overview' : location.hash.slice(1));
+  tab(step === 'shopify' || googleReturned ? 'sources' : location.hash.slice(1));
   refresh().then(function () {
     if (!S.status) return;  
     if (googleReturned) {
@@ -438,6 +555,6 @@
         post('/google/accounts').then(function (r) { S.accounts = r.accounts; S.flash = 'Google Ads connected. Choose the account to measure.'; render(); }, function (e) { setNotice(e.message, false); });
       } else setNotice('Google Ads was not connected. If you have not been added for early access, ask us to add you at hi@activatedigital.ai. Otherwise try Connect Google Ads again and review the permissions.', false);
     }
-    if (step === 'shopify') { var st = ((S.status.shopify || {}).stores || [])[0]; if (st && st.state === 'ready' && !S.status.sources.some(function (x) { return x.kind === 'shopify' && x.external && x.external.shop === st.shop; })) { syncShopify(st.shop); return; } var box = $('[data-shopname]'), card = box || $('#source-grid .source-card'); if (card && card.scrollIntoView) card.scrollIntoView({block: 'center'}); if (box) box.focus(); }
+    if (step === 'shopify') { var box = $('[data-shopname]'), card = box || $('#source-grid .source-card'); if (card && card.scrollIntoView) card.scrollIntoView({block: 'center'}); if (box) box.focus(); }
   });
 })();

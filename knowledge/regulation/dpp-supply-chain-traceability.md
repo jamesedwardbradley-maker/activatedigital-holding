@@ -1,7 +1,7 @@
 # Does a Digital Product Passport Require Supply Chain Traceability?
 
 Source: https://activatedigital.ai/knowledge/regulation/dpp-supply-chain-traceability
-Last verified: 7 September 2026
+Last verified: 3 December 2026
 Summary: Does a DPP require end-to-end supply chain traceability? Not universally. See what ESPR actually requires and when deeper supplier, batch or event evidence matters.
 
 ## In 60 seconds
@@ -82,7 +82,7 @@ For the evidence-depth question, use **[How Far Back Does Product Evidence Need 
 
 Under ESPR, the product-specific measure is where the horizontal architecture becomes an actual requirement for a product group. So it is risky to buy a “DPP traceability checklist” that treats one industry's practice as universal.
 
-As at 7 September 2026, no ESPR product-specific delegated act had changed this central answer. Product groups are moving through study and rulemaking at different speeds. A Working Plan position or intended adoption date is not itself a final traceability specification.
+As at 3 December 2026, no ESPR product-specific delegated act had changed this central answer. Product groups are moving through study and rulemaking at different speeds. A Working Plan position or intended adoption date is not itself a final traceability specification.
 
 See **[What a Delegated Act Decides](https://activatedigital.ai/knowledge/regulation/what-a-delegated-act-decides)** and **[DPP Data Requirements: Mandatory, Conditional and Voluntary Information](https://activatedigital.ai/knowledge/passport/mandatory-conditional-voluntary-data)**.
 

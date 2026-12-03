@@ -5,12 +5,52 @@
  "territory": "dpp",
  "category": null,
  "direct_answer": "A Digital Product Passport is primarily a product-information system, not a customer database. ESPR says customer personal data must not be stored in the DPP without explicit consent.",
- "last_verified": "2026-09-03",
+ "last_verified": "2026-12-03",
  "verified_label": "Last verified",
  "datePublished": "2026-09-03",
- "dateModified": "2026-09-03",
- "legislation": [],
- "primary_sources": [],
+ "dateModified": "2026-12-03",
+ "legislation": [
+  {
+   "@id": "https://activatedigital.ai/knowledge/digital-product-passport#legislation-32024r1781",
+   "celex": "32024R1781",
+   "name": "Regulation (EU) 2024/1781, ESPR",
+   "legislationDate": "2024-06-13"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/guides/ble-uwb-rfid-asset-tracking-location-data#legislation-32016r0679",
+   "celex": "32016R0679",
+   "name": "GDPR, the European Commission’s GDPR principles and ICO worker-monitoring guidance for personal-data, minimisation, retention and worker-monitoring boundaries.",
+   "legislationDate": "2016-04-27"
+  },
+  {
+   "@id": "https://activatedigital.ai/knowledge/regulation/how-to-register-a-dpp-eu-registry#legislation-32026r1778",
+   "celex": "32026R1778",
+   "name": "EUR-Lex, Regulation (EU) 2026/1778",
+   "legislationDate": "2026-07-16"
+  }
+ ],
+ "primary_sources": [
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+   "name": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1778"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1725",
+   "name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1725"
+  }
+ ],
  "glossary_terms": [
   "https://activatedigital.ai/knowledge/glossary#delegated-act",
   "https://activatedigital.ai/knowledge/glossary#digital-product-passport",

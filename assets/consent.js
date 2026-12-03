@@ -70,13 +70,13 @@
 
     var h = document.createElement('p');
     h.className = 'ad-ck-h'; h.id = 'ad-ck-h';
-    h.appendChild(document.createTextNode('Analytics cookies'));
+    h.appendChild(document.createTextNode('Analytics and advertising cookies'));
 
     var p = document.createElement('p');
     p.className = 'ad-ck-p'; p.id = 'ad-ck-p';
     p.appendChild(document.createTextNode(
       'We use analytics to understand how people use ActivateDigital and improve the site. ' +
-      'Nothing here is used for advertising.'));
+      'If you accept, Google may also use this data to measure and personalise advertising.'));
 
     var row = document.createElement('div');
     row.className = 'ad-ck-r';

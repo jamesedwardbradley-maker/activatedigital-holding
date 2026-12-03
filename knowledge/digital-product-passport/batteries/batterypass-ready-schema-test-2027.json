@@ -1,10 +1,10 @@
 {
  "url": "https://activatedigital.ai/knowledge/digital-product-passport/batteries/batterypass-ready-schema-test-2027",
- "title": "EU battery passport 2027: the latest updates, and the BatteryPass-Ready v2.0 schema tested on public data",
- "description": "EU battery passport updates and BatteryPass-Ready v2.0 tested on public maker data. What the evidence covers and what remains before 18 February 2027.",
+ "title": "Battery Passport document and schema tests: October 2026",
+ "description": "What public battery documents and five authored maker-style packs supported in October 2026, what stayed open and how the historical schema checks differed.",
  "territory": "dpp",
  "category": "batteries",
- "direct_answer": null,
+ "direct_answer": "**Short answer:** Our October 2026 work showed how existing battery documents can supply useful facts and expose the next evidence requests. The first-party study used public documents for 20 industrial batteries and a separate controlled test of five author-written maker-style packs. Its coverage and agreement measures are distinct from the historical schema checks below; none establishes a finished or compliant passport. For current scope and obligations, see [Battery Passport requirements](https://activatedigital.ai/knowledge/digital-product-passport/batteries).",
  "last_verified": "2026-11-02",
  "verified_label": "Last verified",
  "datePublished": "2026-11-02",
@@ -19,8 +19,24 @@
  ],
  "primary_sources": [
   {
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "name": "Regulation (EU) 2023/1542, Article 77 and Annex XIII. EU law."
+  },
+  {
    "url": "https://thebatterypass.eu/news/now-published-data-attribute-longlist-v2-0-and-data-model-v2-0/",
-   "name": "Source: BatteryPass-Ready"
+   "name": "BatteryPass-Ready, data attribute longlist v2.0 and data model v2.0, 27 August 2026."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+   "name": "European Commission, EU Digital Product Passport FAQ for Batteries. Non-binding guidance: questions 8.5–8.6 on starting information and section 9 on lifecycle changes."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+   "name": "European Commission, Digital Batteries Passport: data points by category, Version 4, 19 November 2026. Non-binding guidance; 71 numbered rows with applicability conditions."
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/eu-battery-regulation_en",
+   "name": "European Commission, harmonised standards under the EU Battery Regulation. EN 18060 performance and durability context. The specialist article explains the limits of its cited role."
   }
  ],
  "glossary_terms": [

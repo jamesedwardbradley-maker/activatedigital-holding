@@ -1,7 +1,7 @@
 # What Product Information Must an EU Online Listing Show Under the GPSR?
 
 Source: https://activatedigital.ai/knowledge/regulation/gpsr-online-listing-product-information
-Last verified: 1 September 2026
+Last verified: 2 December 2026
 Summary: The manufacturer, responsible-person, product-ID and safety information an EU online offer must show under GPSR Article 19, translated into data fields.
 
 ## In 60 seconds
